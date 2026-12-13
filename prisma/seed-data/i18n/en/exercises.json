@@ -89,7 +89,7 @@
       },
       {
         "type": "single",
-        "prompt": "The AI's answer to Djamila: “To sell food from home, you need a trading licence. You apply at the municipal administration and it has cost exactly 7 500 Kz since 2019.” Which part is the riskiest?",
+        "prompt": "The AI's answer to Djamila: “To sell food from home, you need a trading licence. You apply at the municipal administration and it has cost exactly 7,500 Kz since 2019.” Which part is the riskiest?",
         "options": [
           "That a licence is needed",
           "That the application involves the administration",
@@ -113,7 +113,7 @@
       },
       {
         "type": "multi",
-        "prompt": "The AI's answer to Edvânia: “The company Logística Kwanza has 250 employees, opened vacancies on 3 March and the starting salary is 420 000 Kz. A good letter should be short and show results.” What should she check? Select all the correct answers.",
+        "prompt": "The AI's answer to Edvânia: “The company Logística Kwanza has 250 employees, opened vacancies on 3 March and the starting salary is 420,000 Kz. A good letter should be short and show results.” What should she check? Select all the correct answers.",
         "options": [
           "The date the vacancies opened",
           "The starting salary",
@@ -243,7 +243,7 @@
         "type": "single",
         "prompt": "Djamila's weak prompt: “Make a Mother's Day promotion.”",
         "options": [
-          "“I sell cakes in Viana via WhatsApp. I want a promotional message for Mother's Day: 1 kg cake for 10 000 Kz, orders by the 3rd. 5 lines maximum. Give me 2 versions. Write in English.”",
+          "“I sell cakes in Viana via WhatsApp. I want a promotional message for Mother's Day: 1 kg cake for 10,000 Kz, orders by the 3rd. 5 lines maximum. Give me 2 versions. Write in English.”",
           "“Make a very creative and original Mother's Day promotion, with emojis.”",
           "“You are a marketing expert. Make a Mother's Day promotion.”",
           "“Make 10 different Mother's Day promotions and I'll choose.”"
@@ -301,7 +301,7 @@
         "prompt": "Order Djamila's messages to the AI.",
         "options": [
           "“I sell cakes in Viana. Write a 5-line post for wedding cakes. Write in English.”",
-          "“That's good, but the price is missing. Add: from 45 000 Kz.”",
+          "“That's good, but the price is missing. Add: from 45,000 Kz.”",
           "“Now shorten it to 3 lines and end with a question.”",
           "“Critique this version: is it clear for a bride in a hurry? Rewrite it if not.”",
           "“Turn this request into a template with [product], [price] and [audience].”"
@@ -516,7 +516,7 @@
     "questions": [
       {
         "type": "multi",
-        "prompt": "Osvaldo's text: “The customer Fábio Kiala (923 111 222) complained that load 4521 to Lobito, worth 3 200 000 Kz, arrived 2 days late.” What should he remove? Select all the correct answers.",
+        "prompt": "Osvaldo's text: “The customer Fábio Kiala (923 111 222) complained that load 4521 to Lobito, worth 3,200,000 Kz, arrived 2 days late.” What should he remove? Select all the correct answers.",
         "options": [
           "The value of the load",
           "The customer's name",
@@ -694,7 +694,7 @@
     "questions": [
       {
         "type": "single",
-        "prompt": "“Congratulations! You have been selected as Assistant at Distribuidora Ngola. Salary: 1 200 000 Kz. To secure the position, transfer a 20 000 Kz processing fee by 18:00 today.” What is the most serious warning sign?",
+        "prompt": "“Congratulations! You have been selected as Assistant at Distribuidora Ngola. Salary: 1,200,000 Kz. To secure the position, transfer a 20,000 Kz processing fee by 18:00 today.” What is the most serious warning sign?",
         "options": [
           "The assistant role",
           "Offering congratulations",
@@ -718,7 +718,7 @@
       },
       {
         "type": "multi",
-        "prompt": "“Urgent vacancy! Work from home, 500 000 Kz/week. Send a photo of your BI (identity card), your bank card and the code you will receive by SMS. Contact: vagas.angola.top@gmail.com.” What signs of a scam are there? Select all the correct answers.",
+        "prompt": "“Urgent vacancy! Work from home, 500,000 Kz/week. Send a photo of your BI (identity card), your bank card and the code you will receive by SMS. Contact: vagas.angola.top@gmail.com.” What signs of a scam are there? Select all the correct answers.",
         "options": [
           "It's work from home",
           "A salary too good for work from home",
@@ -973,7 +973,7 @@
     "questions": [
       {
         "type": "single",
-        "prompt": "A: “Cakes!!! The best!!! Order now!!!” B: “1 kg chocolate cake, 12 000 Kz, delivered in Viana on Saturday. Order by Thursday by message.” Which should she choose?",
+        "prompt": "A: “Cakes!!! The best!!! Order now!!!” B: “1 kg chocolate cake, 12,000 Kz, delivered in Viana on Saturday. Order by Thursday by message.” Which should she choose?",
         "options": [
           "A, because it has energy",
           "B, because it has the product, price, deadline and action",
@@ -1009,7 +1009,7 @@
       },
       {
         "type": "single",
-        "prompt": "A: “Write me a post.” B: “Write a post for mums in Viana, goal: 5 orders for Children's Day, message: themed cake at 15 000 Kz. Write in English.” Which request gives the better result?",
+        "prompt": "A: “Write me a post.” B: “Write a post for mums in Viana, goal: 5 orders for Children's Day, message: themed cake at 15,000 Kz. Write in English.” Which request gives the better result?",
         "options": [
           "A, because it lets the AI be creative",
           "A, because it's quicker",
@@ -1030,51 +1030,51 @@
     "questions": [
       {
         "type": "single",
-        "prompt": "Ingredients 3 000 Kz, packaging 500 Kz, gas 300 Kz. What is the variable cost per cake?",
+        "prompt": "Ingredients 3,000 Kz, packaging 500 Kz, gas 300 Kz. What is the variable cost per cake?",
         "options": [
-          "3 500 Kz",
-          "3 300 Kz",
-          "4 300 Kz",
-          "3 800 Kz"
+          "3,500 Kz",
+          "3,300 Kz",
+          "4,300 Kz",
+          "3,800 Kz"
         ],
         "correct": 3,
-        "explanation": "3 000 + 500 + 300 = 3 800 Kz."
+        "explanation": "3,000 + 500 + 300 = 3,800 Kz."
       },
       {
         "type": "single",
         "prompt": "Djamila has decided to pay herself 750 Kz an hour for her time. Each cake takes 2 hours. How much does this add to the cost?",
         "options": [
-          "1 500 Kz",
+          "1,500 Kz",
           "750 Kz",
-          "2 250 Kz",
+          "2,250 Kz",
           "375 Kz"
         ],
         "correct": 0,
-        "explanation": "2 × 750 = 1 500 Kz per cake."
+        "explanation": "2 × 750 = 1,500 Kz per cake."
       },
       {
         "type": "single",
-        "prompt": "Her monthly fixed costs (phone, mobile data, oven bought in instalments) are 20 000 Kz and she sells 40 cakes a month. How much of the fixed costs should each cake cover?",
+        "prompt": "Her monthly fixed costs (phone, mobile data, oven bought in instalments) are 20,000 Kz and she sells 40 cakes a month. How much of the fixed costs should each cake cover?",
         "options": [
           "200 Kz",
           "800 Kz",
           "500 Kz",
-          "2 000 Kz"
+          "2,000 Kz"
         ],
         "correct": 2,
-        "explanation": "20 000 ÷ 40 = 500 Kz per cake."
+        "explanation": "20,000 ÷ 40 = 500 Kz per cake."
       },
       {
         "type": "single",
-        "prompt": "Total cost: 3 800 + 1 500 + 500 = 5 800 Kz. With a 30% margin on cost, what is the price?",
+        "prompt": "Total cost: 3,800 + 1,500 + 500 = 5,800 Kz. With a 30% margin on cost, what is the price?",
         "options": [
-          "6 100 Kz",
-          "7 540 Kz",
-          "8 700 Kz",
-          "5 830 Kz"
+          "6,100 Kz",
+          "7,540 Kz",
+          "8,700 Kz",
+          "5,830 Kz"
         ],
         "correct": 1,
-        "explanation": "5 800 × 1.30 = 7 540 Kz. She can round it to 7 500 or 8 000 Kz, comparing with the market."
+        "explanation": "5,800 × 1.30 = 7,540 Kz. She can round it to 7,500 or 8,000 Kz, comparing with the market."
       }
     ]
   },
@@ -1087,11 +1087,11 @@
     "questions": [
       {
         "type": "single",
-        "prompt": "AI: “In March you sold 920 000 Kz and spent 700 000 Kz. The profit was 1 620 000 Kz.”",
+        "prompt": "AI: “In March you sold 920,000 Kz and spent 700,000 Kz. The profit was 1,620,000 Kz.”",
         "options": [
           "The sales figure is wrong",
           "The expenses should have been multiplied",
-          "The profit is 220 000 Kz: sales minus expenses",
+          "The profit is 220,000 Kz: sales minus expenses",
           "There is no mistake"
         ],
         "correct": 2,
@@ -1099,7 +1099,7 @@
       },
       {
         "type": "single",
-        "prompt": "AI: “The best-selling product is rice (120 bags). So it's the one that makes the most profit.” Rice has a margin of 50 Kz per bag; gas has a margin of 1 500 Kz and 30 cylinders were sold.",
+        "prompt": "AI: “The best-selling product is rice (120 bags). So it's the one that makes the most profit.” Rice has a margin of 50 Kz per bag; gas has a margin of 1,500 Kz and 30 cylinders were sold.",
         "options": [
           "The conclusion confuses quantity sold with profit",
           "Rice sells less than it says",
@@ -1107,19 +1107,19 @@
           "There is no mistake"
         ],
         "correct": 0,
-        "explanation": "Rice: 120 × 50 = 6 000 Kz. Gas: 30 × 1 500 = 45 000 Kz. Gas makes much more profit."
+        "explanation": "Rice: 120 × 50 = 6,000 Kz. Gas: 30 × 1,500 = 45,000 Kz. Gas makes much more profit."
       },
       {
         "type": "single",
-        "prompt": "AI: “Expenses rose by 50%: from 600 000 to 750 000 Kz.”",
+        "prompt": "AI: “Expenses rose by 50%: from 600,000 to 750,000 Kz.”",
         "options": [
-          "The rise was 150 000%",
+          "The rise was 150,000%",
           "Expenses went down",
           "There is no mistake",
           "The rise was 25%"
         ],
         "correct": 3,
-        "explanation": "150 000 ÷ 600 000 = 25%. Wrong percentages lead to bad decisions."
+        "explanation": "150,000 ÷ 600,000 = 25%. Wrong percentages lead to bad decisions."
       },
       {
         "type": "single",
@@ -1162,7 +1162,7 @@
         "options": [
           "“Lessons on Tuesdays and Thursdays, 16:00 to 17:30.”",
           "“Your child will definitely get 18 out of 20.”",
-          "“Price: 15 000 Kz a month, 8 lessons.”",
+          "“Price: 15,000 Kz a month, 8 lessons.”",
           "“The first lesson is free.”"
         ],
         "correct": 1,
@@ -1284,10 +1284,10 @@
       },
       {
         "type": "single",
-        "prompt": "Osvaldo applied a new formula to 3 000 rows and only then saw that the totals were wrong. What should he have done?",
+        "prompt": "Osvaldo applied a new formula to 3,000 rows and only then saw that the totals were wrong. What should he have done?",
         "options": [
           "Test it on a copy with 5 rows whose result he already knows",
-          "Apply it to 6 000 rows to see better",
+          "Apply it to 6,000 rows to see better",
           "Ask for another formula without testing",
           "Delete the sheet"
         ],

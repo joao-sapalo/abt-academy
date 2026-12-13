@@ -145,7 +145,7 @@
   {
     "module": 1,
     "type": "multi",
-    "prompt": "Mana Teresa's poster says “Birthday cake — 15 000 Kz — order on WhatsApp”. Which changes make it more professional? Select all the correct answers.",
+    "prompt": "Mana Teresa's poster says “Birthday cake — 15,000 Kz — order on WhatsApp”. Which changes make it more professional? Select all the correct answers.",
     "options": [
       "Give the most emphasis to the cake and the main message",
       "Align the texts to the same margin",
@@ -1495,41 +1495,41 @@
   {
     "module": 8,
     "type": "single",
-    "prompt": "Poster and post for Sabores do Kwanza: 6 hours at 2 000 Kz an hour, 3 000 Kz in costs, a 25% margin on the price. What is the price? Formula: price = (hours × hourly rate + costs) ÷ (1 − margin).",
+    "prompt": "Poster and post for Sabores do Kwanza: 6 hours at 2,000 Kz an hour, 3,000 Kz in costs, a 25% margin on the price. What is the price? Formula: price = (hours × hourly rate + costs) ÷ (1 − margin).",
     "options": [
-      "20 000 Kz",
-      "15 000 Kz",
-      "18 750 Kz",
-      "18 000 Kz"
+      "20,000 Kz",
+      "15,000 Kz",
+      "18,750 Kz",
+      "18,000 Kz"
     ],
     "correct": 0,
-    "explanation": "6 × 2 000 = 12 000; + 3 000 = 15 000; 15 000 ÷ 0.75 = 20 000 Kz. The margin (5 000 Kz) really is 25% of the price."
+    "explanation": "6 × 2,000 = 12,000; + 3,000 = 15,000; 15,000 ÷ 0.75 = 20,000 Kz. The margin (5,000 Kz) really is 25% of the price."
   },
   {
     "module": 8,
     "type": "single",
-    "prompt": "Mini identity for Frio Certo: 10 hours at 1 500 Kz an hour, 4 000 Kz in costs, a 20% margin on the price. What is the price? Formula: price = (hours × hourly rate + costs) ÷ (1 − margin).",
+    "prompt": "Mini identity for Frio Certo: 10 hours at 1,500 Kz an hour, 4,000 Kz in costs, a 20% margin on the price. What is the price? Formula: price = (hours × hourly rate + costs) ÷ (1 − margin).",
     "options": [
-      "23 750 Kz",
-      "22 800 Kz",
-      "19 000 Kz",
-      "25 000 Kz"
+      "23,750 Kz",
+      "22,800 Kz",
+      "19,000 Kz",
+      "25,000 Kz"
     ],
     "correct": 0,
-    "explanation": "10 × 1 500 = 15 000; + 4 000 = 19 000; 19 000 ÷ 0.8 = 23 750 Kz. Multiplying by 1.2 would give 22 800 Kz, a margin of less than 20%."
+    "explanation": "10 × 1,500 = 15,000; + 4,000 = 19,000; 19,000 ÷ 0.8 = 23,750 Kz. Multiplying by 1.2 would give 22,800 Kz, a margin of less than 20%."
   },
   {
     "module": 8,
     "type": "single",
-    "prompt": "A colleague calculates: time and costs = 20 000 Kz; 20% margin; price = 20 000 × 1.2 = 24 000 Kz. What is wrong?",
+    "prompt": "A colleague calculates: time and costs = 20,000 Kz; 20% margin; price = 20,000 × 1.2 = 24,000 Kz. What is wrong?",
     "options": [
       "Nothing, the calculation is right",
-      "The margin is on the price: 20 000 ÷ 0.8 = 25 000 Kz",
-      "It should be 20 000 + 20 = 20 020 Kz",
-      "It should be 20 000 × 0.8 = 16 000 Kz"
+      "The margin is on the price: 20,000 ÷ 0.8 = 25,000 Kz",
+      "It should be 20,000 + 20 = 20,020 Kz",
+      "It should be 20,000 × 0.8 = 16,000 Kz"
     ],
     "correct": 1,
-    "explanation": "At 24 000 Kz, the margin is 4 000 Kz, which is about 17% of the price. At 25 000 Kz, the 5 000 Kz is exactly 20%."
+    "explanation": "At 24,000 Kz, the margin is 4,000 Kz, which is about 17% of the price. At 25,000 Kz, the 5,000 Kz is exactly 20%."
   },
   {
     "module": 8,

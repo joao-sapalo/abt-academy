@@ -5,7 +5,7 @@
     "prompt": "Mana Teresa posts photos of her cakes every day, but almost nobody orders. She hired you yesterday. What is your first step?",
     "options": [
       "Start posting twice a day",
-      "Launch a 30 % discount straight away to attract customers",
+      "Launch a 30% discount straight away to attract customers",
       "Do the brief with her and audit the page before changing anything",
       "Open a TikTok account and post the same photos there"
     ],
@@ -106,7 +106,7 @@
   {
     "module": 1,
     "type": "single",
-    "prompt": "In the competitor analysis for Mana Teresa: bakery A has 5 000 followers and almost no comments; B has 900 followers and each post gets about 15 comments asking for prices. What do you conclude?",
+    "prompt": "In the competitor analysis for Mana Teresa: bakery A has 5,000 followers and almost no comments; B has 900 followers and each post gets about 15 comments asking for prices. What do you conclude?",
     "options": [
       "A definitely sells more, because it has more followers",
       "B has a more interested community; the number of followers alone doesn't show interest",
@@ -210,7 +210,7 @@
     "type": "single",
     "prompt": "Mana Teresa says: “I want more followers.” What is the best way to turn this wish into a goal?",
     "options": [
-      "“Get 10 000 followers”",
+      "“Get 10,000 followers”",
       "“Be the most famous bakery in Luanda”",
       "“Post every day”",
       "“Get 10 orders a week through WhatsApp within 2 months”"
@@ -701,11 +701,11 @@
   {
     "module": 4,
     "type": "single",
-    "prompt": "The AI wrote for Mana Teresa: “Our cakes are 100 % organic and sugar-free.” She never said that. What do you do?",
+    "prompt": "The AI wrote for Mana Teresa: “Our cakes are 100% organic and sugar-free.” She never said that. What do you do?",
     "options": [
       "You post it: it sounds good and attracts customers",
       "You remove the sentence or check with her; nothing gets posted without checking the facts",
-      "You change it to “95 % organic”",
+      "You change it to “95% organic”",
       "You ask the AI if it's sure"
     ],
     "correct": 1,
@@ -1045,7 +1045,7 @@
     "options": [
       "“It depends.”",
       "“Check the catalogue.”",
-      "“Hi! The 1 kg chocolate cake costs 12 000 Kz and serves 10 people. Which day and which area do you need it for?”",
+      "“Hi! The 1 kg chocolate cake costs 12,000 Kz and serves 10 people. Which day and which area do you need it for?”",
       "“Really cheap, buy now!”"
     ],
     "correct": 2,
@@ -1072,7 +1072,7 @@
       "“It's not expensive at all.”",
       "“If you can't afford it, try another shop.”",
       "“Today only, I'll do it for half price!” (without the owner's permission)",
-      "“I understand. This dress is cotton and lasts through lots of washes. If you prefer, we have a similar style for 7 000 Kz.”"
+      "“I understand. This dress is cotton and lasts through lots of washes. If you prefer, we have a similar style for 7,000 Kz.”"
     ],
     "correct": 3,
     "explanation": "You answer an objection with information and alternatives, without pressure or promises the client hasn't authorised."
@@ -1249,7 +1249,7 @@
   {
     "module": 7,
     "type": "single",
-    "prompt": "Mana Teresa's goal: 10 orders a week through WhatsApp. This month, likes went up by 40 %, but orders didn't. Which indicators should you look at first?",
+    "prompt": "Mana Teresa's goal: 10 orders a week through WhatsApp. This month, likes went up by 40%, but orders didn't. Which indicators should you look at first?",
     "options": [
       "The number of likes on each photo",
       "The number of new followers",
@@ -1262,28 +1262,28 @@
   {
     "module": 7,
     "type": "single",
-    "prompt": "A Pano e Estilo post reached 2 500 people and got 125 interactions. What is the interaction rate on reach?",
+    "prompt": "A Pano e Estilo post reached 2,500 people and got 125 interactions. What is the interaction rate on reach?",
     "options": [
-      "2 %",
-      "5 %",
-      "20 %",
-      "50 %"
+      "2%",
+      "5%",
+      "20%",
+      "50%"
     ],
     "correct": 1,
-    "explanation": "125 ÷ 2 500 = 0.05, which is 5 %. You always divide the part by the total."
+    "explanation": "125 ÷ 2,500 = 0.05, which is 5%. You always divide the part by the total."
   },
   {
     "module": 7,
     "type": "single",
     "prompt": "In April, Mana Teresa received 60 messages and reported 15 orders that came from social media. What percentage of messages turned into orders?",
     "options": [
-      "4 %",
-      "15 %",
-      "40 %",
-      "25 %"
+      "4%",
+      "15%",
+      "40%",
+      "25%"
     ],
     "correct": 3,
-    "explanation": "15 ÷ 60 = 0.25, which is 25 %. One in four messages turned into an order."
+    "explanation": "15 ÷ 60 = 0.25, which is 25%. One in four messages turned into an order."
   },
   {
     "module": 7,
@@ -1291,12 +1291,12 @@
     "prompt": "March: 80 messages and 12 reported sales. April: 50 messages and 15 reported sales. Which reading is correct?",
     "options": [
       "April was worse, because there were fewer messages",
-      "In April there were fewer messages, but a bigger share turned into sales: 30 % compared with 15 % in March",
+      "In April there were fewer messages, but a bigger share turned into sales: 30% compared with 15% in March",
       "Both months were the same",
-      "In March the conversion rate was 12 %"
+      "In March the conversion rate was 12%"
     ],
     "correct": 1,
-    "explanation": "12 ÷ 80 = 15 % and 15 ÷ 50 = 30 %. Fewer messages can bring more sales: it's worth understanding why."
+    "explanation": "12 ÷ 80 = 15% and 15 ÷ 50 = 30%. Fewer messages can bring more sales: it's worth understanding why."
   },
   {
     "module": 7,
@@ -1327,28 +1327,28 @@
   {
     "module": 7,
     "type": "single",
-    "prompt": "Simulated campaign for Sabores do Kwanza: 2 000 Kz a day for 7 days. What is the total budget?",
+    "prompt": "Simulated campaign for Sabores do Kwanza: 2,000 Kz a day for 7 days. What is the total budget?",
     "options": [
-      "2 000 Kz",
-      "9 000 Kz",
-      "14 000 Kz",
-      "20 000 Kz"
+      "2,000 Kz",
+      "9,000 Kz",
+      "14,000 Kz",
+      "20,000 Kz"
     ],
     "correct": 2,
-    "explanation": "2 000 × 7 = 14 000 Kz. The total budget is the daily budget times the number of days."
+    "explanation": "2,000 × 7 = 14,000 Kz. The total budget is the daily budget times the number of days."
   },
   {
     "module": 7,
     "type": "single",
-    "prompt": "In the data provided for a Doces da Mana Teresa campaign, 14 000 Kz generated 28 messages. What was the cost per message?",
+    "prompt": "In the data provided for a Doces da Mana Teresa campaign, 14,000 Kz generated 28 messages. What was the cost per message?",
     "options": [
       "500 Kz",
       "200 Kz",
-      "2 000 Kz",
+      "2,000 Kz",
       "28 Kz"
     ],
     "correct": 0,
-    "explanation": "14 000 ÷ 28 = 500 Kz per message. With this figure you compare the cost with the profit from one order."
+    "explanation": "14,000 ÷ 28 = 500 Kz per message. With this figure you compare the cost with the profit from one order."
   },
   {
     "module": 7,
@@ -1392,7 +1392,7 @@
   {
     "module": 7,
     "type": "multi",
-    "prompt": "One month of data for Pano e Estilo: 4 short videos, average reach of 3 000 people, 20 messages in total; 8 photos, average reach of 800 people, 10 messages in total. What conclusions do the numbers allow? Select all the correct answers.",
+    "prompt": "One month of data for Pano e Estilo: 4 short videos, average reach of 3,000 people, 20 messages in total; 8 photos, average reach of 800 people, 10 messages in total. What conclusions do the numbers allow? Select all the correct answers.",
     "options": [
       "The videos had a higher average reach than the photos",
       "The videos generated more messages in total, with half as many posts",
@@ -1456,41 +1456,41 @@
   {
     "module": 8,
     "type": "single",
-    "prompt": "You estimate 16 hours a month for a client, at 2 500 Kz an hour, with 8 000 Kz of costs and a 20 % margin on the price. What is the monthly price? Formula: price = (hours × hourly rate + costs) ÷ (1 − margin).",
+    "prompt": "You estimate 16 hours a month for a client, at 2,500 Kz an hour, with 8,000 Kz of costs and a 20% margin on the price. What is the monthly price? Formula: price = (hours × hourly rate + costs) ÷ (1 − margin).",
     "options": [
-      "48 000 Kz",
-      "50 000 Kz",
-      "57 600 Kz",
-      "60 000 Kz"
+      "48,000 Kz",
+      "50,000 Kz",
+      "57,600 Kz",
+      "60,000 Kz"
     ],
     "correct": 3,
-    "explanation": "16 × 2 500 = 40 000; + 8 000 = 48 000; 48 000 ÷ 0.8 = 60 000 Kz. 57 600 would mean adding 20 % to the cost, which is not a margin on the price."
+    "explanation": "16 × 2,500 = 40,000; + 8,000 = 48,000; 48,000 ÷ 0.8 = 60,000 Kz. 57,600 would mean adding 20% to the cost, which is not a margin on the price."
   },
   {
     "module": 8,
     "type": "single",
-    "prompt": "For Sabores do Kwanza: 12 hours a month at 3 000 Kz an hour, 9 000 Kz of costs, a 25 % margin on the price. What is the price?",
+    "prompt": "For Sabores do Kwanza: 12 hours a month at 3,000 Kz an hour, 9,000 Kz of costs, a 25% margin on the price. What is the price?",
     "options": [
-      "45 000 Kz",
-      "60 000 Kz",
-      "56 250 Kz",
-      "48 000 Kz"
+      "45,000 Kz",
+      "60,000 Kz",
+      "56,250 Kz",
+      "48,000 Kz"
     ],
     "correct": 1,
-    "explanation": "12 × 3 000 = 36 000; + 9 000 = 45 000; 45 000 ÷ 0.75 = 60 000 Kz."
+    "explanation": "12 × 3,000 = 36,000; + 9,000 = 45,000; 45,000 ÷ 0.75 = 60,000 Kz."
   },
   {
     "module": 8,
     "type": "single",
-    "prompt": "You charge a client 80 000 Kz a month and the total cost (your time plus costs) is 64 000 Kz. What is your margin on the price?",
+    "prompt": "You charge a client 80,000 Kz a month and the total cost (your time plus costs) is 64,000 Kz. What is your margin on the price?",
     "options": [
-      "25 %",
-      "16 %",
-      "20 %",
-      "80 %"
+      "25%",
+      "16%",
+      "20%",
+      "80%"
     ],
     "correct": 2,
-    "explanation": "Margin = (80 000 − 64 000) ÷ 80 000 = 16 000 ÷ 80 000 = 20 %. The 25 % would be calculated on the cost, not on the price."
+    "explanation": "Margin = (80,000 − 64,000) ÷ 80,000 = 16,000 ÷ 80,000 = 20%. The 25% would be calculated on the cost, not on the price."
   },
   {
     "module": 8,
@@ -1586,9 +1586,9 @@
   {
     "module": 8,
     "type": "single",
-    "prompt": "A friend posts: “Do the track and you'll earn 300 000 Kz a month with 3 clients!” Why is this wrong?",
+    "prompt": "A friend posts: “Do the track and you'll earn 300,000 Kz a month with 3 clients!” Why is this wrong?",
     "options": [
-      "Because it should say 400 000 Kz",
+      "Because it should say 400,000 Kz",
       "Because the calculator gives a rough simulation, without taxes or charges, which doesn't guarantee clients or income",
       "Because 3 clients is too few",
       "It isn't wrong"
