@@ -1,0 +1,2087 @@
+[
+  {
+    "module": 1,
+    "order": 1,
+    "title": "Which rule is broken?",
+    "kind": "associar",
+    "instructions": "Read the description of each piece and choose the basic rule that is broken. Picture the piece on a phone screen.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Story for Salão Bela Trança: white text on a very light photo of braids. You can't read it.",
+        "options": [
+          "Contrast",
+          "Hierarchy",
+          "Alignment",
+          "Proximity"
+        ],
+        "correct": 0,
+        "explanation": "Light text on a light background disappears. Darken the background or the text."
+      },
+      {
+        "type": "single",
+        "prompt": "Poster for Associação Juventude Ativa: the tournament date is in a corner, far from the event name and the venue.",
+        "options": [
+          "Proximity",
+          "Hierarchy",
+          "Contrast",
+          "Alignment"
+        ],
+        "correct": 0,
+        "explanation": "Information that belongs together (what, when, where) should sit together on the piece."
+      },
+      {
+        "type": "single",
+        "prompt": "Post for Sabores do Kwanza: “Dish of the day + juice” is the same size as the address and opening hours.",
+        "options": [
+          "Contrast",
+          "Hierarchy",
+          "Alignment",
+          "Proximity"
+        ],
+        "correct": 1,
+        "explanation": "The main message should be the biggest. The address and opening hours are secondary information."
+      },
+      {
+        "type": "single",
+        "prompt": "Catalogue for Pano e Estilo: each photo starts in a different place, with no shared line.",
+        "options": [
+          "Hierarchy",
+          "Alignment",
+          "Contrast",
+          "Proximity"
+        ],
+        "correct": 1,
+        "explanation": "Line up the photos and captions on the same lines. The page instantly looks tidier."
+      }
+    ]
+  },
+  {
+    "module": 1,
+    "order": 2,
+    "title": "Mistakes in the creative brief",
+    "kind": "identificar o erro",
+    "instructions": "Each line comes from a creative brief written by a colleague. Find the problem.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Brief for Doces da Mana Teresa — “Audience: everyone.”",
+        "options": [
+          "The number of followers is missing",
+          "The audience is vague and doesn't help you choose the style",
+          "It should be in capital letters",
+          "There's no problem"
+        ],
+        "correct": 1,
+        "explanation": "The more precise the audience (mums in Viana who organise birthday parties), the easier it is to choose the images."
+      },
+      {
+        "type": "single",
+        "prompt": "Brief for Frio Certo — “Goal: look nice.”",
+        "options": [
+          "Mr Adão's favourite colour is missing",
+          "The goal is too long",
+          "A concrete goal is missing, such as attracting offices for maintenance contracts",
+          "There's no problem"
+        ],
+        "correct": 2,
+        "explanation": "“Nice” isn't a goal. The goal says what the piece should make the audience do."
+      },
+      {
+        "type": "single",
+        "prompt": "Brief for Salão Bela Trança — “References: copy salon X's poster exactly.”",
+        "options": [
+          "It should name two salons to copy",
+          "Salon X's address is missing",
+          "Copying another brand isn't a reference: you take inspiration, you don't copy",
+          "There's no problem"
+        ],
+        "correct": 2,
+        "explanation": "A reference helps you understand a mood, never to reproduce another brand's work or recognisable style."
+      },
+      {
+        "type": "single",
+        "prompt": "Brief for Pano e Estilo — “Deadline: whenever you can. Format: you decide.”",
+        "options": [
+          "The tone is too friendly",
+          "The deadline and delivery format are missing",
+          "The price of the clothes is missing",
+          "There's no problem"
+        ],
+        "correct": 1,
+        "explanation": "Without a deadline or format, you don't know what to deliver or when. The brief sets both."
+      }
+    ]
+  },
+  {
+    "module": 1,
+    "order": 3,
+    "title": "Which looks more professional?",
+    "kind": "comparar",
+    "instructions": "Compare the two versions and choose the one that adds more value to the brand. Justify it with a rule.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Photo of one of Mana Teresa's cakes. A: a worktop full of dishes and a tea towel beside it. B: plain background, window light, cake in the centre with space around it.",
+        "options": [
+          "A, because it shows the real kitchen",
+          "A, because it has more elements",
+          "Neither, both are worth the same",
+          "B, because the clean background and empty space show off the cake"
+        ],
+        "correct": 3,
+        "explanation": "The same cake looks worth more in a clean setting. That's perceived value."
+      },
+      {
+        "type": "single",
+        "prompt": "Post for Frio Certo. A: three fonts and five colours. B: one font in two weights and the brand's two colours.",
+        "options": [
+          "A, because it's livelier",
+          "B, because it's consistent and easy to read",
+          "A, because it uses more features",
+          "Neither, design doesn't matter for a technical company"
+        ],
+        "correct": 1,
+        "explanation": "Fewer fonts and fewer colours give a serious image, which is what offices are looking for."
+      },
+      {
+        "type": "single",
+        "prompt": "Analysis of a poster. A: “I like the colours.” B: “You read the title first because it's big and dark; the contact details get lost because they're light grey.”",
+        "options": [
+          "A, because it's shorter",
+          "A, because taste is what matters most",
+          "Neither, you don't write an analysis",
+          "B, because it explains the effect of each choice using the rules"
+        ],
+        "correct": 3,
+        "explanation": "Analysing means linking what you see to the rules and to the effect on the audience."
+      }
+    ]
+  },
+  {
+    "module": 1,
+    "order": 4,
+    "title": "From brief to moodboard",
+    "kind": "ordenar",
+    "instructions": "Put the steps in the right order and answer the final question. Remember: understand first, then search, and only then choose.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Put the steps for building a moodboard for Salão Bela Trança in order.",
+        "options": [
+          "Reread the brief and the brand's keywords",
+          "Look for 15 to 20 references",
+          "Choose the 9 most consistent ones",
+          "Organise them by colour, texture and light",
+          "Write a sentence that justifies the direction"
+        ],
+        "correct": null,
+        "explanation": "Search a lot, choose a few, organise and justify."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the CRIA Moment for module 1 in order.",
+        "options": [
+          "Give the AI the context from the brief",
+          "Ask for three visual world directions",
+          "Compare each direction with the brief and the rules",
+          "Choose one and justify it, or ask for adjustments"
+        ],
+        "correct": null,
+        "explanation": "AI opens up options; the decision and the justification are yours."
+      },
+      {
+        "type": "single",
+        "prompt": "You found a photo online of a beautiful cake from another bakery. Can you use it?",
+        "options": [
+          "Yes, as a reference in the working moodboard, but never published as if it were Mana Teresa's",
+          "Yes, and you can publish it on Mana Teresa's page",
+          "Yes, if you crop out the watermark",
+          "No, a moodboard can only contain your own photos"
+        ],
+        "correct": 0,
+        "explanation": "A moodboard is an internal tool for inspiration. Publishing someone else's photo as your own is something else: it's forbidden."
+      }
+    ]
+  },
+  {
+    "module": 1,
+    "order": 5,
+    "title": "Complete the creative brief",
+    "kind": "completar",
+    "instructions": "Each brief has a gap. Choose the missing information.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Client: Sabores do Kwanza. Piece: A4 poster for the shop window. Audience: workers from nearby offices. Deadline: Friday. Missing: …",
+        "options": [
+          "The colour of Mr Bento's car",
+          "The main message: dish of the day + juice on Wednesdays, with the price",
+          "The number of tables in the restaurant",
+          "The name of the rice supplier"
+        ],
+        "correct": 1,
+        "explanation": "Without a main message, the poster doesn't know what to say. It's the first thing to pin down."
+      },
+      {
+        "type": "single",
+        "prompt": "Client: Frio Certo. Goal: win offices over for quarterly contracts. Brand personality: …",
+        "options": [
+          "Fun and childish",
+          "Romantic and delicate",
+          "Loud and provocative",
+          "Sober, reliable and technical"
+        ],
+        "correct": 3,
+        "explanation": "The personality should serve the audience. Companies want trust."
+      },
+      {
+        "type": "single",
+        "prompt": "Client: Doces da Mana Teresa. Piece: image for social media. Destination and format: …",
+        "options": [
+          "Vertical post for the Instagram feed",
+          "Any, we'll decide at the end",
+          "A 3-metre banner",
+          "No need to say"
+        ],
+        "correct": 0,
+        "explanation": "The format changes the composition. It's decided in the brief, not at the end."
+      },
+      {
+        "type": "single",
+        "prompt": "Client: Associação Juventude Ativa. Piece: poster for the football tournament. Rules to follow: …",
+        "options": [
+          "Use a famous club's logo",
+          "Use a famous song",
+          "Show as many faces as possible",
+          "No photos of minors without written permission from their parents"
+        ],
+        "correct": 3,
+        "explanation": "Rights rules go into the brief from the start, especially when children are involved."
+      }
+    ]
+  },
+  {
+    "module": 2,
+    "order": 1,
+    "title": "Which part of the brand guide?",
+    "kind": "associar",
+    "instructions": "Read each extract from the Doces da Mana Teresa mini brand guide and match it to the right section.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "“Homemade party cakes, made to order for families in Viana.”",
+        "options": [
+          "Palette",
+          "Positioning",
+          "Typography",
+          "Logo and versions"
+        ],
+        "correct": 1,
+        "explanation": "Positioning says what, for whom and what makes it different."
+      },
+      {
+        "type": "single",
+        "prompt": "“Chocolate brown #5A3A29, pink #F2B8C6, cream #FFF5E6.”",
+        "options": [
+          "Palette",
+          "Positioning",
+          "Typography",
+          "Logo and versions"
+        ],
+        "correct": 0,
+        "explanation": "The palette lists the colours with their codes, so they're always the same."
+      },
+      {
+        "type": "single",
+        "prompt": "“Headings in a rounded font; body text in a simple, readable font.”",
+        "options": [
+          "Palette",
+          "Positioning",
+          "Typography",
+          "Logo and versions"
+        ],
+        "correct": 2,
+        "explanation": "Typography says which fonts to use and where."
+      },
+      {
+        "type": "single",
+        "prompt": "“Main version, cream version for dark backgrounds and round icon for the profile picture.”",
+        "options": [
+          "Typography",
+          "Palette",
+          "Logo and versions",
+          "Positioning"
+        ],
+        "correct": 2,
+        "explanation": "Each version of the logo has a use. The guide explains when to use each one."
+      }
+    ]
+  },
+  {
+    "module": 2,
+    "order": 2,
+    "title": "Improve the identity",
+    "kind": "corrigir",
+    "instructions": "Each element has a problem. Choose the best corrected version.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Frio Certo's current logo: hand-drawn snowflakes, seven colours and a shine effect.",
+        "options": [
+          "More snowflakes, to show the cold",
+          "The same drawing, with more shine",
+          "A photo of the air conditioner",
+          "One simple snowflake, in a single colour, with the name in a clear font"
+        ],
+        "correct": 3,
+        "explanation": "Simple, one colour and readable: the logo works on the business card, on the van and on screen."
+      },
+      {
+        "type": "single",
+        "prompt": "Salão Bela Trança's positioning: “The best salon in Angola.”",
+        "options": [
+          "“The best salon in Africa.”",
+          "“Salon.”",
+          "“Well-made, long-lasting braids, by appointment, for the women of Cazenga.”",
+          "“We do everything for everyone.”"
+        ],
+        "correct": 2,
+        "explanation": "A concrete, true positioning is worth more than a superlative nobody can prove."
+      },
+      {
+        "type": "single",
+        "prompt": "Associação Juventude Ativa's palette: yellow text on a white background.",
+        "options": [
+          "Dark blue text on white, with yellow only for highlight shapes",
+          "Light yellow text on white",
+          "White text on light yellow",
+          "Yellow text on a beige background"
+        ],
+        "correct": 0,
+        "explanation": "Yellow on white is almost unreadable. Use a dark colour for the text and keep yellow for highlights."
+      },
+      {
+        "type": "single",
+        "prompt": "Pano e Estilo's fonts: three different handwritten fonts in the same post.",
+        "options": [
+          "Four handwritten fonts",
+          "One handwritten font for all the text",
+          "A different font on each line",
+          "A font with character for headings and a simple font for body text"
+        ],
+        "correct": 3,
+        "explanation": "Two well-chosen fonts give personality without getting in the way of reading."
+      }
+    ]
+  },
+  {
+    "module": 2,
+    "order": 3,
+    "title": "Which version is more consistent?",
+    "kind": "comparar",
+    "instructions": "Compare the two versions and choose the one that builds the brand better.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Mana Teresa's page. A: different colours and fonts every week. B: always the same three colours and two fonts.",
+        "options": [
+          "A, because it's more surprising",
+          "A, because it shows creativity",
+          "B, because repetition makes the brand recognisable",
+          "Neither, consistency doesn't matter on social media"
+        ],
+        "correct": 2,
+        "explanation": "A brand is recognised through repetition. Creativity lies in the ideas, not in constantly changing identity."
+      },
+      {
+        "type": "single",
+        "prompt": "Salão Bela Trança's profile picture. A: full logo with the slogan, unreadable when small. B: just the logo icon.",
+        "options": [
+          "A, because it shows everything",
+          "B, because the icon stays readable in a small circle",
+          "A, because the slogan is important",
+          "Neither, the profile picture should be a landscape"
+        ],
+        "correct": 1,
+        "explanation": "This is what the icon version is for: small spaces."
+      },
+      {
+        "type": "single",
+        "prompt": "Font for Frio Certo. A: a free-licence font that allows commercial use. B: a font from an unknown website, with no licence stated.",
+        "options": [
+          "B, because it's more original",
+          "A, because commercial use is allowed",
+          "B, because nobody will check",
+          "Neither, fonts don't need a licence"
+        ],
+        "correct": 1,
+        "explanation": "In work for a client, only use fonts whose licence allows commercial use."
+      }
+    ]
+  },
+  {
+    "module": 2,
+    "order": 4,
+    "title": "Brand mistakes",
+    "kind": "identificar o erro",
+    "instructions": "Each piece has a mistake in how the identity is used. Find it.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Mana Teresa's brown logo was placed on a photo of dark chocolate.",
+        "options": [
+          "Not enough contrast: the light version of the logo should have been used",
+          "The logo should be bigger",
+          "The photo should be of a different cake",
+          "There's no mistake"
+        ],
+        "correct": 0,
+        "explanation": "The logo versions exist for each type of background."
+      },
+      {
+        "type": "single",
+        "prompt": "To fit a banner, Frio Certo's logo was stretched horizontally.",
+        "options": [
+          "The banner should be vertical",
+          "A shadow was missing",
+          "The logo was distorted: always scale it up or down in the same proportions",
+          "There's no mistake"
+        ],
+        "correct": 2,
+        "explanation": "Never stretch or squash a logo. If it doesn't fit, change the layout or use another version."
+      },
+      {
+        "type": "single",
+        "prompt": "For Mana Teresa's new logo, a colleague copied the symbol of a well-known ice cream brand.",
+        "options": [
+          "The colour isn't right",
+          "The symbol is small",
+          "There's no mistake, ice cream and cakes are different",
+          "It's a copy of another brand's symbol, which is forbidden"
+        ],
+        "correct": 3,
+        "explanation": "Never copy another brand's name, logo or recognisable style, whatever the sector."
+      },
+      {
+        "type": "single",
+        "prompt": "Lurdes changed Pano e Estilo's main colour from one month to the next, just because another colour was in fashion.",
+        "options": [
+          "The new colour should be darker",
+          "She should have changed the fonts too",
+          "It breaks the consistency set out in the brand guide",
+          "There's no mistake"
+        ],
+        "correct": 2,
+        "explanation": "An identity can evolve, but through a considered decision and an updated guide, not on the whim of fashion."
+      }
+    ]
+  },
+  {
+    "module": 2,
+    "order": 5,
+    "title": "Palette and positioning, step by step",
+    "kind": "ordenar",
+    "instructions": "Put the steps in order and answer the final question. Remember: always check contrast yourself.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Put the CRIA Moment for module 2 in order: generating a palette for Pano e Estilo.",
+        "options": [
+          "C: describe the brand, the audience and the moodboard",
+          "R: ask for 3 palettes of 5 colours, with the codes",
+          "I: state the personality and the colours to avoid",
+          "A: check the contrast yourself and adjust"
+        ],
+        "correct": null,
+        "explanation": "Context, result, instructions and, at the end, your own check."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the steps for defining Salão Bela Trança's positioning in order.",
+        "options": [
+          "Ask Dona Esperança who her clients are",
+          "See what neighbouring salons offer",
+          "Find what makes the salon different",
+          "Write the positioning statement",
+          "Check the statement with Dona Esperança"
+        ],
+        "correct": null,
+        "explanation": "Know the clients and the competition, find the difference, write it down and check it."
+      },
+      {
+        "type": "single",
+        "prompt": "In the palette suggested by the AI, white text on light yellow is almost unreadable. What do you do?",
+        "options": [
+          "Accept it, because the AI suggested it",
+          "Put the text in italics",
+          "Make the text smaller",
+          "Darken the background or use dark text, and check again"
+        ],
+        "correct": 3,
+        "explanation": "AI doesn't guarantee readability. Checking contrast is your job."
+      }
+    ]
+  },
+  {
+    "module": 3,
+    "order": 1,
+    "title": "Which format for which use?",
+    "kind": "associar",
+    "instructions": "Match each request to the most suitable file format.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Photo of a Sabores do Kwanza dish to post on Instagram.",
+        "options": [
+          "JPG",
+          "PNG with transparent background",
+          "PDF",
+          "SVG (vector)"
+        ],
+        "correct": 0,
+        "explanation": "A photo for screens: JPG, light and good quality."
+      },
+      {
+        "type": "single",
+        "prompt": "Mana Teresa's logo on top of a photo, with no square around it.",
+        "options": [
+          "JPG",
+          "PDF",
+          "SVG (vector)",
+          "PNG with transparent background"
+        ],
+        "correct": 3,
+        "explanation": "Of these, only PNG keeps transparency."
+      },
+      {
+        "type": "single",
+        "prompt": "A 2-page menu to take to the print shop.",
+        "options": [
+          "JPG",
+          "PNG with transparent background",
+          "PDF",
+          "SVG (vector)"
+        ],
+        "correct": 2,
+        "explanation": "PDF keeps pages, text and fonts, and it's the format print shops ask for."
+      },
+      {
+        "type": "single",
+        "prompt": "Frio Certo's logo to be painted large on the van.",
+        "options": [
+          "JPG",
+          "PNG with transparent background",
+          "PDF",
+          "SVG (vector)"
+        ],
+        "correct": 3,
+        "explanation": "A vector scales up without losing quality, however big the surface."
+      }
+    ]
+  },
+  {
+    "module": 3,
+    "order": 2,
+    "title": "Ready to print?",
+    "kind": "identificar o erro",
+    "instructions": "Each file is about to go to the print shop. Find the problem before it's too late.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Associação Juventude Ativa's A4 poster made from a screenshot.",
+        "options": [
+          "Low resolution: it will come out pixelated",
+          "A title is missing",
+          "It has too much margin",
+          "There's no problem"
+        ],
+        "correct": 0,
+        "explanation": "A screenshot has the screen's pixels, far too few for an A4 sheet."
+      },
+      {
+        "type": "single",
+        "prompt": "The coloured background of the Sabores do Kwanza menu stops exactly at the trim line.",
+        "options": [
+          "Not enough contrast",
+          "The bleed is missing: a thin white line may appear after trimming",
+          "The logo is missing",
+          "There's no problem"
+        ],
+        "correct": 1,
+        "explanation": "The background must go past the trim line. The print shop tells you how many millimetres it wants."
+      },
+      {
+        "type": "single",
+        "prompt": "On Kiala's business card, the contact details are 1 mm from the trim line.",
+        "options": [
+          "The lettering is too big",
+          "The contact details are outside the safe margin and may be cut off",
+          "A photo is missing",
+          "There's no problem"
+        ],
+        "correct": 1,
+        "explanation": "Important text stays well inside the safe margin."
+      },
+      {
+        "type": "single",
+        "prompt": "On Frio Certo's poster, the JPG logo shows up with a white rectangle on the blue background.",
+        "options": [
+          "The background should be white",
+          "The logo should have been a transparent PNG or a vector",
+          "The logo should be bigger",
+          "There's no problem"
+        ],
+        "correct": 1,
+        "explanation": "JPG has no transparency. Use the transparent PNG or the vector."
+      }
+    ]
+  },
+  {
+    "module": 3,
+    "order": 3,
+    "title": "Improve the composition",
+    "kind": "corrigir",
+    "instructions": "Each piece has a composition problem. Choose the best fix.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Mana Teresa's post: title, photo and price scattered, each with a different alignment.",
+        "options": [
+          "Align everything to the same margin and group the price with the contact details",
+          "Centre everything, with random different sizes",
+          "Add a frame",
+          "Rotate the photo"
+        ],
+        "correct": 0,
+        "explanation": "A shared margin and logical groups tidy the piece up straight away."
+      },
+      {
+        "type": "single",
+        "prompt": "Sabores do Kwanza's menu: 12 dishes in a single column, all in the same lettering.",
+        "options": [
+          "Put the 12 dishes in smaller lettering",
+          "Change the font for each dish",
+          "Group them into sections (dishes, grills, drinks) with section headings",
+          "Add a background pattern"
+        ],
+        "correct": 2,
+        "explanation": "Sections and headings create hierarchy and help customers find what they're looking for."
+      },
+      {
+        "type": "single",
+        "prompt": "The Association's poster: the text runs right to the edges of the sheet.",
+        "options": [
+          "Leave margins around all the content",
+          "Make only the title smaller",
+          "Put the text in capital letters",
+          "Add more text"
+        ],
+        "correct": 0,
+        "explanation": "Margins give breathing space and protect the text when it's trimmed."
+      },
+      {
+        "type": "single",
+        "prompt": "Pano e Estilo's catalogue: the photos have different sizes and spacing.",
+        "options": [
+          "Put the photos in a circle",
+          "Overlap the photos",
+          "Use a regular grid, with photos of the same size and equal spacing",
+          "Make one photo big and the others tiny, at random"
+        ],
+        "correct": 2,
+        "explanation": "A grid brings order; the product is what should shine."
+      }
+    ]
+  },
+  {
+    "module": 3,
+    "order": 4,
+    "title": "Complete the formats sheet",
+    "kind": "completar",
+    "instructions": "Complete each line of the Creative Kit's “Formats, sizes and files” sheet.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Vertical post for the Instagram feed: 4:5 format, …",
+        "options": [
+          "21 × 29.7 cm",
+          "1080 × 1350 pixels",
+          "1920 × 1080 pixels",
+          "9 × 5 cm"
+        ],
+        "correct": 1,
+        "explanation": "4:5 in pixels: 1080 wide by 1350 high (1080 ÷ 4 × 5 = 1350)."
+      },
+      {
+        "type": "single",
+        "prompt": "Story or WhatsApp status: vertical format …",
+        "options": [
+          "1:1 (1080 × 1080 pixels)",
+          "9:16 (1080 × 1920 pixels)",
+          "16:9 (1920 × 1080 pixels)",
+          "A4 (21 × 29.7 cm)"
+        ],
+        "correct": 1,
+        "explanation": "Stories fill the whole phone screen vertically: 9:16."
+      },
+      {
+        "type": "single",
+        "prompt": "A4 poster for printing: high-resolution PDF, …",
+        "options": [
+          "with text right against the edges",
+          "at screen resolution so it's light",
+          "with no margins, to use the whole sheet",
+          "with bleed and text inside the safe margins"
+        ],
+        "correct": 3,
+        "explanation": "For printing: high resolution, bleed and safe margins."
+      }
+    ]
+  },
+  {
+    "module": 3,
+    "order": 5,
+    "title": "Get it ready for the print shop",
+    "kind": "ordenar",
+    "instructions": "Put the steps in order and answer the questions. Remember: screen and paper don't need the same file.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Put the steps for preparing a poster for the print shop in order.",
+        "options": [
+          "Confirm the size and required bleed with the print shop",
+          "Create the document at the final size, with the bleed",
+          "Keep the text inside the safe margins",
+          "Check the resolution of the images",
+          "Export as PDF and send"
+        ],
+        "correct": null,
+        "explanation": "Asking first saves reprints. Then build, check and export."
+      },
+      {
+        "type": "single",
+        "prompt": "The print shop asks for “3 mm bleed”. What does that mean?",
+        "options": [
+          "Leave 3 mm of white all around",
+          "Make the text 3 mm smaller",
+          "Extend the background 3 mm past the trim line on each side",
+          "Print 3 proof copies"
+        ],
+        "correct": 2,
+        "explanation": "Bleed is the part of the background that will be trimmed off. It makes sure the colour reaches the edge."
+      },
+      {
+        "type": "single",
+        "prompt": "You cut out a cake and placed it on a pink background. How do you check the cut-out before delivering?",
+        "options": [
+          "I zoom in on the edges and look at them on a light background and on a dark background",
+          "I look at it from a distance, at a small size",
+          "I ask the client to check",
+          "I don't check, the tool is automatic"
+        ],
+        "correct": 0,
+        "explanation": "Automatic tools leave bits behind. A zoomed-in check on two backgrounds reveals them."
+      }
+    ]
+  },
+  {
+    "module": 4,
+    "order": 1,
+    "title": "What needs fixing?",
+    "kind": "associar",
+    "instructions": "Each photo has a technical problem. Match it to the adjustment that fixes it.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "A chocolate cake so dark you can barely tell it from the background.",
+        "options": [
+          "Exposure",
+          "White balance",
+          "Focus",
+          "Stability"
+        ],
+        "correct": 0,
+        "explanation": "Not enough light in the photo: increase the exposure or move the cake closer to the window."
+      },
+      {
+        "type": "single",
+        "prompt": "Savoury snacks that look orange, photographed under a yellow light bulb.",
+        "options": [
+          "Exposure",
+          "White balance",
+          "Focus",
+          "Stability"
+        ],
+        "correct": 1,
+        "explanation": "A colour cast is fixed with white balance."
+      },
+      {
+        "type": "single",
+        "prompt": "Blurry necklace, sharp background.",
+        "options": [
+          "Exposure",
+          "White balance",
+          "Stability",
+          "Focus"
+        ],
+        "correct": 3,
+        "explanation": "The focus has to be on the product, not the background."
+      },
+      {
+        "type": "single",
+        "prompt": "Smeared outlines: the whole photo looks shaky.",
+        "options": [
+          "Exposure",
+          "White balance",
+          "Focus",
+          "Stability"
+        ],
+        "correct": 3,
+        "explanation": "Rest the phone on something or hold it with both hands close to your body."
+      }
+    ]
+  },
+  {
+    "module": 4,
+    "order": 2,
+    "title": "Mistakes during the shoot",
+    "kind": "identificar o erro",
+    "instructions": "Each situation happened during a photo shoot. Find the mistake.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "The cakes were photographed with the phone's flash, from the front.",
+        "options": [
+          "They should have been photographed closer up",
+          "The cake should have been in the fridge",
+          "There's no mistake",
+          "Direct flash creates glare and harsh shadows; window light should have been used"
+        ],
+        "correct": 3,
+        "explanation": "Soft side light from a window gives volume; flash from the front flattens and adds shine."
+      },
+      {
+        "type": "single",
+        "prompt": "The phone's lens had fingerprints on it.",
+        "options": [
+          "The colours come out brighter",
+          "It has no effect at all",
+          "The photos come out hazy; clean the lens before every shoot",
+          "Focusing is faster"
+        ],
+        "correct": 2,
+        "explanation": "A two-second wipe with a clean cloth improves every photo."
+      },
+      {
+        "type": "single",
+        "prompt": "A portrait of a Salão Bela Trança client was published without her permission.",
+        "options": [
+          "A filter was missing",
+          "Written image consent was missing",
+          "The photo should have been black and white",
+          "There's no mistake"
+        ],
+        "correct": 1,
+        "explanation": "Without consent, you don't publish, however good the photo is."
+      },
+      {
+        "type": "single",
+        "prompt": "A Sabores do Kwanza dish was photographed with dirty dishes in the background.",
+        "options": [
+          "The plate should have been fuller",
+          "The photo should have been landscape",
+          "The background is distracting and lowers the perceived value",
+          "There's no mistake"
+        ],
+        "correct": 2,
+        "explanation": "Before you shoot, clear the frame: keep only what helps to sell."
+      }
+    ]
+  },
+  {
+    "module": 4,
+    "order": 3,
+    "title": "Which photo should you choose?",
+    "kind": "comparar",
+    "instructions": "Compare the two photos described and choose the one that serves the client better.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Mana Teresa's three-tier cake. A: photographed from above. B: photographed from the side, at the cake's height.",
+        "options": [
+          "A, because it shows the whole plate",
+          "A, because it's easier",
+          "B, because it shows the tiers and the height",
+          "Neither, cakes are only photographed cut"
+        ],
+        "correct": 2,
+        "explanation": "Choose the angle for the product's best feature: for a tall cake, its tiers."
+      },
+      {
+        "type": "single",
+        "prompt": "Portrait of Kiala. A: back to the window, face in shadow. B: facing the window, with soft light on his face.",
+        "options": [
+          "A, because backlighting is always artistic",
+          "A, because the window looks nice",
+          "B, because the light lights up his face",
+          "Neither, portraits are only done with flash"
+        ],
+        "correct": 2,
+        "explanation": "In a professional portrait, the light has to reach the face. A window in front or to the side is your best friend."
+      },
+      {
+        "type": "single",
+        "prompt": "Editing Dona Esperança's portrait. A: skin smoothed until it looks like plastic. B: light retouch of a small blemish, natural texture.",
+        "options": [
+          "A, because it's more perfect",
+          "B, because it's a subtle retouch that respects the person",
+          "A, because it's the fashion",
+          "Neither, you never retouch"
+        ],
+        "correct": 1,
+        "explanation": "Selective, discreet retouching: the person has to recognise themselves."
+      }
+    ]
+  },
+  {
+    "module": 4,
+    "order": 4,
+    "title": "Complete the shoot plan",
+    "kind": "completar",
+    "instructions": "CRIA Moment: the AI helped you prepare the shoot plan, but a line is missing. Choose it.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Product: Mana Teresa's wedding cake. Light: …",
+        "options": [
+          "Phone flash from the front",
+          "Direct midday sun",
+          "Natural side light from the window, with a white card on the other side",
+          "Yellow kitchen light bulb, at night"
+        ],
+        "correct": 2,
+        "explanation": "Soft side light and a reflector: the basis of an improvised studio."
+      },
+      {
+        "type": "single",
+        "prompt": "Photos to take: wide shot of the cake, close-up of the decoration, …",
+        "options": [
+          "a photo of another bakery's cake",
+          "a cut slice that shows the filling",
+          "an AI-generated photo of the cake without decoration",
+          "a photo of the electricity bill"
+        ],
+        "correct": 1,
+        "explanation": "A varied shot list shows the whole product: whole, close up and inside."
+      },
+      {
+        "type": "single",
+        "prompt": "Portrait shoot at Salão Bela Trança. Documents: …",
+        "options": [
+          "Identity cards of all the clients, to publish",
+          "Image consent signed by each person photographed",
+          "None, Dona Esperança's word is enough",
+          "A list of followers"
+        ],
+        "correct": 1,
+        "explanation": "Image consent is resource no. 8 in the Creative Kit. Prepare it before the shoot."
+      }
+    ]
+  },
+  {
+    "module": 4,
+    "order": 5,
+    "title": "Set up the studio",
+    "kind": "ordenar",
+    "instructions": "Put the steps in order and answer the questions. Remember: soft light, a clean background and consent before anything else.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Put the steps for setting up an improvised studio in order.",
+        "options": [
+          "Choose a window without direct sun",
+          "Put a table right next to the window",
+          "Set up the plain background",
+          "Place the product on the background",
+          "Put the white card on the side opposite the window"
+        ],
+        "correct": null,
+        "explanation": "The light decides where you work; then come the table, the background, the product and the reflector."
+      },
+      {
+        "type": "single",
+        "prompt": "CRIA Moment: the AI suggested photographing the Sabores do Kwanza dishes at midday, in direct sun. What do you do?",
+        "options": [
+          "I adjust the request: soft window light or shade, and ask for a new version of the plan",
+          "I follow the AI, it knows more",
+          "I shoot at night with flash",
+          "I cancel the shoot"
+        ],
+        "correct": 0,
+        "explanation": "AI suggests, you assess. Direct sun gives harsh shadows: adjust and generate again."
+      },
+      {
+        "type": "single",
+        "prompt": "A bride agreed verbally that Kiala can use her photos in his online portfolio. Is that enough?",
+        "options": [
+          "Yes, her word is enough",
+          "Yes, if he posts at night",
+          "No: Kiala needs written consent that says where the photos will appear",
+          "Yes, if he doesn't include her name"
+        ],
+        "correct": 2,
+        "explanation": "Written consent avoids misunderstandings and protects both sides."
+      }
+    ]
+  },
+  {
+    "module": 5,
+    "order": 1,
+    "title": "What shot is this?",
+    "kind": "associar",
+    "instructions": "Read the description of each image from the video and choose the type of shot.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Dona Esperança, from the waist up, chatting with a client.",
+        "options": [
+          "Medium shot",
+          "Wide shot",
+          "Close-up",
+          "Overhead shot"
+        ],
+        "correct": 0,
+        "explanation": "A medium shot shows the person from the waist up: you see their gestures and expression."
+      },
+      {
+        "type": "single",
+        "prompt": "Just Dona Rosa's face, filling almost the whole screen.",
+        "options": [
+          "Wide shot",
+          "Medium shot",
+          "Overhead shot",
+          "Close-up"
+        ],
+        "correct": 3,
+        "explanation": "A close-up moves in on the face and shows emotion."
+      },
+      {
+        "type": "single",
+        "prompt": "The phone directly above the table, pointing down, with four plates.",
+        "options": [
+          "Wide shot",
+          "Medium shot",
+          "Close-up",
+          "Overhead shot"
+        ],
+        "correct": 3,
+        "explanation": "Overhead shot: filmed from above, straight down."
+      },
+      {
+        "type": "single",
+        "prompt": "You can see the street and the whole front of the restaurant.",
+        "options": [
+          "Wide shot",
+          "Medium shot",
+          "Close-up",
+          "Overhead shot"
+        ],
+        "correct": 0,
+        "explanation": "A wide shot shows the whole place and sets the scene for the story."
+      }
+    ]
+  },
+  {
+    "module": 5,
+    "order": 2,
+    "title": "Light, sound and stability",
+    "kind": "identificar o erro",
+    "instructions": "Each recording has a technical problem. Find it.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Kiala's interview was filmed with his back to a very bright window: you can only see a silhouette.",
+        "options": [
+          "Backlighting: he should have turned towards the light or moved",
+          "Music was missing",
+          "It should have been an overhead shot",
+          "There's no problem"
+        ],
+        "correct": 0,
+        "explanation": "With the light behind, the face stays dark. Put the person facing the window or side-on to it."
+      },
+      {
+        "type": "single",
+        "prompt": "The street recording for Associação Juventude Ativa has loud wind noise on the microphone.",
+        "options": [
+          "The colours are wrong",
+          "The shot is too short",
+          "The sound is ruined: it should have been recorded somewhere sheltered from the wind",
+          "There's no problem"
+        ],
+        "correct": 2,
+        "explanation": "Wind noise is hard to remove afterwards. Find a sheltered spot before recording."
+      },
+      {
+        "type": "single",
+        "prompt": "In the footage of Mana Teresa's kitchen, the picture shakes with every step.",
+        "options": [
+          "Zoom is missing",
+          "A transition is missing",
+          "Stability is missing: walk slowly, with the phone close to your body or resting on something",
+          "There's no problem"
+        ],
+        "correct": 2,
+        "explanation": "Slow movements and support keep the picture steady."
+      },
+      {
+        "type": "single",
+        "prompt": "The video for Salão Bela Trança's stories was filmed entirely with the phone held horizontally.",
+        "options": [
+          "The format doesn't suit the destination: stories are vertical, 9:16",
+          "The sound is quiet",
+          "Subtitles are missing at the start",
+          "There's no problem"
+        ],
+        "correct": 0,
+        "explanation": "Decide the format before filming. Cropping afterwards loses picture and quality."
+      }
+    ]
+  },
+  {
+    "module": 5,
+    "order": 3,
+    "title": "Improve the edit",
+    "kind": "corrigir",
+    "instructions": "Each edit has a problem. Choose the best fix.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Mana Teresa's video starts with 5 seconds of a still logo.",
+        "options": [
+          "Show the logo for 10 seconds",
+          "Make the logo spin",
+          "Start with a black screen",
+          "Start with a strong image of the cake and save the logo for the end"
+        ],
+        "correct": 3,
+        "explanation": "The first few seconds grab attention. The logo signs off at the end."
+      },
+      {
+        "type": "single",
+        "prompt": "The subtitles are white and run over a white tablecloth.",
+        "options": [
+          "Make the subtitles smaller",
+          "Remove the subtitles",
+          "Put the subtitles in a dark box or give them an outline, so they can always be read",
+          "Make them light yellow"
+        ],
+        "correct": 2,
+        "explanation": "A subtitle has to be readable on any image. A box or an outline solves it."
+      },
+      {
+        "type": "single",
+        "prompt": "One shot looks bluish and the next one orangey: they look like two different videos.",
+        "options": [
+          "Add more different filters",
+          "Speed up both shots",
+          "Correct the colour so the shots are consistent with each other",
+          "Turn the music up"
+        ],
+        "correct": 2,
+        "explanation": "Colour correction gives the video unity. Fix the white balance of the shots so they match."
+      },
+      {
+        "type": "single",
+        "prompt": "The exported video is so heavy it can't be sent on WhatsApp.",
+        "options": [
+          "Export again at a resolution suited to phones and compress it",
+          "Cut the video in half without reviewing it",
+          "Send a screenshot",
+          "Give up on WhatsApp"
+        ],
+        "correct": 0,
+        "explanation": "Exporting means choosing the right quality for the destination: good enough for the screen, light enough to send."
+      }
+    ]
+  },
+  {
+    "module": 5,
+    "order": 4,
+    "title": "Rights and permissions",
+    "kind": "identificar o erro",
+    "instructions": "Each video is ready, but there's a rights problem. Find it.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Pano e Estilo's video uses a song by a famous artist, without a licence.",
+        "options": [
+          "The video is short",
+          "The logo is missing",
+          "There's no problem",
+          "The music isn't licensed for this use"
+        ],
+        "correct": 3,
+        "explanation": "Use music licensed for the intended use, for example from a free music library."
+      },
+      {
+        "type": "single",
+        "prompt": "The tournament video shows children playing; the parents weren't asked.",
+        "options": [
+          "Subtitles are missing",
+          "The parents' written consent is missing",
+          "The wide shot is long",
+          "There's no problem"
+        ],
+        "correct": 1,
+        "explanation": "Never minors without their parents' consent."
+      },
+      {
+        "type": "single",
+        "prompt": "A client appears in Salão Bela Trança's video without having signed anything.",
+        "options": [
+          "The lighting is weak",
+          "The client's image consent is missing",
+          "The video should have been landscape",
+          "There's no problem"
+        ],
+        "correct": 1,
+        "explanation": "Anyone who appears gives consent in writing."
+      },
+      {
+        "type": "single",
+        "prompt": "For the Sabores do Kwanza video, you used a clip from another creator's video without asking them.",
+        "options": [
+          "The clip was short, so there's no problem",
+          "The city should have been mentioned",
+          "You used someone else's content without permission",
+          "There's no problem"
+        ],
+        "correct": 2,
+        "explanation": "Even if it's short, someone else's work can only be used with their permission."
+      }
+    ]
+  },
+  {
+    "module": 5,
+    "order": 5,
+    "title": "From storyboard to video",
+    "kind": "ordenar",
+    "instructions": "Put the steps in order and answer the question. Remember: the video is decided before you film.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Put the CRIA Moment for module 5 in order: from idea to storyboard.",
+        "options": [
+          "C: explain the brand, the audience and the video's goal to the AI",
+          "R: ask for a 6-shot storyboard, with timing and text",
+          "I: state the possible shots and the vertical format",
+          "A: check everything can be filmed on a phone and adjust"
+        ],
+        "correct": null,
+        "explanation": "CRIA turns an idea into a realistic shooting plan."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the pre-production of the Sabores do Kwanza video in order.",
+        "options": [
+          "Write the short script",
+          "Draw the storyboard",
+          "Make the shot list and the equipment list",
+          "Set the day and the place, and prepare the consent forms"
+        ],
+        "correct": null,
+        "explanation": "From text to image, from image to list, from list to organisation."
+      },
+      {
+        "type": "single",
+        "prompt": "The storyboard has 6 shots of 8, 6, 10, 5, 7 and 4 seconds, but the video must be 30 seconds long. What do you do?",
+        "options": [
+          "I film everything and speed up the video",
+          "I shorten or cut shots in the storyboard itself, because the total is 40 seconds",
+          "I leave it, nobody counts the time",
+          "I add another shot"
+        ],
+        "correct": 1,
+        "explanation": "8 + 6 + 10 + 5 + 7 + 4 = 40 seconds. You need to cut 10 seconds before filming."
+      }
+    ]
+  },
+  {
+    "module": 6,
+    "order": 1,
+    "title": "Which CRIA letter?",
+    "kind": "associar",
+    "instructions": "Each sentence comes from a visual request for Sabores do Kwanza. Match it to the letter of CRIA — Visual Creation.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "“Square post for the Instagram feed.”",
+        "options": [
+          "C — Context",
+          "I — Instructions",
+          "A — Assess and adjust",
+          "R — Result"
+        ],
+        "correct": 3,
+        "explanation": "The Result states the type of image, the format and the destination."
+      },
+      {
+        "type": "single",
+        "prompt": "“Restaurant in Talatona, lunches for office workers, Wednesday special.”",
+        "options": [
+          "C — Context",
+          "R — Result",
+          "I — Instructions",
+          "A — Assess and adjust"
+        ],
+        "correct": 0,
+        "explanation": "The Context presents the brand, the audience and the goal."
+      },
+      {
+        "type": "single",
+        "prompt": "“Dish seen from above, wooden table, soft light, warm colours.”",
+        "options": [
+          "C — Context",
+          "I — Instructions",
+          "R — Result",
+          "A — Assess and adjust"
+        ],
+        "correct": 1,
+        "explanation": "The Instructions describe composition, light, colours and angle."
+      },
+      {
+        "type": "single",
+        "prompt": "“The generated dish has distorted cutlery: fix it and generate a new version.”",
+        "options": [
+          "C — Context",
+          "R — Result",
+          "I — Instructions",
+          "A — Assess and adjust"
+        ],
+        "correct": 3,
+        "explanation": "Assessing means looking for flaws; adjusting means asking for the fix."
+      }
+    ]
+  },
+  {
+    "module": 6,
+    "order": 2,
+    "title": "Can it be published?",
+    "kind": "identificar o erro",
+    "instructions": "Each AI creation is ready to go out, but it breaks a rule. Find it.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "An AI-generated cake appears with the line “Order this cake now!” on Mana Teresa's page.",
+        "options": [
+          "The price is missing",
+          "The cake is too beautiful",
+          "There's no problem",
+          "A generated image is being presented as the real product"
+        ],
+        "correct": 3,
+        "explanation": "Customers expect to receive what they see. To sell, use a photo of the real cake."
+      },
+      {
+        "type": "single",
+        "prompt": "A generated image shows the face of a famous footballer recommending Frio Certo.",
+        "options": [
+          "The logo is missing",
+          "The footballer should be smiling",
+          "There's no problem",
+          "Without the footballer's written consent, it's forbidden"
+        ],
+        "correct": 3,
+        "explanation": "Without the person's written consent, never generate their face: it would suggest an endorsement that doesn't exist."
+      },
+      {
+        "type": "single",
+        "prompt": "The free tool used by Pano e Estilo forbids commercial use of its images in its terms.",
+        "options": [
+          "The image has too few colours",
+          "A caption is missing",
+          "The tool's terms of use don't allow this commercial use",
+          "There's no problem"
+        ],
+        "correct": 2,
+        "explanation": "Always read the terms of use before delivering an image to a client."
+      },
+      {
+        "type": "single",
+        "prompt": "An Associação Juventude Ativa poster shows an ultra-realistic fictional young woman, with no label.",
+        "options": [
+          "The young woman should be older",
+          "The poster should be landscape",
+          "The “created with AI” label is missing, because the image could mislead people",
+          "There's no problem"
+        ],
+        "correct": 2,
+        "explanation": "When a generated person looks real, state that it was created with AI."
+      }
+    ]
+  },
+  {
+    "module": 6,
+    "order": 3,
+    "title": "Complete the CRIA request",
+    "kind": "completar",
+    "instructions": "Each visual request has a gap. Choose what's missing to get a usable image.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "R: 4:5 post. I: chocolate cake, cream background, side light. C: …",
+        "options": [
+          "Doces da Mana Teresa, homemade cakes to order, for mums in Viana who organise birthday parties",
+          "A nice image",
+          "Any bakery",
+          "The same style as a famous brand"
+        ],
+        "correct": 0,
+        "explanation": "Without Context, the AI doesn't know who it's for or why. The image ends up generic."
+      },
+      {
+        "type": "single",
+        "prompt": "Changing the background of a real photo of a Pano e Estilo necklace. I: blurred African fabric background, soft light, and …",
+        "options": [
+          "improve the necklace however it likes",
+          "add more stones to the necklace",
+          "change the necklace's colour to match",
+          "keep the necklace exactly as in the photo: shape, colours and size"
+        ],
+        "correct": 3,
+        "explanation": "What must be kept the same is part of the Instructions. The real product doesn't change."
+      },
+      {
+        "type": "single",
+        "prompt": "A: the text “Wednesday deal” came out with jumbled letters in the generated image. Adjustment: …",
+        "options": [
+          "Ask for the image without text and add it afterwards in a design tool",
+          "Publish it as it is",
+          "Ask the AI for more text",
+          "Change clients"
+        ],
+        "correct": 0,
+        "explanation": "AI often gets text wrong. Add the text afterwards, with the brand's fonts."
+      }
+    ]
+  },
+  {
+    "module": 6,
+    "order": 4,
+    "title": "Which use is responsible?",
+    "kind": "comparar",
+    "instructions": "Compare the two proposals and choose the one that follows the rules of creative AI.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "A: change the background of a real photo of a shirt and state “setting created with AI”. B: generate a shirt the shop doesn't have and post it as a new arrival.",
+        "options": [
+          "B, because it's quicker",
+          "B, because the generated shirt is nicer",
+          "Neither, AI can never be used",
+          "A, because the product shown is the real one"
+        ],
+        "correct": 3,
+        "explanation": "AI can work around the real product, never replace it."
+      },
+      {
+        "type": "single",
+        "prompt": "A: a fictional character, described in detail and reused. B: a neighbour's face generated from a photo of her, without asking her.",
+        "options": [
+          "B, because the neighbour is well known in the neighbourhood",
+          "A, because the character is made up and consistent",
+          "B, because it's more realistic",
+          "Neither, characters are forbidden"
+        ],
+        "correct": 1,
+        "explanation": "Fictional characters are fine. A real person's face only with their written consent, and here nobody asked."
+      },
+      {
+        "type": "single",
+        "prompt": "A: showing the class, as a discovery exercise, what AI can do with video and voice. B: cloning Mr Bento's voice for an advert without him knowing.",
+        "options": [
+          "B, because it saves Mr Bento time",
+          "B, because it's his voice",
+          "Neither, talking about AI is forbidden",
+          "A, because it's a discovery that doesn't deceive anyone"
+        ],
+        "correct": 3,
+        "explanation": "Here, AI video and voice are only for discovery. Using someone's voice without their consent is deception."
+      }
+    ]
+  },
+  {
+    "module": 6,
+    "order": 5,
+    "title": "Create and edit with a method",
+    "kind": "ordenar",
+    "instructions": "Put the steps in order and answer the question. Remember: start from something real and keep your requests.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Put the steps for creating a visual for the AI creations collection in order.",
+        "options": [
+          "Write the request using CRIA",
+          "Generate and compare several versions",
+          "Assess accuracy and flaws",
+          "Adjust and generate a new version",
+          "Save the request and write the usage statement"
+        ],
+        "correct": null,
+        "explanation": "Request, generate, assess, adjust and document: that's what the challenge asks for."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the steps for adapting a real photo to story format, extending the setting with AI, in order.",
+        "options": [
+          "Start from a sharp real photo",
+          "Choose the final 9:16 format",
+          "Ask the AI to extend only the setting, keeping the product unchanged",
+          "Check that the product hasn't changed",
+          "State “setting extended with AI” if it could mislead"
+        ],
+        "correct": null,
+        "explanation": "AI fills in what's missing around it; you make sure the product stays the same."
+      },
+      {
+        "type": "single",
+        "prompt": "You asked for “the same character as yesterday”, with nothing else, and a different person came out. Why?",
+        "options": [
+          "You needed to repeat the character's fixed description and the reference image",
+          "The AI was tired",
+          "The phone isn't powerful enough",
+          "Characters can't have hair"
+        ],
+        "correct": 0,
+        "explanation": "A consistent character is built with the same description, word for word, in every request."
+      }
+    ]
+  },
+  {
+    "module": 7,
+    "order": 1,
+    "title": "From brief to concept",
+    "kind": "completar",
+    "instructions": "Each line of the campaign template has a gap. Choose what's missing.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Frio Certo's brief: attract offices for quarterly maintenance. Concept: …",
+        "options": [
+          "“Cool air, calm work”: each piece shows an office working without interruptions",
+          "“Sale! Sale!”",
+          "Photos of beaches and ice cream",
+          "“The cheapest in Luanda”"
+        ],
+        "correct": 0,
+        "explanation": "A concept links the service to the benefit for the client and can be told across several images."
+      },
+      {
+        "type": "single",
+        "prompt": "Alt text for the photo of Sabores do Kwanza's dish of the day: …",
+        "options": [
+          "“Plate of muamba de galinha (chicken in palm oil sauce) with funge (cassava porridge), on a wooden table, next to a glass of juice.”",
+          "“Photo of the dish”",
+          "“#food #luanda #hungry”",
+          "“IMG_0042”"
+        ],
+        "correct": 0,
+        "explanation": "It describes what you can see, with the elements that matter to someone who can't see the image."
+      },
+      {
+        "type": "single",
+        "prompt": "Adapting the poster to a story: …",
+        "options": [
+          "The poster stretched up to the top",
+          "A new idea, for a change",
+          "The same title and colours, the elements rearranged vertically and the text away from the edges",
+          "The poster small in the middle, on a black background"
+        ],
+        "correct": 2,
+        "explanation": "Adapting means recomposing for the new format while keeping the campaign's identity."
+      },
+      {
+        "type": "single",
+        "prompt": "Request to the AI. C: Salão Bela Trança, students before the new school term. R: 5 campaign concepts. I: …",
+        "options": [
+          "Do whatever",
+          "Copy a famous brand's campaign",
+          "A thousand concepts, as long as possible",
+          "Cheerful, friendly tone; each concept in one sentence, with an image idea"
+        ],
+        "correct": 3,
+        "explanation": "The Instructions tell the AI the tone and shape of the answers, so you can compare them."
+      }
+    ]
+  },
+  {
+    "module": 7,
+    "order": 2,
+    "title": "Mistakes in the campaign",
+    "kind": "identificar o erro",
+    "instructions": "Each piece in the campaign has a problem. Find it.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Pano e Estilo's campaign: piece 3 uses a different font and a different palette, “for a change”.",
+        "options": [
+          "It breaks the campaign's consistency",
+          "It has too much contrast",
+          "It's one piece too many",
+          "There's no problem"
+        ],
+        "correct": 0,
+        "explanation": "In a campaign, all the pieces share the identity. Vary the content, yes; the identity, no."
+      },
+      {
+        "type": "single",
+        "prompt": "Alt text for a campaign photo: “image1”.",
+        "options": [
+          "It's too short for the algorithm",
+          "It should be in capital letters",
+          "It describes nothing and is no use to someone who can't see the image",
+          "There's no problem"
+        ],
+        "correct": 2,
+        "explanation": "Alt text describes the image in a few concrete words."
+      },
+      {
+        "type": "single",
+        "prompt": "The main piece of the Association's campaign shows identifiable children, without their parents' consent.",
+        "options": [
+          "The parents' written consent is missing",
+          "More children are needed",
+          "Music is missing",
+          "There's no problem"
+        ],
+        "correct": 0,
+        "explanation": "The cause may be good, but the rule stays: never minors without their parents' consent."
+      },
+      {
+        "type": "single",
+        "prompt": "In the campaign story, the title is right up against the top and covered by the account name.",
+        "options": [
+          "The title is short",
+          "The text is outside the screen's safe zone",
+          "A photo is missing",
+          "There's no problem"
+        ],
+        "correct": 1,
+        "explanation": "In stories, leave free space at the top and bottom: the app's interface covers those areas."
+      }
+    ]
+  },
+  {
+    "module": 7,
+    "order": 3,
+    "title": "Which proposal should you choose?",
+    "kind": "comparar",
+    "instructions": "Compare the two versions and choose the one that serves the campaign better.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Pano e Estilo's campaign for wedding season. A: “Dresses.” B: “The cloth that tells your story”: each piece links a fabric to a moment of the celebration.",
+        "options": [
+          "A, because it's shorter",
+          "B, because it's an idea that can be told across several images",
+          "A, because it names the product",
+          "Neither, campaigns don't need a concept"
+        ],
+        "correct": 1,
+        "explanation": "A concept gives you a story; a product name doesn't."
+      },
+      {
+        "type": "single",
+        "prompt": "Alt text. A: “Photo.” B: “Lurdes fits a yellow cloth dress on a client, in the shop.”",
+        "options": [
+          "B, because it describes what you can see",
+          "A, because it's more discreet",
+          "A, because alt text should be as short as possible",
+          "Neither, alt text is optional"
+        ],
+        "correct": 0,
+        "explanation": "Short, yes, but useful: who, what, where."
+      },
+      {
+        "type": "single",
+        "prompt": "Presentation to Nádia. A: “Here are 12 pieces.” B: the concept in one sentence, how it answers the brief, the 5 pieces and the schedule.",
+        "options": [
+          "A, because more pieces are impressive",
+          "A, because it's quicker",
+          "Neither, you don't present to the client",
+          "B, because Nádia understands the idea before seeing the pieces"
+        ],
+        "correct": 3,
+        "explanation": "Presenting means explaining the logic. Clients decide better when they understand the idea."
+      }
+    ]
+  },
+  {
+    "module": 7,
+    "order": 4,
+    "title": "The story and the adaptations",
+    "kind": "ordenar",
+    "instructions": "Put the steps in order and answer the question. Remember: one idea, several pieces, the same identity.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Put the 5-image story for Associação Juventude Ativa's school supplies campaign in order.",
+        "options": [
+          "A pupil with no exercise book at the start of term",
+          "A neighbour drops off supplies at the collection point",
+          "The volunteers sort the exercise books",
+          "The pupil receives the exercise book",
+          "“Bring your exercise book by the end of the month”"
+        ],
+        "correct": null,
+        "explanation": "Problem, action, behind the scenes, result and call to action: a complete story in 5 images."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the steps for adapting a campaign piece in order.",
+        "options": [
+          "Create the main piece with the concept",
+          "List the formats requested",
+          "Adapt the composition to each format",
+          "Check the text, contrast and safe zone in each version",
+          "Export with clear file names"
+        ],
+        "correct": null,
+        "explanation": "Main piece, list of formats, adaptation, checking and organised export."
+      },
+      {
+        "type": "single",
+        "prompt": "Nádia asks for 5 pieces in 2 formats. How many final files do you deliver if each piece comes in both formats?",
+        "options": [
+          "10",
+          "5",
+          "7",
+          "2"
+        ],
+        "correct": 0,
+        "explanation": "5 pieces × 2 formats = 10 files. Give them clear names: piece, format, version."
+      }
+    ]
+  },
+  {
+    "module": 7,
+    "order": 5,
+    "title": "Make the piece accessible",
+    "kind": "corrigir",
+    "instructions": "Each piece has an accessibility problem. Choose the best fix.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Light grey text on a yellow background.",
+        "options": [
+          "White text on the yellow",
+          "Light yellow text on the yellow",
+          "Smaller grey text",
+          "Black or dark blue text on the yellow"
+        ],
+        "correct": 3,
+        "explanation": "Yellow is light: it needs very dark text on top."
+      },
+      {
+        "type": "single",
+        "prompt": "The campaign video has a spoken explanation but no subtitles.",
+        "options": [
+          "Turn the music up",
+          "Speed up the speech",
+          "Add readable subtitles with good contrast",
+          "Put an emoji at the start"
+        ],
+        "correct": 2,
+        "explanation": "Subtitles help people who can't hear and people watching with the sound off."
+      },
+      {
+        "type": "single",
+        "prompt": "The event date is written in a very ornate, small handwritten font.",
+        "options": [
+          "Use an even more ornate font",
+          "Put the date in italics",
+          "Write the date in a simple, larger font with good contrast",
+          "Remove the date"
+        ],
+        "correct": 2,
+        "explanation": "Practical information (date, place, contact) goes in the most readable font."
+      },
+      {
+        "type": "single",
+        "prompt": "On the poster, “Registration open” is shown only by a green circle.",
+        "options": [
+          "Change the green to red",
+          "Make the circle bigger",
+          "Write “Registration open” next to the circle",
+          "Remove the circle"
+        ],
+        "correct": 2,
+        "explanation": "Colour alone isn't enough for everyone: add the words."
+      }
+    ]
+  },
+  {
+    "module": 8,
+    "order": 1,
+    "title": "Work out the price",
+    "kind": "completar",
+    "instructions": "Use the formula price = (hours × hourly rate + costs) ÷ (1 − margin) and choose the result. The figures are made up and are just for practice.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Product photography for Pano e Estilo: 8 hours at 2,500 Kz per hour, 6,000 Kz in costs, 20% margin.",
+        "options": [
+          "32,500 Kz",
+          "31,200 Kz",
+          "26,000 Kz",
+          "30,000 Kz"
+        ],
+        "correct": 0,
+        "explanation": "8 × 2,500 = 20,000; + 6,000 = 26,000; 26,000 ÷ 0.8 = 32,500 Kz."
+      },
+      {
+        "type": "single",
+        "prompt": "Sabores do Kwanza menu: 5 hours at 3,000 Kz per hour, 1,500 Kz in costs, 25% margin.",
+        "options": [
+          "20,625 Kz",
+          "22,000 Kz",
+          "16,500 Kz",
+          "21,000 Kz"
+        ],
+        "correct": 1,
+        "explanation": "5 × 3,000 = 15,000; + 1,500 = 16,500; 16,500 ÷ 0.75 = 22,000 Kz."
+      },
+      {
+        "type": "single",
+        "prompt": "Digital invitation for Mana Teresa's end-of-year party: 3 hours at 2,000 Kz per hour, no costs, 25% margin.",
+        "options": [
+          "7,500 Kz",
+          "8,000 Kz",
+          "6,000 Kz",
+          "9,000 Kz"
+        ],
+        "correct": 1,
+        "explanation": "3 × 2,000 = 6,000; + 0 = 6,000; 6,000 ÷ 0.75 = 8,000 Kz. Multiplying by 1.25 would give 7,500 Kz: wrong."
+      },
+      {
+        "type": "single",
+        "prompt": "Promotional video for Salão Bela Trança: 12 hours at 2,000 Kz per hour, 6,000 Kz in costs (transport and licensed music), 40% margin.",
+        "options": [
+          "42,000 Kz",
+          "30,000 Kz",
+          "50,000 Kz",
+          "45,000 Kz"
+        ],
+        "correct": 2,
+        "explanation": "12 × 2,000 = 24,000; + 6,000 = 30,000; 30,000 ÷ 0.6 = 50,000 Kz."
+      }
+    ]
+  },
+  {
+    "module": 8,
+    "order": 2,
+    "title": "Mistakes in the proposal and delivery",
+    "kind": "identificar o erro",
+    "instructions": "Each case has a mistake. Find it.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "The proposal for Doces da Mana Teresa doesn't say how many revisions are included.",
+        "options": [
+          "Without a written limit, the changes may never end",
+          "The client's favourite colour is missing",
+          "The proposal is short",
+          "There's no mistake"
+        ],
+        "correct": 0,
+        "explanation": "Always state the number of revision rounds included and the price of extra ones."
+      },
+      {
+        "type": "single",
+        "prompt": "Frio Certo's logo was delivered only as a JPG, with a white background.",
+        "options": [
+          "The formats for other uses are missing: SVG, transparent PNG, PDF",
+          "The JPG should be bigger",
+          "The background should be black",
+          "There's no mistake"
+        ],
+        "correct": 0,
+        "explanation": "A logo is delivered in several formats, one for each use."
+      },
+      {
+        "type": "single",
+        "prompt": "The proposal for Salão Bela Trança promises “50 more clients a month”.",
+        "options": [
+          "The number should be higher",
+          "It promises a sales result that doesn't depend on you",
+          "It should promise per week",
+          "There's no mistake"
+        ],
+        "correct": 1,
+        "explanation": "Sell what you deliver (pieces, files, deadlines), with no promises of results."
+      },
+      {
+        "type": "single",
+        "prompt": "A colleague's portfolio includes photos by another photographer, “because they're in the same style”.",
+        "options": [
+          "There are too many photos",
+          "A profile picture is missing",
+          "It shows work that isn't his",
+          "There's no mistake"
+        ],
+        "correct": 2,
+        "explanation": "A portfolio only contains your own work. Presenting other people's work as yours is deceiving the client."
+      }
+    ]
+  },
+  {
+    "module": 8,
+    "order": 3,
+    "title": "Which message should you send?",
+    "kind": "comparar",
+    "instructions": "Compare the two messages and choose the more professional one.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "First contact with Mr Adão. A: “Hi, I do design, want some?” B: “Good morning, Mr Adão. I saw that Frio Certo wants to reach offices. I've prepared two sober examples of a business card and a leaflet. Could I show them to you in 10 minutes?”",
+        "options": [
+          "A, because it's short",
+          "A, because it's more informal",
+          "Neither, you don't contact a client",
+          "B, because it's personalised and shows concrete work"
+        ],
+        "correct": 3,
+        "explanation": "A good message shows you've understood the need and suggests a simple next step."
+      },
+      {
+        "type": "single",
+        "prompt": "The client asks for a 5th change; 2 were included. A: “I'm not doing anything else.” B: “The 2 included revisions have already been done. I can make this change as an extra revision, for 3,000 Kz, delivered tomorrow. Shall I go ahead?”",
+        "options": [
+          "B, because it reminds her of the agreement and offers a solution with a price and a deadline",
+          "A, because it's firm",
+          "A, because it protects your time",
+          "Neither, you just do everything without saying anything"
+        ],
+        "correct": 0,
+        "explanation": "Firmness and friendliness go together: the agreement protects you, the offer keeps the client."
+      },
+      {
+        "type": "single",
+        "prompt": "Delivery to Frio Certo. A: “Here's the logo.” B: “Here are the files: SVG for the van and the banner, transparent PNG for social media, PDF for the print shop. You can use them in all of Frio Certo's communication.”",
+        "options": [
+          "A, because it's quick",
+          "A, because the client knows what to do",
+          "Neither, a delivery doesn't need a message",
+          "B, because it explains each file and the usage rights"
+        ],
+        "correct": 3,
+        "explanation": "When you deliver, tell the client what they're receiving and what they can do with it."
+      }
+    ]
+  },
+  {
+    "module": 8,
+    "order": 4,
+    "title": "Which service should you offer?",
+    "kind": "associar",
+    "instructions": "Read each client's need and match it to the beginner service that best meets it.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Sabores do Kwanza wants customers to see the dishes before ordering.",
+        "options": [
+          "Digital invitation",
+          "Menu with photos of the dishes",
+          "Simple identity",
+          "Professional portrait"
+        ],
+        "correct": 1,
+        "explanation": "A menu with clear photos helps customers choose."
+      },
+      {
+        "type": "single",
+        "prompt": "Kiala needs a serious photo for his professional profile.",
+        "options": [
+          "Menu with photos of the dishes",
+          "Professional portrait",
+          "Digital invitation",
+          "Promotional poster"
+        ],
+        "correct": 1,
+        "explanation": "A portrait with good light and direction gives the people who hire him confidence."
+      },
+      {
+        "type": "single",
+        "prompt": "Frio Certo wants to look serious to offices.",
+        "options": [
+          "Digital invitation",
+          "Simple identity: logo, business card and leaflet",
+          "Menu with photos of the dishes",
+          "Family portrait"
+        ],
+        "correct": 1,
+        "explanation": "A sober, consistent identity conveys professionalism."
+      },
+      {
+        "type": "single",
+        "prompt": "Mana Teresa wants to invite her clients to the bakery's 5th birthday party.",
+        "options": [
+          "Simple identity",
+          "Professional portrait",
+          "Menu with photos of the dishes",
+          "Digital invitation"
+        ],
+        "correct": 3,
+        "explanation": "A digital invitation spreads easily on WhatsApp."
+      }
+    ]
+  },
+  {
+    "module": 8,
+    "order": 5,
+    "title": "From delivery to portfolio",
+    "kind": "ordenar",
+    "instructions": "Put the steps in order and answer the question. Remember: delivering well also means explaining the usage rights.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Put the final delivery to the client in order.",
+        "options": [
+          "Check all the files and their names",
+          "Organise one folder per format",
+          "Write the usage note and the rights",
+          "Send the link and confirm the client can open everything",
+          "Ask permission to show the work in your portfolio"
+        ],
+        "correct": null,
+        "explanation": "Check, organise, explain, send and confirm; the portfolio only with permission."
+      },
+      {
+        "type": "order",
+        "prompt": "Put a portfolio page in order.",
+        "options": [
+          "The title of the work and the client (or “fictional case”)",
+          "The challenge, in one sentence",
+          "The solution: images of the work",
+          "What the client received"
+        ],
+        "correct": null,
+        "explanation": "Context, problem, solution and delivery: the page tells a short professional story."
+      },
+      {
+        "type": "single",
+        "prompt": "Lurdes wants to pay for everything only at the end of the job. What fair arrangement do you suggest?",
+        "options": [
+          "Work without a written agreement",
+          "Deliver all the files before any payment",
+          "Refuse to talk about payment",
+          "A deposit set out in the agreement and the rest on delivery"
+        ],
+        "correct": 3,
+        "explanation": "A deposit written into the agreement protects you both: you cover your costs, the client shows commitment."
+      }
+    ]
+  }
+]

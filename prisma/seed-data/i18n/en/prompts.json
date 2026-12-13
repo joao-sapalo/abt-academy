@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Choosing the right capability",
+    "category": "Problemas",
+    "module": 1,
+    "text": "Context: I want to use AI for this task: [describe the task]. I have access to [tools you have] on my [phone/computer].\nResult: tell me which AI capability is the most suitable (written chat, voice, image analysis, document analysis, search with sources, data analysis, step-by-step reasoning, tables, image creation, simulation or assisted coding) and why.\nInstructions: tell me which of my tools will do the job and what I'll need to check in the answer. If you need more information, ask me first.\nAssess: at the end, tell me what risks there are (made-up information, out-of-date information, personal data).\nWrite in English."
+  },
+  {
+    "title": "Checking a piece of information",
+    "category": "Vida pessoal",
+    "module": 1,
+    "text": "Context: I received this information and want to know if I can trust it: [paste the information].\nResult: a list of the statements that need checking, with the type of reliable source where I can confirm each one.\nInstructions: separate facts (dates, numbers, names, laws) from opinions. If you have internet search, give sources with a link and a date. Say clearly what you don't know.\nAssess: at the end, rate the information as reliable, doubtful or impossible to check.\nWrite in English."
+  },
+  {
+    "title": "Improving a weak prompt",
+    "category": "Problemas",
+    "module": 2,
+    "text": "Context: I wrote this prompt and the answer came out generic: [paste your prompt].\nResult: an improved version using the CRIA method (Context, Result, Instructions, Assess and adjust).\nInstructions: before rewriting, ask me up to 4 questions about what I haven't said. Then show the new prompt, labelling each part of CRIA, and turn it into a template with [fields].\nAssess: explain in 3 sentences what changed and why.\nWrite in English."
+  },
+  {
+    "title": "Critiquing and improving an answer",
+    "category": "Problemas",
+    "module": 2,
+    "text": "Context: I asked you for [task] and this was your answer: [paste the answer].\nResult: a critique of the answer and a new version.\nInstructions: rate it from 1 to 5 against these criteria: [criterion 1], [criterion 2], [criterion 3]. Say what is weak for each one. Then rewrite it, keeping what is good. Tell me if there is any information you're not sure about.\nAssess: compare the new version with the previous one in a table.\nWrite in English."
+  },
+  {
+    "title": "A realistic study plan",
+    "category": "Estudo",
+    "module": 3,
+    "text": "Context: I'm preparing for [exam/subject] and there are [number] weeks left. I have [hours] a day, on [days]. My weak points are [topics]. This is the syllabus: [paste the syllabus].\nResult: a weekly plan in a table with day, topic, activity and time, including revision and a self-assessment each week.\nInstructions: before making the plan, ask me 5 diagnostic questions, one at a time, to understand what I already know. The plan must fit into the time I've given.\nAssess: at the end, tell me how to know whether the plan is working.\nWrite in English."
+  },
+  {
+    "title": "A tutor with no ready-made answers",
+    "category": "Estudo",
+    "module": 3,
+    "text": "Context: I'm studying [topic] for [goal] and my level is [beginner/intermediate/advanced].\nResult: a tutoring session in which I learn to solve things on my own.\nInstructions: be my tutor. Don't give me the answer: give me one question or exercise at a time, wait for my answer and, if I get it wrong, only show me where I went wrong and give me a hint. Use everyday examples from Angola, with amounts in Kz.\nAssess: at the end, tell me my 2 most frequent mistakes and what I should revise.\nWrite in English."
+  },
+  {
+    "title": "Flashcards and practice questions",
+    "category": "Estudo",
+    "module": 3,
+    "text": "Context: I'm studying this content: [paste the text or summary].\nResult: [number] flashcards and [number] multiple-choice questions with the correct answer and a short explanation.\nInstructions: one concept per flashcard, short question and answer, in a 2-column table. Only use the information in the text I gave you and say which part of the text each question comes from.\nAssess: at the end, point out the questions where the answer could be debatable, so I can check them.\nWrite in English."
+  },
+  {
+    "title": "A professional email",
+    "category": "Trabalho",
+    "module": 4,
+    "text": "Context: I work as a [job] at a [type of company, without the name]. I need to write to a [recipient: client/supplier/manager] about [subject]. The facts are: [facts, without real names or numbers].\nResult: an email with a subject line, greeting, body and sign-off, of no more than [number] words.\nInstructions: [formal/friendly/firm] tone. Include [deadline/request/solution]. Don't make up facts. Before writing, ask me if any information is missing.\nAssess: at the end, suggest 2 alternative subject lines.\nWrite in English."
+  },
+  {
+    "title": "Meeting minutes",
+    "category": "Trabalho",
+    "module": 4,
+    "text": "Context: these are the notes from a [type of team] meeting (I've replaced the names with [Person A], [Person B]): [paste the notes or transcript].\nResult: minutes with the date, participants, points discussed and a table with decision, owner and deadline.\nInstructions: only use what is in the notes. If a decision has no owner or deadline, write [to be decided] instead of making one up.\nAssess: at the end, list the questions I should confirm with the participants.\nWrite in English."
+  },
+  {
+    "title": "Planning the week",
+    "category": "Trabalho",
+    "module": 4,
+    "text": "Context: these are my tasks for the week, with deadlines: [list of tasks]. I have these fixed commitments: [meetings, classes, times].\nResult: the tasks sorted into urgent/important and a Monday-to-Friday schedule in a table.\nInstructions: put what is urgent and important first. Leave 1 free hour a day for the unexpected. If a task has no deadline, ask me.\nAssess: at the end, tell me which tasks I can postpone or delegate.\nWrite in English."
+  },
+  {
+    "title": "Analysing a job advert",
+    "category": "Emprego",
+    "module": 5,
+    "text": "Context: I found this job advert: [paste the advert]. This is my background, without personal data: [education, experience, skills].\nResult: a table with each requirement, whether I have it (yes, partly, no) and real evidence from my background.\nInstructions: be honest and don't make up skills. Also tell me if the advert shows signs of a scam (request for payment, personal email, unusual salary, pressure to hurry, request for documents or PIN).\nAssess: at the end, tell me the 2 most important gaps and how I can close them.\nWrite in English."
+  },
+  {
+    "title": "Adapting your CV without making things up",
+    "category": "Emprego",
+    "module": 5,
+    "text": "Context: I'm applying for [job]. This is the description: [paste the job advert]. This is my CV, without my name, BI (identity card) number, phone number or address: [paste the CV].\nResult: the profile and experience sections adapted to the job.\nInstructions: only use the information I give you. Don't add skills, figures, job titles or years of experience. Where useful information is missing, write [?] and ask me. Use action verbs and concrete results.\nAssess: at the end, list the sentences you changed and why.\nWrite in English."
+  },
+  {
+    "title": "Simulating an interview",
+    "category": "Emprego",
+    "module": 5,
+    "text": "Context: I have an interview for [job] at a [type of company]. My background is: [summary without personal data].\nResult: a mock interview with [number] questions.\nInstructions: be the interviewer. Ask one question at a time and wait for my answer. Include at least one difficult question. Don't give me answers to learn by heart.\nAssess: at the end, rate each answer from 1 to 5 for clarity, concrete examples and length, and tell me what to change.\nWrite in English."
+  },
+  {
+    "title": "Content calendar",
+    "category": "Conteúdos",
+    "module": 6,
+    "text": "Context: [describe the business or project]. Goal: [measurable goal]. Audience: [who, where, age]. Main message: [message]. I post [number] times a week on [platforms].\nResult: a 30-day calendar in a table with date, platform, format, topic and call to action.\nInstructions: vary the topics (showing the product, behind the scenes, frequently asked questions, real testimonials, promotions). Before you start, ask me about anything missing.\nAssess: at the end, point out the 5 most important posts for the goal.\nWrite in English."
+  },
+  {
+    "title": "Adapting a post to each platform",
+    "category": "Conteúdos",
+    "module": 6,
+    "text": "Context: I want to promote [product/service/event] to [audience].\nResult: a version for each platform: [e.g. WhatsApp Status, Facebook, TikTok].\nInstructions: on Status, one short sentence; on Facebook, a text with details (price, timeframe, contact); on TikTok, a 30-second video script with a hook in the first 3 seconds and a call to action. Don't make up testimonials or use other companies' brands.\nAssess: at the end, tell me which real image or video I should use for each version.\nWrite in English."
+  },
+  {
+    "title": "Validating a business idea",
+    "category": "Negócio",
+    "module": 7,
+    "text": "Context: I have this business idea: [idea], in [neighbourhood/city], for [customers].\nResult: 10 questions to ask potential customers and a list of the market data I should check.\nInstructions: the questions should be about what customers do today and how much they pay, not about whether they like the idea. For each piece of market data, tell me where I can confirm it. Don't make up numbers.\nAssess: at the end, tell me which customer answers would show that the idea doesn't work.\nWrite in English."
+  },
+  {
+    "title": "Working out the price",
+    "category": "Negócio",
+    "module": 7,
+    "text": "Context: I sell [product/service]. Costs per unit: [list with amounts in Kz]. It takes me [hours] per unit and I want to pay myself [amount] Kz an hour. Fixed costs per month: [list]. I sell about [number] units a month.\nResult: a table with variable costs, time, share of fixed costs, total cost, a [percentage]% margin and the final price.\nInstructions: show all the calculations step by step so I can check them. If a cost that is common in this type of business is missing, ask me.\nAssess: at the end, tell me the minimum price below which I lose money.\nWrite in English."
+  },
+  {
+    "title": "Service proposal",
+    "category": "Negócio",
+    "module": 7,
+    "text": "Context: I know how to do [skill] and I want to offer the service to [potential customer], who has this problem: [problem].\nResult: a short proposal with the service, what it includes, the timeframe, a price of [amount] Kz, the payment method, how long the offer is valid and a free sample.\nInstructions: simple language, 1 page at most. Don't promise income, profits or guaranteed results: only promise what I control. Before writing, ask me any questions you need.\nAssess: at the end, suggest a short message to send the proposal.\nWrite in English."
+  },
+  {
+    "title": "Problem tree",
+    "category": "Problemas",
+    "module": 8,
+    "text": "Context: I have this problem: [describe it with facts: who is affected, when, where, how much].\nResult: a problem tree with the central problem, the causes (roots) and the consequences (leaves).\nInstructions: before building the tree, ask me up to 5 questions to understand the situation better. Don't suggest solutions before the tree is finished. Then suggest which cause to tackle first and why.\nAssess: at the end, tell me what data I'm missing to confirm the causes.\nWrite in English."
+  },
+  {
+    "title": "Creating a simple automation",
+    "category": "Problemas",
+    "module": 8,
+    "text": "Context: I do this repetitive task: [task], about [number] times a [day/week]. I use [WhatsApp Business/spreadsheet/form/another tool].\nResult: a no-code automation (quick replies, a formula or a simple form) with the steps to create it.\nInstructions: explain each step as if I had never done it before. If it's a formula, explain each part and tell me which cells to put it in. Only ask for the data that is strictly necessary.\nAssess: at the end, suggest a test with a small amount of data and what I should see to know it works.\nWrite in English."
+  }
+]

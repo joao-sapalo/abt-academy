@@ -1,0 +1,62 @@
+{
+  "ia-no-dia-a-dia": {
+    "tagline": "Use AI on your phone to study, work, find a job, create and start a business.",
+    "description": "The ABT Academy core track. In 8 modules and a final project, you learn to use artificial intelligence as a collaborator, with the CRIA method: Context, Result, Instructions, Assess and adjust.\n\nEach module produces a piece of your ABT AI Starter Kit: your own work tools, to keep and use after the training.",
+    "competencies": [
+      "Choose and use AI capabilities with a critical eye",
+      "Communicate with AI using the CRIA method",
+      "Learn independently with AI",
+      "Produce professional documents and tables",
+      "Prepare a targeted job application",
+      "Plan and produce digital communication",
+      "Work out costs and prices and build an offer",
+      "Solve a problem with a repeatable process"
+    ]
+  },
+  "gestor-de-redes-sociais": {
+    "tagline": "Learn to manage social media, attract customers, grow businesses and turn your skills into a profession.",
+    "description": "We train people to manage the digital presence of small businesses: people who can take on a client, get them seen, bring them leads, contribute to their sales, and measure and invoice their own work.\n\nIn 8 modules with Elísio, your virtual trainer, and a final project, “My First Client”, you build your Social Media Kit: 15 work templates, a price calculator and a portfolio. All you need is a phone. Prerequisite: the AI in Everyday Life core track.",
+    "competencies": [
+      "Diagnose a business's digital presence and its competition",
+      "Build a digital strategy linked to sales",
+      "Set up, manage and protect a client's accounts",
+      "Plan and batch-produce 30 days of content with AI",
+      "Write, film and edit short videos",
+      "Turn conversations into sales and handle crises",
+      "Measure, test and simulate a paid campaign",
+      "Build offers, prospect, sign contracts and manage several clients"
+    ]
+  },
+  "design-e-conteudo": {
+    "tagline": "Learn to create brands, photos, videos and professional content with your phone and artificial intelligence. Turn your creativity into work and income opportunities.",
+    "description": "We train beginner creators who can imagine, produce, present and sell the image of a small brand: art direction, identity, graphic design, photography, video and creating with AI, using only a phone and free apps.\n\nIn 8 modules with Gabriela and a final project, “My First Brand”, you build your Creative Kit and a creative agency portfolio pack you can show a client. Prerequisite: the AI in Everyday Life core track.",
+    "competencies": [
+      "Analyse a visual, build a moodboard and a creative brief",
+      "Create a simple, consistent visual identity for a brand",
+      "Lay out readable graphics and deliver the right files",
+      "Photograph products, dishes and portraits in a makeshift studio and edit with restraint",
+      "Plan, film, edit and animate a short video",
+      "Generate, edit and compose images with AI responsibly",
+      "Build a consistent, accessible creative campaign",
+      "Present a portfolio, quote, manage revisions and deliver"
+    ]
+  },
+  "atendimento-e-vendas-digitais": {
+    "tagline": "Serve customers and sell through digital channels."
+  },
+  "assistente-administrativo-digital": {
+    "tagline": "Organise an organisation's documents, schedules and processes."
+  },
+  "analise-de-dados-e-automacao": {
+    "tagline": "Read the numbers and automate repetitive tasks."
+  },
+  "desenvolvimento-web": {
+    "tagline": "Build websites and web apps."
+  },
+  "programacao-com-python": {
+    "tagline": "Learn to code with Python."
+  },
+  "empreendedorismo": {
+    "tagline": "From idea to first customer."
+  }
+}

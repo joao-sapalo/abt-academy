@@ -20,11 +20,11 @@ export async function generateMetadata(): Promise<Metadata> {
 export const viewport: Viewport = { themeColor: '#1F7A5C', width: 'device-width', initialScale: 1 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const [locale, u] = await Promise.all([getLocale(), currentUser()]);
+  const [locale, u, t] = await Promise.all([getLocale(), currentUser(), getT()]);
   return (
     <html lang={locale === 'pt' ? 'pt-AO' : locale} className={montserrat.variable}>
       <body className={`min-h-screen font-sans ${u?.dataSaver ? 'data-saver' : ''}`}>
-        <OfflineBanner />
+        <OfflineBanner text={t('offline.banner')} />
         <Header />
         <main id="main" className="min-h-[60vh]">{children}</main>
         <Footer />

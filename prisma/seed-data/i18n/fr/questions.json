@@ -1,0 +1,1562 @@
+[
+  {
+    "module": 0,
+    "type": "single",
+    "prompt": "Djamila veut savoir combien coûte aujourd'hui un sac de farine de 25 kg dans les entrepôts de Viana. Quelle capacité de l'IA doit-elle utiliser ?",
+    "options": [
+      "Conversation écrite, parce que l'IA connaît déjà les prix",
+      "Création d'images, pour comparer les sacs",
+      "Recherche sur internet avec sources, pour voir les prix actuels",
+      "Simulation, pour imaginer le prix probable"
+    ],
+    "correct": 2,
+    "explanation": "Les prix changent chaque semaine. Seule la recherche sur internet avec sources donne une information à jour que Djamila peut vérifier."
+  },
+  {
+    "module": 0,
+    "type": "single",
+    "prompt": "L'IA a répondu à Osvaldo : « Selon la loi n° 14/2019, les entreprises de logistique doivent livrer en 48 heures. » Il va mettre cela dans un rapport. Que doit-il faire d'abord ?",
+    "options": [
+      "Chercher la loi dans une source officielle et vérifier son contenu",
+      "Utiliser la phrase, parce que l'IA a donné le numéro de la loi",
+      "Demander à l'IA si elle est sûre que la loi existe",
+      "Supprimer le paragraphe et ne pas parler de lois dans le rapport"
+    ],
+    "correct": 0,
+    "explanation": "L'IA peut inventer des lois avec des numéros réalistes. Demander à l'IA elle-même, ce n'est pas vérifier : il faut une source officielle."
+  },
+  {
+    "module": 0,
+    "type": "single",
+    "prompt": "Mauro a écrit : « Fais un message pour les clients. » La réponse est sortie générique. Quelle est la meilleure réécriture ?",
+    "options": [
+      "« Fais un message très bien et professionnel pour les clients, s'il te plaît. »",
+      "« Tu es le meilleur expert en marketing du monde. Fais un message pour les clients. »",
+      "« Écris 10 messages différents pour des clients et j'en choisis un. »",
+      "« J'ai une boutique de réparation de téléphones à Cazenga. Écris un message WhatsApp de 4 lignes pour annoncer que je change maintenant les écrans le jour même. Ton sympathique. Écris en français. »"
+    ],
+    "correct": 3,
+    "explanation": "La bonne version a un Contexte (boutique à Cazenga), un Résultat (message de 4 lignes) et des Instructions (ton et langue). Les autres restent vagues."
+  },
+  {
+    "module": 0,
+    "type": "multi",
+    "prompt": "Prompt d'Edvânia : « Tu es expert en ressources humaines. Écris une lettre. » Que manque-t-il pour suivre la méthode CRIA ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Résultat : quel type de lettre, quelle longueur et quel destinataire",
+      "Un rôle que l'IA doit jouer",
+      "Des critères pour évaluer et ajuster la réponse",
+      "Contexte : qui elle est et à quel poste elle postule"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Le rôle est déjà donné. Il manque le Contexte, le Résultat attendu et la façon d'évaluer la réponse."
+  },
+  {
+    "module": 0,
+    "type": "single",
+    "prompt": "Kiluanje ne comprend pas les équations du second degré et veut vraiment apprendre pour l'examen d'entrée. Quelle demande l'aide le plus ?",
+    "options": [
+      "« Résous ces 10 équations et montre seulement les résultats. »",
+      "« Sois mon répétiteur : ne me donne pas la réponse, pose-moi des questions et donne-moi des pistes jusqu'à ce que je trouve. »",
+      "« Fais-moi un résumé de tout sur les équations du second degré. »",
+      "« Explique les équations du second degré de la façon la plus complète possible. »"
+    ],
+    "correct": 1,
+    "explanation": "En tuteur, l'IA oblige Kiluanje à réfléchir. Les réponses toutes faites donnent l'impression de savoir, mais ne préparent pas à l'examen."
+  },
+  {
+    "module": 0,
+    "type": "single",
+    "prompt": "Le professeur de Kiluanje autorise l'IA seulement pour étudier, pas pour rédiger le travail individuel. Lequel de ces usages respecte la règle ?",
+    "options": [
+      "Demander le texte à l'IA et changer quelques mots pour que ça ne se voie pas",
+      "Demander à l'IA des questions d'entraînement sur le sujet, puis écrire le texte seul",
+      "Demander à l'IA le plan et les paragraphes principaux, et compléter seulement la conclusion",
+      "Écrire une phrase et demander à l'IA de développer le reste du travail"
+    ],
+    "correct": 1,
+    "explanation": "Générer des questions d'entraînement, c'est étudier. Dans les autres options, l'IA rédige des parties du travail, ce que le professeur a interdit."
+  },
+  {
+    "module": 0,
+    "type": "single",
+    "prompt": "Osvaldo veut demander à l'IA de résumer un contrat avec un client de l'entreprise. Quelle est la bonne étape avant de coller le texte ?",
+    "options": [
+      "Coller le contrat complet, parce que l'IA ne partage rien",
+      "Retirer seulement la signature et coller le reste",
+      "Demander à l'IA de ne pas garder le texte, puis tout coller",
+      "Vérifier que l'entreprise l'autorise et retirer les noms, NIF (numéro d'identification fiscale), montants et adresses"
+    ],
+    "correct": 3,
+    "explanation": "Les données des clients et de l'entreprise sont confidentielles. Il faut une autorisation et anonymiser avant d'utiliser un outil d'IA."
+  },
+  {
+    "module": 0,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes pour qu'Osvaldo transforme la note vocale d'une réunion en compte rendu.",
+    "options": [
+      "Transcrire la note vocale ou écrire les points principaux",
+      "Retirer les données confidentielles qui ne sont pas nécessaires",
+      "Demander à l'IA un compte rendu avec les décisions, les responsables et les délais",
+      "Vérifier les noms, les dates et les délais avec les personnes présentes à la réunion",
+      "Envoyer le compte rendu à l'équipe"
+    ],
+    "correct": null,
+    "explanation": "D'abord le matériel, puis la protection des données, la génération, la vérification humaine et seulement à la fin l'envoi."
+  },
+  {
+    "module": 0,
+    "type": "multi",
+    "prompt": "Edvânia a reçu plusieurs offres d'emploi par WhatsApp. Lesquels sont des signes d'arnaque ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "On lui demande le code PIN de sa carte Multicaixa pour « l'inscription »",
+      "L'entretien a lieu dans les locaux de l'entreprise",
+      "On lui demande 15 000 Kz pour « réserver » le poste",
+      "Le recruteur utilise une adresse @gmail.com au nom d'une grande entreprise",
+      "L'annonce indique les tâches, les horaires et le lieu de travail"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Les entreprises sérieuses ne font pas payer pour embaucher, utilisent le domaine de l'entreprise et ne demandent jamais de code PIN. Des tâches claires et un entretien en personne sont des signes normaux."
+  },
+  {
+    "module": 0,
+    "type": "single",
+    "prompt": "L'IA a adapté le CV d'Edvânia et a ajouté « Anglais courant » et « 3 ans d'expérience en comptabilité ». Elle a un anglais de base et un stage de 6 mois. Que doit-elle faire ?",
+    "options": [
+      "Corriger pour dire la vérité et demander à l'IA de ne rien inventer",
+      "Garder, parce que tous les candidats exagèrent un peu",
+      "Garder seulement l'anglais, parce qu'elle peut étudier avant l'entretien",
+      "Supprimer la section compétences pour éviter les problèmes"
+    ],
+    "correct": 0,
+    "explanation": "Un CV avec de fausses informations s'écroule à l'entretien. L'IA doit mettre en valeur ce qui est réel, jamais inventer."
+  },
+  {
+    "module": 0,
+    "type": "single",
+    "prompt": "Djamila a demandé une image d'un gâteau avec la phrase « Les gâteaux de Djamila », mais les lettres sont sorties tordues et illisibles. Quelle est la meilleure solution ?",
+    "options": [
+      "Refaire la même demande jusqu'à ce que les lettres soient bonnes",
+      "Publier comme ça, parce que les clients comprennent l'idée",
+      "Générer l'image sans texte et ajouter le nom dans une appli de retouche",
+      "Demander une image plus grande pour que les lettres soient nettes"
+    ],
+    "correct": 2,
+    "explanation": "Les générateurs d'images se trompent souvent sur le texte. C'est plus rapide et plus fiable d'ajouter le texte ensuite, dans une appli de retouche."
+  },
+  {
+    "module": 0,
+    "type": "single",
+    "prompt": "Mauro veut une publicité audio avec la voix d'un chanteur angolais célèbre, générée par IA, qui recommande sa boutique. Qu'est-ce qui est correct ?",
+    "options": [
+      "Il peut le faire, si c'est seulement sur les réseaux sociaux",
+      "Il peut le faire, s'il dit à la fin que la voix a été faite avec l'IA",
+      "Il peut le faire, parce que la voix a été créée par l'IA et pas enregistrée",
+      "Il ne doit pas le faire sans l'autorisation écrite du chanteur"
+    ],
+    "correct": 3,
+    "explanation": "Utiliser la voix ou l'image d'une personne réelle sans son accord, c'est tromper le public et violer les droits de cette personne."
+  },
+  {
+    "module": 0,
+    "type": "single",
+    "prompt": "Chaque gâteau de Djamila coûte 3 000 Kz d'ingrédients, 500 Kz d'emballage et 300 Kz de gaz, et demande 2 heures de travail. L'IA a proposé de le vendre 4 000 Kz. Que manque-t-il dans ce prix ?",
+    "options": [
+      "La valeur de son temps, les coûts fixes et une marge",
+      "Rien : 4 000 Kz couvre tous les coûts",
+      "Seulement le coût de la livraison au client",
+      "Seulement la réduction pour les clients fidèles"
+    ],
+    "correct": 0,
+    "explanation": "Les coûts variables sont de 3 800 Kz. À 4 000 Kz, les 2 heures de travail et les coûts fixes ne sont presque pas payés."
+  },
+  {
+    "module": 0,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes de la séquence « Transforme tes compétences en revenu », dans le cas de Mauro.",
+    "options": [
+      "Identifier le service qu'il sait déjà faire : changer des écrans",
+      "Définir le client potentiel : les étudiants et les vendeurs du quartier",
+      "Écrire l'offre : ce qu'elle comprend et le délai",
+      "Calculer le prix avec les coûts et la marge",
+      "Proposer un échantillon gratuit : un diagnostic gratuit",
+      "Envoyer une proposition claire aux personnes intéressées"
+    ],
+    "correct": null,
+    "explanation": "Du service au client, de l'offre au prix, et seulement ensuite l'échantillon et la proposition. Aucune étape ne promet un revenu garanti."
+  },
+  {
+    "module": 0,
+    "type": "single",
+    "prompt": "L'IA a proposé à Dona Teresa une formule pour calculer le stock de la cantine. Elle a 400 produits dans son tableur. Que doit-elle faire d'abord ?",
+    "options": [
+      "Appliquer la formule aux 400 produits et voir s'il y a une erreur",
+      "Demander à l'IA une autre formule plus compliquée",
+      "Tester la formule sur 5 produits dont elle connaît déjà le stock",
+      "Copier la formule dans une nouvelle feuille et supprimer l'ancienne"
+    ],
+    "correct": 2,
+    "explanation": "Avec peu de données connues, une erreur se voit tout de suite. C'est seulement quand le test marche qu'on applique à tout."
+  },
+  {
+    "module": 0,
+    "type": "single",
+    "prompt": "Les clients de Mauro ne reviennent plus à la boutique. Il veut utiliser l'IA pour régler ça. Quelle est la meilleure première demande ?",
+    "options": [
+      "« Donne-moi 20 idées de promotions pour attirer des clients. »",
+      "« Aide-moi à décrire le problème et à lister les causes possibles avant de penser aux solutions. Pose-moi des questions. »",
+      "« Écris une publicité Facebook qui dit que je suis le meilleur de Cazenga. »",
+      "« Crée un programme de fidélité avec des cartes et des points. »"
+    ],
+    "correct": 1,
+    "explanation": "Sans comprendre les causes, les solutions sont des tirs dans le noir. L'arbre à problèmes commence par décrire le problème et les causes."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Un client a apporté à Mauro un téléphone avec un message d'erreur en anglais à l'écran. Mauro ne comprend pas le message. Quelle capacité de l'IA l'aide le plus vite ?",
+    "options": [
+      "Création d'images : générer un écran identique pour l'étudier",
+      "Programmation assistée : demander un programme qui corrige l'erreur",
+      "Analyse d'images : prendre l'écran en photo et demander une explication",
+      "Analyse de données : mettre l'erreur dans un tableau"
+    ],
+    "correct": 2,
+    "explanation": "Une photo de l'écran suffit pour que l'IA lise et explique le message. C'est plus rapide que de recopier le texte à la main."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Dona Teresa a recopié les ventes d'un mois de son cahier dans un tableau. Elle veut savoir quels produits se vendent le plus et quels jours. Quelle capacité doit-elle utiliser ?",
+    "options": [
+      "Analyse de données, en envoyant le tableau à l'IA",
+      "Simulation, pour imaginer les clients",
+      "Conversation vocale, en lisant les chiffres à voix haute",
+      "Recherche sur internet, pour comparer avec d'autres cantines"
+    ],
+    "correct": 0,
+    "explanation": "Avec le tableau, l'IA peut additionner, comparer et montrer des tendances. Lire des chiffres à voix haute est lent et crée des erreurs."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Kiluanje a un oral de portugais et il est stressé quand il parle. Quelle capacité l'aide à s'entraîner ?",
+    "options": [
+      "Analyse de documents, en envoyant le programme de la matière",
+      "Création d'images, pour faire des schémas",
+      "Tableaux, pour organiser les sujets",
+      "Conversation vocale, en simulant les questions du jury"
+    ],
+    "correct": 3,
+    "explanation": "Pour s'entraîner à parler, il faut parler. La conversation vocale permet de simuler l'épreuve et de recevoir des commentaires."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Un collègue d'Osvaldo dit : « L'IA connaît toujours la bonne réponse parce qu'elle a tout enregistré dans une base de données. » Quelle est la correction la plus exacte ?",
+    "options": [
+      "C'est vrai, mais la base de données est parfois éteinte",
+      "L'IA génère le texte petit à petit, à partir de modèles appris, et elle peut se tromper",
+      "L'IA copie toujours la réponse sur internet, donc elle est fiable",
+      "L'IA répond seulement aux questions qu'on lui a déjà posées"
+    ],
+    "correct": 1,
+    "explanation": "Un modèle de langage génère mot à mot le texte le plus probable. C'est pour ça qu'il peut avoir l'air sûr de lui et se tromper."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Edvânia demande à un assistant sans recherche sur internet : « Quels postes en gestion sont ouverts cette semaine à Luanda ? » Il donne une liste d'entreprises et de dates limites. Quel est le plus grand risque ?",
+    "options": [
+      "Que la liste soit trop courte",
+      "Que l'information soit dépassée ou inventée",
+      "Que la réponse soit dans un format peu joli",
+      "Que l'IA mette longtemps à répondre"
+    ],
+    "correct": 1,
+    "explanation": "Sans recherche, l'IA ne voit pas ce qui se passe cette semaine. Elle peut donner des postes anciens ou inventés qui ont l'air convaincants."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Osvaldo a demandé « décris 5 bons chefs d'équipe » et l'IA a donné 5 hommes en costume. Quel est ce problème et que doit-il faire ?",
+    "options": [
+      "C'est une hallucination ; effacer la conversation et ne plus utiliser l'IA",
+      "C'est une information dépassée ; demander des données de 2026",
+      "Il n'y a pas de problème ; l'IA a choisi les plus courants",
+      "C'est un biais ; demander des exemples variés et revoir la liste"
+    ],
+    "correct": 3,
+    "explanation": "L'IA répète les schémas des textes avec lesquels elle a appris, y compris les préjugés. C'est à l'utilisateur de les repérer et de les corriger."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Djamila veut que l'IA écrive des messages d'anniversaire pour 30 clients. Elle a une liste avec le nom complet, le téléphone et l'adresse. Que doit-elle coller ?",
+    "options": [
+      "Rien : demander un modèle avec [nom] et le compléter elle-même ensuite",
+      "La liste complète, pour que les messages soient personnalisés",
+      "Seulement les téléphones, parce que les noms sont plus sensibles",
+      "La liste complète, mais dans une nouvelle conversation"
+    ],
+    "correct": 0,
+    "explanation": "Un modèle avec des champs donne le même résultat sans exposer les données personnelles de 30 personnes."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Un ami dit à Djamila : « Il n'y a que ChatGPT pour faire des affiches. » Quelle est la meilleure réponse ?",
+    "options": [
+      "Il a raison, les autres outils ne font pas d'images",
+      "Il suffit d'utiliser l'outil le plus connu pour n'importe quelle tâche",
+      "Je choisis d'abord la capacité dont j'ai besoin ; plusieurs outils peuvent convenir",
+      "Pour les affiches, l'IA ne sert jamais à rien"
+    ],
+    "correct": 2,
+    "explanation": "Ce qui compte, c'est la capacité (ici, la création d'images). ChatGPT, Gemini, Copilot ou Meta AI ne sont que des exemples."
+  },
+  {
+    "module": 1,
+    "type": "multi",
+    "prompt": "Quelles demandes ont besoin d'une recherche sur internet avec sources ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Le prix actuel du sac de ciment à Viana",
+      "Expliquer ce qu'est une fraction",
+      "Les dates d'inscription à l'université cette année",
+      "Réécrire un message avec un ton plus sympathique",
+      "Les nouvelles sur la circulation d'hier à Luanda"
+    ],
+    "correct": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Les prix, les dates de cette année et l'actualité changent. Expliquer des notions stables ou réécrire un texte n'a pas besoin de recherche."
+  },
+  {
+    "module": 1,
+    "type": "multi",
+    "prompt": "L'IA a aidé Kiluanje dans plusieurs tâches. Quelles informations doit-il vérifier dans une source fiable avant de les utiliser ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Des synonymes pour ne pas répéter les mots dans le texte",
+      "La dose d'un sirop pour son petit frère de 6 ans",
+      "Des idées de titre pour l'exposé de la classe",
+      "La date limite de candidature à une bourse d'études"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "La santé et les dates limites ont des conséquences réelles si elles sont fausses. Les idées et les synonymes se jugent seulement sur leur qualité."
+  },
+  {
+    "module": 1,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes que Mauro doit suivre pour bien utiliser l'IA dans une nouvelle tâche.",
+    "options": [
+      "Définir la tâche : expliquer à un client pourquoi la batterie gonfle",
+      "Choisir la capacité : conversation écrite avec recherche et sources",
+      "Choisir l'outil qui a cette capacité",
+      "Utiliser l'outil avec une demande claire",
+      "Vérifier la réponse dans une source fiable"
+    ],
+    "correct": null,
+    "explanation": "Tâche, capacité, outil, utilisation, vérification : on choisit l'outil après avoir su de quelle capacité on a besoin."
+  },
+  {
+    "module": 1,
+    "type": "order",
+    "prompt": "L'IA a dit à Edvânia que le salaire moyen d'un assistant de gestion à Luanda est de 350 000 Kz. Mets dans l'ordre les étapes pour vérifier ce chiffre.",
+    "options": [
+      "Identifier l'affirmation exacte qu'elle va utiliser",
+      "Demander à l'IA la source du chiffre",
+      "Ouvrir la source et voir si elle existe et dit bien ça",
+      "Comparer avec une autre source fiable et récente",
+      "Utiliser le chiffre, le corriger ou ne pas l'utiliser"
+    ],
+    "correct": null,
+    "explanation": "Vérifier, c'est confirmer en dehors de l'IA : la source doit exister, dire ça et être confirmée par une autre."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Lequel de ces prompts suit le mieux la méthode CRIA ?",
+    "options": [
+      "« Écris un post pour ma page, joli et avec des emojis. »",
+      "« Tu es un expert en marketing avec 20 ans d'expérience. Aide-moi avec ma page. »",
+      "« Fais un post sur des gâteaux d'anniversaire à Viana, pas chers et bons, pour des clients. »",
+      "« Je vends des gâteaux à Viana par WhatsApp. Je veux un post de 5 lignes pour annoncer des gâteaux d'anniversaire à 12 000 Kz. Ton joyeux, un appel à l'action à la fin. Ensuite, dis-moi ce que je peux améliorer. Écris en français. »"
+    ],
+    "correct": 3,
+    "explanation": "Il a un Contexte (commerce à Viana), un Résultat (post de 5 lignes), des Instructions (ton, appel à l'action, langue) et une demande d'évaluation."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Prompt d'Osvaldo : « Je travaille dans une entreprise de logistique à Luanda. J'ai besoin d'un e-mail au fournisseur pour demander la facture de mars. » Quel élément de CRIA manque le plus ?",
+    "options": [
+      "Des Instructions sur le ton, la longueur et ce qu'il faut inclure",
+      "Le Contexte",
+      "Le Résultat",
+      "Aucun, le prompt est complet"
+    ],
+    "correct": 0,
+    "explanation": "Il y a un contexte et un résultat, mais rien ne précise le ton, la longueur ni les informations à inclure (numéro de commande, délai)."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Djamila veut des posts dans son style, mais l'IA écrit toujours de façon très formelle. Quelle technique règle le mieux le problème ?",
+    "options": [
+      "Demander « écris de façon moins formelle »",
+      "Demander à l'IA de jouer le rôle d'une vendeuse",
+      "Coller deux de ses anciens posts et demander « suis ce style »",
+      "Demander 10 versions et choisir la moins formelle"
+    ],
+    "correct": 2,
+    "explanation": "Un exemple concret montre le style mieux que n'importe quelle description. C'est la technique « donner un exemple »."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "L'IA a répondu à Kiluanje en le vouvoyant, avec « cellulaire » et « courriel ». Que doit-il ajouter au prompt ?",
+    "options": [
+      "« Écris en français. »",
+      "« Écris en français et tutoie-moi : utilise tu, téléphone et e-mail. »",
+      "« N'écris pas en québécois. »",
+      "« Utilise des mots plus simples. »"
+    ],
+    "correct": 1,
+    "explanation": "Indiquer la façon d'écrire et donner des exemples des bons mots, c'est la demande la plus claire. « Français » tout seul ne suffit pas."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "L'IA a fait pour Osvaldo un résumé de réunion de 2 pages, mais il voulait quelque chose de court. Quelle est la meilleure demande d'ajustement ?",
+    "options": [
+      "« C'est mauvais, refais. »",
+      "« Fais plus court. »",
+      "« Résume en 6 lignes maximum, en gardant les décisions et les délais. »",
+      "« Recommence de zéro, avec plus de soin. »"
+    ],
+    "correct": 2,
+    "explanation": "Un bon ajustement dit ce qu'il faut changer (la longueur) et ce qu'il faut garder (les décisions et les délais). « Plus court » laisse l'IA deviner."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Edvânia veut de l'aide pour une lettre de motivation, mais elle ne sait pas quelles informations donner à l'IA. Que doit-elle faire ?",
+    "options": [
+      "Demander : « Avant d'écrire, pose-moi les questions dont tu as besoin, une à la fois. »",
+      "Écrire « fais-moi une lettre de motivation » et voir ce que ça donne",
+      "Copier une lettre sur internet et demander à l'IA de la modifier",
+      "Abandonner jusqu'à avoir toutes les informations"
+    ],
+    "correct": 0,
+    "explanation": "L'IA, en collaboratrice, peut guider la collecte d'informations. Ainsi, le résultat est fait sur mesure pour elle."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Lequel de ces textes est un modèle de prompt réutilisable ?",
+    "options": [
+      "« Écris un message à Ana pour dire que le gâteau sera prêt samedi. »",
+      "« Écris des messages pour des clients. »",
+      "« Écris un message pour confirmer des commandes, comme la dernière fois. »",
+      "« Écris un message à [nom du client] pour confirmer que [produit] sera prêt le [date], au prix de [montant] Kz. Ton sympathique, 3 lignes. Écris en français. »"
+    ],
+    "correct": 3,
+    "explanation": "Les [champs] permettent de réutiliser le même prompt avec des données différentes, sans perdre les instructions."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Kiluanje a reçu une explication d'histoire et ne sait pas s'il peut faire confiance aux dates. Que doit-il ajouter à sa demande ?",
+    "options": [
+      "« Donne-moi seulement des réponses justes. »",
+      "« À la fin, indique ce dont tu n'es pas sûr et ce que je dois vérifier dans le manuel. »",
+      "« Réponds comme un professeur d'université. »",
+      "« Écris avec plus de détails. »"
+    ],
+    "correct": 1,
+    "explanation": "Demander à l'IA d'indiquer ses doutes aide à savoir quoi vérifier. Demander « seulement des réponses justes » ne change rien."
+  },
+  {
+    "module": 2,
+    "type": "multi",
+    "prompt": "Djamila a reçu un premier brouillon. Quelles demandes d'itération sont bonnes ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "« Critique le texte selon la clarté et la visibilité du prix, et réécris-le. »",
+      "« Garde le ton, mais raccourcis à 60 mots. »",
+      "« Améliore. »",
+      "« Donne-moi 3 titres alternatifs plus courts. »",
+      "« C'est nul. »"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Les bons ajustements disent ce qu'il faut changer et selon quel critère. « Améliore » ou « c'est nul » ne donnent aucune direction."
+  },
+  {
+    "module": 2,
+    "type": "multi",
+    "prompt": "Prompt : « Tu es un répétiteur de maths. Explique la règle de trois en 3 étapes, avec un exemple de prix du pain en Kz, et présente l'exemple dans un tableau. » Quelles techniques sont utilisées ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Demander des alternatives",
+      "Donner un rôle",
+      "Découper en étapes",
+      "Imposer un format"
+    ],
+    "correct": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Il y a un rôle (répétiteur), des étapes (3 étapes) et un format (tableau). Il ne demande pas plusieurs alternatives."
+  },
+  {
+    "module": 2,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes pour que Mauro construise un prompt avec la méthode CRIA.",
+    "options": [
+      "Contexte : expliquer qui il est et la situation (boutique à Cazenga, clients étudiants)",
+      "Résultat : dire ce qu'il veut recevoir (liste de 5 prix de services)",
+      "Instructions : indiquer le format, le ton et les limites (tableau, prix en Kz)",
+      "Évaluer et ajuster : lire, comparer avec l'objectif et demander des corrections"
+    ],
+    "correct": null,
+    "explanation": "C-R-I-A : d'abord la situation, puis le résultat, les instructions et, à la fin, l'évaluation et l'ajustement."
+  },
+  {
+    "module": 2,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes d'une bonne itération avec l'IA.",
+    "options": [
+      "Écrire le premier prompt avec la méthode CRIA",
+      "Lire la réponse et repérer ce qui ne va pas",
+      "Demander un ajustement précis, en disant ce qu'il faut changer et ce qu'il faut garder",
+      "Comparer la nouvelle version avec la précédente",
+      "Enregistrer le prompt final comme modèle avec des [champs]"
+    ],
+    "correct": null,
+    "explanation": "Itérer, c'est lire, pointer le problème, ajuster et comparer, au moins 3 fois. Ce qui marche se garde pour être réutilisé."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Il reste 6 semaines avant l'examen d'entrée de Kiluanje (maths et portugais). Il a le programme en PDF. Quelle est la meilleure demande pour un plan d'étude ?",
+    "options": [
+      "« Fais-moi un plan d'étude pour l'examen d'entrée. »",
+      "« Je t'envoie le programme. J'ai 6 semaines et 2 heures par jour, du lundi au samedi. Je suis faible en géométrie. Fais un plan par semaine dans un tableau, avec des révisions. Pose-moi d'abord les questions dont tu as besoin. »",
+      "« Je t'envoie le programme. Fais un plan d'étude très complet, avec tous les sujets, pour que je réussisse avec une bonne note. »",
+      "« Dis-moi quels sont les sujets les plus importants de l'examen d'entrée cette année. »"
+    ],
+    "correct": 1,
+    "explanation": "Le plan n'est réaliste que si l'IA connaît le temps disponible, les points faibles et le format voulu."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Kiluanje copie les solutions que l'IA donne aux exercices et pense qu'il apprend. Que doit-il changer dans sa demande ?",
+    "options": [
+      "Demander des solutions plus détaillées",
+      "Demander plus d'exercices corrigés par jour",
+      "Demander à l'IA d'expliquer plus lentement",
+      "Demander à l'IA de ne pas donner la réponse, mais des pistes et des questions, une à la fois"
+    ],
+    "correct": 3,
+    "explanation": "Lire des solutions donne l'illusion de savoir. Avec des pistes, c'est lui qui résout, et c'est ce que l'examen va lui demander."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Kiluanje n'a pas compris l'explication des « intérêts composés ». Quelle est la meilleure demande suivante ?",
+    "options": [
+      "« Explique comme si j'avais 12 ans, avec un exemple en kwanzas, puis au niveau de l'examen. »",
+      "« Explique encore. »",
+      "« Donne-moi la définition officielle des intérêts composés. »",
+      "« Explique de façon plus technique et plus complète. »"
+    ],
+    "correct": 0,
+    "explanation": "Demander des niveaux d'explication, du simple au niveau de l'examen, et un exemple de la vie quotidienne aide à construire la notion."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "L'IA a créé cette question d'entraînement : « Un pull coûte 2 000 Kz et a une réduction de 15 %. Combien vaut la réduction ? Réponse : 200 Kz. » Que doit conclure Kiluanje ?",
+    "options": [
+      "Elle est juste, parce que c'est l'IA qui a calculé",
+      "La question est mal faite, parce qu'il manque le prix final",
+      "La réponse est fausse : 15 % de 2 000 Kz, c'est 300 Kz",
+      "Elle est juste si on arrondit la réduction"
+    ],
+    "correct": 2,
+    "explanation": "2 000 × 0,15 = 300. L'IA se trompe aussi dans les calculs ; les questions d'entraînement doivent être vérifiées."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Kiluanje a envoyé un PDF de 40 pages et a demandé un résumé. Le résumé parle d'un « chapitre 7 sur l'indépendance », mais le PDF n'a que 5 chapitres. Que doit-il faire ?",
+    "options": [
+      "Utiliser le résumé, parce que le chapitre doit être dans un autre fichier",
+      "Demander un résumé plus court",
+      "Renvoyer le PDF et accepter le nouveau résumé",
+      "Demander que chaque point du résumé indique la page, et vérifier dans le PDF"
+    ],
+    "correct": 3,
+    "explanation": "L'IA peut inventer des parties de documents. Demander la page de chaque point permet de vérifier dans l'original."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Kiluanje veut créer des flashcards de biologie avec l'IA. Quelle est la demande la plus efficace ?",
+    "options": [
+      "« Fais 20 flashcards sur la cellule : une notion par carte, une question courte d'un côté et une réponse courte de l'autre, dans un tableau. »",
+      "« Fais des flashcards de biologie. »",
+      "« Fais un résumé sur la cellule pour que je l'apprenne par cœur. »",
+      "« Fais 100 flashcards avec tout ce qui peut tomber à l'examen. »"
+    ],
+    "correct": 0,
+    "explanation": "De bonnes flashcards ont une notion chacune et des réponses courtes. Un sujet délimité et un format en tableau facilitent la révision."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Pour s'entraîner à l'oral, laquelle de ces demandes vocales est la plus utile ?",
+    "options": [
+      "« Lis-moi le résumé du chapitre à voix haute. »",
+      "« Dis-moi les réponses que le jury veut entendre. »",
+      "« Joue le jury : pose-moi 5 questions sur le sujet, une à la fois, attends ma réponse et, à la fin, évalue la clarté et la précision. »",
+      "« Explique-moi le sujet à voix haute pendant 20 minutes. »"
+    ],
+    "correct": 2,
+    "explanation": "Simuler l'examen oblige à répondre à voix haute. L'évaluation à la fin montre ce qu'il faut améliorer."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Un camarade de Kiluanje a demandé à l'IA de rédiger tout un devoir et l'a rendu comme si c'était le sien. Le professeur n'avait pas autorisé l'IA. Quelle est la bonne alternative ?",
+    "options": [
+      "Demander un texte à l'IA et le réécrire avec d'autres mots",
+      "Écrire le devoir et demander des commentaires à l'IA seulement si le professeur le permet",
+      "Demander un texte à l'IA et le mélanger avec des passages trouvés sur internet",
+      "Rendre le texte de l'IA, mais avec un autre titre"
+    ],
+    "correct": 1,
+    "explanation": "L'intégrité académique, c'est suivre les règles du professeur et rendre son propre travail. Réécrire un texte de l'IA reste de la copie."
+  },
+  {
+    "module": 3,
+    "type": "multi",
+    "prompt": "Quels usages de l'IA respectent l'intégrité académique, quand le professeur autorise l'IA pour étudier ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Demander à l'IA de répondre à ta place à un test en ligne",
+      "Générer des questions d'entraînement pour t'évaluer",
+      "Demander l'explication d'une notion que tu n'as pas comprise",
+      "Rendre comme le tien un texte généré par l'IA",
+      "Demander des commentaires sur ton brouillon et déclarer l'usage de l'IA, si c'est exigé"
+    ],
+    "correct": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Utiliser l'IA pour apprendre est légitime. Rendre le travail de l'IA comme le tien ou lui faire passer des tests à ta place ne l'est pas."
+  },
+  {
+    "module": 3,
+    "type": "multi",
+    "prompt": "Edvânia veut pratiquer l'anglais à l'oral pour un entretien. Quelles instructions sont utiles ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "« Pose-moi de vraies questions d'entretien pour un poste d'assistante de gestion. »",
+      "« Corrige-moi à la fin de chaque réponse, avec la bonne phrase. »",
+      "« Commence par des phrases simples et parle lentement. »",
+      "« Traduis toujours tout ce que tu dis en portugais. »"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Les corrections, un niveau adapté et des situations réelles font progresser. Tout traduire empêche de penser en anglais."
+  },
+  {
+    "module": 3,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes d'un cycle d'étude avec l'IA.",
+    "options": [
+      "Faire un diagnostic de ce que tu sais et de ce que tu ne sais pas",
+      "Créer un plan avec le temps et les sujets",
+      "Étudier chaque sujet avec l'IA comme tuteur",
+      "T'évaluer avec des questions d'entraînement et des flashcards",
+      "Ajuster le plan selon les erreurs"
+    ],
+    "correct": null,
+    "explanation": "Diagnostic, plan, étude, auto-évaluation et ajustement : le cycle se répète jusqu'à l'examen."
+  },
+  {
+    "module": 3,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes pour que Kiluanje étudie un chapitre en PDF avec l'IA.",
+    "options": [
+      "Envoyer le PDF du chapitre",
+      "Demander un résumé avec la page de chaque point",
+      "Vérifier dans le PDF les points qui semblent bizarres",
+      "Demander 10 questions sur le chapitre",
+      "Répondre sans regarder et demander une correction"
+    ],
+    "correct": null,
+    "explanation": "D'abord comprendre et vérifier le résumé, puis tester sa mémoire sans consulter."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Une livraison pour un client de l'entreprise d'Osvaldo va avoir 3 jours de retard. Quelle est la meilleure demande à l'IA pour l'e-mail ?",
+    "options": [
+      "« Écris un e-mail pour présenter des excuses à un client. »",
+      "« Écris un e-mail très professionnel et poli pour expliquer un retard, pour que le client ne se fâche pas. »",
+      "« Je suis assistant administratif dans une entreprise de logistique. Écris un e-mail formel au client [nom] pour l'informer que la livraison [n°] a 3 jours de retard par manque de camion, avec la nouvelle date et une solution. 120 mots maximum. »",
+      "« Écris un e-mail formel pour dire que la livraison est en retard, mais sans donner la nouvelle date, pour ne pas nous engager. »"
+    ],
+    "correct": 2,
+    "explanation": "Le contexte, la raison, la nouvelle date, une solution et la longueur donnent un e-mail utile. Ne pas donner la nouvelle date laisse le client sans réponse."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "L'IA a fait le compte rendu d'une réunion de l'équipe d'Osvaldo, mais il n'y a qu'un résumé de la discussion. Que doit-il demander ?",
+    "options": [
+      "« Réorganise en : décisions prises, responsable de chaque action et délai, dans un tableau. »",
+      "« Fais un compte rendu plus joli. »",
+      "« Ajoute plus de détails sur la discussion. »",
+      "« Écris le compte rendu dans un langage plus formel. »"
+    ],
+    "correct": 0,
+    "explanation": "Un compte rendu utile dit ce qui a été décidé, qui fait quoi et pour quand. Sans ça, personne n'agit."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Lequel de ces textes Osvaldo peut-il coller dans un outil d'IA pour améliorer la rédaction ?",
+    "options": [
+      "« M. Joaquim Mateus, NIF 5401234567, doit 2 350 000 Kz à l'entreprise. »",
+      "« Appeler le Dr Paulo (923 456 789) au sujet du contrat des 15 camions. »",
+      "« Transportes Mbanza, Lda., dont le siège est à Rangel, n'a pas payé. »",
+      "« Le client [A] a un paiement en retard depuis 60 jours. Je veux le lui rappeler avec fermeté et courtoisie. »"
+    ],
+    "correct": 3,
+    "explanation": "La version avec [A] n'identifie ni personnes, ni numéros, ni entreprises, et garde ce dont l'IA a besoin pour aider."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Dona Teresa a enregistré une note vocale confuse sur des problèmes avec un fournisseur. Quelle est la meilleure demande après l'avoir transcrite ?",
+    "options": [
+      "« Corrige les erreurs de cette transcription. »",
+      "« Organise ce texte en : problème, faits avec les dates, ce que je veux demander au fournisseur et prochaines étapes. N'ajoute pas de faits nouveaux. »",
+      "« Écris une lettre en colère au fournisseur avec ce texte. »",
+      "« Résume ça en une phrase. »"
+    ],
+    "correct": 1,
+    "explanation": "Donner une structure transforme une parole décousue en document utile. Interdire les faits nouveaux évite les inventions."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Dans la liste d'Osvaldo pour cette semaine, quelle tâche est urgente et importante ?",
+    "options": [
+      "Ranger les dossiers de l'ordinateur",
+      "Envoyer aujourd'hui les documents de la marchandise qui part demain matin",
+      "Lire les actualités du secteur",
+      "Répondre à l'e-mail d'un collègue pour organiser un déjeuner"
+    ],
+    "correct": 1,
+    "explanation": "Sans les documents, la marchandise ne part pas : le délai est immédiat et l'impact grand. Les autres peuvent attendre ou ne sont pas critiques."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "L'IA a réécrit un message d'Osvaldo pour une collègue avec qui il est proche, et le texte est devenu froid et administratif. Quel est le meilleur ajustement ?",
+    "options": [
+      "« Fais une autre version. »",
+      "« Écris de façon familière, avec de l'argot et des emojis. »",
+      "« C'est trop formel. »",
+      "« Garde le contenu, mais utilise un ton cordial et proche, de collègue à collègue, en 4 lignes. »"
+    ],
+    "correct": 3,
+    "explanation": "Dire ce qu'il faut garder, le ton voulu et la longueur amène l'IA au bon résultat du premier coup."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Osvaldo veut un tableau pour suivre les livraisons. Quelle est la meilleure demande ?",
+    "options": [
+      "« Crée un tableau avec les colonnes : n° de livraison, destination, date prévue, date réelle, statut et remarques. Donne 3 lignes d'exemple inventées. »",
+      "« Fais un tableau de livraisons. »",
+      "« Fais un tableau avec tout ce qu'il faut pour la logistique. »",
+      "« Fais un tableur complet avec des graphiques et des formules. »"
+    ],
+    "correct": 0,
+    "explanation": "Indiquer les colonnes garantit un tableau utile. Les exemples inventés montrent le format sans exposer de vraies données."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "L'entreprise d'Osvaldo interdit de mettre des données de clients dans des outils d'IA publics. Il a un rapport urgent. Que doit-il faire ?",
+    "options": [
+      "Utiliser l'IA sur son téléphone personnel, parce que la règle concerne l'ordinateur",
+      "Coller les données et effacer la conversation à la fin",
+      "Utiliser l'IA seulement avec des données anonymisées ou demander l'autorisation au responsable",
+      "Utiliser l'IA parce que c'est urgent et que personne ne le saura"
+    ],
+    "correct": 2,
+    "explanation": "Les règles de l'entreprise s'appliquent sur n'importe quel appareil. Anonymiser ou demander l'autorisation sont les seules options sûres."
+  },
+  {
+    "module": 4,
+    "type": "multi",
+    "prompt": "Osvaldo va demander à l'IA de l'aider avec la réclamation d'un client. Que doit-il retirer avant de coller ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "La description générale du retard",
+      "Le montant exact du contrat",
+      "Le ton qu'il veut dans la réponse",
+      "Le nom et le téléphone du client",
+      "Le NIF de l'entreprise cliente"
+    ],
+    "correct": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "Les données qui identifient le client ou l'activité sont retirées. Le type de problème et le ton sont nécessaires et n'identifient personne."
+  },
+  {
+    "module": 4,
+    "type": "multi",
+    "prompt": "Osvaldo a demandé à l'IA une procédure pour réceptionner la marchandise à l'entrepôt. Que doit contenir une bonne procédure ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Ce qu'il faut faire en cas d'erreur",
+      "Des étapes numérotées et courtes",
+      "Le responsable de chaque étape",
+      "Des avis sur le travail des collègues"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Une procédure sert à ce que n'importe qui puisse refaire la tâche : des étapes claires, qui fait quoi et comment réagir quand quelque chose se passe mal."
+  },
+  {
+    "module": 4,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes pour produire le compte rendu d'une réunion avec l'IA.",
+    "options": [
+      "Prendre des notes ou enregistrer les points principaux pendant la réunion",
+      "Retirer les données confidentielles des notes",
+      "Demander à l'IA le compte rendu avec les décisions, les responsables et les délais",
+      "Vérifier le compte rendu avec la personne qui a animé la réunion",
+      "Envoyer le compte rendu aux participants"
+    ],
+    "correct": null,
+    "explanation": "L'IA organise, mais la personne protège les données avant et confirme le contenu après."
+  },
+  {
+    "module": 4,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes pour qu'Osvaldo planifie sa semaine avec l'IA.",
+    "options": [
+      "Lister toutes les tâches de la semaine",
+      "Classer chaque tâche en urgente et importante",
+      "Demander à l'IA une proposition d'agenda par jour",
+      "Ajuster l'agenda aux vraies réunions et aux imprévus",
+      "Revoir le vendredi ce qui a été fait"
+    ],
+    "correct": null,
+    "explanation": "Sans la liste et le classement, l'IA ne sait pas ce qui passe en premier. Le bilan à la fin améliore le plan suivant."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Edvânia a trouvé une offre d'assistante de gestion. Quelle est la meilleure demande pour savoir si elle a le profil ?",
+    "options": [
+      "« Tu penses que je peux avoir ce poste ? »",
+      "« Lis cette offre et dis-moi si c'est une bonne entreprise où travailler à Luanda. »",
+      "« Voici l'offre. Écris-moi un CV qui a tout ce qu'ils demandent. »",
+      "« Voici l'offre et mon CV sans données personnelles. Compare les exigences avec mon expérience dans un tableau : je l'ai, je l'ai en partie, je ne l'ai pas. Sois honnête. »"
+    ],
+    "correct": 3,
+    "explanation": "Comparer exigence par exigence montre les vrais points forts et les vraies lacunes. Demander un CV « avec tout ce qu'ils demandent » pousse à inventer."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Dans la lettre de motivation d'Edvânia, l'IA a écrit : « J'ai dirigé une équipe de 10 personnes. » Elle a seulement coordonné 2 camarades dans un projet à la fac. Que doit-elle faire ?",
+    "options": [
+      "Changer en « J'ai coordonné une équipe de 2 camarades dans un projet universitaire » et demander à l'IA de ne pas exagérer",
+      "Garder, parce que ça sonne mieux et que personne ne vérifie",
+      "Supprimer la phrase et ne pas parler de leadership",
+      "Changer en « j'ai dirigé des équipes » sans donner de chiffres"
+    ],
+    "correct": 0,
+    "explanation": "Une expérience réelle, bien décrite, convainc. Les exagérations se découvrent facilement à l'entretien."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Une entreprise dit à Edvânia qu'elle a été sélectionnée, mais qu'elle doit payer 25 000 Kz de « formation obligatoire » avant de commencer. Que doit-elle faire ?",
+    "options": [
+      "Payer, parce que la formation sera utile",
+      "Demander à payer seulement la moitié maintenant",
+      "Ne pas payer et vérifier l'entreprise par d'autres moyens : site, adresse, contacts officiels",
+      "Payer par virement, parce qu'elle aura un justificatif"
+    ],
+    "correct": 2,
+    "explanation": "Demander de l'argent pour commencer à travailler est un signe classique d'arnaque. Une entreprise sérieuse ne fait pas payer le candidat."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Edvânia a reçu une offre de « recrutamento.logisticakwanza@gmail.com » : un salaire de 900 000 Kz pour commencer tout de suite, sans entretien, réponse sous 24 heures. Quelle est la meilleure analyse ?",
+    "options": [
+      "C'est une bonne occasion ; elle doit répondre vite",
+      "Il y a plusieurs signaux d'alerte : adresse personnelle, salaire trop élevé, pas d'entretien et urgence",
+      "Le seul problème est l'adresse e-mail ; le reste est normal",
+      "C'est normal que les grandes entreprises recrutent comme ça quand elles sont pressées"
+    ],
+    "correct": 1,
+    "explanation": "Un domaine personnel, un salaire hors norme, l'absence d'entretien et l'urgence, ensemble, indiquent presque toujours une arnaque."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Quelle est la meilleure demande pour qu'Edvânia s'entraîne à un entretien à l'oral ?",
+    "options": [
+      "« Donne-moi les bonnes réponses aux questions d'entretien. »",
+      "« Liste les 50 questions les plus fréquentes en entretien. »",
+      "« Sois le recruteur pour le poste [poste]. Pose 6 questions, une à la fois, attends ma réponse et, à la fin, fais-moi un retour. »",
+      "« Écris un texte sur comment réussir un entretien. »"
+    ],
+    "correct": 2,
+    "explanation": "Répondre à voix haute à des questions sur le vrai poste, c'est l'entraînement le plus proche de l'entretien."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Après la simulation, l'IA a dit à Edvânia : « Tu as été très bien ! » Quelle demande donne un retour plus utile ?",
+    "options": [
+      "« Évalue chaque réponse de 1 à 5 sur la clarté, les exemples concrets et la durée, et dis-moi ce qu'il faut changer. »",
+      "« Merci ! On recommence demain. »",
+      "« Dis-moi si je vais être embauchée. »",
+      "« Fais-moi plus de compliments pour que je prenne confiance. »"
+    ],
+    "correct": 0,
+    "explanation": "Des critères concrets transforment un compliment vague en pistes d'amélioration."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Les offres qui intéressent Edvânia demandent Excel et elle n'en connaît que les bases. Quelle est la meilleure demande ?",
+    "options": [
+      "« Écris dans mon CV que je maîtrise Excel. »",
+      "« Explique-moi tout sur Excel. »",
+      "« Donne-moi des offres qui ne demandent pas Excel. »",
+      "« Fais-moi un plan de 4 semaines, 1 heure par jour, pour apprendre l'Excel demandé dans les offres, avec des exercices pratiques. »"
+    ],
+    "correct": 3,
+    "explanation": "Un plan court et pratique comble vraiment la lacune, au lieu de la cacher ou de la fuir."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Lequel de ces résumés de profil professionnel est le meilleur pour Edvânia ?",
+    "options": [
+      "« Professionnelle dynamique, proactive et passionnée par les défis, avec d'excellentes compétences. »",
+      "« Licence en gestion. Stage de 6 mois en comptabilité dans une PME de Luanda. J'organise des factures et des rapports sur Excel. Je cherche un poste d'assistante de gestion. »",
+      "« Gestionnaire expérimentée avec des connaissances dans tous les domaines d'une entreprise. »",
+      "« Licence en gestion, à la recherche d'une première opportunité dans n'importe quel domaine. »"
+    ],
+    "correct": 1,
+    "explanation": "Des faits concrets et vrais disent plus que des adjectifs généraux. Un objectif clair aide le recruteur."
+  },
+  {
+    "module": 5,
+    "type": "multi",
+    "prompt": "Quelles demandes d'un « recruteur » sont des signes d'arnaque ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Envoyer le CV à l'adresse e-mail de l'entreprise",
+      "Payer des frais pour « garantir » le poste",
+      "Répondre en 2 heures ou perdre le poste",
+      "Fixer un entretien dans les locaux de l'entreprise",
+      "Envoyer une photo du BI (carte d'identité) et de la carte bancaire par WhatsApp avant l'entretien"
+    ],
+    "correct": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Des documents sensibles avant tout vrai contact, des paiements et la pression du temps sont des signaux d'alerte."
+  },
+  {
+    "module": 5,
+    "type": "multi",
+    "prompt": "Edvânia va demander à l'IA d'adapter son CV. Quelles informations peut-elle partager ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Son adresse complète et son téléphone",
+      "Les résultats concrets qu'elle a obtenus",
+      "Ses expériences et compétences réelles",
+      "Son numéro de BI",
+      "La description du poste"
+    ],
+    "correct": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "L'IA a besoin du parcours et de l'offre, pas des données d'identité. Celles-ci s'ajoutent à la fin, en dehors de l'IA."
+  },
+  {
+    "module": 5,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes pour adapter ton CV à une offre.",
+    "options": [
+      "Lire l'offre et marquer les exigences principales",
+      "Comparer les exigences avec ton vrai parcours",
+      "Demander à l'IA de mettre en avant ce que tu as déjà, sans inventer",
+      "Vérifier ligne par ligne que tout est vrai",
+      "Ajouter tes coordonnées et enregistrer en PDF"
+    ],
+    "correct": null,
+    "explanation": "D'abord comprendre l'offre, puis comparer, adapter en restant vrai, vérifier, et seulement à la fin mettre les données personnelles."
+  },
+  {
+    "module": 5,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes de la préparation d'un entretien avec l'IA.",
+    "options": [
+      "Analyser l'offre et l'entreprise",
+      "Préparer des exemples réels pour chaque compétence demandée",
+      "Simuler l'entretien à l'oral",
+      "Demander un retour avec des critères",
+      "Refaire la simulation sur les réponses les plus faibles"
+    ],
+    "correct": null,
+    "explanation": "Préparer le contenu, s'entraîner à voix haute, recevoir un retour et refaire ce qui n'a pas marché."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Avant de demander des posts à l'IA, Djamila a écrit son brief. Lequel est le plus clair ?",
+    "options": [
+      "« Je veux plus d'abonnés et vendre plus de gâteaux. »",
+      "« Objectif : 10 commandes de gâteaux d'anniversaire en mars. Public : les mères de Viana, 25–45 ans. Message : gâteau personnalisé livré à domicile, à partir de 12 000 Kz. »",
+      "« Public : tout le monde à Luanda. Message : mes gâteaux sont les meilleurs. »",
+      "« Objectif : devenir célèbre sur TikTok avec des vidéos de gâteaux. »"
+    ],
+    "correct": 1,
+    "explanation": "Un objectif mesurable, un public concret et un message avec un avantage et un prix guident tous les contenus."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Quelle est la meilleure demande pour un calendrier de contenus sur 30 jours ?",
+    "options": [
+      "« Fais 30 posts pour ma page. »",
+      "« Fais un calendrier avec un post par jour sur les gâteaux. »",
+      "« Dis-moi ce que les autres pâtissières publient chaque jour. »",
+      "« Avec ce brief [brief], fais un calendrier de 30 jours dans un tableau : date, plateforme, format, sujet et appel à l'action. Je publie 4 fois par semaine. Pose-moi les questions sur ce qui manque. »"
+    ],
+    "correct": 3,
+    "explanation": "Le brief, le vrai rythme de publication et les colonnes du tableau rendent le calendrier utilisable."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Djamila veut annoncer le même gâteau dans le Statut WhatsApp, sur Facebook et sur TikTok. Que doit-elle demander ?",
+    "options": [
+      "Une version pour chaque plateforme : une phrase courte avec photo dans le Statut, un texte détaillé sur Facebook, un script de vidéo courte sur TikTok",
+      "Le même texte long sur les trois plateformes",
+      "Seulement une vidéo, parce qu'elle sert partout",
+      "Seulement le post Facebook, parce qu'il y a plus de monde"
+    ],
+    "correct": 0,
+    "explanation": "Chaque plateforme a son format et ses habitudes. Adapter augmente les chances que le contenu soit vu."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Mauro veut un script de vidéo de 30 secondes. Quelle structure doit-il demander ?",
+    "options": [
+      "Une longue présentation de la boutique, l'histoire de Mauro, la liste des prix",
+      "Musique, logo et contacts",
+      "Une accroche dans les 3 premières secondes, le problème et la solution, un appel à l'action",
+      "La liste de tous les services avec les prix"
+    ],
+    "correct": 2,
+    "explanation": "Dans les vidéos courtes, celui qu'on n'accroche pas dans les premières secondes s'en va. On termine par ce que la personne doit faire."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "L'IA a généré pour Dona Teresa une image de la cantine avec le logo d'une marque de boissons connue sur le mur. Que doit-elle faire ?",
+    "options": [
+      "L'utiliser, parce que ça fait professionnel",
+      "L'utiliser seulement sur WhatsApp",
+      "Demander plus de logos d'autres marques",
+      "Générer à nouveau l'image sans marques d'autres entreprises"
+    ],
+    "correct": 3,
+    "explanation": "Utiliser des marques d'autres entreprises sans autorisation peut faire croire à un faux partenariat et causer des problèmes juridiques."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Sur l'image générée pour Djamila, la main qui tient le gâteau a six doigts. Que doit-elle faire ?",
+    "options": [
+      "Générer à nouveau ou recadrer l'image, et toujours vérifier les mains, les visages et le texte",
+      "Publier, parce que personne ne remarque",
+      "Ajouter la légende « image artistique »",
+      "Assombrir l'image pour cacher le défaut"
+    ],
+    "correct": 0,
+    "explanation": "Les déformations des mains, des visages et du texte sont fréquentes. Une image avec des erreurs fait perdre confiance dans le commerce."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Djamila a généré avec l'IA l'image d'un gâteau à trois étages qu'elle n'a jamais fait. Elle veut l'utiliser pour recevoir des commandes. Qu'est-ce qui est correct ?",
+    "options": [
+      "L'utiliser sans rien dire, parce que c'est juste une idée",
+      "Dire que c'est un gâteau qu'elle a fait le mois dernier",
+      "Indiquer que c'est une image d'illustration faite avec l'IA et montrer de vraies photos de ses gâteaux",
+      "L'utiliser seulement si le gâteau ressemble"
+    ],
+    "correct": 2,
+    "explanation": "Quand le client peut être trompé sur le produit, il faut dire que l'image a été faite avec l'IA."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Mauro va présenter ses services en 5 minutes à une foire du quartier. Quelle est la meilleure demande ?",
+    "options": [
+      "« Fais une présentation sur la réparation de téléphones. »",
+      "« Fais le plan de 5 diapositives pour présenter ma boutique aux habitants de Cazenga : problème, services, prix, preuve et contact. Une idée par diapositive et le texte de ce que je dis. »",
+      "« Fais 20 diapositives avec tout ce que je sais sur les téléphones. »",
+      "« Fais une très belle présentation avec beaucoup d'images. »"
+    ],
+    "correct": 1,
+    "explanation": "Un temps court demande peu de diapositives, une idée par diapositive et un public défini."
+  },
+  {
+    "module": 6,
+    "type": "multi",
+    "prompt": "Quels usages de l'IA sont inacceptables sur le plan éthique ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Créer un audio avec la voix d'un chanteur célèbre qui recommande la boutique",
+      "Générer une fausse photo d'une cliente qui fait l'éloge du gâteau",
+      "Demander à l'IA des idées de légendes pour les posts",
+      "Améliorer la lumière d'une vraie photo du gâteau",
+      "Créer une vidéo où une personne réelle dit ce qu'elle n'a jamais dit"
+    ],
+    "correct": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "Utiliser la voix ou l'image de personnes réelles sans leur accord, ou créer de fausses preuves, trompe le public. Aider à écrire ou retoucher de vraies photos, non."
+  },
+  {
+    "module": 6,
+    "type": "multi",
+    "prompt": "Que doit contenir un brief avant de créer des contenus ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Le message principal",
+      "Le plus grand nombre possible de hashtags",
+      "Publier à la même heure que les concurrents",
+      "L'objectif",
+      "Le public"
+    ],
+    "correct": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "L'objectif, le public et le message sont la base. Les hashtags et les horaires sont des détails qui viennent après."
+  },
+  {
+    "module": 6,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes pour créer des contenus avec l'IA.",
+    "options": [
+      "Définir l'objectif, le public et le message",
+      "Demander un calendrier de contenus",
+      "Créer les textes et les images de chaque publication",
+      "Vérifier les erreurs et l'éthique, et adapter à chaque plateforme",
+      "Publier et noter les résultats"
+    ],
+    "correct": null,
+    "explanation": "Du brief au calendrier, de la création à la vérification, et seulement ensuite publier et mesurer."
+  },
+  {
+    "module": 6,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les parties d'un script de vidéo courte pour la boutique de Mauro.",
+    "options": [
+      "Accroche : « Ton écran est cassé ? Ne jette pas ton téléphone. »",
+      "Problème : rester sans téléphone pendant des jours",
+      "Solution : changement d'écran le jour même à Cazenga",
+      "Preuve : avant et après une réparation",
+      "Appel à l'action : « Envoie un message et réserve ton créneau. »"
+    ],
+    "correct": null,
+    "explanation": "Capter l'attention, montrer le problème, la solution, une preuve et ce qu'il faut faire ensuite."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Mauro veut vendre des coques de téléphone en plus des réparations. Quelle est la meilleure première étape avec l'IA ?",
+    "options": [
+      "Demander à l'IA un logo pour la nouvelle marque de coques",
+      "Demander à l'IA de confirmer que l'idée est bonne",
+      "Demander à l'IA 10 questions à poser à des clients et parler à 10 personnes avant d'acheter du stock",
+      "Acheter 200 coques et demander à l'IA des posts pour les vendre"
+    ],
+    "correct": 2,
+    "explanation": "Valider, c'est écouter de vrais clients avant de dépenser de l'argent. L'IA aide à préparer les questions, elle ne remplace pas les réponses."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "L'IA a dit à Mauro : « Le marché des coques de téléphone à Luanda vaut 2 milliards de Kz par an. » Elle n'a pas donné de source. Que doit-il faire ?",
+    "options": [
+      "Demander la source, la vérifier et, sans source fiable, ne pas utiliser le chiffre",
+      "Utiliser le chiffre dans une proposition à un investisseur",
+      "Arrondir à 1 milliard pour être prudent",
+      "L'utiliser, parce que l'IA a accès à beaucoup de données"
+    ],
+    "correct": 0,
+    "explanation": "Les chiffres de marché sans source sont souvent inventés. Une donnée fausse peut détruire la crédibilité d'une proposition."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Pour chaque gâteau, Djamila dépense 3 000 Kz d'ingrédients, 500 Kz d'emballage et 300 Kz de gaz. Elle travaille 2 heures par gâteau. Quelle est l'erreur si elle le vend 3 800 Kz ?",
+    "options": [
+      "Aucune, le prix couvre tous les coûts",
+      "Le prix est trop élevé pour Viana",
+      "Elle a oublié de facturer la TVA (IVA en Angola)",
+      "Le prix ne paie ni son temps ni les coûts fixes, et ne laisse aucune marge"
+    ],
+    "correct": 3,
+    "explanation": "3 800 Kz, c'est seulement le coût variable. Sans payer son temps et les coûts fixes, elle travaille gratuitement."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Le coût total d'un service de Mauro est de 5 000 Kz. Il veut une marge de 40 % sur le coût. À quel prix doit-il vendre ?",
+    "options": [
+      "5 400 Kz",
+      "7 000 Kz",
+      "9 000 Kz",
+      "5 040 Kz"
+    ],
+    "correct": 1,
+    "explanation": "5 000 × 1,40 = 7 000 Kz. Vérifie toujours les calculs de prix que fait l'IA."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Le devis de Mauro dit : « Changement d'écran de téléphone — 25 000 Kz. » Que faut-il ajouter ?",
+    "options": [
+      "Une phrase sur l'histoire de la boutique",
+      "Ce qui est inclus, le délai, la garantie, la durée de validité du devis et le mode de paiement",
+      "Le prix des concurrents",
+      "Une promotion pour le mois suivant"
+    ],
+    "correct": 1,
+    "explanation": "Un devis clair évite les disputes : le client sait ce qu'il paie, quand il reçoit et combien de temps le prix est valable."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Quel est le meilleur message de prospection pour un centre de cours de soutien à Cazenga ?",
+    "options": [
+      "« Salut ! Je fais des réparations. Ça vous intéresse ? »",
+      "« Je suis le meilleur technicien de Luanda, avec les prix les plus bas du marché. Appelez tout de suite ! »",
+      "« Bonjour. Je vous envoie en pièce jointe la liste complète de mes 40 services et prix. »",
+      "« Bonjour. Je suis Mauro, technicien en téléphones à Cazenga. Beaucoup d'élèves ont des écrans cassés ; je propose 10 % de réduction à vos élèves et un diagnostic gratuit. Je peux passer 10 minutes jeudi ? »"
+    ],
+    "correct": 3,
+    "explanation": "Un message court, personnel, avec un avantage concret et une demande simple a plus de chances d'avoir une réponse."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Un gros client va demander à Mauro 30 % de réduction. Quelle est la meilleure demande à l'IA pour se préparer ?",
+    "options": [
+      "« Joue un client qui veut 30 % de réduction sur 20 réparations. Négocie avec moi par messages. Mon minimum est 10 %. À la fin, évalue mes arguments. »",
+      "« Dis-moi si je dois accorder la réduction. »",
+      "« Écris un message pour refuser toute réduction. »",
+      "« Donne-moi 50 techniques de négociation. »"
+    ],
+    "correct": 0,
+    "explanation": "Simuler la conversation, avec une limite définie, prépare à la situation réelle et montre où céder."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Dona Teresa a envoyé à l'IA les ventes du mois (850 000 Kz) et les dépenses (610 000 Kz). L'IA a répondu : « Votre bénéfice a été de 850 000 Kz. » Qu'est-ce qui ne va pas ?",
+    "options": [
+      "Rien, le bénéfice est le total des ventes",
+      "L'IA aurait dû additionner les dépenses : 1 460 000 Kz",
+      "Le bénéfice, c'est les ventes moins les dépenses : 240 000 Kz",
+      "Le bénéfice se calcule seulement en fin d'année"
+    ],
+    "correct": 2,
+    "explanation": "Les ventes ne sont pas le bénéfice. 850 000 − 610 000 = 240 000 Kz. Vérifie toujours le calcul."
+  },
+  {
+    "module": 7,
+    "type": "multi",
+    "prompt": "Edvânia va proposer des services d'organisation de factures à de petits commerces. Que peut-elle promettre dans sa proposition ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "« Avec ce service, ton commerce va doubler. »",
+      "La remise des factures organisées en 48 heures, si c'est ce qui a été convenu",
+      "« Tu vas économiser 200 000 Kz par mois, garanti. »",
+      "Un échantillon gratuit : organiser une semaine de factures",
+      "Un prix clair et ce qui est inclus"
+    ],
+    "correct": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "On promet ce qu'on contrôle : les délais, l'échantillon et le prix. On ne peut pas promettre des gains garantis."
+  },
+  {
+    "module": 7,
+    "type": "multi",
+    "prompt": "Quels coûts de la cantine de Dona Teresa sont fixes ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "La marchandise vendue",
+      "Le carburant du groupe électrogène par mois",
+      "Les sacs donnés à chaque vente",
+      "Le salaire de l'aide",
+      "Le loyer de la boutique"
+    ],
+    "correct": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "Les coûts fixes se paient chaque mois, qu'il y ait beaucoup ou peu de ventes. La marchandise et les sacs varient avec les ventes."
+  },
+  {
+    "module": 7,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes de la séquence « Transforme tes compétences en revenu », pour Edvânia.",
+    "options": [
+      "Identifier un service qu'elle sait déjà faire : organiser des factures sur Excel",
+      "Définir le client potentiel : les cantines et les petites boutiques",
+      "Écrire l'offre : ce qu'elle fait, en combien de temps",
+      "Calculer le prix avec le temps, les coûts et la marge",
+      "Proposer un échantillon gratuit d'une semaine",
+      "Envoyer la proposition aux personnes intéressées"
+    ],
+    "correct": null,
+    "explanation": "Elle commence sans capital, avec ce qu'elle sait déjà faire, et ne demande un engagement qu'après avoir montré sa valeur."
+  },
+  {
+    "module": 7,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes pour calculer le prix d'un produit.",
+    "options": [
+      "Lister les coûts variables par unité",
+      "Calculer la valeur du temps passé",
+      "Diviser les coûts fixes du mois par le nombre d'unités prévues",
+      "Tout additionner pour obtenir le coût total",
+      "Ajouter la marge et comparer avec le marché"
+    ],
+    "correct": null,
+    "explanation": "D'abord tous les coûts, puis la marge, et à la fin la comparaison avec ce que les clients paient."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Mauro fait un arbre à problèmes : « Les clients ne reviennent pas. » Où place-t-il « les clients laissent des avis négatifs » ?",
+    "options": [
+      "Dans les racines, comme cause",
+      "Dans le tronc, comme problème principal",
+      "En dehors de l'arbre, parce que ça n'a pas d'importance",
+      "Dans les feuilles, comme conséquence"
+    ],
+    "correct": 3,
+    "explanation": "Les avis négatifs découlent du problème. Les causes (retards, prix, accueil) vont dans les racines."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Dona Teresa a des factures de fournisseurs écrites à la main et veut savoir combien elle a dépensé par fournisseur. Quelle suite de capacités doit-elle utiliser ?",
+    "options": [
+      "Analyse d'images → tableau → analyse de données",
+      "Création d'images → simulation → tableau",
+      "Conversation vocale → recherche sur internet → tableau",
+      "Recherche sur internet → analyse de données → création d'images"
+    ],
+    "correct": 0,
+    "explanation": "L'IA lit les photos, organise dans un tableau, puis additionne par fournisseur. Chaque capacité prépare la suivante."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Djamila reçoit tous les jours les mêmes questions : prix, délai et zone de livraison. Quelle automatisation sans code est la meilleure solution ?",
+    "options": [
+      "Embaucher quelqu'un pour répondre",
+      "Ne plus répondre à ceux qui demandent le prix",
+      "Des réponses rapides dans WhatsApp Business, écrites avec l'aide de l'IA",
+      "Demander à l'IA de répondre seule à toutes les conversations"
+    ],
+    "correct": 2,
+    "explanation": "Les réponses rapides font gagner du temps et lui laissent le contrôle de ce qui est envoyé."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Les ventes du mois de Dona Teresa sont dans les cellules B2 à B31. L'IA a proposé =SOMME(B2:B10). Qu'est-ce qui ne va pas ?",
+    "options": [
+      "Rien, la formule est correcte",
+      "La plage devrait être B2:B31, sinon il manque 21 jours",
+      "La fonction devrait être =MOYENNE",
+      "La formule devrait être dans la colonne A"
+    ],
+    "correct": 1,
+    "explanation": "L'IA ne voit pas ta feuille. Vérifie toujours que la plage couvre toutes les données."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Osvaldo veut appliquer à 3 000 lignes une formule proposée par l'IA. Que doit-il faire d'abord ?",
+    "options": [
+      "Appliquer à tout et vérifier seulement le total",
+      "Demander une autre formule à l'IA pour comparer",
+      "Tester sur 5 lignes dont il connaît déjà le résultat",
+      "Appliquer la nuit, pour ne pas gêner"
+    ],
+    "correct": 2,
+    "explanation": "Tester avec peu de données connues montre tout de suite les erreurs, avant d'abîmer des milliers de lignes."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Djamila a créé avec l'IA un formulaire de commande. Que doit-elle faire avant de le partager avec tous ses clients ?",
+    "options": [
+      "Demander à 2 clients de confiance de le remplir et de dire ce qui a été difficile",
+      "Le partager tout de suite dans le Statut WhatsApp",
+      "Demander à l'IA de confirmer qu'il est parfait",
+      "Ajouter plus de questions, par précaution"
+    ],
+    "correct": 0,
+    "explanation": "Seule une personne réelle révèle les questions confuses ou les étapes qui bloquent. L'IA ne remplace pas ce test."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Quels champs doit contenir le formulaire de commande de Djamila ?",
+    "options": [
+      "Nom, BI, NIF, adresse complète et date de naissance",
+      "Seulement le nom",
+      "Nom, salaire et profession du client",
+      "Nom, contact, type de gâteau, date et zone de livraison"
+    ],
+    "correct": 3,
+    "explanation": "On demande seulement ce qui est nécessaire pour honorer la commande. Trop de données font peur aux clients et créent des risques."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Mauro a réglé le suivi des réparations avec l'IA. Comment doit-il documenter le processus pour que son aide puisse le refaire ?",
+    "options": [
+      "Garder la conversation avec l'IA et l'envoyer à son aide",
+      "Écrire des étapes numérotées, les prompts utilisés, les outils et comment vérifier le résultat",
+      "Expliquer une fois à l'oral",
+      "Enregistrer une vidéo d'1 heure avec tout ce qu'il a fait"
+    ],
+    "correct": 1,
+    "explanation": "Un processus reproductible est court, ordonné et comprend les prompts et la vérification. Une longue conversation ne se refait pas facilement."
+  },
+  {
+    "module": 8,
+    "type": "multi",
+    "prompt": "Qu'est-ce qui montre qu'un problème est bien défini ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Il a des données chiffrées",
+      "Il désigne un coupable",
+      "Il dit qui est touché",
+      "Il dit quand et où ça se passe",
+      "Il indique déjà la solution choisie"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Un bon problème se décrit avec qui, quand, où et combien. Les solutions et les coupables viennent, s'ils viennent, après."
+  },
+  {
+    "module": 8,
+    "type": "multi",
+    "prompt": "Quelles tâches de Dona Teresa conviennent à une automatisation sans code ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Répondre sur les horaires d'ouverture",
+      "Additionner les ventes de chaque jour",
+      "Décider si elle renvoie son aide",
+      "Envoyer la confirmation des commandes",
+      "Choisir quel client mérite un crédit"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Les tâches répétitives aux règles claires s'automatisent. Les décisions sur les personnes restent les siennes."
+  },
+  {
+    "module": 8,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes pour résoudre un problème avec l'IA.",
+    "options": [
+      "Décrire le problème avec des faits",
+      "Construire l'arbre des causes",
+      "Choisir la cause principale à traiter",
+      "Planifier une suite de capacités",
+      "Tester avec peu de données et avec une personne réelle",
+      "Documenter le processus"
+    ],
+    "correct": null,
+    "explanation": "Comprendre avant d'agir, tester en petit et écrire le processus pour pouvoir le refaire."
+  },
+  {
+    "module": 8,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les étapes pour utiliser dans un tableur une formule proposée par l'IA.",
+    "options": [
+      "Décrire à l'IA les colonnes et le résultat voulu",
+      "Demander la formule et l'explication de chaque partie",
+      "Tester sur une copie avec quelques lignes connues",
+      "Corriger avec l'IA si le résultat ne correspond pas",
+      "Appliquer à toutes les lignes et enregistrer"
+    ],
+    "correct": null,
+    "explanation": "Bien décrire, comprendre la formule, tester sur une copie et seulement ensuite appliquer à tout."
+  }
+]

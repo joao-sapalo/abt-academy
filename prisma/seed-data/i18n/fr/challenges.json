@@ -1,0 +1,540 @@
+[
+  {
+    "module": 1,
+    "title": "Ma carte des capacités",
+    "instructions": "Choisis trois tâches réelles de ta semaine et découvre quelle capacité de l'IA aide pour chacune, quel outil l'offre et ce que tu devras vérifier. Cache les noms, les numéros de téléphone et les autres données personnelles dans les exemples. Copie-colle du texte plutôt que d'envoyer des photos ou des audios : ça consomme moins de données.",
+    "essential": {
+      "minutes": 15,
+      "fields": [
+        {
+          "key": "tarefas_capacidades",
+          "label": "Mes 3 tâches et la capacité pour chacune",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Pour chaque tâche, écris : tâche → capacité → exemple d'outil. Ex. : « Connaître le prix de la farine → recherche sur internet avec sources → Gemini ou Copilot. »"
+        },
+        {
+          "key": "o_que_verificar",
+          "label": "Ce que je vais vérifier, et où",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "Pour l'une des tâches, dis quelle information peut être fausse ou dépassée et dans quelle source fiable tu vas la confirmer."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 25,
+      "fields": [
+        {
+          "key": "dados_proibidos",
+          "label": "Les données que je ne collerai jamais dans une IA",
+          "type": "textarea",
+          "minLength": 60,
+          "help": "Liste les types de données personnelles, les tiennes ou celles des autres, que tu vas cacher ou remplacer par des [champs]."
+        },
+        {
+          "key": "teste_real",
+          "label": "Le résultat de mon test",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Fais l'une des tâches dans un outil d'IA. Raconte ce que tu as demandé, ce que tu as reçu et ce que tu as confirmé ou corrigé."
+        }
+      ]
+    },
+    "checklist": [
+      "J'ai choisi des tâches réelles de ma semaine, pas des exemples inventés",
+      "Pour chaque tâche, j'ai indiqué la capacité avant l'outil",
+      "J'ai repéré au moins une information à vérifier et la source où je vais la confirmer",
+      "Je n'ai mis ni noms, ni téléphones, ni données personnelles",
+      "Je sais expliquer pourquoi l'IA peut inventer des informations"
+    ],
+    "reference": "Exemple de Djamila (elle vend des gâteaux à Viana par WhatsApp)\n\nMes 3 tâches :\n1. Connaître le prix actuel de la farine et du sucre dans les entrepôts de Viana → recherche sur internet avec sources → Gemini ou Copilot avec la recherche activée.\n2. Écrire le message de la semaine avec les gâteaux disponibles → conversation écrite → ChatGPT, Gemini ou Meta AI.\n3. Comprendre quels gâteaux je vends le plus, à partir du tableau des commandes du mois → analyse de données → un assistant qui accepte les tableurs.\n\nCe que je vais vérifier, et où :\nPour la tâche 1, les prix peuvent être dépassés ou venir d'une autre ville. Je vais ouvrir les sources que l'IA indique, regarder la date de chacune et confirmer par un appel ou une visite dans deux entrepôts de Viana avant de changer mes prix. Si l'IA ne montre pas de sources, je n'utilise pas le chiffre.\nPour la tâche 3, je vais vérifier à la main les totaux de deux gâteaux.\n\nDonnées que je ne colle pas : les noms et les numéros des clients. Dans le tableau, je remplace les noms par « Client 1, Client 2 ».",
+    "kitItem": {
+      "type": "capacidades",
+      "title": "Carte personnelle des capacités"
+    }
+  },
+  {
+    "module": 2,
+    "title": "Mon premier prompt CRIA",
+    "instructions": "Choisis une tâche réelle et écris un prompt complet avec Contexte, Résultat, Instructions et Évaluer/Ajuster. Fais au moins trois itérations et note ce que tu as demandé à chacune. Cache les vrais noms et numéros en utilisant des [champs]. Colle du texte plutôt que d'envoyer de gros fichiers : ça consomme moins de données.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "prompt_cria",
+          "label": "Mon prompt CRIA",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Identifie les 4 parties : Contexte (qui tu es, la situation), Résultat (ce que tu veux recevoir), Instructions (format, ton, longueur, « écris en français »), Évaluer (comment tu vas juger la réponse)."
+        },
+        {
+          "key": "iteracoes",
+          "label": "Mes 3 itérations",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Écris les 3 messages d'ajustement que tu as envoyés. Chacun doit dire ce qu'il faut changer et ce qu'il faut garder."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "comparacao",
+          "label": "Première version et version finale",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Qu'est-ce qui s'est amélioré entre la première réponse et la dernière ? Quelle technique a fait le plus de différence ?"
+        },
+        {
+          "key": "modelo_1",
+          "label": "Modèle réutilisable n° 1",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Transforme ton prompt en modèle avec des [champs], par exemple [produit], [prix], [public]."
+        },
+        {
+          "key": "modelo_2",
+          "label": "Modèle réutilisable n° 2",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Crée un deuxième modèle pour une autre tâche fréquente. Ajoute une demande pour que l'IA pose des questions avant de répondre."
+        }
+      ]
+    },
+    "checklist": [
+      "Mon Contexte dit qui je suis, pour qui c'est et quelle est la situation",
+      "Le Résultat dit exactement ce que je veux recevoir, avec une longueur ou un format",
+      "Les Instructions incluent le ton, les limites et « écris en français »",
+      "J'ai fait au moins 3 itérations avec des ajustements précis",
+      "Mes modèles utilisent des [champs] et ne contiennent pas de vraies données personnelles"
+    ],
+    "reference": "Exemple de Mauro (réparateur de téléphones à Cazenga)\n\nPrompt CRIA :\nContexte : J'ai une petite boutique de réparation de téléphones à Cazenga. Mes clients sont surtout des étudiants et des vendeurs du marché, qui ont peu d'argent et sont pressés.\nRésultat : Je veux un message WhatsApp de 5 lignes maximum, pour annoncer que je change maintenant les écrans dans la journée.\nInstructions : Ton sympathique et direct. Indique le prix « à partir de [prix] Kz » et termine par une question qui donne envie de répondre. N'utilise pas de mots techniques. Écris en français.\nÉvaluer : Avant de répondre, dis-moi si tu as besoin de plus d'informations. Après avoir écrit, évalue le message : est-il clair pour quelqu'un qui le lit en 5 secondes ?\n\nMes 3 itérations :\n1. « C'est bien, mais enlève les emojis du milieu du texte et laisses-en un seul à la fin. »\n2. « Garde tout, mais commence par une question : ‘Ton écran est cassé ?’ »\n3. « Donne-moi 2 alternatives plus courtes pour la dernière phrase. »",
+    "kitItem": {
+      "type": "prompts",
+      "title": "Bibliothèque personnelle de prompts"
+    }
+  },
+  {
+    "module": 3,
+    "title": "Mon programme d'apprentissage",
+    "instructions": "Choisis un sujet que tu as vraiment besoin d'apprendre (examen, formation, compétence pour le travail) et crée avec l'IA un plan réaliste et un moyen de t'évaluer. Utilise l'IA comme tuteur, pas comme usine à réponses. Ne partage pas de données personnelles ni de documents que le professeur a interdit de partager. Copie le texte du programme plutôt que d'envoyer des photos : ça consomme moins de données.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "objetivo",
+          "label": "Ce que je veux apprendre, et pour quand",
+          "type": "text",
+          "minLength": 30,
+          "help": "Ex. : « Les maths pour l'examen d'entrée à l'université, en 6 semaines. »"
+        },
+        {
+          "key": "plano_semanal",
+          "label": "Mon plan (2 premières semaines)",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Indique les sujets, les jours, le temps par jour et les moments de révision. Adapte au temps que tu as vraiment."
+        },
+        {
+          "key": "pedido_tutor",
+          "label": "Ma demande de tuteur",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Écris le prompt que tu utilises pour que l'IA t'enseigne sans donner de réponses toutes faites."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "autoavaliacao",
+          "label": "Mes questions d'autoévaluation",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Colle 5 questions d'entraînement ou fiches de révision que tu as créées avec l'IA et indique si tu as vérifié les réponses."
+        },
+        {
+          "key": "regras_integridade",
+          "label": "Mes règles d'intégrité académique",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "Ce que tu vas faire et ne pas faire avec l'IA pour les devoirs et les contrôles."
+        },
+        {
+          "key": "ajuste_plano",
+          "label": "Comment je vais ajuster le plan",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "Après la première semaine, quelles erreurs as-tu trouvées et que changes-tu dans le plan ?"
+        }
+      ]
+    },
+    "checklist": [
+      "Mon plan tient dans le temps que j'ai vraiment chaque jour",
+      "Ma demande de tuteur interdit les réponses toutes faites et demande des indices",
+      "J'ai vérifié les réponses des questions d'entraînement créées par l'IA",
+      "J'ai écrit des règles claires sur ce que je peux et ne peux pas faire avec l'IA",
+      "Je prévois un moment pour ajuster le plan en fonction de mes erreurs"
+    ],
+    "reference": "Exemple de Kiluanje (19 ans, il prépare l'examen d'entrée à l'université)\n\nObjectif : les maths pour l'examen d'entrée, en 6 semaines.\n\nPlan (semaines 1 et 2), 2 heures par jour, du lundi au samedi :\nSemaine 1\n- Lundi et mardi : fractions et pourcentages (1 h 30 d'exercices, 30 min de révision).\n- Mercredi et jeudi : équations du 1er degré.\n- Vendredi : équations du 2e degré, introduction.\n- Samedi : 15 questions d'entraînement sur la semaine, sans regarder.\nSemaine 2\n- Lundi à mercredi : équations du 2e degré et problèmes.\n- Jeudi et vendredi : géométrie (mon point faible), aires et périmètres.\n- Samedi : simulation d'1 heure avec des questions du type de l'examen et correction des erreurs.\n\nDemande de tuteur :\n« Tu es mon répétiteur de maths pour l'examen d'entrée. Je vais résoudre un exercice à la fois. Ne me donne pas la réponse : si je me trompe, montre-moi seulement l'étape où je me suis trompé et donne-moi un indice. Quand j'en réussis 3 de suite, augmente la difficulté. À la fin de la séance, dis-moi les 2 erreurs que j'ai faites le plus souvent. Écris en français. »",
+    "kitItem": {
+      "type": "aprendizagem",
+      "title": "Programme personnel d'apprentissage"
+    }
+  },
+  {
+    "module": 4,
+    "title": "Mes documents professionnels",
+    "instructions": "Choisis un document que tu dois produire au travail, en stage ou dans une association (e-mail formel, compte rendu, rapport court ou procédure) et crée-le avec l'IA. Avant de coller le moindre texte, retire les noms, les numéros, les montants et les données de l'entreprise, et vérifie que tu as l'autorisation d'utiliser l'IA. Colle du texte plutôt que d'envoyer des fichiers : ça consomme moins de données.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "documento_escolhido",
+          "label": "Le document que je vais produire",
+          "type": "text",
+          "minLength": 20,
+          "help": "Ex. : « E-mail formel à un client sur un retard de livraison. »"
+        },
+        {
+          "key": "dados_retirados",
+          "label": "Les données que j'ai retirées avant de coller",
+          "type": "textarea",
+          "minLength": 60,
+          "help": "Liste ce que tu as remplacé par des [champs] : noms, téléphones, NIF (numéro d'identification fiscale), montants, noms d'entreprises."
+        },
+        {
+          "key": "prompt_documento",
+          "label": "Mon prompt",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Utilise la méthode CRIA. Indique la structure que le document doit avoir."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 45,
+      "fields": [
+        {
+          "key": "documento_final",
+          "label": "Version finale relue",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Colle le document après l'avoir relu : ton, orthographe, faits et délais."
+        },
+        {
+          "key": "agenda_semana",
+          "label": "Ma semaine avec ses priorités",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Liste les tâches de la semaine classées en urgent/important et l'agenda que tu as fait avec l'IA."
+        },
+        {
+          "key": "modelo_documento",
+          "label": "Modèle réutilisable",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Transforme ton prompt en modèle avec des [champs] pour le réutiliser."
+        }
+      ]
+    },
+    "checklist": [
+      "J'ai retiré tous les noms, numéros et données de l'entreprise avant de coller",
+      "J'ai vérifié que je peux utiliser l'IA avec ce type de document",
+      "Le document a la bonne structure (par exemple, décisions, responsables et échéances dans un compte rendu)",
+      "J'ai relu le ton, l'orthographe et les faits avant de considérer le document comme prêt",
+      "J'ai gardé un modèle avec des [champs] à réutiliser"
+    ],
+    "reference": "Exemple d'Osvaldo (assistant administratif dans une entreprise de logistique à Luanda)\n\nDocument : e-mail formel à un client sur le retard d'une livraison.\n\nDonnées retirées : nom du client → [client] ; numéro du bordereau → [n° bordereau] ; valeur de la cargaison → supprimée ; nom du chauffeur → supprimé ; nom de l'entreprise → [entreprise]. J'ai vérifié avec mon chef que nous pouvons utiliser l'IA avec des données anonymisées.\n\nPrompt :\n« Je suis assistant administratif dans une entreprise de logistique à Luanda. J'ai besoin d'un e-mail formel pour [client] l'informant que la livraison du bordereau [n° bordereau] arrivera avec 3 jours de retard, à cause d'une panne de camion.\nL'e-mail doit contenir : un objet clair ; de brèves excuses ; la nouvelle date de livraison [date] ; la solution que nous proposons (transport gratuit pour cette livraison) ; un contact pour les questions.\n120 mots maximum, ton formel et courtois, sans excuses exagérées. Avant d'écrire, demande-moi s'il manque une information. Écris en français. »\n\nEnsuite, je confirme la date avec le responsable de la flotte avant d'envoyer.",
+    "kitItem": {
+      "type": "documentos",
+      "title": "Modèles de documents professionnels"
+    }
+  },
+  {
+    "module": 5,
+    "title": "Mon kit de recherche d'emploi",
+    "instructions": "Choisis une vraie offre d'emploi ou de stage et utilise l'IA pour comparer le poste avec ton profil et adapter ton CV, sans rien inventer. Retire ton nom, ton BI (carte d'identité), ton téléphone et ton adresse avant de coller le CV. Colle du texte plutôt que d'envoyer le PDF : ça consomme moins de données.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "analise_vaga",
+          "label": "Le poste et mon profil",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Liste les principales exigences et, pour chacune, si tu l'as, en partie ou pas, avec un exemple réel."
+        },
+        {
+          "key": "frases_cv",
+          "label": "3 phrases du CV adaptées",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Écris 3 phrases de ton CV adaptées au poste, toutes vraies et avec des faits concrets."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 55,
+      "fields": [
+        {
+          "key": "verificacao_oferta",
+          "label": "Vérification de l'offre",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "Quels signes d'arnaque as-tu cherchés et comment as-tu confirmé que l'entreprise existe ?"
+        },
+        {
+          "key": "carta_apresentacao",
+          "label": "Lettre de motivation",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Colle ta lettre finale, relue par toi. Rien ne doit être inventé."
+        },
+        {
+          "key": "simulacao_entrevista",
+          "label": "Résultat de la simulation d'entretien",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Quelles questions on t'a posées, quel retour tu as reçu et ce que tu vas améliorer."
+        },
+        {
+          "key": "plano_lacunas",
+          "label": "Plan pour mes lacunes",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Une compétence qui te manque et un plan court, avec le temps et les ressources, pour la développer."
+        }
+      ]
+    },
+    "checklist": [
+      "J'ai comparé le poste avec mon profil, exigence par exigence",
+      "Tout ce que j'ai écrit dans le CV et la lettre est vrai et je peux l'expliquer en entretien",
+      "J'ai retiré mes données personnelles avant de coller le CV dans l'IA",
+      "J'ai vérifié si l'offre présentait des signes d'arnaque",
+      "J'ai répété mes réponses à voix haute et j'ai demandé un retour avec des critères"
+    ],
+    "reference": "Exemple d'Edvânia (24 ans, licence en gestion)\n\nPoste : assistante de gestion dans une entreprise de distribution à Luanda.\n\nLe poste et mon profil :\n- Licence en gestion ou en comptabilité → Je l'ai : licence en gestion.\n- Expérience en facturation → En partie : stage de 6 mois dans une PME, où je saisissais les factures des fournisseurs.\n- Excel niveau intermédiaire → En partie : j'utilise les tableaux, les sommes et les filtres ; je ne maîtrise pas encore les tableaux croisés dynamiques.\n- Permis de conduire → Je ne l'ai pas.\n- Bonne communication avec les clients → Je l'ai : je répondais aux appels des fournisseurs pendant le stage.\n\n3 phrases du CV adaptées :\n1. « J'ai saisi et classé environ 200 factures de fournisseurs par mois pendant mon stage de 6 mois dans une PME de Luanda. »\n2. « J'ai préparé des rapports mensuels simples sur Excel avec les totaux par fournisseur et par mois. »\n3. « J'ai assuré le lien par téléphone et par e-mail avec les fournisseurs pour confirmer les dates de livraison et les paiements. »\n\nDemande utilisée : « Adapte ces phrases au poste en utilisant seulement les informations que je te donne. N'ajoute ni chiffres, ni postes, ni compétences. Écris en français. »",
+    "kitItem": {
+      "type": "emprego",
+      "title": "Kit de recherche d'emploi"
+    }
+  },
+  {
+    "module": 6,
+    "title": "Mon kit de contenus",
+    "instructions": "Choisis un commerce, un projet ou une cause (le tien ou celui d'un proche) et crée avec l'IA le brief et les premières publications. N'utilise pas l'image ni la voix de personnes réelles sans autorisation, et cache les noms et les numéros des clients. Demande plutôt des textes que de générer beaucoup d'images ou de vidéos : ça consomme moins de données.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "brief",
+          "label": "Mon brief",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Objectif (mesurable), public (qui, où, quel âge) et message principal."
+        },
+        {
+          "key": "post_adaptado",
+          "label": "Une publication sur 2 plateformes",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Le même message adapté à deux plateformes différentes (ex. : Statut WhatsApp et Facebook)."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 55,
+      "fields": [
+        {
+          "key": "calendario",
+          "label": "Calendrier de 30 jours (résumé)",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Colle le tableau ou résume : dates, plateforme, format, sujet et appel à l'action."
+        },
+        {
+          "key": "guiao_video",
+          "label": "Script de vidéo courte",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Accroche, problème, solution, preuve et appel à l'action, en 45 secondes maximum."
+        },
+        {
+          "key": "revisao_imagens_etica",
+          "label": "Vérification des images et éthique",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "Quels problèmes as-tu trouvés dans les images générées (texte, déformations, marques) et quand vas-tu indiquer que tu as utilisé l'IA."
+        },
+        {
+          "key": "apresentacao",
+          "label": "Plan d'une courte présentation",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "5 diapositives maximum : le titre et l'idée principale de chacune."
+        }
+      ]
+    },
+    "checklist": [
+      "Mon objectif est concret et mesurable",
+      "J'ai défini un public précis, pas « tout le monde »",
+      "J'ai adapté le message au format de chaque plateforme",
+      "J'ai vérifié les images : pas de texte illisible, de déformations ni de marques de tiers",
+      "Je n'ai pas utilisé l'image ni la voix de personnes réelles sans autorisation et j'indique l'usage de l'IA quand c'est utile"
+    ],
+    "reference": "Exemple de Djamila (gâteaux à Viana)\n\nBrief :\n- Objectif : recevoir 10 commandes de gâteaux d'anniversaire en mars.\n- Public : les mamans de Viana, de 25 à 45 ans, qui organisent des fêtes à la maison pour leurs enfants.\n- Message principal : gâteau d'anniversaire personnalisé, livré à domicile à Viana, à partir de 12 000 Kz.\n\nPublication adaptée :\n\nStatut WhatsApp (vraie photo d'un gâteau que j'ai fait) :\n« La fête de ton enfant approche ? 🎂 Gâteau personnalisé à partir de 12 000 Kz, livré à Viana. Réponds à ce statut pour commander. »\n\nFacebook (vraie photo + texte) :\n« Maman, l'anniversaire approche et tu n'as pas le temps de tout faire ? Je fais le gâteau sur mesure pour la fête : thème, couleurs et prénom de l'enfant.\n✔ À partir de 12 000 Kz (1 kg)\n✔ Livraison à Viana le samedi et le dimanche\n✔ Commandes 3 jours à l'avance\nEnvoie un message avec la date de la fête et le thème préféré. »\n\nDans les deux versions, j'utilise de vraies photos. Si j'utilise une image générée par IA pour montrer une idée de décoration, j'écris « image d'illustration créée avec l'IA ».",
+    "kitItem": {
+      "type": "conteudos",
+      "title": "Kit de création de contenus"
+    }
+  },
+  {
+    "module": 7,
+    "title": "Mon mini-plan commercial",
+    "instructions": "Transforme une de tes compétences en un service qu'on peut vendre sans capital, ou travaille sur un petit commerce qui existe déjà. Calcule le prix avec tous les coûts et vérifie toujours les calculs de l'IA. Ne mets ni noms de clients ni vrais montants de ton compte bancaire, et ne promets pas de revenus. Colle du texte et des chiffres plutôt que des photos : ça consomme moins de données.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "servico_cliente",
+          "label": "Mon service et mon client",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Quel service tu sais déjà faire, pour qui il est et quel problème il résout."
+        },
+        {
+          "key": "calculo_preco",
+          "label": "Calcul du prix",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Coûts variables, valeur de ton temps, part des coûts fixes, marge et prix final. Montre les calculs."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 75,
+      "fields": [
+        {
+          "key": "validacao",
+          "label": "Validation de l'idée",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Quelles questions as-tu posées à des clients potentiels, à combien d'entre eux et qu'as-tu appris. Quelles données de marché as-tu vérifiées et dans quelle source."
+        },
+        {
+          "key": "oferta_orcamento",
+          "label": "Offre et devis",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Ce qui est inclus, le délai, le prix, la validité, le mode de paiement et l'échantillon gratuit que tu offres."
+        },
+        {
+          "key": "mensagem_prospecao",
+          "label": "Message de prospection",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "Message court et personnel pour un client potentiel, avec une demande simple."
+        },
+        {
+          "key": "simulacao_negociacao",
+          "label": "Simulation de négociation",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Ta limite, les arguments du « client » simulé et ce que tu as appris."
+        },
+        {
+          "key": "registo_mensal",
+          "label": "Registre des ventes et des dépenses",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "La structure de ton tableau mensuel et la première analyse (ventes − dépenses)."
+        }
+      ]
+    },
+    "checklist": [
+      "Mon service utilise des compétences que j'ai déjà et ne demande pas de capital",
+      "Le prix couvre les coûts variables, mon temps, les coûts fixes et une marge",
+      "J'ai vérifié à la main les calculs faits par l'IA",
+      "Ma proposition ne promet ni revenus ni résultats garantis",
+      "J'ai vérifié dans de vraies sources toute donnée de marché que j'ai utilisée"
+    ],
+    "reference": "Exemple d'Edvânia : organisation de factures pour les petits commerces\n\nMon service et mon client :\nJe sais organiser des factures sur Excel (stage de 6 mois). Je propose ce service aux cantinas (petites épiceries de quartier) et aux petites boutiques de Rangel et de Maianga, dont les propriétaires gardent les factures dans des boîtes et ne savent pas combien ils dépensent par fournisseur. Je règle ça avec un tableau mensuel simple et un résumé d'une page.\n\nCalcul du prix (par client, par mois) :\n- Coûts variables : transport pour récupérer les factures, 2 trajets × 1 000 Kz = 2 000 Kz ; données mobiles, 1 000 Kz. Total : 3 000 Kz.\n- Temps : 6 heures × 1 000 Kz/heure = 6 000 Kz.\n- Coûts fixes : ordinateur prêté, 0 Kz ; impression du résumé, 500 Kz.\n- Coût total : 3 000 + 6 000 + 500 = 9 500 Kz.\n- Prix proposé : 12 500 Kz par mois.\n- Marge = prix − coût total : 12 500 − 9 500 = 3 000 Kz (24 % du prix).\n\nJ'ai vérifié les calculs à la main. Échantillon gratuit : j'organise une semaine de factures. Dans la proposition, je promets le délai et le résumé, jamais des économies garanties.",
+    "kitItem": {
+      "type": "comercial",
+      "title": "Mini-plan commercial et gestion financière"
+    }
+  },
+  {
+    "module": 8,
+    "title": "Mon processus reproductible",
+    "instructions": "Choisis un problème réel et répétitif (le tien, celui de ta famille, de ton travail ou de ton quartier) et résous-le en combinant des capacités de l'IA. Teste d'abord avec peu de données et avec une vraie personne, puis documente le processus pour qu'une autre personne puisse le refaire. Cache les noms, les numéros et les données des autres. Préfère le texte copié aux photos et aux audios : ça consomme moins de données.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "problema_arvore",
+          "label": "Le problème et l'arbre",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Décris le problème (qui, quand, combien) et liste les causes (racines) et les conséquences (feuilles). Indique la cause que tu vas attaquer."
+        },
+        {
+          "key": "sequencia_capacidades",
+          "label": "Ma séquence de capacités",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Les étapes de la solution et la capacité de l'IA utilisée pour chacune."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 70,
+      "fields": [
+        {
+          "key": "automacao",
+          "label": "Mon automatisation sans code",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Réponses rapides, formule de tableur ou formulaire simple : ce qu'elle fait et comment tu l'as créée."
+        },
+        {
+          "key": "teste_pequeno",
+          "label": "Test avec peu de données",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "Avec quelles données tu as testé, quel résultat tu attendais et ce qui s'est passé."
+        },
+        {
+          "key": "teste_pessoa",
+          "label": "Test avec une vraie personne",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "Qui a testé (sans nom), où la personne a hésité et ce que tu as changé."
+        },
+        {
+          "key": "processo_documentado",
+          "label": "Processus documenté",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Étapes numérotées, prompts avec des [champs], outils et comment vérifier le résultat."
+        }
+      ]
+    },
+    "checklist": [
+      "J'ai décrit le problème avec des faits avant de penser aux solutions",
+      "J'ai séparé les causes des conséquences et choisi une cause à attaquer",
+      "J'ai testé avec peu de données avant de tout appliquer",
+      "Une vraie personne a testé la solution et j'ai ajusté selon ce qu'elle a observé",
+      "Une autre personne peut refaire le processus avec ma seule documentation"
+    ],
+    "reference": "Exemple de Dona Teresa (cantina à Rangel)\n\nLe problème et l'arbre :\nProblème : à la fin du mois, je ne sais pas combien j'ai gagné. En mars, je me suis retrouvée deux fois sans argent pour payer le fournisseur de gaz.\nCauses (racines) : ventes notées à la main dans un cahier ; dépenses payées sans être notées ; l'argent de la cantina mélangé avec celui de la maison.\nConséquences (feuilles) : pas assez d'argent pour les fournisseurs ; achats de marchandise qui ne se vend pas ; stress en fin de mois.\nCause que je vais attaquer : les ventes et les dépenses ne sont pas dans un tableau.\n\nMa séquence de capacités :\n1. En fin de journée, je prends en photo la page du cahier → analyse d'images.\n2. Je demande à l'IA de transformer la photo en tableau avec la date, le produit, la quantité et le montant → tableaux.\n3. Je vérifie 5 lignes du tableau avec le cahier.\n4. Le dimanche, je demande les totaux de la semaine, ventes moins dépenses → analyse de données.\n5. Je demande à l'IA une formule de somme pour mon tableur et je la teste sur 3 jours que je connais déjà → programmation assistée.\n\nDans le cahier, les clients à crédit sont notés par leur surnom ; je les remplace par « Client A, B, C » avant de prendre la photo.",
+    "kitItem": {
+      "type": "processo",
+      "title": "Processus de travail reproductible"
+    }
+  }
+]

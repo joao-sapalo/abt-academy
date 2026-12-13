@@ -8,7 +8,7 @@ export function SwRegister() {
   return null;
 }
 
-export function OfflineBanner() {
+export function OfflineBanner({ text }: { text: string }) {
   const [off, setOff] = useState(false);
   useEffect(() => {
     const up = () => setOff(!navigator.onLine);
@@ -18,7 +18,7 @@ export function OfflineBanner() {
     return () => { window.removeEventListener('online', up); window.removeEventListener('offline', up); };
   }, []);
   if (!off) return null;
-  return <div className="bg-noite px-4 py-2 text-center text-sm font-bold text-areia" role="status">Estás sem ligação. Os conteúdos guardados continuam disponíveis.</div>;
+  return <div className="bg-noite px-4 py-2 text-center text-sm font-bold text-areia" role="status">{text}</div>;
 }
 
 type Saved = { url: string; title: string; mb?: number; at: number };

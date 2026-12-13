@@ -1,0 +1,388 @@
+{
+  "ia": {
+    "fields": [
+      {
+        "key": "problema",
+        "label": "1. Le problème",
+        "help": "En 5 à 10 lignes : qui est concerné, pourquoi, ce que coûte le fait de ne pas le résoudre.",
+        "min": 150
+      },
+      {
+        "key": "processo",
+        "label": "2. Le processus CRIA",
+        "help": "Les prompts principaux, les itérations et les corrections que tu as faites.",
+        "min": 300
+      },
+      {
+        "key": "solucao",
+        "label": "3. La solution",
+        "help": "Le document, le plan, l'outil, la campagne ou le processus, prêt à l'emploi.",
+        "min": 300
+      },
+      {
+        "key": "verificacao",
+        "label": "4. La vérification",
+        "help": "Sources consultées, erreurs de l'IA trouvées et test avec au moins une personne réelle.",
+        "min": 150
+      },
+      {
+        "key": "apresentacao",
+        "label": "5. La présentation (2 minutes)",
+        "help": "Un texte, ou un lien vers un audio ou une vidéo courte. Choisis selon tes données mobiles.",
+        "min": 100
+      }
+    ],
+    "rubric": [
+      {
+        "key": "problema",
+        "max": 15,
+        "label": "Compréhension du problème",
+        "check": "Problème réel, bien délimité, avec les causes identifiées"
+      },
+      {
+        "key": "cria",
+        "max": 15,
+        "label": "Maîtrise de la méthode CRIA",
+        "check": "Prompts complets, itérations justifiées"
+      },
+      {
+        "key": "ferramentas",
+        "max": 20,
+        "label": "Utilisation pertinente des outils d'IA",
+        "check": "Au moins trois capacités, choisies à bon escient"
+      },
+      {
+        "key": "resultado",
+        "max": 25,
+        "label": "Qualité du résultat produit",
+        "check": "Solution utilisable telle quelle, claire et adaptée au contexte"
+      },
+      {
+        "key": "verificacao",
+        "max": 15,
+        "label": "Vérification et esprit critique",
+        "check": "Sources, erreurs détectées, test avec une personne réelle"
+      },
+      {
+        "key": "apresentacao",
+        "max": 10,
+        "label": "Présentation et autonomie",
+        "check": "Explication claire, décisions assumées par le jeune"
+      }
+    ]
+  },
+  "redes": {
+    "intro": "**Mon premier client.** Une mission professionnelle complète, réelle ou simulée : stratégie et calendrier sur 30 jours, 2 semaines d'exécution, rapport et proposition commerciale pour le mois suivant. Corrigée par un formateur, sur 100 points.\n\n1. Identifier une entreprise ou choisir le cas fictif\n2. Faire le brief et l'audit\n3. Construire la stratégie et le calendrier sur 30 jours\n4. Produire 10 contenus, dont au moins 2 vidéos courtes\n5. Exécuter ou simuler 2 semaines de gestion\n6. Organiser les messages et le suivi des contacts\n7. Analyser les résultats réels ou les données fournies\n8. Présenter le rapport et une proposition commerciale pour le mois suivant\n\n- Rien n'est publié au nom d'un client sans vérification humaine et sans l'accord du client.\n- Ne jamais demander ni conserver le mot de passe d'un client : accès collaborateur.\n- Aucun jeune ne dépense d'argent : la publicité payante est seulement simulée.\n- Aucun faux avis, aucune promesse de résultats ou de revenus.\n- Images de personnes uniquement avec autorisation ; jamais de mineurs sans l'autorisation des parents.\n- Les données des acheteurs sont protégées et n'apparaissent pas dans le projet rendu.\n- Préfère le texte et les liens aux fichiers lourds : le projet peut être rendu avec le téléphone seulement.\n\n> Aucun jeune n'est pénalisé parce qu'il n'a ni client, ni abonnés, ni budget : la note évalue la méthode, la qualité et l'analyse, jamais le nombre d'abonnés. L'orientation E peut obtenir la note maximale.",
+    "orientations": [
+      {
+        "key": "A",
+        "label": "A. Entreprise réelle",
+        "note": "Commerce de la famille ou du quartier. Accord écrit du propriétaire ; accès collaborateur, jamais le mot de passe."
+      },
+      {
+        "key": "B",
+        "label": "B. Association",
+        "note": "Église, école, club, ONG. Aucune image de mineurs sans l'autorisation des parents."
+      },
+      {
+        "key": "C",
+        "label": "C. Mon entreprise",
+        "note": "Pour qui vend déjà quelque chose."
+      },
+      {
+        "key": "D",
+        "label": "D. Ma marque professionnelle",
+        "note": "Pour qui veut montrer son travail. Uniquement des contenus personnels."
+      },
+      {
+        "key": "E",
+        "label": "E. Cas fictif",
+        "note": "Pour qui n'a pas de client. L'une des 7 entreprises, avec 2 semaines de données fournies ; rien n'est publié."
+      }
+    ],
+    "fields": [
+      {
+        "key": "orientacao",
+        "label": "0. Mon orientation et mon client",
+        "help": "L'orientation choisie (A à E), l'entreprise en 3 lignes et, pour une entreprise réelle, comment tu as obtenu l'accord écrit du propriétaire (sans données personnelles).",
+        "min": 80
+      },
+      {
+        "key": "auditoria",
+        "label": "1. Brief et audit",
+        "help": "Le résumé du brief, la grille en 10 points avec les preuves, les 3 concurrents et les 3 priorités.",
+        "min": 300
+      },
+      {
+        "key": "estrategia",
+        "label": "2. La stratégie digitale",
+        "help": "Objectif commercial, public et persona, promesse, piliers, canaux et parcours client, avec ce qui dépend de toi et du client.",
+        "min": 300
+      },
+      {
+        "key": "conteudos",
+        "label": "3. Calendrier et 10 contenus",
+        "help": "Le calendrier sur 30 jours et les 10 contenus (textes complets, visuels décrits ou avec lien), avec le registre d'approbation.",
+        "min": 400
+      },
+      {
+        "key": "videos",
+        "label": "4. Les 2 vidéos courtes",
+        "help": "Les scripts en 4 parties et les liens ou les descriptions plan par plan des 2 vidéos montées et sous-titrées, avec les autorisations et la musique utilisée.",
+        "min": 200
+      },
+      {
+        "key": "gestao",
+        "label": "5. Les 2 semaines de gestion",
+        "help": "Ce qui a été publié ou simulé, quand, avec quelle approbation ; l'organisation (dossier, calendrier, accès collaborateur, validation en deux étapes).",
+        "min": 200
+      },
+      {
+        "key": "comunidade",
+        "label": "6. Messages et suivi",
+        "help": "Réponses types, réponses aux objections, tableau de suivi (données fictives ou anonymisées) et protocole de crise.",
+        "min": 200
+      },
+      {
+        "key": "analise",
+        "label": "7. Analyse des résultats",
+        "help": "Les 4 indicateurs, les hypothèses vérifiées avec les chiffres, ce qui a marché et ce qui n'a pas marché, ce que tu changerais.",
+        "min": 250
+      },
+      {
+        "key": "proposta",
+        "label": "8. Rapport et proposition pour le mois suivant",
+        "help": "Le rapport d'une page et la proposition commerciale avec l'offre, le prix calculé (montre le calcul), les conditions et les prochaines étapes.",
+        "min": 250
+      },
+      {
+        "key": "etica",
+        "label": "9. Éthique, sécurité et usage de l'IA",
+        "help": "Les prompts principaux et ce que tu as corrigé dans les réponses de l'IA ; les autorisations obtenues ; comment tu as protégé les accès et les données.",
+        "min": 150
+      },
+      {
+        "key": "apresentacao",
+        "label": "10. La présentation (2 minutes)",
+        "help": "Un texte, ou un lien vers un audio ou une vidéo courte. Choisis selon tes données mobiles.",
+        "min": 100
+      }
+    ],
+    "rubric": [
+      {
+        "key": "auditoria",
+        "max": 10,
+        "label": "Audit et compréhension du client",
+        "check": "Brief complet, grille avec preuves, concurrents analysés, priorités justifiées (Insuffisant 0–4 · Suffisant 5–6 · Bien 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "estrategia",
+        "max": 15,
+        "label": "Stratégie digitale",
+        "check": "Objectif commercial mesurable, public validé, promesse, piliers et parcours client cohérents (Insuffisant 0–6 · Suffisant 7–9 · Bien 10–12 · Excellent 13–15)"
+      },
+      {
+        "key": "conteudos",
+        "max": 20,
+        "label": "Qualité des contenus",
+        "check": "10 contenus alignés sur les piliers et le ton, corrects, lisibles sur téléphone, avec appel à l'action (Insuffisant 0–9 · Suffisant 10–13 · Bien 14–17 · Excellent 18–20)"
+      },
+      {
+        "key": "video",
+        "max": 10,
+        "label": "Production vidéo",
+        "check": "2 vidéos courtes avec script en 4 parties, accroche forte, son et lumière soignés, sous-titres corrigés, droits respectés (Insuffisant 0–4 · Suffisant 5–6 · Bien 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "gestao",
+        "max": 10,
+        "label": "Gestion et organisation",
+        "check": "2 semaines exécutées ou simulées avec calendrier, circuit d'approbation, dossier organisé et accès sécurisés (Insuffisant 0–4 · Suffisant 5–6 · Bien 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "comunidade",
+        "max": 10,
+        "label": "Communauté et conversion",
+        "check": "Réponses types, objections, suivi des contacts et protocole de crise (Insuffisant 0–4 · Suffisant 5–6 · Bien 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "analise",
+        "max": 10,
+        "label": "Analyse des résultats",
+        "check": "4 indicateurs liés à l'objectif, calculs justes, hypothèses vérifiées, conclusions honnêtes (Insuffisant 0–4 · Suffisant 5–6 · Bien 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "proposta",
+        "max": 10,
+        "label": "Proposition commerciale",
+        "check": "Rapport et proposition clairs, offre adaptée, prix calculé et expliqué, sans promesse de résultats (Insuffisant 0–4 · Suffisant 5–6 · Bien 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "etica",
+        "max": 5,
+        "label": "Éthique, sécurité et usage de l'IA",
+        "check": "Accès collaborateur, autorisations d'image, données protégées, IA utilisée avec la méthode CRIA et vérifiée (Insuffisant 0–1 · Suffisant 2–3 · Bien 4 · Excellent 5)"
+      }
+    ]
+  },
+  "design": {
+    "intro": "**Ma première marque.** L'image complète d'une petite marque, du brief à la livraison : direction artistique, mini charte de marque, 6 créations graphiques, 6 photographies, 1 vidéo, 2 visuels avec l'IA et un dossier d'agence créative que tu peux montrer à un vrai client. Corrigé par un formateur, sur 100 points.\n\n1. Choisir la marque et faire le brief\n2. Construire le moodboard et justifier la direction artistique\n3. Créer la mini charte de marque\n4. Produire 6 créations graphiques dans au moins 2 formats\n5. Photographier une série de 6 images\n6. Réaliser 1 vidéo de 30 à 60 secondes\n7. Créer 2 visuels avec l'IA, avec les prompts et la déclaration\n8. Présenter le dossier\n\n- Aucune image, musique, police ou icône sans licence d'utilisation ; l'origine de chaque élément de tiers est indiquée.\n- Ne jamais copier le nom, le logo ou le style reconnaissable d'une autre marque.\n- Autorisation écrite des personnes qui apparaissent ; jamais de mineurs sans l'autorisation écrite des parents. Les autorisations sont conservées en dehors du portail.\n- La retouche et l'IA ne montrent jamais un produit différent du produit réel.\n- Ne jamais générer le visage ou la voix d'une personne réelle sans son autorisation écrite (et jamais ceux de mineurs) ; indiquer « créée avec l'IA » quand l'image peut tromper ; vérifier les conditions d'usage commercial de l'outil.\n- À la livraison, dire au client ce qu'il peut faire avec les fichiers.\n- Rien n'est publié au nom d'un client sans son accord.\n- Une violation grave du droit à l'image, du consentement ou de la propriété intellectuelle entraîne le renvoi du projet pour correction avant tout certificat, quelle que soit la note.\n- Le projet se rend sous forme de texte, avec des liens vers les fichiers dans un dossier partagé en lecture seule : il peut être réalisé avec le téléphone seulement.\n\n> On évalue le regard, la méthode et la cohérence, jamais la qualité du téléphone ni le nombre d'abonnés. Aucun jeune n'est pénalisé parce qu'il n'a ni client ni budget : l'orientation E peut obtenir la note maximale.",
+    "orientations": [
+      {
+        "key": "A",
+        "label": "A. Entreprise réelle",
+        "note": "Commerce de la famille ou du quartier. Accord écrit du propriétaire ; autorisation écrite des personnes qui apparaissent ; rien n'est publié sans l'accord du propriétaire."
+      },
+      {
+        "key": "B",
+        "label": "B. Association",
+        "note": "Église, école, club, ONG. Aucune image de mineurs sans l'autorisation écrite des parents ; préfère les illustrations, les objets ou les plans où personne n'est reconnaissable."
+      },
+      {
+        "key": "C",
+        "label": "C. Mon entreprise",
+        "note": "Pour qui vend déjà quelque chose."
+      },
+      {
+        "key": "D",
+        "label": "D. Ma marque personnelle",
+        "note": "Pour qui veut montrer son travail. Uniquement des contenus personnels : aucune création d'une autre personne présentée comme la tienne."
+      },
+      {
+        "key": "E",
+        "label": "E. Cas fictif",
+        "note": "Pour qui n'a pas de client. L'une des 7 entreprises du portail ; rien n'est publié. Les produits photographiés représentent l'entreprise et sont présentés comme un exercice."
+      }
+    ],
+    "fields": [
+      {
+        "key": "orientacao",
+        "label": "0. Mon orientation et ma marque",
+        "help": "L'orientation choisie (A à E), la marque en 3 lignes et, pour une entreprise ou une association réelle, comment tu as obtenu l'accord écrit du responsable (sans données personnelles).",
+        "min": 80
+      },
+      {
+        "key": "direcao",
+        "label": "1. Brief et direction artistique",
+        "help": "Le brief créatif, le lien vers le moodboard de 9 références avec l'origine de chacune, et la justification de la direction choisie.",
+        "min": 250
+      },
+      {
+        "key": "identidade",
+        "label": "2. La mini charte de marque",
+        "help": "Positionnement, personnalité, palette avec codes et contrastes vérifiés, deux polices avec leur licence, logo en 3 versions (liens) et règles d'utilisation.",
+        "min": 250
+      },
+      {
+        "key": "design",
+        "label": "3. Les 6 créations graphiques",
+        "help": "Pour chaque création : le lien, le format et les dimensions, la destination et les choix de composition. Au moins 2 formats différents. Indique comment tu as préparé les créations pour l'impression.",
+        "min": 250
+      },
+      {
+        "key": "fotografia",
+        "label": "4. La série de 6 photographies",
+        "help": "Le plan de la séance, les liens vers les 6 photographies, ce qui fait l'unité de la série, l'avant/après de la retouche et la confirmation des autorisations (sans noms complets ni coordonnées).",
+        "min": 200
+      },
+      {
+        "key": "video",
+        "label": "5. La vidéo de 30 à 60 secondes",
+        "help": "Le storyboard, le lien vers la vidéo, la durée et le format, la musique et sa licence, les autorisations et ce que tu as changé au montage.",
+        "min": 200
+      },
+      {
+        "key": "ia",
+        "label": "6. Les 2 visuels avec l'IA",
+        "help": "Les liens, les demandes CRIA complètes, les défauts trouvés et corrigés, et la déclaration d'utilisation (outil, date, conditions d'usage commercial, mention « créée avec l'IA »).",
+        "min": 200
+      },
+      {
+        "key": "campanha",
+        "label": "7. La cohérence de l'ensemble",
+        "help": "Le concept qui relie les créations, la photographie, la vidéo et les visuels IA ; ce qui se répète (couleurs, polices, image clé) et les textes alternatifs des créations principales.",
+        "min": 150
+      },
+      {
+        "key": "negocio",
+        "label": "8. Portfolio, devis et livraison",
+        "help": "La page de présentation du dossier, le devis calculé avec le calculateur de prix du portail (montre le calcul, valeurs fictives le cas échéant), les règles de révision et les droits d'utilisation expliqués au client.",
+        "min": 200
+      },
+      {
+        "key": "ficheiros",
+        "label": "9. Liste des liens vers les fichiers",
+        "help": "Une ligne par fichier livré : nom, format, à quoi il sert et lien vers le dossier partagé (en lecture seule). Vérifie que chaque lien s'ouvre sans demander de mot de passe.",
+        "min": 100
+      },
+      {
+        "key": "etica",
+        "label": "10. Droits, éthique et accessibilité",
+        "help": "L'origine et la licence des polices, musiques et images de tiers ; les autorisations obtenues ; ce que tu as fait pour que la retouche et l'IA ne modifient pas le produit réel ; le contraste, les textes alternatifs et les sous-titres.",
+        "min": 150
+      },
+      {
+        "key": "apresentacao",
+        "label": "11. La présentation (2 minutes)",
+        "help": "Un texte, ou un lien vers un audio ou une vidéo courte où tu présentes la marque comme à un client. Choisis selon tes données mobiles.",
+        "min": 100
+      }
+    ],
+    "rubric": [
+      {
+        "key": "direcao",
+        "max": 10,
+        "label": "Brief et direction artistique",
+        "check": "Brief complet, moodboard de 9 références avec origine, direction justifiée par le brief et les 5 règles (Insuffisant 0–4 · Suffisant 5–6 · Bien 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "identidade",
+        "max": 15,
+        "label": "Identité visuelle",
+        "check": "Positionnement, personnalité, palette avec contrastes vérifiés, deux polices libres, logo original en 3 versions, charte utilisable (Insuffisant 0–6 · Suffisant 7–9 · Bien 10–12 · Excellent 13–15)"
+      },
+      {
+        "key": "design",
+        "max": 15,
+        "label": "Design graphique et composition",
+        "check": "6 créations dans au moins 2 formats, grille et marges, hiérarchie claire, lisibles sur téléphone, bons fichiers pour chaque destination (Insuffisant 0–6 · Suffisant 7–9 · Bien 10–12 · Excellent 13–15)"
+      },
+      {
+        "key": "fotografia",
+        "max": 15,
+        "label": "Photographie et retouche",
+        "check": "6 photographies dans le même style, lumière et netteté maîtrisées, angles adaptés, retouche sobre et fidèle au réel (Insuffisant 0–6 · Suffisant 7–9 · Bien 10–12 · Excellent 13–15)"
+      },
+      {
+        "key": "video",
+        "max": 15,
+        "label": "Vidéo et montage",
+        "check": "Storyboard, 30 à 60 s, plans variés, image stable, son propre, sous-titres corrigés, musique sous licence (Insuffisant 0–6 · Suffisant 7–9 · Bien 10–12 · Excellent 13–15)"
+      },
+      {
+        "key": "ia",
+        "max": 10,
+        "label": "Création avec l'IA",
+        "check": "2 visuels avec demandes CRIA, défauts corrigés, déclaration d'utilisation, aucun faux produit ni visage ou voix réels générés sans autorisation écrite (Insuffisant 0–4 · Suffisant 5–6 · Bien 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "campanha",
+        "max": 10,
+        "label": "Cohérence de la campagne",
+        "check": "Un concept relie toutes les créations, la photographie, la vidéo et les visuels IA ; l'identité est respectée dans tous les formats (Insuffisant 0–4 · Suffisant 5–6 · Bien 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "negocio",
+        "max": 5,
+        "label": "Portfolio, devis et livraison",
+        "check": "Dossier présentable, devis calculé avec la formule de la marge, révisions et droits d'utilisation écrits, liste de fichiers complète (Insuffisant 0–1 · Suffisant 2–3 · Bien 4 · Excellent 5)"
+      },
+      {
+        "key": "etica",
+        "max": 5,
+        "label": "Droits, éthique et accessibilité",
+        "check": "Licences indiquées, autorisations écrites, produit réel respecté, contraste, textes alternatifs et sous-titres (Insuffisant 0–1 · Suffisant 2–3 · Bien 4 · Excellent 5)"
+      }
+    ]
+  }
+}

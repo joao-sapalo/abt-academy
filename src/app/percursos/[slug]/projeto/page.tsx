@@ -23,7 +23,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     db.orientation.findFirst({ where: { userId: u.id } }),
   ]);
   const data = (project?.data as Record<string, string>) ?? {};
-  const spec = projectSpec(slug);
+  const spec = projectSpec(slug, locale);
   const locked = project?.status === 'SUBMITTED' || project?.status === 'GRADED';
   const scores = (project?.scores as Record<string, number>) ?? {};
 

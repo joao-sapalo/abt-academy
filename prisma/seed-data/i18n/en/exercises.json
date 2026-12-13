@@ -1,0 +1,1349 @@
+[
+  {
+    "module": 1,
+    "order": 1,
+    "title": "Which capability for each task?",
+    "kind": "associar",
+    "instructions": "Read each situation and choose the AI capability that best handles the task. Think first about what the task needs, and only then about the tool.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Osvaldo has received a 30-page PDF with the company's new transport rules and wants to know what changes for his job.",
+        "options": [
+          "Image creation",
+          "Document analysis",
+          "Voice conversation",
+          "Assisted programming"
+        ],
+        "correct": 1,
+        "explanation": "Sending the PDF and asking questions about it is document analysis."
+      },
+      {
+        "type": "single",
+        "prompt": "Edvânia wants to rehearse a difficult conversation: asking her future boss for a pay rise, with the AI playing the boss.",
+        "options": [
+          "Data analysis",
+          "Internet search with sources",
+          "Tables",
+          "Simulation"
+        ],
+        "correct": 3,
+        "explanation": "Getting the AI to play a role so you can practise a conversation is simulation."
+      },
+      {
+        "type": "single",
+        "prompt": "Dona Teresa wants to compare her January and February sales, which she already has in a spreadsheet.",
+        "options": [
+          "Data analysis",
+          "Image creation",
+          "Step-by-step reasoning without data",
+          "Written conversation about the business"
+        ],
+        "correct": 0,
+        "explanation": "With the figures in a spreadsheet, the AI can calculate and compare: that is data analysis."
+      },
+      {
+        "type": "single",
+        "prompt": "Kiluanje wants to solve a physics problem and understand each step of the calculation.",
+        "options": [
+          "Internet search with sources",
+          "Image creation",
+          "Step-by-step reasoning",
+          "Simulation"
+        ],
+        "correct": 2,
+        "explanation": "Asking for a step-by-step solution lets you follow and check each stage."
+      },
+      {
+        "type": "single",
+        "prompt": "Mauro wants a small spreadsheet calculator that gives the final price of each repair.",
+        "options": [
+          "Image analysis",
+          "Voice conversation",
+          "Internet search with sources",
+          "Assisted programming"
+        ],
+        "correct": 3,
+        "explanation": "The AI can write formulas and small programs: that is assisted programming."
+      }
+    ]
+  },
+  {
+    "module": 1,
+    "order": 2,
+    "title": "Spot the made-up information",
+    "kind": "identificar o erro",
+    "instructions": "Each question shows an AI answer. Find the part that may be made up or out of date and must be checked before you use it.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "The AI's answer to Kiluanje: “Photosynthesis takes place in the chloroplasts. According to a 2021 study by the University of Huambo, published in the journal Ciência Viva no. 47, 63% of students confuse it with respiration.” Which part should he check?",
+        "options": [
+          "The study, the journal and the percentage",
+          "That photosynthesis takes place in the chloroplasts",
+          "That plants respire",
+          "Nothing, the whole answer is scientific"
+        ],
+        "correct": 0,
+        "explanation": "Studies with a name, a number and an exact percentage are typical of hallucinations. You have to find them in a real source."
+      },
+      {
+        "type": "single",
+        "prompt": "The AI's answer to Djamila: “To sell food from home, you need a trading licence. You apply at the municipal administration and it has cost exactly 7 500 Kz since 2019.” Which part is the riskiest?",
+        "options": [
+          "That a licence is needed",
+          "That the application involves the administration",
+          "The exact amount and the date",
+          "The word “food”"
+        ],
+        "correct": 2,
+        "explanation": "Fees and their dates change, and the AI can make them up. Check with the municipal administration."
+      },
+      {
+        "type": "single",
+        "prompt": "The AI's answer to Mauro: “To replace the screen, switch off the phone, heat the frame to loosen the glue and use a suction cup. The X20 model has a 5-year manufacturer's warranty in Angola.” What should he check?",
+        "options": [
+          "That you should switch off the phone",
+          "The 5-year warranty in Angola",
+          "That heat loosens the glue",
+          "That you use a suction cup"
+        ],
+        "correct": 1,
+        "explanation": "The technical steps are well known. A warranty specific to one country is the kind of detail the AI makes up."
+      },
+      {
+        "type": "multi",
+        "prompt": "The AI's answer to Edvânia: “The company Logística Kwanza has 250 employees, opened vacancies on 3 March and the starting salary is 420 000 Kz. A good letter should be short and show results.” What should she check? Select all the correct answers.",
+        "options": [
+          "The date the vacancies opened",
+          "The starting salary",
+          "That a good letter should be short",
+          "The number of employees"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "Facts about a specific company need a source. General advice about letters does not."
+      }
+    ]
+  },
+  {
+    "module": 1,
+    "order": 3,
+    "title": "From task to checking",
+    "kind": "ordenar",
+    "instructions": "Put the steps in the right order. Remember: you choose the tool after the capability, and checking is never left out.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Order the steps so Dona Teresa can find out whether the price of cooking oil has gone up this month.",
+        "options": [
+          "Define the task: compare the price of oil with last month",
+          "Choose the capability: internet search with sources",
+          "Choose a tool that searches the internet",
+          "Make the request, giving the city and the brand",
+          "Open the sources given and confirm the prices"
+        ],
+        "correct": null,
+        "explanation": "Task, capability, tool, use it and check in the sources."
+      },
+      {
+        "type": "order",
+        "prompt": "Order the steps for Osvaldo to use AI with an internal document.",
+        "options": [
+          "Confirm that the company allows the use of AI",
+          "Remove names, numbers and company data",
+          "Send the document and make the request",
+          "Check the answer against the original document"
+        ],
+        "correct": null,
+        "explanation": "Protecting the data comes before sending; checking comes after the answer."
+      },
+      {
+        "type": "single",
+        "prompt": "Kiluanje skipped the checking step and copied a wrong date into his assignment. When should he have checked?",
+        "options": [
+          "Before choosing the tool",
+          "Only if the teacher complains",
+          "After getting the answer and before using it",
+          "Before writing the request"
+        ],
+        "correct": 2,
+        "explanation": "You always check between getting the answer and using it."
+      }
+    ]
+  },
+  {
+    "module": 2,
+    "order": 1,
+    "title": "Which CRIA element is missing?",
+    "kind": "completar",
+    "instructions": "Read each prompt and identify the element of the CRIA method that is most missing: Context, Result, Instructions or Assess/Adjust.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "“Write a 4-line WhatsApp message, friendly tone, with the price in Kz and a question at the end. Write in English.”",
+        "options": [
+          "Context",
+          "Result",
+          "Instructions",
+          "Assess/Adjust"
+        ],
+        "correct": 0,
+        "explanation": "The AI doesn't know who is writing, to whom, or about which product. The Context is missing."
+      },
+      {
+        "type": "single",
+        "prompt": "“I'm a phone repair technician in Cazenga and lots of customers ask whether it's worth replacing the battery. Use simple language and examples in Kz.”",
+        "options": [
+          "Context",
+          "Result",
+          "Instructions",
+          "Assess/Adjust"
+        ],
+        "correct": 1,
+        "explanation": "It doesn't say what he wants to get back: a message, a post, a table? The Result is missing."
+      },
+      {
+        "type": "single",
+        "prompt": "“I'm a student preparing for the university entrance exam. I want a 4-week study plan in a table, 2 hours a day.” The answer was good, and Kiluanje copied it without reading it. What was missing?",
+        "options": [
+          "Context",
+          "Result",
+          "Instructions",
+          "Assess/Adjust"
+        ],
+        "correct": 3,
+        "explanation": "The prompt was fine, but he didn't read it, compare it with his goal and adjust."
+      },
+      {
+        "type": "single",
+        "prompt": "“I have a cantina (small neighbourhood shop) in Rangel. I want a poster to announce that we now sell gas.”",
+        "options": [
+          "Context",
+          "Result",
+          "Instructions",
+          "Assess/Adjust"
+        ],
+        "correct": 2,
+        "explanation": "There is context and a result, but the instructions are missing: what text, price, opening hours, style."
+      }
+    ]
+  },
+  {
+    "module": 2,
+    "order": 2,
+    "title": "Which is the best rewrite?",
+    "kind": "corrigir",
+    "instructions": "Each question shows a weak prompt. Choose the rewrite that best applies the CRIA method and the techniques you have learnt.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Djamila's weak prompt: “Make a Mother's Day promotion.”",
+        "options": [
+          "“I sell cakes in Viana via WhatsApp. I want a promotional message for Mother's Day: 1 kg cake for 10 000 Kz, orders by the 3rd. 5 lines maximum. Give me 2 versions. Write in English.”",
+          "“Make a very creative and original Mother's Day promotion, with emojis.”",
+          "“You are a marketing expert. Make a Mother's Day promotion.”",
+          "“Make 10 different Mother's Day promotions and I'll choose.”"
+        ],
+        "correct": 0,
+        "explanation": "It combines context, concrete details, format and alternatives. The others still leave the AI guessing."
+      },
+      {
+        "type": "single",
+        "prompt": "Edvânia's weak prompt: “Help me with the interview.”",
+        "options": [
+          "“Help me really well with tomorrow's interview.”",
+          "“Give me interview tips.”",
+          "“Write the perfect answers for an interview.”",
+          "“I have an interview for a management assistant job. First of all, ask me 3 questions about the job and my background. Then play the interviewer.”"
+        ],
+        "correct": 3,
+        "explanation": "It gives context and gets the AI to ask questions first, so the help fits her job."
+      },
+      {
+        "type": "single",
+        "prompt": "Osvaldo's weak prompt: “Explain Excel to me.”",
+        "options": [
+          "“Explain Excel to me in lots of detail.”",
+          "“I'm an administrative assistant. I want to add up deliveries by customer. Explain it in 4 steps, with a 5-row example, and at the end ask me a question to see if I've understood.”",
+          "“Explain everything Excel does, from basic to advanced.”",
+          "“You are a trainer. Explain Excel to me.”"
+        ],
+        "correct": 1,
+        "explanation": "It links the request to a real task, breaks it into steps and includes a check."
+      },
+      {
+        "type": "single",
+        "prompt": "Mauro's weak prompt: “Write prices.”",
+        "options": [
+          "“Write the prices you think I should charge.”",
+          "“Make a table with 3 columns: service, price in Kz and turnaround time, for my 6 services: [list]. Tell me about any doubts you have.”",
+          "“Write cheap prices to attract customers.”",
+          "“Make a nice, professional price list.”"
+        ],
+        "correct": 1,
+        "explanation": "It sets a format, provides the data and asks the AI to flag its doubts."
+      }
+    ]
+  },
+  {
+    "module": 2,
+    "order": 3,
+    "title": "Order the iteration conversation",
+    "kind": "ordenar",
+    "instructions": "A good answer rarely comes out first time. Put in order the messages of a conversation where the request improves with each round.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Order Djamila's messages to the AI.",
+        "options": [
+          "“I sell cakes in Viana. Write a 5-line post for wedding cakes. Write in English.”",
+          "“That's good, but the price is missing. Add: from 45 000 Kz.”",
+          "“Now shorten it to 3 lines and end with a question.”",
+          "“Critique this version: is it clear for a bride in a hurry? Rewrite it if not.”",
+          "“Turn this request into a template with [product], [price] and [audience].”"
+        ],
+        "correct": null,
+        "explanation": "First request, precise adjustments, self-critique and, at the end, a reusable template."
+      },
+      {
+        "type": "order",
+        "prompt": "Order Osvaldo's conversation to get a difficult email.",
+        "options": [
+          "“Before you write, ask me the questions you need about the delay.”",
+          "He answers the AI's questions",
+          "“Write the email in 120 words, formal and courteous tone.”",
+          "“Give me 2 alternatives for the opening sentence.”",
+          "“Put the second opening together with the rest and check the spelling.”"
+        ],
+        "correct": null,
+        "explanation": "The AI asks, he answers, gets the draft, asks for alternatives and finalises the version."
+      },
+      {
+        "type": "single",
+        "prompt": "After 3 rounds, Djamila's post is good. Which final message will save her the most time in the future?",
+        "options": [
+          "“Thanks, it's perfect.”",
+          "“Now write 30 more posts just like it.”",
+          "“Delete this conversation.”",
+          "“Turn my request into a template with [product], [price] and [audience].”"
+        ],
+        "correct": 3,
+        "explanation": "Saving what worked as a template with [fields] lets you repeat the result without starting over."
+      }
+    ]
+  },
+  {
+    "module": 3,
+    "order": 1,
+    "title": "Tutor or answer factory?",
+    "kind": "comparar",
+    "instructions": "Compare the two requests or results and choose the one that helps you really learn.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Request A: “Solve this percentages exercise for me.” Request B: “I'm going to try to solve this exercise. If I get it wrong, just show me where I went wrong and give me a hint.” Which helps Kiluanje more to prepare for the exam?",
+        "options": [
+          "B, because he does the solving and correcting",
+          "A, because it shows the solution straight away",
+          "They're both the same",
+          "Neither, he should study without AI"
+        ],
+        "correct": 0,
+        "explanation": "There's no AI in the exam. Request B trains him to solve problems on his own."
+      },
+      {
+        "type": "single",
+        "prompt": "Result A: a 3-page summary of the Industrial Revolution. Result B: a 1-page summary and 5 questions for Kiluanje to answer without looking. Which is better for studying?",
+        "options": [
+          "A, because it has more information",
+          "A, because it can be printed",
+          "B, because it makes him recall what he read",
+          "They're the same if he reads carefully"
+        ],
+        "correct": 2,
+        "explanation": "Answering questions without looking fixes the material far better than rereading."
+      },
+      {
+        "type": "single",
+        "prompt": "To practise spoken English, Edvânia is torn between A: “Talk to me in English about anything.” and B: “Simulate an interview in English for a management assistant job, beginner level, and correct me at the end of each answer.” Which should she choose?",
+        "options": [
+          "A, because it's more natural",
+          "A, because it won't make her nervous",
+          "Neither, she should read a book",
+          "B, because it has a goal, a level and corrections"
+        ],
+        "correct": 3,
+        "explanation": "A real goal, the right level and corrections make practice pay off."
+      },
+      {
+        "type": "single",
+        "prompt": "Request A: “Make me a study plan.” Request B: “First I'll answer 5 maths diagnostic questions; then make the plan based on my mistakes.” Which gives the more useful plan?",
+        "options": [
+          "B, because it starts from what he doesn't know",
+          "A, because it's quicker",
+          "A, because the AI already knows what comes up in the exam",
+          "They're the same"
+        ],
+        "correct": 0,
+        "explanation": "A diagnosis focuses the time on the weak points."
+      }
+    ]
+  },
+  {
+    "module": 3,
+    "order": 2,
+    "title": "Mistakes in the study material",
+    "kind": "identificar o erro",
+    "instructions": "The AI produced study material for Kiluanje. Find the mistake before he learns it by heart.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Generated flashcard: “Question: What is 3/4 of 200? Answer: 75.” What is wrong?",
+        "options": [
+          "The question is too easy",
+          "It should be a percentage",
+          "The correct answer is 150",
+          "Nothing"
+        ],
+        "correct": 2,
+        "explanation": "200 ÷ 4 × 3 = 150. The AI confused it with 3/4 of 100."
+      },
+      {
+        "type": "single",
+        "prompt": "Summary generated from the teacher's PDF: “Point 4 (p. 12): irregular verbs are not conjugated in the future tense.” The PDF only has 10 pages. What should he conclude?",
+        "options": [
+          "A page is missing from the PDF",
+          "Point 4 was probably made up and must be checked in the text",
+          "The teacher made a mistake",
+          "The AI read another of his documents"
+        ],
+        "correct": 1,
+        "explanation": "A page that doesn't exist is a sign of hallucination. On top of that, the statement is false: irregular verbs do have a future tense."
+      },
+      {
+        "type": "single",
+        "prompt": "Practice question: “What is the capital of Angola? a) Benguela b) Luanda c) Huambo d) Lubango. Correct answer: c).” What is wrong?",
+        "options": [
+          "The question has too many options",
+          "Benguela should be the answer",
+          "The answer key should be b) Luanda",
+          "Nothing"
+        ],
+        "correct": 2,
+        "explanation": "The capital is Luanda. The AI also gets answer keys wrong: always check."
+      },
+      {
+        "type": "single",
+        "prompt": "Study plan: “Week 1: 6 hours of maths a day.” Kiluanje said he only has 2 hours a day. What should he do?",
+        "options": [
+          "Ask the AI to redo the plan with 2 hours a day",
+          "Follow the plan and sleep less",
+          "Ignore week 1",
+          "Study only maths"
+        ],
+        "correct": 0,
+        "explanation": "An unrealistic plan gets abandoned. Adjust it to the time you actually have."
+      }
+    ]
+  },
+  {
+    "module": 3,
+    "order": 3,
+    "title": "Complete the study request",
+    "kind": "completar",
+    "instructions": "Choose the missing part so that the request is complete and useful.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "“Be my chemistry tutor. ___ Start by asking me what I already know.” Which sentence completes it best?",
+        "options": [
+          "“Explain everything at once.”",
+          "“Give me the answers to the exercises.”",
+          "“Speak in a very technical way.”",
+          "“Don't give me the answer: ask questions and give hints, one at a time.”"
+        ],
+        "correct": 3,
+        "explanation": "The rule “no ready-made answers” is what turns the AI into a tutor."
+      },
+      {
+        "type": "single",
+        "prompt": "“Create 15 flashcards on the digestive system. ___” Which sentence completes it best?",
+        "options": [
+          "“Use long sentences to include more information.”",
+          "“One idea per card, short question and answer, in a 2-column table.”",
+          "“Mix in other topics to make it harder.”",
+          "“Put all the answers in one paragraph.”"
+        ],
+        "correct": 1,
+        "explanation": "Flashcards work with one idea and short answers."
+      },
+      {
+        "type": "single",
+        "prompt": "“Explain the rule of three ___ and then ask me 3 questions to see if I've understood.” Which part completes it best?",
+        "options": [
+          "“as completely as possible”",
+          "“with an example using bread prices in Kz”",
+          "“as in a university textbook”",
+          "“without examples”"
+        ],
+        "correct": 1,
+        "explanation": "An everyday example makes the idea concrete."
+      },
+      {
+        "type": "single",
+        "prompt": "A group assignment where the teacher requires you to declare your use of AI. “We used AI to ___.” Which is the honest declaration?",
+        "options": [
+          "“nothing”",
+          "“some stuff”",
+          "“do everything, but we changed the words”",
+          "“generate revision questions and comment on our draft”"
+        ],
+        "correct": 3,
+        "explanation": "An honest declaration says specifically what the AI was used for."
+      }
+    ]
+  },
+  {
+    "module": 4,
+    "order": 1,
+    "title": "What to remove before pasting",
+    "kind": "corrigir",
+    "instructions": "Before pasting a work text into the AI, remove anything that identifies people, customers or the company. Choose what should go in each case.",
+    "questions": [
+      {
+        "type": "multi",
+        "prompt": "Osvaldo's text: “The customer Fábio Kiala (923 111 222) complained that load 4521 to Lobito, worth 3 200 000 Kz, arrived 2 days late.” What should he remove? Select all the correct answers.",
+        "options": [
+          "The value of the load",
+          "The customer's name",
+          "The phone number",
+          "That there was a 2-day delay"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explanation": "The name, phone number and value identify the customer and the business. The delay is what the AI needs."
+      },
+      {
+        "type": "single",
+        "prompt": "Which is the best anonymised version of that text?",
+        "options": [
+          "“Customer [A] complained that a load arrived 2 days late.”",
+          "“Customer F. K. (923…) complained about load 4521.”",
+          "“A customer complained about something.”",
+          "“Fábio complained that the load arrived late.”"
+        ],
+        "correct": 0,
+        "explanation": "It keeps the problem and replaces what identifies people with [fields]. Initials and half a phone number still identify someone."
+      },
+      {
+        "type": "multi",
+        "prompt": "Dona Teresa wants help chasing customers who owe her money. What should she not paste? Select all the correct answers.",
+        "options": [
+          "The tone she wants (firm but friendly)",
+          "The customers' nicknames",
+          "That some debts are more than 2 months old",
+          "The list with each customer's name and the amount they owe"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "explanation": "Names, nicknames and amounts per person are personal data. The tone and the age of the debts are enough for a message template."
+      },
+      {
+        "type": "single",
+        "prompt": "Osvaldo's boss says the company doesn't have any rules on AI yet. What should he do before using AI with internal documents?",
+        "options": [
+          "Use it freely, since there's no rule",
+          "Use it only on his personal phone",
+          "Ask his boss if he may, and use only anonymised data",
+          "Ask a colleague to do it for him"
+        ],
+        "correct": 2,
+        "explanation": "Without a written rule, you ask for permission and always anonymise."
+      }
+    ]
+  },
+  {
+    "module": 4,
+    "order": 2,
+    "title": "Compare the versions",
+    "kind": "comparar",
+    "instructions": "Compare the two versions produced with AI and choose the one that best meets the professional goal.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Minutes A: “We talked about the deliveries and the lorries. There were several opinions.” Minutes B: “Decision: hire 1 extra lorry. Responsible: Osvaldo. Deadline: Friday the 14th.” Which is better?",
+        "options": [
+          "A, because it's more neutral",
+          "A, because it doesn't commit anyone",
+          "They're the same",
+          "B, because it has a decision, a person responsible and a deadline"
+        ],
+        "correct": 3,
+        "explanation": "Minutes are there to drive action: without a person responsible and a deadline, nothing happens."
+      },
+      {
+        "type": "single",
+        "prompt": "Email A: “Good afternoon. We wish to inform you that delivery no. [x] will arrive on 18/03 due to a lorry breakdown. We apologise and are offering free transport. Please do not hesitate to contact us.” Email B: “Hi! Delivery's gonna be a bit late, sorry, we'll let you know something later.” Which should be sent to a customer?",
+        "options": [
+          "A, because it's clear, formal and offers a solution",
+          "B, because it's friendlier",
+          "B, because it's shorter",
+          "Neither"
+        ],
+        "correct": 0,
+        "explanation": "Email A gives the new date, the reason, a solution and a tone suited to a customer."
+      },
+      {
+        "type": "single",
+        "prompt": "Procedure A: a 15-line paragraph. Procedure B: 7 numbered steps, each with a person responsible. A new colleague will use it tomorrow. Which is better?",
+        "options": [
+          "A, because it explains more",
+          "A, because it looks more complete",
+          "B, because you can follow it step by step",
+          "It makes no difference"
+        ],
+        "correct": 2,
+        "explanation": "Numbered steps with a person responsible can be followed without confusion."
+      },
+      {
+        "type": "single",
+        "prompt": "Report A starts with 3 paragraphs of introduction. Report B starts with: “Summary: late deliveries fell from 12 to 7 in March.” The director has 2 minutes. Which is better?",
+        "options": [
+          "A, because it's more formal",
+          "B, because it gives the conclusion right at the start",
+          "A, because it shows more work",
+          "They're the same"
+        ],
+        "correct": 1,
+        "explanation": "In a short report, the conclusion comes first."
+      }
+    ]
+  },
+  {
+    "module": 4,
+    "order": 3,
+    "title": "Urgent or important?",
+    "kind": "associar",
+    "instructions": "Classify each of Osvaldo's tasks in the urgent/important matrix. This helps you give the AI the right priorities for the week's schedule.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Send the consignment note for a load leaving today, by 16:00.",
+        "options": [
+          "Urgent and important",
+          "Important, not urgent",
+          "Urgent, not important",
+          "Neither urgent nor important"
+        ],
+        "correct": 0,
+        "explanation": "The deadline is today and it holds up a delivery: do it now."
+      },
+      {
+        "type": "single",
+        "prompt": "Create an email template for delays with AI, which will save time in the future.",
+        "options": [
+          "Urgent and important",
+          "Important, not urgent",
+          "Urgent, not important",
+          "Neither urgent nor important"
+        ],
+        "correct": 1,
+        "explanation": "It's valuable, but it can be planned for a quiet moment in the week."
+      },
+      {
+        "type": "single",
+        "prompt": "A colleague asks Osvaldo, right now, to find a file the colleague could look for himself.",
+        "options": [
+          "Urgent and important",
+          "Important, not urgent",
+          "Urgent, not important",
+          "Neither urgent nor important"
+        ],
+        "correct": 2,
+        "explanation": "It seems urgent, but it isn't essential to his work: he can delegate it or reply later."
+      },
+      {
+        "type": "single",
+        "prompt": "Watching videos about new lorries during working hours.",
+        "options": [
+          "Urgent and important",
+          "Important, not urgent",
+          "Urgent, not important",
+          "Neither urgent nor important"
+        ],
+        "correct": 3,
+        "explanation": "It has no deadline and no impact on this week's work."
+      }
+    ]
+  },
+  {
+    "module": 5,
+    "order": 1,
+    "title": "Genuine offer or scam?",
+    "kind": "identificar o erro",
+    "instructions": "Read each “recruitment” message Edvânia received and decide whether there are signs of a scam. Think about money, the email domain, the salary, pressure to hurry and the documents requested.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "“Congratulations! You have been selected as Assistant at Distribuidora Ngola. Salary: 1 200 000 Kz. To secure the position, transfer a 20 000 Kz processing fee by 18:00 today.” What is the most serious warning sign?",
+        "options": [
+          "The assistant role",
+          "Offering congratulations",
+          "Asking for money to secure the job, with a short deadline",
+          "Giving the company's name"
+        ],
+        "correct": 2,
+        "explanation": "No genuine company charges candidates. The rush is there to stop you thinking."
+      },
+      {
+        "type": "single",
+        "prompt": "“Hello, I'm from the HR team at Distribuidora Ngola (rh@distribuidorangola.co.ao). We have received your CV. Can you come for an interview on Thursday at 10:00, at our head office in Maianga?” What should she conclude?",
+        "options": [
+          "It has no typical signs of a scam, but she should confirm the address and the company",
+          "It's a scam, because it sets a time",
+          "It's a scam, because it uses email",
+          "It's a scam, because they replied quickly"
+        ],
+        "correct": 0,
+        "explanation": "A company domain and a face-to-face interview are normal. Even so, checking the company is good practice."
+      },
+      {
+        "type": "multi",
+        "prompt": "“Urgent vacancy! Work from home, 500 000 Kz/week. Send a photo of your BI (identity card), your bank card and the code you will receive by SMS. Contact: vagas.angola.top@gmail.com.” What signs of a scam are there? Select all the correct answers.",
+        "options": [
+          "It's work from home",
+          "A salary too good for work from home",
+          "Asking for a bank card and an SMS code",
+          "An email address with a personal domain"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "explanation": "Working from home can be genuine, but an unrealistic salary, SMS codes and a personal email are serious red flags."
+      },
+      {
+        "type": "single",
+        "prompt": "Edvânia asked the AI: “Is this offer real?” and pasted the advert. The AI said: “It looks legitimate.” What should she do?",
+        "options": [
+          "Trust it and go ahead",
+          "Ask another AI's opinion and go with the majority",
+          "Send the documents and wait",
+          "Check the company herself: official website, address, landline, people who work there"
+        ],
+        "correct": 3,
+        "explanation": "The AI cannot confirm a company. Checking is done with real sources."
+      }
+    ]
+  },
+  {
+    "module": 5,
+    "order": 2,
+    "title": "Fix the CV without making things up",
+    "kind": "corrigir",
+    "instructions": "The AI adapted some sentences in Edvânia's CV. Choose the final version that is true and makes the most of her real experience (6-month accounting internship at an SME, basic Excel, degree in Management).",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "The AI's sentence: “Senior accounting specialist with extensive experience.”",
+        "options": [
+          "Keep it",
+          "“Accounting intern (6 months): entered invoices and reconciled monthly accounts at an SME in Luanda.”",
+          "“Experienced accountant.”",
+          "Delete the experience"
+        ],
+        "correct": 1,
+        "explanation": "It tells the truth with concrete tasks, which is more convincing than inflated titles."
+      },
+      {
+        "type": "single",
+        "prompt": "The AI's sentence: “Advanced command of Excel, Power BI and SAP.”",
+        "options": [
+          "Keep it, because she'll learn later",
+          "“Excel: basic level (tables, sums, filters); currently training in pivot tables.”",
+          "“Proficient in IT tools.”",
+          "“Advanced Excel.”"
+        ],
+        "correct": 1,
+        "explanation": "It shows her real level and her effort to improve, without lying."
+      },
+      {
+        "type": "single",
+        "prompt": "The AI's sentence: “Increased company profits by 40%.” Edvânia has no data on this.",
+        "options": [
+          "Keep it, because it's hard to check",
+          "Change it to 30% to make it more believable",
+          "Delete the results section",
+          "Replace it with a real result: “Cut the monthly invoice close from 5 days to 2.”"
+        ],
+        "correct": 3,
+        "explanation": "Only include results you can explain in the interview."
+      },
+      {
+        "type": "single",
+        "prompt": "What is the best request to avoid these problems next time she adapts her CV?",
+        "options": [
+          "“Adapt the CV to the job using only the information I give you. Don't add skills, figures or job titles. Mark with [?] wherever information is missing.”",
+          "“Improve my CV.”",
+          "“Make my CV more impressive.”",
+          "“Write the CV as if I had 5 years' experience.”"
+        ],
+        "correct": 0,
+        "explanation": "Forbidding inventions and asking for markers where information is missing keeps the CV honest."
+      }
+    ]
+  },
+  {
+    "module": 5,
+    "order": 3,
+    "title": "Prepare the interview step by step",
+    "kind": "ordenar",
+    "instructions": "Put the steps of Edvânia's interview preparation with the AI in the right order.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Order Edvânia's messages to the AI.",
+        "options": [
+          "“Analyse this job ad and list the 5 skills most in demand.”",
+          "“Help me find a real example from my internship for each skill.”",
+          "“Play the interviewer and ask me 6 questions by voice, one at a time.”",
+          "“Rate each answer on clarity, examples and length.”",
+          "“Repeat only the 2 questions I did worst on.”"
+        ],
+        "correct": null,
+        "explanation": "Understand the job, prepare examples, simulate, get feedback and repeat what went wrong."
+      },
+      {
+        "type": "order",
+        "prompt": "Order the steps for analysing a job offer.",
+        "options": [
+          "Confirm that the company exists and the offer is genuine",
+          "List the job requirements",
+          "Compare them with your real skills",
+          "Identify gaps and a plan to close them",
+          "Decide to apply and adapt the CV"
+        ],
+        "correct": null,
+        "explanation": "First rule out scams, then compare honestly, and only then apply."
+      },
+      {
+        "type": "single",
+        "prompt": "In the simulation, Edvânia answered “tell me about yourself” in 4 minutes. The AI said it was too long. What is the best next request?",
+        "options": [
+          "“Write me the perfect answer to learn by heart.”",
+          "“Ignore that, interviewers like long answers.”",
+          "“Help me cut it down to 1 minute: education, internship, one result and what I'm looking for.”",
+          "“Ask me another question.”"
+        ],
+        "correct": 2,
+        "explanation": "A short structure helps her answer in her own words, without memorising the AI's text."
+      }
+    ]
+  },
+  {
+    "module": 6,
+    "order": 1,
+    "title": "Each platform, its own format",
+    "kind": "associar",
+    "instructions": "Match each of Djamila's or Mauro's goals to the most suitable content format.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Djamila wants to remind customers who already know her cakes that orders are open for Saturday.",
+        "options": [
+          "3-minute YouTube video",
+          "10-slide presentation",
+          "Long blog article",
+          "WhatsApp Status with a photo and a short sentence"
+        ],
+        "correct": 3,
+        "explanation": "Her WhatsApp contacts are already customers: a quick reminder is enough."
+      },
+      {
+        "type": "single",
+        "prompt": "Mauro wants to reach young people in Cazenga who don't know him yet.",
+        "options": [
+          "Short video with a hook, showing a before-and-after repair",
+          "Private message to each old contact",
+          "PDF with the price list",
+          "Formal email"
+        ],
+        "correct": 0,
+        "explanation": "Short video is the format that best reaches young people who don't follow the shop yet."
+      },
+      {
+        "type": "single",
+        "prompt": "Dona Teresa wants to explain the cantina's new opening hours and products to her neighbours in detail.",
+        "options": [
+          "7-second video with no text",
+          "Just an emoji on her Status",
+          "Facebook post with a photo, opening hours and a list of products",
+          "Podcast script"
+        ],
+        "correct": 2,
+        "explanation": "Detailed information needs text people can reread, with a photo."
+      },
+      {
+        "type": "single",
+        "prompt": "Mauro is going to introduce himself to shop owners at a neighbourhood association meeting.",
+        "options": [
+          "Dance video",
+          "Short 5-slide presentation",
+          "Post with only hashtags",
+          "AI-generated image with no text"
+        ],
+        "correct": 1,
+        "explanation": "At a face-to-face meeting, a few clear slides support what you say."
+      }
+    ]
+  },
+  {
+    "module": 6,
+    "order": 2,
+    "title": "Find the problem in the creation",
+    "kind": "identificar o erro",
+    "instructions": "Each situation has a technical or ethical problem in something created with AI. Find it.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Poster generated for the cantina: nice-looking, with the words “FRESH BREADD EVERY DAYS” and the logo of a famous beer brand.",
+        "options": [
+          "The colours",
+          "The size of the poster",
+          "The text with mistakes and someone else's brand",
+          "Having a picture of bread"
+        ],
+        "correct": 2,
+        "explanation": "Image generators get text wrong, and you must not use brands without permission."
+      },
+      {
+        "type": "single",
+        "prompt": "Djamila's post: “Look what our customer says!” with an AI-generated photo of a woman and a made-up compliment.",
+        "options": [
+          "A fake testimonial with an invented person",
+          "Using an exclamation mark",
+          "Talking about customers",
+          "Being a short post"
+        ],
+        "correct": 0,
+        "explanation": "Made-up testimonials mislead customers. Only use real compliments, with permission."
+      },
+      {
+        "type": "single",
+        "prompt": "Mauro's video: the AI suggested using the image of a well-known TV presenter saying “I trust Mauro”.",
+        "options": [
+          "The video being short",
+          "Talking about trust",
+          "Showing the shop's name",
+          "Using the image of a real person without consent"
+        ],
+        "correct": 3,
+        "explanation": "Making a real person say something they never said is a deepfake. Never without consent."
+      },
+      {
+        "type": "single",
+        "prompt": "Calendar generated by the AI: 30 posts, all saying “Buy now! Special offer!”.",
+        "options": [
+          "Having 30 posts",
+          "Lack of variety: it only sells, without informing or building a relationship",
+          "Using the words special offer",
+          "Being in a table"
+        ],
+        "correct": 1,
+        "explanation": "A good calendar mixes topics: showing the process, answering questions, real testimonials and sales."
+      }
+    ]
+  },
+  {
+    "module": 6,
+    "order": 3,
+    "title": "Which post works better?",
+    "kind": "comparar",
+    "instructions": "Compare the two versions and choose the one with a clear message, the right audience and a call to action.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "A: “Cakes!!! The best!!! Order now!!!” B: “1 kg chocolate cake, 12 000 Kz, delivered in Viana on Saturday. Order by Thursday by message.” Which should she choose?",
+        "options": [
+          "A, because it has energy",
+          "B, because it has the product, price, deadline and action",
+          "A, because it's shorter",
+          "They're both the same"
+        ],
+        "correct": 1,
+        "explanation": "The customer needs to know what, how much, when and how to order."
+      },
+      {
+        "type": "single",
+        "prompt": "Script A begins: “Hi, my name is Mauro, I've had a shop since 2018…” Script B begins: “Cracked screen? In 2 hours it'll be as good as new.” Which grabs more attention in a short video?",
+        "options": [
+          "A, because it's more personal",
+          "A, because it tells the story",
+          "Neither",
+          "B, because it opens with the customer's problem"
+        ],
+        "correct": 3,
+        "explanation": "In the first few seconds, talk about the customer's problem; the story can come later."
+      },
+      {
+        "type": "single",
+        "prompt": "A: an AI-generated image of a perfect cake, with no label. B: a real photo of the cake, in good light, with the words “Made this morning”. Which is better for selling?",
+        "options": [
+          "B, because it shows the real product",
+          "A, because it's prettier",
+          "A, because nobody will notice",
+          "They're the same"
+        ],
+        "correct": 0,
+        "explanation": "Real photos build trust and avoid complaints when the cake arrives."
+      },
+      {
+        "type": "single",
+        "prompt": "A: “Write me a post.” B: “Write a post for mums in Viana, goal: 5 orders for Children's Day, message: themed cake at 15 000 Kz. Write in English.” Which request gives the better result?",
+        "options": [
+          "A, because it lets the AI be creative",
+          "A, because it's quicker",
+          "B, because it sets the goal, audience and message",
+          "They're the same"
+        ],
+        "correct": 2,
+        "explanation": "Putting the brief in the request steers the AI towards what matters for the business."
+      }
+    ]
+  },
+  {
+    "module": 7,
+    "order": 1,
+    "title": "Complete the price calculation",
+    "kind": "completar",
+    "instructions": "Help Djamila work out the price of a 1 kg cake. Do the maths and always check the figures the AI gives you.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Ingredients 3 000 Kz, packaging 500 Kz, gas 300 Kz. What is the variable cost per cake?",
+        "options": [
+          "3 500 Kz",
+          "3 300 Kz",
+          "4 300 Kz",
+          "3 800 Kz"
+        ],
+        "correct": 3,
+        "explanation": "3 000 + 500 + 300 = 3 800 Kz."
+      },
+      {
+        "type": "single",
+        "prompt": "Djamila has decided to pay herself 750 Kz an hour for her time. Each cake takes 2 hours. How much does this add to the cost?",
+        "options": [
+          "1 500 Kz",
+          "750 Kz",
+          "2 250 Kz",
+          "375 Kz"
+        ],
+        "correct": 0,
+        "explanation": "2 × 750 = 1 500 Kz per cake."
+      },
+      {
+        "type": "single",
+        "prompt": "Her monthly fixed costs (phone, mobile data, oven bought in instalments) are 20 000 Kz and she sells 40 cakes a month. How much of the fixed costs should each cake cover?",
+        "options": [
+          "200 Kz",
+          "800 Kz",
+          "500 Kz",
+          "2 000 Kz"
+        ],
+        "correct": 2,
+        "explanation": "20 000 ÷ 40 = 500 Kz per cake."
+      },
+      {
+        "type": "single",
+        "prompt": "Total cost: 3 800 + 1 500 + 500 = 5 800 Kz. With a 30% margin on cost, what is the price?",
+        "options": [
+          "6 100 Kz",
+          "7 540 Kz",
+          "8 700 Kz",
+          "5 830 Kz"
+        ],
+        "correct": 1,
+        "explanation": "5 800 × 1.30 = 7 540 Kz. She can round it to 7 500 or 8 000 Kz, comparing with the market."
+      }
+    ]
+  },
+  {
+    "module": 7,
+    "order": 2,
+    "title": "Mistakes in the financial analysis",
+    "kind": "identificar o erro",
+    "instructions": "The AI analysed Dona Teresa's record of sales and expenses. Find the mistake in each answer.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "AI: “In March you sold 920 000 Kz and spent 700 000 Kz. The profit was 1 620 000 Kz.”",
+        "options": [
+          "The sales figure is wrong",
+          "The expenses should have been multiplied",
+          "The profit is 220 000 Kz: sales minus expenses",
+          "There is no mistake"
+        ],
+        "correct": 2,
+        "explanation": "Profit = sales − expenses. The AI added instead of subtracting."
+      },
+      {
+        "type": "single",
+        "prompt": "AI: “The best-selling product is rice (120 bags). So it's the one that makes the most profit.” Rice has a margin of 50 Kz per bag; gas has a margin of 1 500 Kz and 30 cylinders were sold.",
+        "options": [
+          "The conclusion confuses quantity sold with profit",
+          "Rice sells less than it says",
+          "Gas sells more",
+          "There is no mistake"
+        ],
+        "correct": 0,
+        "explanation": "Rice: 120 × 50 = 6 000 Kz. Gas: 30 × 1 500 = 45 000 Kz. Gas makes much more profit."
+      },
+      {
+        "type": "single",
+        "prompt": "AI: “Expenses rose by 50%: from 600 000 to 750 000 Kz.”",
+        "options": [
+          "The rise was 150 000%",
+          "Expenses went down",
+          "There is no mistake",
+          "The rise was 25%"
+        ],
+        "correct": 3,
+        "explanation": "150 000 ÷ 600 000 = 25%. Wrong percentages lead to bad decisions."
+      },
+      {
+        "type": "single",
+        "prompt": "AI: “According to national data, cantinas in Luanda have an average margin of 35%.” No source is given.",
+        "options": [
+          "The margin is too high",
+          "The figure has no source and may be made up",
+          "It should talk about Viana",
+          "There is no mistake"
+        ],
+        "correct": 1,
+        "explanation": "Market averages without a source shouldn't be used to make decisions."
+      }
+    ]
+  },
+  {
+    "module": 7,
+    "order": 3,
+    "title": "From skills to your first customer",
+    "kind": "ordenar",
+    "instructions": "Order the steps from the sequence “Turn your skills into income” and choose the good practices. Remember: never promise income.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Order the steps for Kiluanje to offer maths tutoring to Year 9 pupils.",
+        "options": [
+          "Identify the service: Year 9 maths tutoring",
+          "Define the customer: parents of pupils in the neighbourhood",
+          "Write the offer: 2 lessons a week, at the pupil's home",
+          "Work out the price: time, transport and margin",
+          "Give a free trial lesson",
+          "Send the proposal to interested parents"
+        ],
+        "correct": null,
+        "explanation": "Start with what he can do, define who pays, show value and only then make an offer."
+      },
+      {
+        "type": "single",
+        "prompt": "Which sentence should Kiluanje avoid in his proposal?",
+        "options": [
+          "“Lessons on Tuesdays and Thursdays, 16:00 to 17:30.”",
+          "“Your child will definitely get 18 out of 20.”",
+          "“Price: 15 000 Kz a month, 8 lessons.”",
+          "“The first lesson is free.”"
+        ],
+        "correct": 1,
+        "explanation": "Never promise guaranteed results. Promise what you control: timetable, price and method."
+      },
+      {
+        "type": "single",
+        "prompt": "Which free sample best suits Edvânia's invoice-organising service?",
+        "options": [
+          "Working for free for 3 months",
+          "Giving the complete Excel file to everyone",
+          "Offering nothing so as not to look weak",
+          "Organising one week of a customer's invoices"
+        ],
+        "correct": 3,
+        "explanation": "A small sample shows value without giving away the whole service for free."
+      }
+    ]
+  },
+  {
+    "module": 8,
+    "order": 1,
+    "title": "Roots, trunk and leaves",
+    "kind": "associar",
+    "instructions": "Mauro built a problem tree. The central problem (trunk) is: “Repairs take longer than promised.” Classify each element.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "“Screen parts arrive from the supplier with no fixed date.”",
+        "options": [
+          "Cause (root)",
+          "Central problem (trunk)",
+          "Consequence (leaf)",
+          "Solution"
+        ],
+        "correct": 0,
+        "explanation": "It's one reason why repairs take long: it's a cause."
+      },
+      {
+        "type": "single",
+        "prompt": "“Customers stop recommending the shop.”",
+        "options": [
+          "Cause (root)",
+          "Central problem (trunk)",
+          "Consequence (leaf)",
+          "Solution"
+        ],
+        "correct": 2,
+        "explanation": "It happens because of the delays: it's a consequence."
+      },
+      {
+        "type": "single",
+        "prompt": "“There's no record of repairs in progress.”",
+        "options": [
+          "Cause (root)",
+          "Central problem (trunk)",
+          "Consequence (leaf)",
+          "Solution"
+        ],
+        "correct": 0,
+        "explanation": "Without a record, deadlines get missed: it's a cause."
+      },
+      {
+        "type": "single",
+        "prompt": "“Create a repairs table with the promised date and status.”",
+        "options": [
+          "Cause (root)",
+          "Central problem (trunk)",
+          "Consequence (leaf)",
+          "Solution"
+        ],
+        "correct": 3,
+        "explanation": "It addresses a cause: it's a solution, which comes after the tree."
+      }
+    ]
+  },
+  {
+    "module": 8,
+    "order": 2,
+    "title": "Fix the automation",
+    "kind": "corrigir",
+    "instructions": "Each automation suggested by the AI has a problem. Choose the right fix.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Formula suggested to add up sales from B2 to B31: =SUM(B2:B30).",
+        "options": [
+          "=SUM(B2:B31)",
+          "=AVERAGE(B2:B31)",
+          "=SUM(A2:A31)",
+          "=COUNT(B2:B31)"
+        ],
+        "correct": 0,
+        "explanation": "The range has to include the last row, B31."
+      },
+      {
+        "type": "single",
+        "prompt": "Quick reply created for Djamila's WhatsApp: “We deliver anywhere in Angola within 1 hour.” She only delivers in Viana, at weekends.",
+        "options": [
+          "Keep it, because it attracts customers",
+          "Delete the quick replies",
+          "“We deliver in Viana on Saturdays and Sundays. Tell me your neighbourhood to confirm.”",
+          "“We deliver everywhere.”"
+        ],
+        "correct": 2,
+        "explanation": "An automation repeats the same message to everyone: it has to be true."
+      },
+      {
+        "type": "single",
+        "prompt": "The cantina's order form, created with AI, asks for: name, BI (identity card), NIF (tax number), date of birth and product.",
+        "options": [
+          "Keep everything to be safe",
+          "Also ask for the full address",
+          "Remove the product",
+          "Ask only for name, contact, product, quantity and collection time"
+        ],
+        "correct": 3,
+        "explanation": "Only ask for what's needed for the order."
+      },
+      {
+        "type": "single",
+        "prompt": "Osvaldo applied a new formula to 3 000 rows and only then saw that the totals were wrong. What should he have done?",
+        "options": [
+          "Test it on a copy with 5 rows whose result he already knows",
+          "Apply it to 6 000 rows to see better",
+          "Ask for another formula without testing",
+          "Delete the sheet"
+        ],
+        "correct": 0,
+        "explanation": "Testing small, on a copy, avoids damaging the real data."
+      }
+    ]
+  },
+  {
+    "module": 8,
+    "order": 3,
+    "title": "Document the process",
+    "kind": "ordenar",
+    "instructions": "A process is only useful if someone else can repeat it. Order the steps and choose what should go in the documentation.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Order the steps in Dona Teresa's weekly process for analysing sales.",
+        "options": [
+          "Photograph the pages of the sales notebook",
+          "Ask the AI to turn the photos into a table",
+          "Check 5 rows of the table against the notebook",
+          "Ask for totals by product and by day",
+          "Write down the week's decisions"
+        ],
+        "correct": null,
+        "explanation": "Collect, transform, check, analyse and decide."
+      },
+      {
+        "type": "multi",
+        "prompt": "What should the documentation include so that Dona Teresa's helper can repeat the process? Select all the correct answers.",
+        "options": [
+          "The exact prompts, with [fields]",
+          "How to check that the result is right",
+          "The full conversation with the AI, uncut",
+          "The numbered steps"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "Steps, prompts and checking are enough. The full conversation is long and confusing."
+      },
+      {
+        "type": "single",
+        "prompt": "The process worked with Mauro. What is the best test before calling it finished?",
+        "options": [
+          "Ask the AI to confirm it's perfect",
+          "Read the document again",
+          "Ask the helper to follow it alone, without help, and note where he hesitates",
+          "Post it on social media"
+        ],
+        "correct": 2,
+        "explanation": "Only a real person following the steps shows what is unclear."
+      }
+    ]
+  }
+]

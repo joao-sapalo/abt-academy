@@ -15,7 +15,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
   const p = await db.finalProject.findUnique({ where: { id }, include: { user: { select: { displayName: true } }, track: true } });
   if (!p) notFound();
   const data = p.data as Record<string, string>;
-  const spec = projectSpec(p.track.slug);
+  const spec = projectSpec(p.track.slug, await getLocale());
   const ori = spec.orientations.find((o) => o.key === p.orientation);
   return (
     <div className="wrap grid gap-8 py-8 lg:grid-cols-[1fr_380px]">

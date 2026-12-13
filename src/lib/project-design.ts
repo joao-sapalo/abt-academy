@@ -17,7 +17,7 @@ export const DESIGN_PROJECT: ProjectSpec = {
     {
       "key": "C",
       "label": "C. O meu negócio",
-      "note": "Quem já vende alguma coisa. None"
+      "note": "Quem já vende alguma coisa."
     },
     {
       "key": "D",

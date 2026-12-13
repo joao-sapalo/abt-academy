@@ -4,12 +4,6 @@ import { savePrompt } from '@/app/actions/kit';
 
 const PARTS = ['C', 'R', 'I', 'A'] as const;
 const OPTS = ['optAsk', 'optDoubt', 'optTable', 'optLang'] as const;
-const OPT_TEXT: Record<string, string> = {
-  optAsk: 'Antes de responderes, faz-me perguntas, uma de cada vez, para compreenderes bem a minha situação.',
-  optDoubt: 'Indica claramente o que não tens a certeza, em vez de inventar.',
-  optTable: 'Apresenta o resultado numa tabela.',
-  optLang: 'Escreve em português de Angola.',
-};
 
 /** Construtor CRIA: o jovem preenche C, R, I, A e vê o prompt montar-se em direto. */
 export function CriaBuilder({ L, initial }: { L: Record<string, string>; initial?: Partial<Record<'C' | 'R' | 'I' | 'A', string>> }) {
@@ -20,10 +14,10 @@ export function CriaBuilder({ L, initial }: { L: Record<string, string>; initial
   const [p, start] = useTransition();
   const prompt = useMemo(() => {
     const lines = [v.C, v.R, v.I].filter((x) => x.trim()).map((x) => x.trim());
-    OPTS.forEach((k) => o[k] && lines.push(OPT_TEXT[k]));
-    if (v.A.trim()) lines.push(`Depois da primeira resposta, vou verificar: ${v.A.trim()}`);
+    OPTS.forEach((k) => o[k] && lines.push(L[`${k}Text`]));
+    if (v.A.trim()) lines.push(L.verifyLine.replace('{a}', v.A.trim()));
     return lines.join('\n\n');
-  }, [v, o]);
+  }, [v, o, L]);
   const filled = PARTS.filter((k) => v[k].trim().length > 10).length;
   const tone = { C: 'bg-malaquite', R: 'bg-noite', I: 'bg-laranja', A: 'bg-ardosia' } as const;
   return (

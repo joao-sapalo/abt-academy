@@ -1,0 +1,540 @@
+[
+  {
+    "module": 1,
+    "title": "My capabilities map",
+    "instructions": "Choose three real tasks from your week and work out which AI capability helps with each one, which tool has it and what you'll need to check. Hide names, phone numbers and other personal data in your examples. Copy and paste text instead of sending photos or audio: it uses less data.",
+    "essential": {
+      "minutes": 15,
+      "fields": [
+        {
+          "key": "tarefas_capacidades",
+          "label": "My 3 tasks and the capability for each",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "For each task, write: task → capability → example tool. E.g. “Find out the price of flour → internet search with sources → Gemini or Copilot.”"
+        },
+        {
+          "key": "o_que_verificar",
+          "label": "What I'll check and where",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "For one of the tasks, say which information could be wrong or out of date and which reliable source you'll use to confirm it."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 25,
+      "fields": [
+        {
+          "key": "dados_proibidos",
+          "label": "Data I'll never paste into an AI",
+          "type": "textarea",
+          "minLength": 60,
+          "help": "List the types of personal data, yours or other people's, that you'll hide or replace with [fields]."
+        },
+        {
+          "key": "teste_real",
+          "label": "The result of my test",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Do one of the tasks in an AI tool. Say what you asked, what you got back and what you confirmed or corrected."
+        }
+      ]
+    },
+    "checklist": [
+      "I chose real tasks from my week, not made-up examples",
+      "For each task I gave the capability before the tool",
+      "I identified at least one piece of information to check and the source where I'll confirm it",
+      "I didn't include names, phone numbers or personal data",
+      "I can explain why AI can make up information"
+    ],
+    "reference": "Djamila's example (she sells cakes in Viana via WhatsApp)\n\nMy 3 tasks:\n1. Find out the current price of flour and sugar at the wholesalers in Viana → internet search with sources → Gemini or Copilot with search switched on.\n2. Write the weekly message with the cakes available → written conversation → ChatGPT, Gemini or Meta AI.\n3. Work out which cakes sell best, from the month's orders table → data analysis → an assistant that accepts spreadsheets.\n\nWhat I'll check and where:\nFor task 1, the prices may be out of date or from another city. I'll open the sources the AI gives, look at the date of each one and confirm by calling or visiting two wholesalers in Viana before I change my prices. If the AI doesn't show sources, I won't use the figure.\nFor task 3, I'll check the totals for two cakes by hand.\n\nData I don't paste: customers' names and numbers. In the table, I replace the names with “Customer 1, Customer 2”.",
+    "kitItem": {
+      "type": "capacidades",
+      "title": "Personal capabilities map"
+    }
+  },
+  {
+    "module": 2,
+    "title": "My first CRIA prompt",
+    "instructions": "Choose a real task and write a complete prompt with Context, Result, Instructions and Assess/Adjust. Do at least three iterations and note what you asked for in each one. Hide real names and numbers using [fields]. Paste text instead of sending large files: it uses less data.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "prompt_cria",
+          "label": "My CRIA prompt",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Identify the 4 parts: Context (who you are, the situation), Result (what you want to get back), Instructions (format, tone, length, “write in English”), Assess (how you'll judge the answer)."
+        },
+        {
+          "key": "iteracoes",
+          "label": "My 3 iterations",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Write the 3 adjustment messages you sent. Each one should say what to change and what to keep."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "comparacao",
+          "label": "First version vs final version",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "What improved from the first answer to the last? Which technique made the biggest difference?"
+        },
+        {
+          "key": "modelo_1",
+          "label": "Reusable template no. 1",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Turn your prompt into a template with [fields], for example [product], [price], [audience]."
+        },
+        {
+          "key": "modelo_2",
+          "label": "Reusable template no. 2",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Create a second template for another task you do often. Include a request for the AI to ask questions before answering."
+        }
+      ]
+    },
+    "checklist": [
+      "My Context says who I am, who it's for and what the situation is",
+      "The Result says exactly what I want to get back, with a length or format",
+      "The Instructions include tone, limits and “write in English”",
+      "I did at least 3 iterations with precise adjustments",
+      "My templates use [fields] and contain no real personal data"
+    ],
+    "reference": "Mauro's example (phone repair technician in Cazenga)\n\nCRIA prompt:\nContext: I have a small phone repair shop in Cazenga. My customers are mostly students and market traders, who have little money and are in a hurry.\nResult: I want a WhatsApp message, 5 lines at most, announcing that I now replace screens on the same day.\nInstructions: Friendly, direct tone. Give the price as “from [price] Kz” and end with a question that invites a reply. Don't use technical words. Write in English.\nAssess: Before you answer, tell me if you need more information. After writing, assess the message: is it clear to someone who reads it in 5 seconds?\n\nMy 3 iterations:\n1. “That's good, but take the emojis out of the middle of the text and leave just one at the end.”\n2. “Keep everything, but start with a question: ‘Cracked your screen?’”\n3. “Give me 2 shorter alternatives for the last sentence.”",
+    "kitItem": {
+      "type": "prompts",
+      "title": "Personal prompt library"
+    }
+  },
+  {
+    "module": 3,
+    "title": "My learning programme",
+    "instructions": "Choose a subject you really need to learn (an exam, a course, a skill for work) and use AI to create a realistic plan and a way to assess yourself. Use the AI as a tutor, not as an answer factory. Don't share personal data or materials your teacher has said not to share. Copy the text of the syllabus instead of sending photos: it uses less data.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "objetivo",
+          "label": "What I want to learn and by when",
+          "type": "text",
+          "minLength": 30,
+          "help": "E.g. “Maths for the university entrance exam, in 6 weeks.”"
+        },
+        {
+          "key": "plano_semanal",
+          "label": "My plan (first 2 weeks)",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Include topics, days, time per day and revision sessions. Fit it to the time you really have."
+        },
+        {
+          "key": "pedido_tutor",
+          "label": "My tutor request",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Write the prompt you use to get the AI to teach you without giving ready-made answers."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "autoavaliacao",
+          "label": "My self-assessment questions",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Paste 5 practice questions or flashcards you created with the AI and say whether you checked the answers."
+        },
+        {
+          "key": "regras_integridade",
+          "label": "My academic integrity rules",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "What you will and won't do with AI for assignments and tests."
+        },
+        {
+          "key": "ajuste_plano",
+          "label": "How I'll adjust the plan",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "After the first week, what mistakes did you find and what will you change in the plan?"
+        }
+      ]
+    },
+    "checklist": [
+      "My plan fits the time I really have each day",
+      "My tutor request forbids ready-made answers and asks for hints",
+      "I checked the answers to the practice questions the AI created",
+      "I wrote clear rules about what I can and can't do with AI",
+      "I've planned a moment to adjust the plan based on my mistakes"
+    ],
+    "reference": "Kiluanje's example (19 years old, preparing for the university entrance exam)\n\nGoal: Maths for the entrance exam, in 6 weeks.\n\nPlan (weeks 1 and 2), 2 hours a day, Monday to Saturday:\nWeek 1\n- Monday and Tuesday: fractions and percentages (1 h 30 of exercises, 30 min of revision).\n- Wednesday and Thursday: linear equations.\n- Friday: quadratic equations, introduction.\n- Saturday: 15 practice questions on the week, without looking.\nWeek 2\n- Monday to Wednesday: quadratic equations and problems.\n- Thursday and Friday: geometry (my weak point), areas and perimeters.\n- Saturday: 1-hour mock with exam-style questions and correction of mistakes.\n\nTutor request:\n“You are my maths tutor for the university entrance exam. I'm going to solve one exercise at a time. Don't give me the answer: if I get it wrong, just show me the step where I went wrong and give me a hint. When I get 3 right in a row, make it harder. At the end of the session, tell me the 2 mistakes I made most often. Write in English.”",
+    "kitItem": {
+      "type": "aprendizagem",
+      "title": "Personal learning programme"
+    }
+  },
+  {
+    "module": 4,
+    "title": "My professional documents",
+    "instructions": "Choose a document you need to produce at work, on your internship or in an association (formal email, minutes, short report or procedure) and create it with AI. Before pasting any text, remove names, numbers, amounts and company data, and make sure you have permission to use AI. Paste text instead of sending files: it uses less data.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "documento_escolhido",
+          "label": "The document I'm going to produce",
+          "type": "text",
+          "minLength": 20,
+          "help": "E.g. “Formal email to a customer about a late delivery.”"
+        },
+        {
+          "key": "dados_retirados",
+          "label": "Data I removed before pasting",
+          "type": "textarea",
+          "minLength": 60,
+          "help": "List what you replaced with [fields]: names, phone numbers, NIF (tax number), amounts, company names."
+        },
+        {
+          "key": "prompt_documento",
+          "label": "My prompt",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Use the CRIA method. Say what structure the document should have."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 45,
+      "fields": [
+        {
+          "key": "documento_final",
+          "label": "Final reviewed version",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Paste the document after reviewing it: tone, spelling, facts and deadlines."
+        },
+        {
+          "key": "agenda_semana",
+          "label": "My prioritised week",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "List the week's tasks sorted into urgent/important and the schedule you made with the AI."
+        },
+        {
+          "key": "modelo_documento",
+          "label": "Reusable template",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Turn your prompt into a template with [fields] so you can use it again."
+        }
+      ]
+    },
+    "checklist": [
+      "I removed all names, numbers and company data before pasting",
+      "I confirmed that I can use AI with this type of document",
+      "The document has the right structure (for example, decisions, people responsible and deadlines in minutes)",
+      "I reviewed the tone, spelling and facts before considering the document ready",
+      "I saved a template with [fields] to reuse"
+    ],
+    "reference": "Osvaldo's example (administrative assistant at a logistics company in Luanda)\n\nDocument: formal email to a customer about a late delivery.\n\nData removed: customer's name → [customer]; consignment note number → [note no.]; value of the load → removed; driver's name → removed; company name → [company]. I checked with my boss that we can use AI with anonymised data.\n\nPrompt:\n“I'm an administrative assistant at a logistics company in Luanda. I need a formal email to [customer] informing them that the delivery on consignment note [note no.] will arrive 3 days late because of a lorry breakdown.\nThe email must have: a clear subject line; a brief apology; the new delivery date [date]; the solution we're offering (free transport for this delivery); a contact for questions.\n120 words maximum, formal and courteous tone, without over-apologising. Before writing, ask me if any information is missing. Write in English.”\n\nThen I confirm the date with the fleet manager before sending.",
+    "kitItem": {
+      "type": "documentos",
+      "title": "Professional document templates"
+    }
+  },
+  {
+    "module": 5,
+    "title": "My job search kit",
+    "instructions": "Choose a real job or internship offer and use AI to compare the vacancy with your profile and adapt your CV, without making anything up. Remove your name, BI (identity card) number, phone number and address before pasting your CV. Paste text instead of sending the PDF: it uses less data.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "analise_vaga",
+          "label": "Vacancy vs my profile",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "List the main requirements and, for each one, whether you have it, partly have it or don't have it, with a real example."
+        },
+        {
+          "key": "frases_cv",
+          "label": "3 adapted CV sentences",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Write 3 sentences from your CV adapted to the vacancy, all true and with concrete facts."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 55,
+      "fields": [
+        {
+          "key": "verificacao_oferta",
+          "label": "Checking the offer",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "What signs of a scam did you look for and how did you confirm that the company exists?"
+        },
+        {
+          "key": "carta_apresentacao",
+          "label": "Cover letter",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Paste your final letter, reviewed by you. Nothing can be made up."
+        },
+        {
+          "key": "simulacao_entrevista",
+          "label": "Result of the mock interview",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "What questions you were asked, what feedback you got and what you'll improve."
+        },
+        {
+          "key": "plano_lacunas",
+          "label": "Plan for my gaps",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "One skill you're missing and a short plan, with time and resources, to develop it."
+        }
+      ]
+    },
+    "checklist": [
+      "I compared the vacancy with my profile, requirement by requirement",
+      "Everything I wrote in the CV and the letter is true and I can explain it in an interview",
+      "I removed personal data before pasting my CV into the AI",
+      "I checked whether the offer had signs of a scam",
+      "I practised answers out loud and asked for feedback with criteria"
+    ],
+    "reference": "Edvânia's example (24 years old, degree in Management)\n\nVacancy: Management assistant at a distribution company in Luanda.\n\nVacancy vs my profile:\n- Degree in Management or Accounting → I have it: degree in Management.\n- Experience in invoicing → Partly: 6-month internship at an SME, where I entered supplier invoices.\n- Intermediate Excel → Partly: I use tables, sums and filters; I haven't mastered pivot tables yet.\n- Driving licence → I don't have it.\n- Good communication with customers → I have it: I answered calls from suppliers during my internship.\n\n3 adapted CV sentences:\n1. “Entered and organised around 200 supplier invoices a month during a 6-month internship at an SME in Luanda.”\n2. “Prepared simple monthly reports in Excel with totals by supplier and by month.”\n3. “Liaised with suppliers by phone and email to confirm delivery dates and payments.”\n\nRequest used: “Adapt these sentences to the vacancy using only the information I give you. Don't add figures, job titles or skills. Write in English.”",
+    "kitItem": {
+      "type": "emprego",
+      "title": "Job search kit"
+    }
+  },
+  {
+    "module": 6,
+    "title": "My content kit",
+    "instructions": "Choose a business, project or cause (yours or someone close to you) and use AI to create the brief and the first posts. Don't use real people's image or voice without permission, and hide customers' names and numbers. Ask for text rather than generating lots of images or videos: it uses less data.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "brief",
+          "label": "My brief",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Goal (measurable), audience (who, where, age) and main message."
+        },
+        {
+          "key": "post_adaptado",
+          "label": "One post on 2 platforms",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "The same message adapted to two different platforms (e.g. WhatsApp Status and Facebook)."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 55,
+      "fields": [
+        {
+          "key": "calendario",
+          "label": "30-day calendar (summary)",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Paste the table or summarise it: dates, platform, format, topic and call to action."
+        },
+        {
+          "key": "guiao_video",
+          "label": "Short video script",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Hook, problem, solution, proof and call to action, in up to 45 seconds."
+        },
+        {
+          "key": "revisao_imagens_etica",
+          "label": "Image review and ethics",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "What problems you found in the generated images (text, distortions, brands) and when you'll say that you used AI."
+        },
+        {
+          "key": "apresentacao",
+          "label": "Short presentation plan",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "5 slides at most: the title and main idea of each one."
+        }
+      ]
+    },
+    "checklist": [
+      "My goal is concrete and measurable",
+      "I defined a specific audience, not “everyone”",
+      "I adapted the message to each platform's format",
+      "I reviewed the images: no illegible text, distortions or other people's brands",
+      "I didn't use real people's image or voice without permission, and I say when AI was used where relevant"
+    ],
+    "reference": "Djamila's example (cakes in Viana)\n\nBrief:\n- Goal: get 10 orders for birthday cakes in March.\n- Audience: mums in Viana, aged 25 to 45, who hold parties at home for their children.\n- Main message: personalised birthday cake, delivered to your door in Viana, from 12 000 Kz.\n\nAdapted post:\n\nWhatsApp Status (real photo of a cake I made):\n“Your child's party coming up? 🎂 Personalised cake from 12 000 Kz, delivered in Viana. Reply to this status to order.”\n\nFacebook (real photo + text):\n“Mum, the birthday's coming up and you don't have time for everything? I'll make a cake to match the party: theme, colours and the child's name.\n✔ From 12 000 Kz (1 kg)\n✔ Delivery in Viana on Saturdays and Sundays\n✔ Orders 3 days in advance\nSend a message with the date of the party and your favourite theme.”\n\nIn both versions I use real photos. If I use an AI-generated image to show a decoration idea, I write “illustrative image made with AI”.",
+    "kitItem": {
+      "type": "conteudos",
+      "title": "Content creation kit"
+    }
+  },
+  {
+    "module": 7,
+    "title": "My mini business plan",
+    "instructions": "Turn one of your skills into a service you can sell without capital, or work on a small business that already exists. Work out the price including all costs and always check the AI's maths. Don't include customers' names or real amounts from your bank account, and don't promise income. Paste text and figures instead of photos: it uses less data.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "servico_cliente",
+          "label": "My service and my customer",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "What service you already know how to do, who it's for and what problem it solves."
+        },
+        {
+          "key": "calculo_preco",
+          "label": "Price calculation",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Variable costs, the value of your time, share of fixed costs, margin and final price. Show your workings."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 75,
+      "fields": [
+        {
+          "key": "validacao",
+          "label": "Testing the idea",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "What questions you asked potential customers, how many of them and what you learnt. What market data you checked and in which source."
+        },
+        {
+          "key": "oferta_orcamento",
+          "label": "Offer and quote",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "What's included, the timeframe, price, how long the quote is valid, payment method and the free sample you're offering."
+        },
+        {
+          "key": "mensagem_prospecao",
+          "label": "Outreach message",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "A short, personal message to a potential customer, with a simple request."
+        },
+        {
+          "key": "simulacao_negociacao",
+          "label": "Negotiation role-play",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Your limit, the arguments of the simulated “customer” and what you learnt."
+        },
+        {
+          "key": "registo_mensal",
+          "label": "Sales and expenses record",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "The structure of your monthly table and the first analysis (sales − expenses)."
+        }
+      ]
+    },
+    "checklist": [
+      "My service uses skills I already have and needs no capital",
+      "The price covers variable costs, my time, fixed costs and a margin",
+      "I checked the AI's calculations by hand",
+      "My proposal doesn't promise income or guaranteed results",
+      "I checked any market data I used in real sources"
+    ],
+    "reference": "Edvânia's example: organising invoices for small businesses\n\nMy service and my customer:\nI know how to organise invoices in Excel (6-month internship). I offer the service to cantinas (small neighbourhood shops) and small stores in Rangel and Maianga, whose owners keep invoices in boxes and don't know how much they spend per supplier. I solve this with a simple monthly table and a 1-page summary.\n\nPrice calculation (per customer, per month):\n- Variable costs: transport to collect invoices, 2 trips × 1 000 Kz = 2 000 Kz; mobile data, 1 000 Kz. Total: 3 000 Kz.\n- Time: 6 hours × 1 000 Kz/hour = 6 000 Kz.\n- Fixed costs: borrowed computer, 0 Kz; printing the summary, 500 Kz.\n- Total cost: 3 000 + 6 000 + 500 = 9 500 Kz.\n- Proposed price: 12 500 Kz a month.\n- Margin = price − total cost: 12 500 − 9 500 = 3 000 Kz (24 % of the price).\n\nI checked the maths by hand. Free sample: I organise one week of invoices. In the proposal, I promise the timeframe and the summary, never guaranteed savings.",
+    "kitItem": {
+      "type": "comercial",
+      "title": "Mini business plan and financial management"
+    }
+  },
+  {
+    "module": 8,
+    "title": "My repeatable process",
+    "instructions": "Choose a real, recurring problem (yours, your family's, at work or in your neighbourhood) and solve it by combining AI capabilities. Test it first with a small amount of data and with a real person, and document the process so someone else can repeat it. Hide names, numbers and other people's data. Use copied text rather than photos and audio: it uses less data.",
+    "essential": {
+      "minutes": 20,
+      "fields": [
+        {
+          "key": "problema_arvore",
+          "label": "The problem and the tree",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Describe the problem (who, when, how much) and list the causes (roots) and consequences (leaves). Say which cause you're going to tackle."
+        },
+        {
+          "key": "sequencia_capacidades",
+          "label": "My sequence of capabilities",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "The steps in the solution and the AI capability used in each one."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 70,
+      "fields": [
+        {
+          "key": "automacao",
+          "label": "My no-code automation",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Quick replies, a spreadsheet formula or a simple form: what it does and how you created it."
+        },
+        {
+          "key": "teste_pequeno",
+          "label": "Test with a small amount of data",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "What data you tested with, what result you expected and what happened."
+        },
+        {
+          "key": "teste_pessoa",
+          "label": "Test with a real person",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "Who tested it (no names), where they hesitated and what you changed."
+        },
+        {
+          "key": "processo_documentado",
+          "label": "Documented process",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Numbered steps, prompts with [fields], tools and how to check the result."
+        }
+      ]
+    },
+    "checklist": [
+      "I described the problem with facts before thinking about solutions",
+      "I separated causes from consequences and chose one cause to tackle",
+      "I tested with a small amount of data before applying it to everything",
+      "A real person tested the solution and I adjusted it based on what they noticed",
+      "Someone else can repeat the process using only my documentation"
+    ],
+    "reference": "Dona Teresa's example (cantina in Rangel)\n\nThe problem and the tree:\nProblem: at the end of the month I don't know how much I've earned. In March, I twice ran out of money to pay the gas supplier.\nCauses (roots): sales written by hand in a notebook; expenses paid without being recorded; the cantina's money mixed up with the household money.\nConsequences (leaves): not enough money for suppliers; buying stock that doesn't sell; stress at the end of the month.\nCause I'm going to tackle: sales and expenses aren't in a table.\n\nMy sequence of capabilities:\n1. At the end of the day, I take a photo of the notebook page → image analysis.\n2. I ask the AI to turn the photo into a table with date, product, quantity and amount → tables.\n3. I check 5 rows of the table against the notebook.\n4. On Sunday, I ask for the week's totals, sales minus expenses → data analysis.\n5. I ask the AI for a sum formula for my spreadsheet and test it on 3 days I already know → assisted programming.\n\nIn the notebook, customers who buy on credit are listed by nickname; I replace them with “Customer A, B, C” before taking the photo.",
+    "kitItem": {
+      "type": "processo",
+      "title": "Repeatable work process"
+    }
+  }
+]

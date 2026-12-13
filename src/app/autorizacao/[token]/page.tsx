@@ -15,11 +15,11 @@ export default async function Page({ params }: { params: Promise<{ token: string
       
       <h1 className="h2 mb-4">{t('auth.consentParentTitle')}</h1>
       <div className="card prose-abt space-y-3 p-6 text-[15px]">
-        <p><strong>{row.user.displayName}</strong> pediu para se inscrever na ABT Academy, a formação online gratuita da ABT Foundation (inteligência artificial e competências digitais).</p>
-        <p>Recolhemos apenas o necessário: o nome escolhido pelo jovem, o contacto, a data de nascimento, a província (opcional) e o progresso na formação. Não usamos reconhecimento facial, não publicamos o perfil, e o jovem não tem mensagens públicas.</p>
-        <p>Os trabalhos submetidos ficam privados. Só a equipa pedagógica os pode ver. As imagens e vídeos do jovem só são usados com a autorização separada abaixo.</p>
-        <p>Pode retirar esta autorização a qualquer momento através deste mesmo link: a conta é desativada.</p>
-        <p className="text-sm muted">{t('common.legalDraft')} Versão {row.textVersion}.</p>
+        <p>{t('consentPage.p1', { name: row.user.displayName })}</p>
+        <p>{t('consentPage.p2')}</p>
+        <p>{t('consentPage.p3')}</p>
+        <p>{t('consentPage.p4')}</p>
+        <p className="text-sm muted">{t('common.legalDraft')} {t('consentPage.version', { v: row.textVersion })}</p>
       </div>
       <div className="mt-6">
         {row.withdrawnAt ? (
@@ -34,7 +34,7 @@ export default async function Page({ params }: { params: Promise<{ token: string
           <ActionForm action={grantConsent}>
             <input type="hidden" name="token" value={token} />
             <label className="flex items-start gap-3"><input type="checkbox" name="confirm" className="mt-1 h-5 w-5 accent-malaquite" required />
-              <span>Declaro que sou {row.relationship} e representante legal de {row.user.displayName}, e autorizo a inscrição na ABT Academy nas condições acima.</span></label>
+              <span>{t('consentPage.declare', { relationship: row.relationship, name: row.user.displayName })}</span></label>
             <label className="flex items-start gap-3"><input type="checkbox" name="media" className="mt-1 h-5 w-5 accent-malaquite" />
               <span>{t('auth.consentMedia')}</span></label>
             <Submit>{t('auth.consentGrant')}</Submit>

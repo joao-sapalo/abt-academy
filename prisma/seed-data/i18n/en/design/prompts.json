@@ -1,0 +1,212 @@
+[
+  {
+    "title": "Analyse a piece with the 5 rules",
+    "category": "Direção artística",
+    "module": 1,
+    "text": "Context: I'm learning design and I'm analysing a piece by [brand or business], which sells [product] to [audience]. The piece is a [poster, post, packaging] and shows: [describe the image, the texts, the colours, the order of the elements].\nResult: an analysis in 4 parts: a description without judging, the 5 rules (hierarchy, contrast, alignment, proximity, negative space), the link to the goal, one concrete improvement.\nInstructions: base it only on my description. For each rule, say whether it works or not and why, in one sentence. Simple vocabulary, no jargon.\nAssess and adjust: at the end, list the 2 things I should check directly on the piece, because you can't see them. If my description isn't enough to assess a rule, say you don't know.\nWrite in English."
+  },
+  {
+    "title": "Three visual-world directions (CRIA Moment)",
+    "category": "Direção artística",
+    "module": 1,
+    "text": "Context: brief for [brand]: sells [product] to [audience] in [neighbourhood/city]; goal: [goal]; desired personality: [3 words]; not allowed: [what the client doesn't want].\nResult: 3 different visual-world directions, each with a name, 5 words, 3 colours with their hex code, a type of photography (light, background, angle) and a type of font (serif or sans serif).\nInstructions: the directions must be achievable with a phone and natural light. Don't mention existing brands or living artists. Don't suggest settings the client doesn't have.\nAssess and adjust: for each direction, give the main risk in relation to the brief. Then I'll choose one and justify it with the 5 rules; don't choose for me.\nWrite in English."
+  },
+  {
+    "title": "Prepare the creative brief questions",
+    "category": "Direção artística",
+    "module": 1,
+    "text": "Context: I'm going to meet [owner or manager] of [type of business], who asked me for [piece: logo, poster, photos, video]. I already know: [what you know].\nResult: a list of 12 to 15 creative brief questions, grouped into: brand, audience, goal, piece and format, destination (screen or print), must-haves and not allowed, deadline and budget.\nInstructions: short questions, no jargon, that a small business owner can understand. Include a question about the images and photos the client already has and about who appears in them.\nAssess and adjust: mark the 6 essential questions if the conversation can only last 10 minutes.\nWrite in English."
+  },
+  {
+    "title": "Describe a moodboard",
+    "category": "Direção artística",
+    "module": 1,
+    "text": "Context: I've put together a moodboard of 9 references for [brand], with the personality [3 words]. The references are: [describe each one in one line].\nResult: a 5- to 7-line text to present the moodboard to the client, and a list of references that seem out of place in the visual world.\nInstructions: explain the visual world in simple words (light, colours, mood, lettering). Don't invent references I didn't describe.\nAssess and adjust: tell me if any reference could be mistaken for another brand's recognisable style, so I can remove it.\nWrite in English."
+  },
+  {
+    "title": "A brand's positioning and personality",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Context: [brand] sells [product or service] to [audience] in [place]. What makes it different, according to the owner: [difference]. What customers say: [things you've heard].\nResult: 3 positioning statements following the model “For [audience], [brand] is [what] that [difference]” and 3 sets of 3 personality words.\nInstructions: short, concrete sentences, with no superlatives nobody can prove (“the best”, “the only”). For each set of words, say what it calls for in colours and fonts.\nAssess and adjust: say which statement is easiest to check with real customers and why.\nWrite in English."
+  },
+  {
+    "title": "Generate palettes and check the contrast (CRIA Moment)",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Context: brand [name], personality [3 words], moodboard with [short description: light, materials, dominant colours].\nResult: 3 palettes of 5 colours (main, secondary, accent, light neutral, dark neutral), each colour with its hex code.\nInstructions: for each palette, suggest the text/background pairs to use. Don't use colours that are too similar to each other.\nAssess and adjust: give an estimate of the contrast ratio for each pair, but remind me that I have to check it with a free contrast checker, because your estimates may be wrong.\nWrite in English."
+  },
+  {
+    "title": "Pair two free-licence fonts",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Context: brand [name], personality [3 words], audience [audience]. The main piece will be [posts, posters, packaging].\nResult: 3 font pairs (one for headings, one for body text), chosen from free-licence fonts that allow commercial use.\nInstructions: for each pair, give the family (serif, sans serif, handwritten) and why it suits the personality. Prefer fonts that are readable on a small screen.\nAssess and adjust: remind me to check the licence in the library where I'll get the font; if you're not sure a font is free, tell me.\nWrite in English."
+  },
+  {
+    "title": "Simple logo ideas",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Context: brand [name], which sells [product], personality [3 words], palette [codes].\nResult: 6 simple logo ideas described in words (don't draw): name in a chosen font, possible symbol, layout.\nInstructions: each idea must be readable at the size of a fingernail and work in a single colour. Don't take inspiration from any existing brand's logo and don't use protected religious or national symbols.\nAssess and adjust: for each idea, give the compact version (profile picture) and the risk of it looking like something that already exists.\nWrite in English."
+  },
+  {
+    "title": "Review a mini brand guide",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Context: I've written the mini brand guide for [brand]: [paste the text: positioning, palette, fonts, rules of use].\nResult: a list of missing or unclear points, and 3 “do” rules and 3 “don't” rules I could add.\nInstructions: imagine someone else is going to create a post using only this guide. What wouldn't they know how to do?\nAssess and adjust: don't rewrite the whole guide: just point out what's missing, in order of importance.\nWrite in English."
+  },
+  {
+    "title": "Short headlines and calls to action (CRIA Moment)",
+    "category": "Design gráfico",
+    "module": 3,
+    "text": "Context: piece: [poster, menu, post] for [brand], which sells [product] to [audience]. Required information: [price, date, place]. Tone: [personality].\nResult: 5 headlines of 5 words maximum and 3 calls to action of 4 words maximum.\nInstructions: no promises that can't be proven, no excessive exclamation marks. Everyday words, as people speak in Angola.\nAssess and adjust: tell me which combination to test first on the piece and remind me to look at it at the real size of a phone screen.\nWrite in English."
+  },
+  {
+    "title": "Organise the content of a menu",
+    "category": "Design gráfico",
+    "module": 3,
+    "text": "Context: restaurant or café [name], with these products and prices (made-up figures): [list].\nResult: the structure of a 1-page menu: categories, order of products and descriptions of 6 words maximum.\nInstructions: don't change the prices or add products. Group them into categories that make sense to the customer.\nAssess and adjust: say which categories are too long for one page and what you suggest cutting or combining.\nWrite in English."
+  },
+  {
+    "title": "Check the layout of a piece",
+    "category": "Design gráfico",
+    "module": 3,
+    "text": "Context: I've made a piece [type and dimensions] for [brand]. Description: [position of the title, image, price and logo; colours; text size].\nResult: a check against the list: margins, grid, hierarchy, contrast, negative space, readability on a phone.\nInstructions: base it only on my description and say, for each point, “looks fine”, “to check” or “to fix”, with the reason.\nAssess and adjust: suggest no more than 3 fixes, in order of impact.\nWrite in English."
+  },
+  {
+    "title": "Choose the file formats",
+    "category": "Design gráfico",
+    "module": 3,
+    "text": "Context: the client [name] will use their logo and the pieces on: [social media, banner, printed menu, shopfront, WhatsApp].\nResult: a table: for each use, the recommended file format (JPG, PNG, PDF, SVG), the dimensions or resolution, and whether it needs transparency or bleed.\nInstructions: explain each technical term in one simple sentence. Remember that not all free versions export to SVG and say what to deliver in that case.\nAssess and adjust: give the most common mistake for each use (for example, sending a screenshot for printing).\nWrite in English."
+  },
+  {
+    "title": "Photo shoot plan (CRIA Moment)",
+    "category": "Fotografia",
+    "module": 4,
+    "text": "Context: I'm going to photograph [products or dishes] for [brand], in the style [description of the moodboard]. Equipment available: a phone, [window facing..., backgrounds, cards]. Space: [description].\nResult: a shoot plan with 8 shots (angle, framing, props), the best time of day for the light and the list of equipment.\nInstructions: natural light only, and cheap equipment or things I already have. Say where to put the reflector. No people in the shots, unless I say I have permission.\nAssess and adjust: point out what could go wrong (direct sun, reflections, hard shadows) and the solution for each case.\nWrite in English."
+  },
+  {
+    "title": "Direct a portrait respectfully",
+    "category": "Fotografia",
+    "module": 4,
+    "text": "Context: I'm going to take a professional portrait of a [profession] for [use]. The person is not comfortable in front of the camera. I have a window and a plain background.\nResult: 10 simple, kind instructions I can give the person during the session, and 5 sentences to put them at ease.\nInstructions: never suggest touching the person without asking. Instructions about shoulders, gaze, hands, breathing. Nothing about changing their body.\nAssess and adjust: remind me to ask for written consent before starting and to show the photos to the person.\nWrite in English."
+  },
+  {
+    "title": "Diagnose a failed photo",
+    "category": "Fotografia",
+    "module": 4,
+    "text": "Context: I took a photo of [product] and the result is: [dark, yellowish, blurry, with hard shadows, reflections]. Conditions: [light, time, position of the phone].\nResult: the 3 most likely causes and what to change for the next photo.\nInstructions: explain exposure, focus and white balance in simple words. Prefer fixing it when taking the photo rather than in editing.\nAssess and adjust: tell me what editing can fix and what it can't, without changing the real product.\nWrite in English."
+  },
+  {
+    "title": "Plan for restrained editing",
+    "category": "Fotografia",
+    "module": 4,
+    "text": "Context: I have a series of 6 photos of [product] with [problems: bluish whites, a slight tilt, crumbs]. I use a free photo editor.\nResult: an editing order in 5 steps, the same for all 6 photos, and the list of what it's acceptable to retouch.\nInstructions: selective retouching of accidental defects only. Never change the colour, size or quantity of the product; in a portrait, never the shape of the body or the skin colour.\nAssess and adjust: give me a simple test to check, at the end, that the photo is still true to the real product.\nWrite in English."
+  },
+  {
+    "title": "From concept to a 6-shot storyboard (CRIA Moment)",
+    "category": "Audiovisual",
+    "module": 5,
+    "text": "Context: promotional video for [brand], which sells [product] to [audience]. Concept: [idea in one sentence]. Location available: [description]. People who have agreed to appear: [roles, no names].\nResult: a 6-shot storyboard for [30 to 60] seconds: type of shot, duration, action and on-screen text or voice-over.\nInstructions: vary the shots (wide, medium, close-up, detail, overhead, over-the-shoulder). Everything must be possible to film with a phone, with no drone or expensive equipment.\nAssess and adjust: check that the durations add up correctly and point out the hardest shot to film and a simpler alternative.\nWrite in English."
+  },
+  {
+    "title": "Voice-over script and on-screen text",
+    "category": "Audiovisual",
+    "module": 5,
+    "text": "Context: storyboard of the video for [brand]: [paste the shots].\nResult: the voice-over text (if there is one) and the on-screen text, shot by shot, for [duration] seconds.\nInstructions: short, spoken sentences, at a pace of about 2 words per second. No promises that can't be proven. End with a clear call to action.\nAssess and adjust: count the words per shot and tell me where the text is too long for the duration.\nWrite in English."
+  },
+  {
+    "title": "Shot list and shoot preparation",
+    "category": "Audiovisual",
+    "module": 5,
+    "text": "Context: I'm going to film the video for [brand] at [place] on [date]. Storyboard: [summary].\nResult: a filming checklist: equipment, phone battery and storage, permissions, light, sound, shots to film and extra shots.\nInstructions: include how to film steadily without a tripod and how to record clean sound. Remind me about written consent from the people who appear, and from parents for minors.\nAssess and adjust: point out the 3 things most often forgotten on a first shoot.\nWrite in English."
+  },
+  {
+    "title": "Simple animation ideas for a logo",
+    "category": "Audiovisual",
+    "module": 5,
+    "text": "Context: logo of [brand]: [description]. Personality: [3 words]. Free video editor on the phone, with keyframes.\nResult: 3 animation ideas of 1 to 2 seconds, described with keyframes (position, size, transparency at the start and the end).\nInstructions: subtle animations that respect the logo: no distorting, no spinning several times, no changing the colours.\nAssess and adjust: say which idea is easiest for a beginner and the mistake to avoid.\nWrite in English."
+  },
+  {
+    "title": "Background to combine with a real photo",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Context: brand [name], which sells [product], personality [3 words], palette [hex codes]. I'm going to place the real, cut-out photo of the product on top.\nResult: a [vertical 9:16 / square / horizontal 16:9] background scene, without the product, without people and without text.\nInstructions: describe the surface, the setting, the light (direction and time of day), the colours, and leave an empty space [position] for the product. Don't include logos or existing brands.\nAssess and adjust: after generating, tell me what I should check (made-up lettering, distorted objects, lighting that doesn't match my photo) and wait for my correction.\nWrite in English."
+  },
+  {
+    "title": "Illustration with a consistent style",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Context: brand [name], audience [audience]. I want a series of illustrations for [statuses, poster, catalogue]. Fixed style description: [style, line, colours, mood].\nResult: an illustration [format] showing [scene], in the style described.\nInstructions: repeat the fixed style description exactly. Stylised characters, without the face of any real person. Don't imitate a living artist's recognisable style.\nAssess and adjust: check hands, fingers and proportions. If there's a defect, I'll ask for a precise correction and we change only one thing at a time.\nWrite in English."
+  },
+  {
+    "title": "Improve my image request (CRIA Moment)",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Context: I wrote this image request: [paste the request]. The result had these problems: [describe].\nResult: my request rewritten with the 4 parts of CRIA — Visual Creation: Context, Result, Instructions, Assess and adjust.\nInstructions: add what was missing (composition, light, angle, colours, what must be kept, what I don't want). Don't change what the request is trying to do.\nAssess and adjust: explain in 3 lines what you changed and why, so I learn to write better requests.\nWrite in English."
+  },
+  {
+    "title": "Retouch without misleading",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Context: I have a real photo of [product] for [brand]. I want to [remove an element, change the background, extend the scene].\nResult: the instructions for the AI image-editing tool and the list of what must stay exactly the same.\nInstructions: the product must not change: colour, shape, size, quantity, label. Only the background or accidental elements can be altered.\nAssess and adjust: at the end, tell me how to compare the before and after and when I should add “image edited with AI”.\nWrite in English."
+  },
+  {
+    "title": "AI use statement",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Context: I created [number] visuals with [type of tool] for [brand]: [description of each one and where it will appear].\nResult: a short statement of use, to give to the client, and the label to put next to images that could mislead.\nInstructions: simple language: which tool, when, what for, what is real and what is generated. Remind me that the conditions for commercial use must be checked in the tool itself.\nAssess and adjust: point out if any of my visuals could be mistaken for a real photo of a product or a person.\nWrite in English."
+  },
+  {
+    "title": "Five campaign concepts (CRIA Moment)",
+    "category": "Campanhas",
+    "module": 7,
+    "text": "Context: brief: [brand or association], audience [audience], goal [concrete goal], message [message], duration [period], planned formats [list].\nResult: 5 different concepts, each with a concept sentence, a slogan of 5 words maximum and 3 image ideas.\nInstructions: the concepts must answer the brief and be achievable with a phone. No exaggerated promises. If the topic involves children, suggest images without recognisable children.\nAssess and adjust: for each concept, give its strong point and its risk. I'll choose using the brief, then ask for the adaptations.\nWrite in English."
+  },
+  {
+    "title": "The story in 5 images",
+    "category": "Campanhas",
+    "module": 7,
+    "text": "Context: campaign for [brand], concept [sentence], slogan [slogan].\nResult: a story in 5 images: situation, problem, change, result, invitation. For each image: what you see, the text on the image and the caption text.\nInstructions: short texts that are readable on a phone. The last image has a concrete call to action (when, where, how).\nAssess and adjust: check that the 5 images tell a single story and say which one is the weakest.\nWrite in English."
+  },
+  {
+    "title": "Adapt a piece to several formats",
+    "category": "Campanhas",
+    "module": 7,
+    "text": "Context: master piece of the [name] campaign: [description of the layout, colours, title, key image, logo].\nResult: the adaptation instructions for [post 1080 × 1350, status 9:16, A4 poster, horizontal banner].\nInstructions: for each format, say what stays the same and what changes (position of the title, cropping of the image, amount of text). Don't stretch the piece: rearrange it.\nAssess and adjust: for each format, point out the area where the text risks being covered or cut off.\nWrite in English."
+  },
+  {
+    "title": "Alt text for the pieces",
+    "category": "Campanhas",
+    "module": 7,
+    "text": "Context: campaign for [brand]. The pieces are: [describe each one: image and visible text].\nResult: an alt text of 1 or 2 sentences for each piece.\nInstructions: describe what the image shows and why it's there, without starting with “image of”. Include any text written on the image. Simple language.\nAssess and adjust: tell me if any piece relies only on colour to get information across, so I can fix it.\nWrite in English."
+  },
+  {
+    "title": "Portfolio introduction and personalised proposals (CRIA Moment)",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Context: I'm a beginner creator in [city]. My work: [short list, saying which are training exercises]. Two possible clients: [client 1: type of business and what I noticed]; [client 2: same]. My standard proposal: [paste].\nResult: a 5-line portfolio introduction and a personalised version of the proposal for each client.\nInstructions: don't make up figures, followers, results or work I haven't done. No promises of sales. A professional, friendly tone, short sentences.\nAssess and adjust: point out everything I need to confirm with the client before sending.\nWrite in English."
+  },
+  {
+    "title": "List of what to deliver for a job",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Context: I'm going to offer [service: simple identity, menu, photo shoot, promotional video, digital invitation] to [type of client].\nResult: a precise list of what's included, what's not included and the files delivered, with the format of each one.\nInstructions: language a small business owner can understand. Include the number of revision rounds and the deadline as blanks to fill in.\nAssess and adjust: point out the 2 things that often cause conflicts with clients if they're not in writing.\nWrite in English."
+  },
+  {
+    "title": "Break down the hours before calculating the price",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Context: I'm going to calculate the price of [service] with the portal's price calculator: price = (hours × hourly rate + costs) ÷ (1 − margin).\nResult: the list of tasks for the job with an estimate of hours for a beginner, and the list of costs not to forget.\nInstructions: include meetings, travel, revisions and preparing the files. Don't suggest a market price: the figures are mine.\nAssess and adjust: tell me which tasks beginners often forget and remind me to check the sum in the calculator.\nWrite in English."
+  },
+  {
+    "title": "Explain usage rights to the client",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Context: I'm going to deliver [list of files] to [client]. I used [free-licence fonts, music from an app's library, AI-generated images, my own photos].\nResult: a simple paragraph explaining to the client what they can do with the files, where, for how long, and what they can't do.\nInstructions: mention that fonts, music and third-party images follow their own licences and that AI images depend on the tool's terms. Ask permission to show the work in my portfolio.\nAssess and adjust: remind me that this doesn't replace legal advice and point out what I need to confirm.\nWrite in English."
+  },
+  {
+    "title": "Reply to a revision request",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Context: the client [type] approved the brief and has now asked for: [paste the corrections]. The agreement includes [number] rounds of revisions; this is round [number].\nResult: a polite reply that separates the included corrections from changes of direction to be quoted separately.\nInstructions: calm, professional tone. Thank them, confirm what you'll do and the deadline, and explain the change of direction without blaming the client.\nAssess and adjust: check that the reply doesn't promise anything that isn't in the agreement.\nWrite in English."
+  }
+]

@@ -1,0 +1,306 @@
+[
+  {
+    "slug": "olhar-criativo-e-direcao-artistica",
+    "title": "Regard créatif et direction artistique",
+    "hook": "Deux gâteaux identiques, deux images différentes. L'un a l'air fait maison, l'autre semble sortir d'une pâtisserie chère. La différence, ce n'est pas le gâteau. Aujourd'hui, tu vas apprendre à voir ce qui sépare une création amateur d'une création professionnelle, et à expliquer pourquoi.",
+    "competency": "Analyser une création, construire un moodboard et un brief créatif",
+    "objectives": [
+      "Reconnaître les 5 règles de base de toute création visuelle : hiérarchie, contraste, alignement, proximité et espace négatif",
+      "Analyser une création en 4 étapes et justifier la critique avec les règles, sans s'arrêter à « j'aime » ou « je n'aime pas »",
+      "Expliquer comment l'image change la valeur que le client donne à un produit",
+      "Construire un moodboard de 9 références à la licence connue et justifier les choix",
+      "Rédiger un brief créatif complet avant de créer quoi que ce soit"
+    ],
+    "process": "Observer → Appliquer les 5 règles → Relier à l'objectif → Chercher des références → Moodboard → Brief créatif",
+    "deliverable": "Dossier de direction artistique",
+    "sequences": [
+      {
+        "title": "1.1 Pourquoi certaines créations ont l'air professionnelles et d'autres non",
+        "description": "Gabriela montre deux photos du même gâteau de Doces da Mana Teresa : l'une a l'air faite maison, l'autre semble venir d'une pâtisserie chère. Elle explique ce qu'est la direction artistique et comment l'image change le prix que le client trouve juste.",
+        "durationSec": 150
+      },
+      {
+        "title": "1.2 Les règles qu'on voit partout",
+        "description": "Hiérarchie, contraste, alignement, proximité et espace négatif, montrés sur un téléphone générique avec des comparaisons avant/après d'affiches et de publications fictives. Gabriela analyse une création en 4 étapes.",
+        "durationSec": 180
+      },
+      {
+        "title": "1.3 Références et moodboard",
+        "description": "Quatre univers visuels : luxe, jeunesse, technologie et identité culturelle africaine contemporaine. Cas complémentaire : le moodboard du Salão Bela Trança. Moment CRIA : Gabriela demande à l'IA trois directions d'univers visuel et en choisit une, en la justifiant avec les règles.",
+        "durationSec": 240
+      },
+      {
+        "title": "1.4 Le brief créatif",
+        "description": "Les questions à poser au client avant de créer : marque, public, objectif, création, format, destination, obligatoire et interdit. Gabriela remplit le brief de Mana Teresa. Mission : ton dossier de direction artistique.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### Pourquoi certaines créations ont l'air professionnelles\nDeux gâteaux identiques, deux photos différentes. La différence est dans les choix : la lumière, le fond, le cadrage, les couleurs, l'espace autour. Un créateur ne « fait pas joli » : il décide, et il sait expliquer pourquoi.\n\nOn appelle ce travail la **direction artistique** : imaginer l'univers visuel d'une marque (couleurs, lumière, ambiance, typographie, style des photos) et veiller à ce que toutes les créations le respectent. L'image change la **valeur perçue**, le prix que le client trouve juste avant même de goûter : une photo sombre fait paraître bon marché un bon gâteau.\n\n### Les 5 règles qu'on voit partout\n| Règle | Ce que ça veut dire | La question à se poser |\n|---|---|---|\n| Hiérarchie | Le plus important se voit en premier : plus grand, plus fort, plus isolé | Qu'est-ce que je vois en premier, en deuxième, en troisième ? |\n| Contraste | Une différence nette entre clair et foncé, grand et petit | Le texte se lit-il sur un petit écran, au soleil ? |\n| Alignement | Les éléments suivent des lignes invisibles | Les textes commencent-ils tous sur la même ligne ? |\n| Proximité | Ce qui va ensemble reste ensemble | Le prix est-il à côté du bon produit ? |\n| Espace négatif | L'espace vide autour des éléments | La création respire-t-elle ou est-elle serrée ? |\n\n### Analyser une création en 4 étapes\n1. **Décris sans juger** : ce que tu vois et dans quel ordre ton œil le parcourt.\n2. **Applique les 5 règles** : pour chacune, est-ce que ça marche ou pas, et pourquoi.\n3. **Relie à l'objectif** : la création sert-elle ce que la marque veut vendre, et à qui ?\n4. **Propose une amélioration concrète** qu'on peut faire tout de suite.\n\n« Je n'aime pas » n'est pas une critique. « Le prix se perd parce qu'il a la même taille que le reste du texte », si.\n\n### Références et moodboard\nUne **référence** est une image qui montre une idée : une lumière, une couleur, une ambiance, un type de lettre. Un **moodboard** (planche d'ambiance) réunit 9 références sur une seule page pour montrer la direction avant de créer. Quatre univers pour entraîner ton regard :\n- **Luxe** : beaucoup d'espace vide, peu de couleurs, lettres fines, lumière douce.\n- **Jeunesse** : couleurs vives, mouvement, gros texte, angles audacieux.\n- **Technologie** : lignes épurées, bleus et gris, écrans, formes géométriques.\n- **Identité culturelle africaine contemporaine** : motifs, tissus, couleurs de la terre et couleurs vives, personnes et lieux d'aujourd'hui, sans tomber dans le cliché ni copier le travail d'un artiste.\n\nLes références servent à inspirer, pas à copier. Note l'origine de chaque image (auteur, lien). Le moodboard est un document de travail entre toi et le client : tu ne le publies pas comme si c'était le tien.\n\n### Le brief créatif\nC'est le résumé écrit de la demande, approuvé par le client avant que tu commences : marque, public, objectif, création, format et destination (écran ou impression), message principal, obligatoire, interdit, délai et budget. Sans brief, le client demande des retouches sans fin. Utilise le modèle « Brief créatif » du Creative Kit.\n\n### Moment CRIA — Création visuelle\n| Lettre | Ce qu'il faut dire à l'IA |\n|---|---|\n| C — Contexte | Marque, produit, public, objectif commercial, références |\n| R — Résultat | Affiche, photo, publicité, illustration ; format et destination |\n| I — Instructions | Sujet, composition, lumière, couleurs, angle, ambiance, textures, ce qui doit être préservé |\n| A — Évaluer et ajuster | Fidélité au produit réel, défauts, corrections, nouvelle version |\n\nDonne à l'IA le brief de Mana Teresa et demande trois directions d'univers visuel différentes, chacune avec 5 mots, 3 couleurs et un type de photo. Choisis-en une et justifie-la avec le brief et les 5 règles. La décision t'appartient, pas à l'IA.\n\n### Droits et éthique\n- Une image visible sur internet n'est pas libre. Dans une création finale, utilise tes propres photos ou des images sous licence libre.\n- Ne copie jamais le nom, le logo ou le style reconnaissable d'une autre marque.\n\n### Pas à pas sur le téléphone\n**Monter un moodboard de 9 références dans Canva**\n1. Ouvre Canva et crée un design carré ou au format A4.\n2. Cherche dans les éléments une grille de 3 × 3 et insère-la sur la page.\n3. Fais glisser une référence dans chaque case : tes propres photos ou des images de la bibliothèque dont la licence est indiquée.\n4. Sous la grille, ajoute 3 à 5 carrés de couleur et écris le nom de 2 polices.\n5. Écris 3 mots qui résument l'univers (par exemple : « fait maison, chaleureux, festif »).\n6. Exporte en PNG pour partager ou en PDF pour présenter.\n\nPour économiser tes données, garde les liens des références dans une note au lieu de télécharger des dizaines d'images.\n\n> Étapes rédigées en décembre 2026. Les applications changent : si un bouton n'est pas au même endroit, cherche la fonction sous un autre nom.\n\nSituations et valeurs fictives et illustratives."
+  },
+  {
+    "slug": "identidade-visual-e-branding",
+    "title": "Identité visuelle et branding",
+    "hook": "Mana Teresa utilise cinq couleurs et trois typographies différentes. Personne ne reconnaît ses publications. Aujourd'hui, tu vas apprendre à construire une identité simple et cohérente, qu'on reconnaît en une seconde.",
+    "competency": "Créer l'identité simple et cohérente d'une marque",
+    "objectives": [
+      "Définir le positionnement et la personnalité d'une marque en quelques mots",
+      "Construire une palette de 3 à 5 couleurs cohérente et assez contrastée pour être lisible",
+      "Associer deux polices sous licence libre, l'une pour les titres et l'autre pour le texte",
+      "Créer un logo simple, lisible en petit, en 3 versions",
+      "Tout résumer dans un mini guide de marque qu'une autre personne peut suivre"
+    ],
+    "process": "Positionnement → Personnalité → Palette → Contraste → Polices → Logo → Mini guide de marque",
+    "deliverable": "Mini guide de marque",
+    "sequences": [
+      {
+        "title": "2.1 Positionnement et personnalité",
+        "description": "Gabriela montre les publications de Mana Teresa, chacune avec des couleurs et des typographies différentes. Elle explique ce qu'est une marque, le positionnement en une phrase et la personnalité en 3 mots.",
+        "durationSec": 150
+      },
+      {
+        "title": "2.2 Théorie des couleurs et contraste",
+        "description": "Couleur principale, secondaire et d'accent, la règle 60-30-10 et le contraste entre le texte et le fond. Cas complémentaire : l'identité sobre de Frio Certo pour ses clients professionnels. Moment CRIA : générer des palettes à partir du moodboard et vérifier le contraste soi-même.",
+        "durationSec": 240
+      },
+      {
+        "title": "2.3 Typographie et logo simple",
+        "description": "Les familles de lettres, comment associer deux polices sous licence libre et comment dessiner un logo simple dans Canva sans copier personne. Comparaison avant/après de trois logos fictifs.",
+        "durationSec": 180
+      },
+      {
+        "title": "2.4 Le mini guide de marque et la cohérence",
+        "description": "Réunir positionnement, palette, polices, logo et exemples d'utilisation sur une page. Gabriela applique le guide à trois publications de Mana Teresa. Mission : ton mini guide de marque.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### Ce qu'est une marque\nUne marque, ce n'est pas seulement un logo. C'est l'idée que les gens gardent d'une activité : ce qu'elle vend, à qui, avec quel style. L'**identité visuelle** est la partie qui se voit : logo, couleurs, typographie, style des photos. Quand chaque publication utilise des couleurs et des lettres différentes, comme celles de Mana Teresa, la marque ne reste jamais en mémoire.\n\n### Positionnement et personnalité\nLe **positionnement** dit la place de la marque dans la tête du client, en une phrase :\nPour [public], [marque] est [quoi] qui [différence].\nExemple fictif : « Pour les familles de Viana, Doces da Mana Teresa est la pâtisserie de fête au goût fait maison, livrée le jour même. »\n\nLa **personnalité** se résume en 3 mots qui guident tous les choix visuels. « Familiale, chaleureuse, festive » appelle des couleurs chaudes et des lettres rondes. « Fiable, technique, rapide », comme chez Frio Certo, appelle des bleus, des gris et des lettres droites et sobres.\n\n### Théorie des couleurs et contraste\nUne palette simple a 3 à 5 couleurs :\n- **Couleur principale** : celle qu'on associe à la marque.\n- **Couleur secondaire** : elle accompagne la principale.\n- **Couleur d'accent** : seulement pour ce qui doit sauter aux yeux (prix, bouton, appel à l'action).\n- **Deux couleurs neutres** : une claire et une foncée pour les fonds et les textes.\n\nLa **règle 60-30-10** aide à équilibrer : environ 60 % de couleur dominante, 30 % de secondaire, 10 % d'accent. C'est un point de départ, pas une loi.\n\nChaque couleur a un **code hexadécimal**, un # suivi de 6 lettres ou chiffres (par exemple #7A3E2B). C'est ce code qui garantit que la même couleur apparaît sur toutes les créations.\n\nLe **contraste** est la différence de luminosité entre le texte et le fond. Un texte jaune sur blanc ne se lit pas, surtout au soleil. Les vérificateurs de contraste gratuits donnent un rapport : pour un petit texte, vise au moins 4,5 pour 1 ; pour les grands titres, au moins 3 pour 1.\n\n### Typographie\n| Famille | Aspect | Ce qu'elle transmet |\n|---|---|---|\n| Avec empattements | Petits « pieds » au bout des lettres | Tradition, élégance |\n| Sans empattements | Lettres nettes, sans pieds | Modernité, clarté |\n| Manuscrite | Semble écrite à la main | Proximité, fête ; seulement pour des mots courts |\n\nUtilise au maximum deux polices : une pour les titres, une pour le texte. Choisis-les dans des bibliothèques sous licence libre et vérifie que la licence autorise l'usage commercial.\n\n### Le logo simple\nUn bon logo de débutant est simple : le nom dans une police bien choisie, éventuellement avec un petit symbole. Teste-le ainsi : se lit-il à la taille d'un ongle ? Fonctionne-t-il en une seule couleur ? Prépare 3 versions :\n1. **Principale**, en couleurs.\n2. **Compacte**, seulement le symbole ou les initiales, pour la photo de profil.\n3. **Monochrome**, noire ou blanche, pour les fonds foncés, les tampons et l'impression bon marché.\n\nNe copie jamais le nom, le logo ou le style reconnaissable d'une autre marque, et n'utilise pas d'icône sans licence. Un logo copié peut obliger le client à tout changer.\n\n### Le mini guide de marque\nUne ou deux pages que n'importe qui peut suivre : positionnement, personnalité, palette avec les codes, les deux polices, les 3 versions du logo, ce qu'il faut faire et ne pas faire, et 2 exemples d'utilisation. Utilise le modèle « Guide de marque » du Creative Kit.\n\n### Moment CRIA\nDécris ton moodboard et la personnalité de la marque à l'IA et demande 3 palettes de 5 couleurs avec les codes hexadécimaux. Ensuite, vérifie toi-même le contraste de chaque paire texte/fond dans un vérificateur gratuit. L'IA se trompe souvent sur les contrastes : la vérification, c'est ton travail.\n\n### Pas à pas sur le téléphone\n**Enregistrer la palette et les polices de la marque dans Canva**\n1. Crée un design vierge et nomme-le « Guide — nom de la marque ».\n2. Dessine 5 carrés et touche chacun pour changer la couleur : tape le code hexadécimal dans le champ de couleur.\n3. Écris sous chaque carré son code et son rôle (principale, secondaire, accent, neutres).\n4. Écris un titre et un paragraphe avec les deux polices choisies.\n5. Si ta version gratuite n'enregistre pas de kit de marque, duplique cette page au début de chaque nouveau design.\n\n**Vérifier le contraste**\n1. Ouvre un vérificateur de contraste gratuit dans le navigateur.\n2. Colle le code de la couleur du texte et celui de la couleur du fond, puis lis le rapport indiqué.\n\n> Étapes rédigées en décembre 2026. Les applications changent : si un bouton n'est pas au même endroit, cherche la fonction sous un autre nom.\n\nSituations et valeurs fictives et illustratives."
+  },
+  {
+    "slug": "design-grafico-profissional",
+    "title": "Design graphique professionnel",
+    "hook": "Le client a demandé le logo pour l'imprimer sur une bâche. Il a reçu une capture d'écran. La bâche est sortie floue. Aujourd'hui, tu vas apprendre à composer des créations lisibles et à toujours livrer le bon fichier pour le bon endroit.",
+    "competency": "Composer des créations lisibles et livrer les bons fichiers",
+    "objectives": [
+      "Composer une création avec une grille, des marges et de l'espace négatif",
+      "Créer une affiche, un menu ou catalogue simple et une publication avec la même identité",
+      "Détourer un produit et l'intégrer sans changer ce qu'il est",
+      "Choisir le bon format : JPG, PNG, PDF, SVG, avec ou sans transparence",
+      "Préparer une création pour l'impression : résolution, marges de sécurité et fond perdu"
+    ],
+    "process": "Brief → Format et destination → Grille et marges → Hiérarchie → Image → Texte → Vérification → Export",
+    "deliverable": "Collection graphique",
+    "sequences": [
+      {
+        "title": "3.1 Grille et composition",
+        "description": "Gabriela montre la bâche floue et reprend depuis le début : marges, colonnes, règle des tiers et espace négatif, avec des comparaisons avant/après sur un téléphone générique.",
+        "durationSec": 150
+      },
+      {
+        "title": "3.2 Affiche, menu et publication",
+        "description": "L'ordre de lecture d'une affiche, l'organisation d'un menu aux prix alignés et l'adaptation en publication. Cas complémentaire : le menu de Sabores do Kwanza. Moment CRIA : écrire et tester les textes courts de chaque création.",
+        "durationSec": 240
+      },
+      {
+        "title": "3.3 Détourer et intégrer un produit",
+        "description": "Photographier pour mieux détourer, supprimer le fond, ajouter une ombre douce et monter un catalogue simple pour Pano e Estilo, sans changer le produit réel.",
+        "durationSec": 150
+      },
+      {
+        "title": "3.4 Formats de fichier, écran et impression",
+        "description": "JPG, PNG, PDF, SVG, transparence, résolution et fond perdu expliqués avec des exemples. Gabriela prépare à nouveau la bâche, cette fois correctement. Mission : ta collection graphique.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### Grille et composition\nUne création professionnelle a l'air simple parce qu'elle est organisée. Trois outils :\n- **Marges** : une bande vide autour de la création où tu ne mets pas de texte. Sur une publication de 1080 px, laisse au moins 60 à 80 px de chaque côté.\n- **Grille** : des colonnes invisibles qui alignent les éléments. Pour commencer, 2 ou 3 colonnes suffisent.\n- **Règle des tiers** : divise la création en 3 × 3 et place l'élément principal sur l'un des croisements.\n\nL'**espace négatif** n'est pas de l'espace perdu : c'est ce qui laisse l'œil se reposer et fait ressortir l'essentiel.\n\n### Affiche, menu et publication\nUne affiche se lit en 3 secondes, de loin. Ordre de lecture :\n1. **Titre** court (quoi).\n2. **Image** forte (le produit ou la situation).\n3. **Information** essentielle (quand, où, prix).\n4. **Appel à l'action** (comment commander ou participer) et logo.\n\nUn menu s'organise par catégories, avec les noms à gauche et les prix alignés à droite, dans la même colonne. Un catalogue d'une page montre 4 à 6 produits avec le même fond, la même taille et les mêmes informations. Une publication reprend l'identité de l'affiche, mais avec moins de texte : sur un téléphone, personne ne lit un paragraphe dans une image.\n\n### Détourer et intégrer un produit\n**Détourer**, c'est séparer le produit de son fond pour le placer sur un autre fond. Pour bien détourer :\n- Photographie le produit sur un fond uni, d'une couleur différente de celle du produit.\n- Utilise un outil gratuit de suppression d'arrière-plan : certains éditeurs photo et assistants IA le font. Dans Canva, cette fonction peut être réservée à la version payante.\n- Vérifie les contours (fibres d'un tissu, bords d'un gâteau) et corrige avec la gomme.\n- Ajoute une ombre douce en dessous, pour que le produit n'ait pas l'air de flotter.\n\nLe produit détouré doit rester identique au réel : même couleur, même forme, même taille relative.\n\n### Formats de fichier\n| Format | Pour quoi | Attention |\n|---|---|---|\n| JPG | Photos, publications | Pas de transparence ; perd en qualité s'il est enregistré de nombreuses fois |\n| PNG | Logos et créations pour écran | Accepte la **transparence** (fond invisible) |\n| PDF | Impression, menus, documents | Garde des textes nets ; choisis l'option impression |\n| SVG | Logos qui seront agrandis | Fichier **vectoriel** : dessiné avec des lignes et des formes, il s'agrandit sans perdre en qualité |\n\nToutes les versions gratuites n'exportent pas en SVG. Dans ce cas, livre un grand PNG avec transparence et un PDF pour l'impression, et explique-le au client.\n\n### Écran et impression\n- La **résolution** est la quantité de points (pixels) d'une image. Pour l'écran, 1080 px de large suffisent. Pour l'impression, compte 300 points par pouce : un A4 a besoin d'environ 2480 × 3508 px.\n- Une capture d'écran a peu de résolution : elle ne sert jamais pour imprimer.\n- Le **fond perdu** est une bande en plus, généralement de 3 mm, autour d'une création imprimée avec un fond en couleur. L'imprimeur coupe dans cette bande, et ainsi il ne reste pas de liseré blanc.\n- La **marge de sécurité** est la bande intérieure où tu ne mets pas de texte, pour que rien d'important ne soit coupé.\n\n| Destination | Dimensions habituelles |\n|---|---|\n| Publication carrée | 1080 × 1080 px |\n| Publication verticale | 1080 × 1350 px |\n| Story ou statut | 1080 × 1920 px |\n| Feuille A4 | 210 × 297 mm |\n\n### Moment CRIA\nDonne à l'IA le brief et la création (affiche, menu ou publication) et demande 5 titres de 5 mots maximum et 3 appels à l'action. Teste les meilleurs sur la création, à la taille réelle de l'écran du téléphone, et coupe ce qui ne se lit pas.\n\n### Pas à pas sur le téléphone\n**Préparer une affiche A4 pour l'impression dans Canva**\n1. Crée un design aux dimensions 210 × 297 mm.\n2. Dans les options d'affichage, active les règles, les marges et le fond perdu, s'ils sont disponibles.\n3. Étends les images de fond jusqu'à la limite du fond perdu et garde les textes à l'intérieur des marges.\n4. Exporte en PDF pour l'impression, avec traits de coupe et fond perdu si l'imprimeur les demande.\n5. Pour l'écran, exporte la même création en PNG ou JPG.\n\n**Donner des noms clairs aux fichiers**\n- Exemple : « ManaTeresa_affiche_A4_impression.pdf », « ManaTeresa_logo_transparent.png ».\n\n> Étapes rédigées en décembre 2026. Les applications changent : si un bouton n'est pas au même endroit, cherche la fonction sous un autre nom.\n\nSituations et valeurs fictives et illustratives."
+  },
+  {
+    "slug": "fotografia-e-edicao-profissional",
+    "title": "Photographie et retouche professionnelle",
+    "hook": "Une fenêtre, un carton blanc et un téléphone. C'est tout ce qu'il te faut pour un studio. Aujourd'hui, tu vas apprendre à photographier des produits, des plats et des portraits en lumière naturelle, et à retoucher sans jamais tromper le client.",
+    "competency": "Photographier des produits, des plats et des portraits dans un studio improvisé et retoucher avec sobriété",
+    "objectives": [
+      "Monter un studio improvisé avec une fenêtre, un fond uni et un carton blanc",
+      "Maîtriser la lumière, l'exposition, la mise au point et la balance des blancs avec le téléphone",
+      "Choisir le bon angle pour un produit, un plat et un portrait",
+      "Diriger une personne avec respect et obtenir son autorisation écrite",
+      "Retoucher avec sobriété et de façon ciblée, sans changer le produit réel"
+    ],
+    "process": "Plan de la séance → Studio et lumière → Exposition, mise au point et blancs → Angles → Prise de vue → Sélection → Retouche → Livraison",
+    "deliverable": "Série photographique",
+    "sequences": [
+      {
+        "title": "4.1 Le studio improvisé et la lumière naturelle",
+        "description": "Gabriela monte un studio à côté d'une fenêtre avec un carton fin et un carton blanc, et montre la différence entre lumière directe, lumière douce et flash sur les gâteaux de Mana Teresa.",
+        "durationSec": 150
+      },
+      {
+        "title": "4.2 Exposition, mise au point, balance des blancs et angles",
+        "description": "Toucher pour faire la mise au point, régler l'exposition, éviter les lumières mélangées et choisir l'angle : de face, à 45 degrés ou de dessus. Moment CRIA : préparer avec l'IA le plan de la séance, avec la liste des plans, les accessoires et la lumière.",
+        "durationSec": 210
+      },
+      {
+        "title": "4.3 Produit, plat et portrait",
+        "description": "Photographier un plat de Sabores do Kwanza et un portrait au Salão Bela Trança, avec une autorisation écrite. Comment diriger une personne sans la mettre mal à l'aise.",
+        "durationSec": 180
+      },
+      {
+        "title": "4.4 Retouche et correction",
+        "description": "Redresser, recadrer, corriger la lumière et les couleurs, effacer une miette, mais ne jamais changer le produit ni le corps de quelqu'un. Comparaison avant/après. Mission : ta série photographique.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### Le studio improvisé\nTu n'as pas besoin de matériel cher. Il te faut :\n- **Une fenêtre** avec la lumière du jour, sans soleil direct (ou avec un rideau fin qui adoucit le soleil).\n- **Un fond uni** : un carton fin courbé entre la table et le mur, un tissu repassé, une planche en bois.\n- **Un carton blanc** (carton fin, polystyrène, feuille A3) qui sert de **réflecteur** : placé du côté opposé à la fenêtre, il renvoie la lumière et éclaircit les ombres.\n- **Un support** pour le téléphone : une pile de livres, un verre, un trépied pas cher si tu en as un.\n\nÉteins le flash. Éteins les lampes de la pièce : mélanger la lumière jaune des lampes et la lumière bleutée de la fenêtre donne des couleurs étranges. Nettoie l'objectif avec un chiffon doux avant de commencer.\n\n### Exposition, mise au point et balance des blancs\n- L'**exposition** est la quantité de lumière que reçoit la photo. Trop : les blancs sont « brûlés », sans détail. Pas assez : l'image est sombre et granuleuse.\n- La **mise au point** est la zone nette de l'image. Touche l'écran sur le produit pour que le téléphone fasse la mise au point à cet endroit ; sur la plupart des téléphones, tu fais ensuite glisser ton doigt vers le haut ou vers le bas pour régler l'exposition.\n- La **balance des blancs** est l'équilibre des couleurs pour qu'un blanc paraisse blanc, et non jaune ou bleu. Le meilleur moyen de la réussir est d'utiliser une seule source de lumière.\n\nÉvite le zoom numérique : rapproche-toi du produit. Active la grille de l'appareil photo dans les réglages pour aligner l'horizon et appliquer la règle des tiers.\n\n### Les angles\n| Sujet | Angle | Pourquoi |\n|---|---|---|\n| Bouteilles, gâteaux hauts, vêtements | De face, à hauteur du produit | Montre la hauteur et la forme |\n| Plats, boissons en verre | À environ 45 degrés | Comme quelqu'un assis à table |\n| Plats plats, ensembles | De dessus (vue zénithale) | Montre tout et crée des compositions |\n| Textures, détails | Très près (gros plan) | Montre la qualité |\n\n### Produit, plat et portrait\n- **Produit** : propre, sans poussière, étiquettes droites. Photographie plusieurs positions et un détail.\n- **Plat** : sers-le chaud et photographie vite. Essuie le bord de l'assiette. Un ou deux accessoires (couverts, serviette), pas plus.\n- **Portrait** : la personne près de la fenêtre, de profil ou face à la lumière, avec un fond simple. Parle avec elle, montre-lui les photos, demande de petits changements : « tourne un peu les épaules », « regarde vers la fenêtre ». Ne touche jamais la personne sans lui demander.\n\n### Autorisation et éthique\n- Demande une **autorisation écrite** à chaque personne reconnaissable avant d'utiliser son image. Utilise le modèle « Autorisation d'image » du Creative Kit.\n- Ne photographie jamais de mineurs pour une marque sans l'autorisation écrite des parents ou du responsable légal.\n- La retouche ne change jamais le produit réel : ni la couleur, ni la taille, ni la quantité. Sur un portrait, ne change pas la forme du corps ni la couleur de la peau.\n\n### Retouche et correction\nOrdre de travail, avec un éditeur photo gratuit :\n1. **Redresser et recadrer** le cadrage.\n2. **Lumière** : luminosité et contraste, avec modération.\n3. **Couleur** : température (plus chaude ou plus froide) jusqu'à ce que les blancs paraissent blancs ; saturation légère.\n4. **Retouche ciblée** : effacer une miette, une tache sur la table, un fil qui dépasse. Seulement ce qui est accidentel.\n5. **Cohérence** : applique les mêmes réglages à toute la série, pour que les 6 photos semblent venir de la même séance.\n\nUne bonne retouche ne se remarque pas. Compare toujours avec l'original : si le produit paraît différent de ce que le client va recevoir, tu es allé trop loin.\n\n### Moment CRIA\nDonne à l'IA le brief et le produit et demande le plan de la séance : une liste de 8 plans avec l'angle et les accessoires, l'heure de la journée où ta fenêtre a la meilleure lumière, et la liste du matériel. Corrige ce que tu n'as pas et ce qui n'a pas de sens dans ton espace.\n\n### Pas à pas sur le téléphone\n**Avant de déclencher**\n1. Dans les réglages de l'appareil photo, active la grille et désactive le flash.\n2. Touche le produit pour faire la mise au point et fais glisser ton doigt pour régler l'exposition.\n3. Prends 3 photos de chaque plan : tu choisiras après.\n\n**Retoucher dans un éditeur photo gratuit (par exemple Snapseed)**\n1. Ouvre la photo et cherche l'outil pour recadrer et redresser.\n2. Dans l'outil de réglage de l'image, modifie la luminosité, le contraste, la saturation et la chaleur (température).\n3. Utilise l'outil de correction localisée pour effacer les petits défauts en touchant dessus.\n4. Exporte une copie : l'original reste enregistré.\n\n> Étapes rédigées en décembre 2026. Les applications changent : si un bouton n'est pas au même endroit, cherche la fonction sous un autre nom.\n\nSituations et valeurs fictives et illustratives."
+  },
+  {
+    "slug": "producao-audiovisual-e-motion-design",
+    "title": "Production audiovisuelle et motion design",
+    "hook": "Une bonne vidéo de 30 secondes se décide avant d'appuyer sur « enregistrer ». Aujourd'hui, tu vas apprendre le processus de production, le langage des plans et les gestes de montage qui donnent à une vidéo un air professionnel.",
+    "competency": "Concevoir, filmer, monter et animer une vidéo courte",
+    "objectives": [
+      "Suivre le processus en 6 étapes : concept, préproduction, tournage, montage, postproduction et livraison",
+      "Utiliser les types de plans : plan d'ensemble, plan moyen, gros plan, très gros plan, plongée verticale et par-dessus l'épaule",
+      "Filmer de façon stable, avec une lumière et un son propres",
+      "Monter avec du rythme, corriger la couleur, sous-titrer et animer un texte et un logo",
+      "Exporter et compresser la vidéo pour la bonne destination"
+    ],
+    "process": "Concept → Script et storyboard → Tournage → Montage → Couleur, son et sous-titres → Motion simple → Export",
+    "deliverable": "Vidéo promotionnelle",
+    "sequences": [
+      {
+        "title": "5.1 Concept, script et storyboard",
+        "description": "Gabriela présente les 6 étapes de la production et transforme une idée pour Sabores do Kwanza en concept, en script et en storyboard. Moment CRIA : une idée transformée en storyboard de 6 plans avec durée et texte.",
+        "durationSec": 210
+      },
+      {
+        "title": "5.2 Les plans et le tournage",
+        "description": "Les 6 types de plans montrés dans la cuisine de Sabores do Kwanza, comment filmer de façon stable sans trépied, avec la lumière d'une fenêtre et un son propre, et pourquoi toujours filmer plus que nécessaire.",
+        "durationSec": 180
+      },
+      {
+        "title": "5.3 Montage, couleur et son",
+        "description": "Couper avec du rythme, ordonner les plans, harmoniser les couleurs et équilibrer la voix et la musique autorisée, dans un éditeur vidéo gratuit sur un téléphone générique.",
+        "durationSec": 150
+      },
+      {
+        "title": "5.4 Sous-titres, motion simple et export",
+        "description": "Corriger les sous-titres automatiques, animer un titre et un logo avec deux images clés, exporter et compresser. Mission : ta vidéo promotionnelle.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### Les 6 étapes d'une production\n1. **Concept** : l'idée de la vidéo en une phrase. Exemple fictif : « Le plat du jour de Sabores do Kwanza, de la marmite à la table, en 30 secondes. »\n2. **Préproduction** : script, storyboard, liste des plans, lieu, heure, autorisations, matériel.\n3. **Tournage** : enregistrer tous les plans prévus, et quelques-uns en plus.\n4. **Montage** : choisir, ordonner et couper les plans.\n5. **Postproduction** : couleur, son, sous-titres, titres et animations.\n6. **Livraison** : exporter dans le bon format et livrer au client.\n\n### Script et storyboard\nLe **script** écrit ce qu'on entend et ce qu'on lit : la voix, les textes à l'écran, la musique. Le **storyboard** montre ce qu'on voit, plan par plan : un dessin simple ou une description, avec la durée et le texte de chaque plan. Un storyboard de 6 plans pour 30 secondes donne environ 5 secondes par plan.\n\n### Les plans\n| Plan | Ce qu'il montre | Pour quoi |\n|---|---|---|\n| Plan d'ensemble | Le lieu entier | Situer : où sommes-nous |\n| Plan moyen | Une personne de la taille vers le haut | Montrer une action, une conversation |\n| Gros plan | Un visage ou un produit qui remplit l'écran | Émotion, attention |\n| Très gros plan | Une toute petite partie : la sauce, une couture | Qualité, envie |\n| Plongée verticale | Vu d'en haut, à la verticale | Tables, mains au travail |\n| Par-dessus l'épaule | La scène vue derrière quelqu'un | Mettre le spectateur à la place de la personne |\n\nVarier les plans donne du rythme. Trois plans d'ensemble à la suite, c'est ennuyeux.\n\n### Bien filmer avec le téléphone\n- **Orientation** : décide avant. Vertical pour les statuts et les vidéos courtes ; horizontal pour les écrans et les présentations.\n- **Stabilité** : tiens le téléphone à deux mains, coudes contre le corps, ou pose-le sur un meuble. Bouge lentement.\n- **Lumière** : la même qu'au module 4. Face à la fenêtre, jamais dos à elle.\n- **Son** : enregistre dans un endroit calme, loin de la rue et des ventilateurs, avec le téléphone près de la personne qui parle. Des écouteurs avec micro aident déjà beaucoup.\n- Filme chaque plan pendant au moins 5 secondes, et commence à enregistrer 2 secondes avant l'action.\n\n### Montage, couleur et son\n- **Rythme** : des plans de 2 à 4 secondes dans une vidéo promotionnelle. Coupe dès que l'idée est comprise.\n- **Couleur** : harmonise la température des plans pour qu'ils semblent filmés le même jour.\n- **Son** : la voix claire d'abord ; la musique reste basse sous la voix.\n- **Musique** : seulement avec une licence. Utilise la bibliothèque de l'application et vérifie que l'usage commercial est autorisé.\n\n### Sous-titres et motion simple\nBeaucoup de gens regardent les vidéos sans le son : sous-titre toujours. Les sous-titres automatiques se trompent sur les noms et les mots angolais, alors corrige-les ligne par ligne.\n\nLe **motion design**, c'est donner du mouvement à des textes et des formes. Pour commencer, il suffit d'animer un titre et le logo avec des **images clés** : des repères dans le temps où tu dis « ici le logo est petit et invisible » et « une seconde après, il est grand et visible ». L'application calcule le mouvement entre les deux.\n\n### Exporter et compresser\nExporte en MP4, en résolution 1080p et à 30 images par seconde : ça suffit pour presque tous les usages. **Compresser**, c'est réduire le poids du fichier pour l'envoyer plus vite. Vérifie si la version gratuite ajoute un filigrane ou une fin avec le logo de l'application, et ne l'enlève que si les conditions le permettent.\n\n### Droits\nAutorisation écrite des personnes qui apparaissent ; jamais de mineurs sans l'autorisation des parents ; musique et images seulement avec une licence.\n\n### Moment CRIA\nDonne à l'IA le concept et le brief et demande un storyboard de 6 plans, avec le type de plan, la durée, l'action et le texte à l'écran. Vérifie que tout peut être filmé par toi, avec ton téléphone, dans le lieu réel.\n\n### Pas à pas sur le téléphone\n**Monter dans un éditeur vidéo gratuit (par exemple CapCut ou VN)**\n1. Crée un projet et choisis le format (9:16 vertical ou 16:9 horizontal).\n2. Importe les plans dans l'ordre du storyboard.\n3. Touche chaque plan et coupe le début et la fin ; divise un plan en deux pour en retirer une partie.\n4. Ajoute la musique de la bibliothèque de l'application et baisse le volume.\n5. Génère les sous-titres automatiques et corrige chaque ligne.\n6. Pour animer le logo, place-le sur un calque, ajoute une image clé au début (petit, transparent) et une autre une seconde après (taille normale, opaque).\n7. Exporte en 1080p et à 30 images par seconde.\n\n> Étapes rédigées en décembre 2026. Les applications changent : si un bouton n'est pas au même endroit, cherche la fonction sous un autre nom.\n\nSituations et valeurs fictives et illustratives."
+  },
+  {
+    "slug": "inteligencia-artificial-criativa",
+    "title": "Intelligence artificielle créative",
+    "hook": "L'IA dessine un gâteau parfait en 30 secondes. Mais ce n'est pas le gâteau de Mana Teresa, et la cliente va s'en rendre compte. Aujourd'hui, tu vas apprendre à générer, retoucher et composer des images avec l'IA de façon utile et honnête.",
+    "competency": "Générer, retoucher et composer des images avec l'IA de façon responsable",
+    "objectives": [
+      "Utiliser le CRIA — Création visuelle pour rédiger une demande d'image précise",
+      "Générer des images à partir d'un texte avec un outil gratuit",
+      "Transformer une image existante : changer le fond, créer des variantes, effacer un élément, agrandir un décor",
+      "Garder la cohérence d'un personnage ou d'un style sur plusieurs images",
+      "Connaître ce qui existe en vidéo et en audio avec l'IA et les règles qui les accompagnent"
+    ],
+    "process": "Brief → Demande CRIA → Génération → Évaluation → Ajustement → Composition avec le réel → Déclaration d'utilisation",
+    "deliverable": "Collection de créations IA",
+    "sequences": [
+      {
+        "title": "6.1 Ce que l'IA créative fait bien et mal",
+        "description": "Gabriela génère un gâteau « parfait » et le compare au vrai gâteau de Mana Teresa. Ce que l'IA fait bien (ambiances, illustrations, variantes) et mal (mains, texte, produits réels, logos).",
+        "durationSec": 150
+      },
+      {
+        "title": "6.2 Du texte à l'image avec le CRIA — Création visuelle",
+        "description": "Contexte, Résultat, Instructions, Évaluer et ajuster appliqués à une demande d'image. Moment CRIA : Gabriela écrit, évalue et corrige trois versions d'une même demande dans un assistant gratuit.",
+        "durationSec": 240
+      },
+      {
+        "title": "6.3 Retoucher, composer et garder la cohérence",
+        "description": "Changer le fond, effacer un élément, agrandir un décor et associer la vraie photo d'un vêtement de Pano e Estilo à un décor généré, sans modifier le produit. Comment garder le même style d'une image à l'autre.",
+        "durationSec": 180
+      },
+      {
+        "title": "6.4 Découverte : vidéo et audio avec l'IA, et les règles",
+        "description": "Ce qui existe aujourd'hui en vidéo et en voix générées par IA, montré sans être exigé. Les règles : le visage ou la voix d'une personne réelle seulement avec son autorisation écrite, « créée avec l'IA » quand cela peut tromper, conditions d'usage commercial. Mission : ta collection de créations IA.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### Ce que l'IA créative fait bien et mal\n| Elle fait bien | Elle fait mal |\n|---|---|\n| Ambiances, décors, fonds | Reproduire un produit réel exactement tel qu'il est |\n| Illustrations et styles graphiques | Mains, doigts, petits objets |\n| Variantes rapides d'une idée | Texte écrit dans l'image |\n| Recherche de directions visuelles | Logos et marques (risque de copie) |\n| Agrandir ou nettoyer une image | Garder le même personnage sans aide |\n\nL'IA ne connaît pas le gâteau de Mana Teresa. Quand tu demandes « un gâteau d'anniversaire », elle en invente un. C'est pourquoi une image générée ne remplace **jamais** la vraie photo du produit que le client va acheter.\n\n### Obligatoire et découverte\nDans ce parcours, générer et retoucher des images avec un outil gratuit est obligatoire. La vidéo et la voix générées par IA sont seulement montrées : personne n'est obligé de les utiliser pour obtenir le certificat.\n\n### Du texte à l'image avec le CRIA — Création visuelle\n- **C — Contexte** : marque, produit, public, objectif commercial, références du moodboard.\n- **R — Résultat** : quel type d'image (illustration, décor, fond, affiche sans texte), format (carré, vertical) et destination.\n- **I — Instructions** : sujet, composition, lumière, couleurs (avec les codes de la palette), angle, ambiance, textures, et ce qui doit être préservé.\n- **A — Évaluer et ajuster** : vérifie la fidélité, cherche les défauts (mains, objets déformés, lettres inventées), demande une correction précise et génère une nouvelle version.\n\nExemple de demande (cas fictif) : « Contexte : pâtisserie familiale à Viana, marque chaleureuse et festive, palette marron #7A3E2B, crème #F4E6D0, orange #E07A2F. Résultat : décor vertical 9:16 pour servir de fond à un statut, sans texte et sans gâteau. Instructions : table en bois clair près d'une fenêtre, lumière douce du matin venant de la gauche, nappe crème, ballons orange flous à l'arrière-plan, espace vide au centre pour placer la vraie photo du gâteau. Évaluer : je ne veux ni personnes ni lettres ; indique-moi ce que je dois vérifier. »\n\nRemarque : l'IA crée le décor, et le vrai gâteau arrive ensuite, photographié.\n\n### Retoucher et composer\n- **Changer le fond** d'une vraie photo, sans toucher au produit.\n- **Créer des variantes** d'une illustration ou d'un décor.\n- **Effacer un élément** qui distrait (un fil, un objet sur la table).\n- **Agrandir un décor** : l'IA ajoute de l'image autour pour passer du carré au vertical.\n- **Composer** : associer la vraie photo détourée d'un produit à un décor généré, avec une ombre et une lumière cohérentes. Montre toujours l'avant et l'après.\n\n### Garder la cohérence\nÉcris une description fixe (style, couleurs, trait, vêtements du personnage) et recopie-la à l'identique dans chaque demande ; utilise la première image validée comme référence, si l'outil le permet ; ne change qu'une chose à la fois.\n\n### Les règles\n- Ne jamais présenter une image générée comme la vraie photo d'un produit.\n- Visage ou voix d'une personne réelle : seulement avec son autorisation écrite, pour un usage convenu avec elle, toujours signalé comme créé avec l'IA. Jamais de mineurs, jamais de quelqu'un qui n'a pas donné son accord (y compris des personnes célèbres), jamais pour lui attribuer des paroles ou des recommandations qu'elle n'a pas approuvées.\n- Indiquer « créée avec l'IA » quand l'image peut tromper la personne qui la voit.\n- Ne pas demander le style reconnaissable d'un artiste vivant ni le logo d'une autre marque.\n- Vérifier les conditions d'usage commercial de l'outil avant de livrer au client, et garder le prompt de chaque image livrée.\n\n### Découverte : vidéo et audio avec l'IA\nIl existe déjà des outils qui animent une image, génèrent une vidéo à partir d'un texte ou créent une voix. Beaucoup sont payants et consomment beaucoup de données. Les mêmes règles s'appliquent : jamais la voix ou le visage d'une personne réelle sans son autorisation écrite, toujours la mention qu'ils ont été générés.\n\n### Moment CRIA\nÉcris une demande CRIA pour un décor de ta marque, génère 3 versions, note les défauts de chacune et écris la demande corrigée. Garde les trois demandes : elles font partie de ton défi.\n\n### Pas à pas sur le téléphone\n**Générer et corriger une image dans un assistant IA gratuit**\n1. Ouvre l'assistant et vérifie dans les conditions si la génération d'images est gratuite et si l'usage commercial est autorisé.\n2. Écris la demande CRIA complète en un seul message.\n3. Observe l'image en grand : mains, bords, lettres, objets.\n4. Réponds avec une correction précise : « garde tout, mais enlève les lettres sur la nappe ».\n5. Enregistre l'image et copie la demande dans une note avec la date.\n\n**Composer dans Canva**\n1. Place le décor généré en fond.\n2. Insère par-dessus la vraie photo du produit déjà détourée.\n3. Ajoute une ombre douce et ajuste la taille sans déformer le produit.\n\n> Étapes rédigées en décembre 2026. Les applications changent : si un bouton n'est pas au même endroit, cherche la fonction sous un autre nom.\n\nSituations et valeurs fictives et illustratives."
+  },
+  {
+    "slug": "storytelling-e-campanhas-criativas",
+    "title": "Storytelling et campagnes créatives",
+    "hook": "Cinq belles publications ne font pas une campagne. Une idée forte, si. Aujourd'hui, tu vas apprendre à passer d'un brief à un concept, et d'un concept à plusieurs créations qui racontent la même histoire, lisibles par tous.",
+    "competency": "Construire une campagne cohérente et accessible en plusieurs formats",
+    "objectives": [
+      "Passer d'un brief à un concept créatif en une phrase",
+      "Raconter une histoire en 5 images",
+      "Décliner une création en plusieurs formats sans perdre la cohérence",
+      "Rendre les créations accessibles : contraste, taille du texte, texte alternatif et sous-titres",
+      "Présenter la campagne au client sur une page"
+    ],
+    "process": "Brief → Concepts → Choix → Histoire en 5 images → Création mère → Déclinaisons → Accessibilité → Présentation",
+    "deliverable": "Campagne multiformat",
+    "sequences": [
+      {
+        "title": "7.1 Du brief au concept",
+        "description": "Gabriela reçoit le brief de l'Associação Juventude Ativa pour une campagne de collecte de fournitures scolaires. Elle explique la différence entre un thème, un concept et un slogan. Moment CRIA : générer 5 concepts, en choisir un avec le brief et le décliner.",
+        "durationSec": 210
+      },
+      {
+        "title": "7.2 L'histoire en 5 images",
+        "description": "Situation, problème, changement, résultat, invitation : la structure appliquée à la campagne de l'association et à une campagne de fête de Mana Teresa.",
+        "durationSec": 150
+      },
+      {
+        "title": "7.3 Déclinaisons et cohérence",
+        "description": "La création mère et ses déclinaisons en publication, statut, affiche A4 et bannière horizontale : ce qui reste identique et ce qui change. Comparaison avant/après sur un téléphone générique.",
+        "durationSec": 150
+      },
+      {
+        "title": "7.4 Accessibilité et présentation",
+        "description": "Contraste, taille du texte, couleur qui ne dit pas tout à elle seule, texte alternatif et sous-titres. Gabriela présente la campagne sur une page. Mission : ta campagne multiformat.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### Du brief au concept\nUne campagne est un ensemble de créations qui racontent la même idée pendant une durée définie, pour un objectif. Trois mots qu'on confond :\n- **Thème** : le sujet. « Fournitures scolaires. »\n- **Concept** : l'idée créative qui donne un angle au thème. « Chaque cahier, c'est une année entière d'avenir. »\n- **Slogan** : la phrase courte qui résume le concept sur les créations. « Un cahier, un avenir. »\n\nUn bon concept répond au brief (public, objectif, message), s'explique facilement en une phrase et peut donner beaucoup de créations différentes. Teste-le ainsi : arrives-tu déjà à imaginer 5 images différentes à partir de lui ? Sinon, cherches-en un autre.\n\n### L'histoire en 5 images\nUne structure simple qui fonctionne dans un carrousel, une série de statuts ou une vidéo :\n1. **Situation** : qui est le personnage et où il se trouve.\n2. **Problème** : ce qui lui manque ou ce qui l'inquiète.\n3. **Changement** : ce qui se passe (l'action de la marque, l'aide de la communauté).\n4. **Résultat** : comment est la situation après.\n5. **Invitation** : ce que le public peut faire maintenant.\n\nExemple fictif pour l'Associação Juventude Ativa : un sac à dos vide sur un pupitre ; une liste de fournitures pas encore cochée ; des mains de bénévoles qui remplissent des cartons ; le même sac à dos plein ; « Dépose ton cahier au point de collecte, samedi, de 9 h à 12 h. »\n\n### Création mère et déclinaisons\nLa **création mère** est la création principale de la campagne, où tu fixes le concept, l'image clé, le slogan et la composition. Les **déclinaisons** sont ses versions dans d'autres formats.\n\n| Reste toujours identique | Change selon le format |\n|---|---|\n| Concept et slogan | Composition et position des éléments |\n| Palette et polices de la marque | Quantité de texte |\n| Image clé ou personnage | Taille des éléments |\n| Logo et appel à l'action | Recadrage de l'image |\n\nFormats habituels : publication carrée ou verticale, statut (9:16), affiche A4 à afficher, bannière horizontale pour une couverture ou un écran. Ne te contente pas d'étirer la création : recompose-la pour chaque format.\n\n### Accessibilité\nUne création accessible peut être lue par le plus grand nombre de personnes, y compris celles qui voient mal, qui lisent lentement ou qui regardent sans le son.\n- **Contraste** suffisant entre le texte et le fond (module 2).\n- **Taille du texte** : sur une publication de 1080 px, rien en dessous d'environ 28 px ; l'essentiel bien plus grand.\n- **La couleur ne dit pas tout à elle seule** : si « vert = disponible », écris aussi le mot.\n- **Texte alternatif** : une courte description de l'image, lue à voix haute par les lecteurs d'écran. Dis ce que montre l'image et pourquoi elle est là, en 1 ou 2 phrases, sans commencer par « image de ».\n- **Sous-titres** sur toutes les vidéos.\n- **Langage simple** : phrases courtes, mots de tous les jours.\n\nExemple de texte alternatif : « Sac à dos scolaire bleu, rempli de cahiers et de crayons, posé sur un pupitre de salle de classe. Au-dessus, le texte : Un cahier, un avenir. »\n\n### Présenter la campagne\nUne page suffit : l'objectif et le public, le concept en une phrase, l'histoire en 5 images, les créations dans chaque format, le calendrier de publication et ce que le client doit approuver. Explique tes choix avec le brief, pas avec tes goûts.\n\n### Personnes et mineurs\nDans une campagne communautaire, on voit souvent des enfants. Sans autorisation écrite des parents, ne les montre pas : préfère des illustrations, des objets, des mains d'adultes bénévoles qui ont donné leur autorisation, ou des plans où personne n'est reconnaissable et que la famille a acceptés.\n\n### Moment CRIA\nDonne à l'IA le brief et demande 5 concepts différents, chacun avec une phrase de concept, un slogan et 3 idées d'image. Choisis-en un en t'aidant du brief et demande-lui les déclinaisons pour 3 formats. Corrige tout ce qui sonne faux ou exagéré.\n\n### Pas à pas sur le téléphone\n**Décliner une création dans Canva**\n1. Termine la création mère et fais une copie du design.\n2. Dans la copie, change les dimensions pour le nouveau format ; si ta version gratuite ne permet pas de redimensionner, crée un nouveau design et copie les éléments.\n3. Recompose : repositionne le titre, recadre l'image, réduis le texte.\n4. Répète pour chaque format et place toutes les créations côte à côte pour vérifier la cohérence.\n\n**Écrire le texte alternatif**\n1. Quand tu publies une image, cherche dans les options avancées le champ de texte alternatif.\n2. Écris la courte description et vérifie qu'elle ne répète pas simplement la légende.\n\n> Étapes rédigées en décembre 2026. Les applications changent : si un bouton n'est pas au même endroit, cherche la fonction sous un autre nom.\n\nSituations et valeurs fictives et illustratives."
+  },
+  {
+    "slug": "portefolio-clientes-e-negocio-criativo",
+    "title": "Portfolio, clients et activité créative",
+    "hook": "Le client n'achète pas ton talent. Il achète ce qu'il peut voir que tu as déjà fait. Aujourd'hui, tu vas apprendre à montrer ton travail, à calculer un prix juste, à gérer les retouches et à livrer les bons fichiers avec les droits expliqués.",
+    "competency": "Présenter, chiffrer, gérer les retouches et livrer",
+    "objectives": [
+      "Connaître les prestations qu'un créateur débutant peut vendre, et à qui",
+      "Monter un portfolio de 6 à 10 travaux présentés comme des études de cas",
+      "Calculer le prix avec le calculateur du portail, à partir du temps et des coûts réels",
+      "Rédiger une proposition avec les règles de retouche et les délais",
+      "Livrer les bons fichiers et expliquer au client les droits d'utilisation"
+    ],
+    "process": "Prestations → Portfolio → Premier contact → Brief → Prix → Proposition → Retouches → Livraison et droits",
+    "deliverable": "Dossier commercial",
+    "sequences": [
+      {
+        "title": "8.1 Quoi vendre et à qui",
+        "description": "Gabriela présente les prestations à la portée d'un débutant (identité simple, affiches, menus, photo de produit, portraits, vidéo promotionnelle, invitations numériques, présentations) et les clients possibles près de chez toi.",
+        "durationSec": 150
+      },
+      {
+        "title": "8.2 Le portfolio",
+        "description": "Choisir les meilleurs travaux, les présenter comme des études de cas et demander l'autorisation de les montrer. Cas complémentaire : le portfolio de Kiala Fotografia. Moment CRIA : rédiger la présentation du portfolio et une proposition personnalisée pour 2 clients.",
+        "durationSec": 240
+      },
+      {
+        "title": "8.3 Prix, proposition et retouches",
+        "description": "Calculer le prix avec le calculateur du portail, rédiger la proposition et fixer le nombre de retouches incluses, avec des valeurs fictives.",
+        "durationSec": 180
+      },
+      {
+        "title": "8.4 Livraison et droits d'utilisation",
+        "description": "Le dossier de livraison, les noms des fichiers, les formats pour chaque usage et ce que le client peut et ne peut pas en faire. Mission : ton dossier commercial.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### Quoi vendre et à qui\nAvec ce que tu as appris dans ce parcours, tu peux proposer des prestations simples et utiles :\n- identité visuelle simple (logo, palette, mini guide de marque) ;\n- affiches, menus, catalogues d'une page ;\n- photo de produit ou de plats ;\n- portraits professionnels ;\n- courte vidéo promotionnelle ;\n- invitations numériques (mariages, anniversaires, événements) ;\n- présentations.\n\nLes premiers clients sont souvent près de toi : les commerces du quartier, les associations, les églises, les écoles, les personnes qui organisent des fêtes. Vends un résultat (« un menu lisible que les clients lisent en 10 secondes »), pas seulement des heures de travail.\n\n### Le portfolio\nLe portfolio est la preuve de ce que tu sais faire. Règles simples :\n- **6 à 10 travaux**, les meilleurs, pas tous.\n- Chaque travail présenté comme une **étude de cas** : le client (ou « cas fictif »), la demande, ce que tu as fait et pourquoi, l'image finale et, quand c'est pertinent, l'avant et l'après.\n- Les exercices réalisés avec les commerces fictifs du portail sont indiqués comme **exercices de formation**.\n- Pour montrer le travail d'un vrai client, demande-lui l'autorisation. N'invente jamais de résultats (« les ventes ont doublé ») que tu ne peux pas prouver.\n- Format léger : un PDF de quelques pages ou un dossier partagé bien organisé, qui s'ouvre sur un téléphone.\n\n### Le prix\nLe prix part toujours de ton temps et de tes coûts réels. Utilise le calculateur de prix du portail, qui applique la marge sur le prix :\n\n**Prix = (heures × tarif horaire + coûts) ÷ (1 − marge)**\n\n| Hypothèse (valeurs fictives) | Identité visuelle simple |\n|---|---|\n| Heures (brief, création, retouches, livraison) | 12 h |\n| Tarif horaire | 2 500 Kz |\n| Coûts (données mobiles, transport) | 6 000 Kz |\n| Marge sur le prix | 25 % |\n| Prix calculé | (12 × 2 500 + 6 000) ÷ (1 − 0,25) = 36 000 ÷ 0,75 = 48 000 Kz |\n\nValeurs fictives, ce ne sont pas des prix du marché. Compte toutes les heures : les réunions, les déplacements, les retouches et la préparation des fichiers, c'est aussi du travail.\n\n### La proposition et les retouches\nLa proposition tient sur une page : ce que le client a demandé, ce que tu livres (liste précise), le délai, le prix, les conditions de paiement (par exemple, une partie au début et le reste à la livraison), le nombre de retouches incluses et ce qui n'est pas inclus.\n\nUne **retouche** est une série de corrections demandées par le client. Fixe par écrit combien sont incluses (par exemple, 2) et précise qu'un changement complet de direction, une fois le brief approuvé, est chiffré à part. Regroupe les corrections dans un seul message à chaque série, pour ne pas travailler par petits morceaux.\n\n### La livraison et les droits d'utilisation\nLivre un dossier organisé, avec des noms de fichiers clairs :\n- **Logo** : PNG avec transparence, JPG, PDF et SVG si ton outil le permet, pour chaque version.\n- **Créations graphiques** : PNG ou JPG pour l'écran, PDF pour l'impression.\n- **Photos** : JPG en haute résolution.\n- **Vidéo** : MP4 en 1080p.\n- **Guide de marque** et la liste des polices avec le lien vers leur licence.\n\nLes **droits d'utilisation** disent ce que le client peut faire avec les fichiers : les utiliser sur les réseaux, les imprimer, les mettre sur la façade, pendant combien de temps. Écris-les dans le résumé de l'accord. Explique aussi que les polices, les musiques et les images de banques d'images suivent leurs propres licences, et que les images générées par IA dépendent des conditions de l'outil. Demande si tu peux montrer le travail dans ton portfolio.\n\n### Moment CRIA\nDonne à l'IA tes notes sur 2 clients différents (par exemple, un salon et une entreprise de services) et ta proposition type. Demande la présentation de ton portfolio en 5 lignes et une version personnalisée de la proposition pour chaque client. Vérifie que rien n'a été inventé sur les clients ni sur tes travaux.\n\n### Pas à pas sur le téléphone\n**Organiser le dossier de livraison dans un service de stockage en ligne**\n1. Crée un dossier au nom du client avec des sous-dossiers : 01 Logo, 02 Creations graphiques, 03 Photos, 04 Video, 05 Guide et licences.\n2. Donne des noms clairs : « FrioCerto_logo_principal_transparent.png ».\n3. Partage le dossier avec le client en lecture seule.\n4. Envoie avec le dossier la liste de livraison et le résumé des droits d'utilisation.\n\n**Calculer le prix**\n1. Ouvre le calculateur de prix du portail.\n2. Saisis les heures, le tarif horaire, les coûts et la marge, et change une hypothèse à la fois.\n\n> Étapes rédigées en décembre 2026. Les applications changent : si un bouton n'est pas au même endroit, cherche la fonction sous un autre nom.\n\nSituations et valeurs fictives et illustratives. Aucun revenu n'est promis."
+  }
+]

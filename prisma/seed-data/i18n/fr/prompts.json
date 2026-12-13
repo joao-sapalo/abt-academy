@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Choisir la bonne capacité",
+    "category": "Problemas",
+    "module": 1,
+    "text": "Contexte : je veux utiliser l'IA pour cette tâche : [décris la tâche]. J'ai accès à [outils que tu as] sur [téléphone/ordinateur].\nRésultat : dis-moi quelle capacité de l'IA est la plus adaptée (conversation écrite, voix, analyse d'images, analyse de documents, recherche avec sources, analyse de données, raisonnement étape par étape, tableaux, création d'images, simulation ou programmation assistée) et pourquoi.\nInstructions : indique lequel de mes outils convient et ce que je devrai vérifier dans la réponse. Si tu as besoin de plus d'informations, pose-moi d'abord des questions.\nÉvaluer : à la fin, dis-moi quels risques existent (information inventée, dépassée, données personnelles).\nÉcris en français."
+  },
+  {
+    "title": "Vérifier une information",
+    "category": "Vida pessoal",
+    "module": 1,
+    "text": "Contexte : j'ai reçu cette information et je veux savoir si je peux m'y fier : [colle l'information].\nRésultat : une liste des affirmations à vérifier, avec le type de source fiable où je peux confirmer chacune.\nInstructions : sépare les faits (dates, chiffres, noms, lois) des opinions. Si tu as la recherche sur internet, indique des sources avec lien et date. Dis clairement ce que tu ne sais pas.\nÉvaluer : à la fin, classe l'information comme fiable, douteuse ou impossible à vérifier.\nÉcris en français."
+  },
+  {
+    "title": "Améliorer un prompt faible",
+    "category": "Problemas",
+    "module": 2,
+    "text": "Contexte : j'ai écrit ce prompt et la réponse est sortie générique : [colle ton prompt].\nRésultat : une version améliorée avec la méthode CRIA (Contexte, Résultat, Instructions, Évaluer et ajuster).\nInstructions : avant de réécrire, pose-moi jusqu'à 4 questions sur ce que j'ai oublié de dire. Ensuite, montre le nouveau prompt en identifiant chaque partie de CRIA, et transforme-le en modèle avec des [champs].\nÉvaluer : explique en 3 phrases ce qui a changé et pourquoi.\nÉcris en français."
+  },
+  {
+    "title": "Critiquer et améliorer une réponse",
+    "category": "Problemas",
+    "module": 2,
+    "text": "Contexte : je t'ai demandé [tâche] et voici ta réponse : [colle la réponse].\nRésultat : une critique de la réponse et une nouvelle version.\nInstructions : évalue de 1 à 5 selon ces critères : [critère 1], [critère 2], [critère 3]. Dis ce qui est faible pour chacun. Ensuite, réécris en gardant ce qui est bon. Indique s'il y a une information dont tu n'es pas sûr.\nÉvaluer : compare la nouvelle version avec l'ancienne dans un tableau.\nÉcris en français."
+  },
+  {
+    "title": "Plan d'étude réaliste",
+    "category": "Estudo",
+    "module": 3,
+    "text": "Contexte : je prépare [examen/matière] et il reste [nombre] semaines. J'ai [heures] par jour, les [jours]. Mes points faibles sont [sujets]. Voici le programme : [colle le programme].\nRésultat : un plan par semaine dans un tableau avec le jour, le sujet, l'activité et le temps, avec des révisions et une auto-évaluation par semaine.\nInstructions : avant de faire le plan, pose-moi 5 questions de diagnostic, une à la fois, pour comprendre ce que je sais déjà. Le plan doit tenir dans le temps que j'ai indiqué.\nÉvaluer : à la fin, dis-moi comment savoir si le plan marche.\nÉcris en français."
+  },
+  {
+    "title": "Tuteur sans réponses toutes faites",
+    "category": "Estudo",
+    "module": 3,
+    "text": "Contexte : j'étudie [sujet] pour [objectif] et mon niveau est [débutant/moyen/avancé].\nRésultat : une séance d'explication où j'apprends à résoudre seul.\nInstructions : sois mon répétiteur. Ne me donne pas la réponse : pose-moi une question ou un exercice à la fois, attends ma réponse et, si je me trompe, montre-moi seulement où je me suis trompé et donne-moi une piste. Utilise des exemples de la vie quotidienne en Angola, avec des montants en Kz.\nÉvaluer : à la fin, dis-moi mes 2 erreurs les plus fréquentes et ce que je dois revoir.\nÉcris en français."
+  },
+  {
+    "title": "Flashcards et questions d'entraînement",
+    "category": "Estudo",
+    "module": 3,
+    "text": "Contexte : j'étudie ce contenu : [colle le texte ou le résumé].\nRésultat : [nombre] flashcards et [nombre] questions à choix multiple avec la bonne réponse et une courte explication.\nInstructions : une notion par flashcard, question et réponse courtes, dans un tableau à 2 colonnes. Utilise seulement les informations du texte que je t'ai donné et indique la partie du texte d'où vient chaque question.\nÉvaluer : à la fin, indique les questions où la réponse peut se discuter, pour que je vérifie.\nÉcris en français."
+  },
+  {
+    "title": "E-mail professionnel",
+    "category": "Trabalho",
+    "module": 4,
+    "text": "Contexte : je travaille comme [fonction] dans [type d'entreprise, sans le nom]. Je dois écrire à [destinataire : client/fournisseur/chef] au sujet de [sujet]. Les faits sont : [faits, sans noms ni chiffres réels].\nRésultat : un e-mail avec objet, salutation, corps et formule de fin, en [nombre] mots maximum.\nInstructions : ton [formel/cordial/ferme]. Inclus [délai/demande/solution]. N'invente pas de faits. Avant d'écrire, demande-moi s'il manque une information.\nÉvaluer : à la fin, propose 2 autres objets possibles.\nÉcris en français."
+  },
+  {
+    "title": "Compte rendu de réunion",
+    "category": "Trabalho",
+    "module": 4,
+    "text": "Contexte : voici les notes d'une réunion de [type d'équipe] (j'ai remplacé les noms par [Personne A], [Personne B]) : [colle les notes ou la transcription].\nRésultat : un compte rendu avec la date, les participants, les points discutés et un tableau avec décision, responsable et délai.\nInstructions : utilise seulement ce qui est dans les notes. Si une décision n'a pas de responsable ou de délai, écris [à définir] au lieu d'inventer.\nÉvaluer : à la fin, liste les points que je dois confirmer avec les participants.\nÉcris en français."
+  },
+  {
+    "title": "Planifier la semaine",
+    "category": "Trabalho",
+    "module": 4,
+    "text": "Contexte : voici mes tâches pour la semaine, avec les délais : [liste de tâches]. J'ai ces engagements fixes : [réunions, cours, horaires].\nRésultat : les tâches classées en urgent/important et un agenda du lundi au vendredi dans un tableau.\nInstructions : mets d'abord ce qui est urgent et important. Laisse 1 heure libre par jour pour les imprévus. Si une tâche n'a pas de délai, demande-moi.\nÉvaluer : à la fin, dis-moi quelles tâches je peux reporter ou déléguer.\nÉcris en français."
+  },
+  {
+    "title": "Analyser une offre d'emploi",
+    "category": "Emprego",
+    "module": 5,
+    "text": "Contexte : j'ai trouvé cette offre : [colle l'offre]. Voici mon parcours, sans données personnelles : [formation, expériences, compétences].\nRésultat : un tableau avec chaque exigence, si je l'ai (oui, en partie, non) et une preuve réelle tirée de mon parcours.\nInstructions : sois honnête et n'invente pas de compétences. Indique aussi si l'offre présente des signes d'arnaque (demande de paiement, e-mail personnel, salaire hors norme, urgence, demande de documents ou de code PIN).\nÉvaluer : à la fin, dis-moi les 2 lacunes les plus importantes et comment je peux les réduire.\nÉcris en français."
+  },
+  {
+    "title": "Adapter son CV sans inventer",
+    "category": "Emprego",
+    "module": 5,
+    "text": "Contexte : je postule à [poste]. Voici la description : [colle l'offre]. Voici mon CV, sans nom, BI (carte d'identité), téléphone ni adresse : [colle le CV].\nRésultat : les sections profil et expérience adaptées au poste.\nInstructions : utilise seulement les informations que je te donne. N'ajoute pas de compétences, de chiffres, de postes ni d'années d'expérience. Là où il manque une information utile, écris [?] et pose-moi la question. Utilise des verbes d'action et des résultats concrets.\nÉvaluer : à la fin, liste les phrases que tu as changées et pourquoi.\nÉcris en français."
+  },
+  {
+    "title": "Simuler un entretien",
+    "category": "Emprego",
+    "module": 5,
+    "text": "Contexte : j'ai un entretien pour [poste] dans [type d'entreprise]. Mon parcours est : [résumé sans données personnelles].\nRésultat : une simulation d'entretien avec [nombre] questions.\nInstructions : sois le recruteur. Pose une question à la fois et attends ma réponse. Inclus au moins une question difficile. Ne me donne pas de réponses à apprendre par cœur.\nÉvaluer : à la fin, évalue chaque réponse de 1 à 5 sur la clarté, les exemples concrets et la durée, et dis-moi ce qu'il faut changer.\nÉcris en français."
+  },
+  {
+    "title": "Calendrier de contenus",
+    "category": "Conteúdos",
+    "module": 6,
+    "text": "Contexte : [décris le commerce ou le projet]. Objectif : [objectif mesurable]. Public : [qui, où, âge]. Message principal : [message]. Je publie [nombre] fois par semaine sur [plateformes].\nRésultat : un calendrier de 30 jours dans un tableau avec la date, la plateforme, le format, le sujet et l'appel à l'action.\nInstructions : varie les sujets (montrer le produit, coulisses, questions fréquentes, vrais témoignages, promotions). Avant de commencer, pose-moi les questions sur ce qui manque.\nÉvaluer : à la fin, indique les 5 publications les plus importantes pour l'objectif.\nÉcris en français."
+  },
+  {
+    "title": "Adapter une publication à chaque plateforme",
+    "category": "Conteúdos",
+    "module": 6,
+    "text": "Contexte : je veux faire connaître [produit/service/événement] auprès de [public].\nRésultat : une version pour chaque plateforme : [ex. : Statut WhatsApp, Facebook, TikTok].\nInstructions : dans le Statut, une phrase courte ; sur Facebook, un texte avec les détails (prix, délai, contact) ; sur TikTok, un script de vidéo de 30 secondes avec une accroche dans les 3 premières secondes et un appel à l'action. N'invente pas de témoignages et n'utilise pas les marques d'autres entreprises.\nÉvaluer : à la fin, dis-moi quelle vraie image ou vidéo je dois utiliser pour chaque version.\nÉcris en français."
+  },
+  {
+    "title": "Valider une idée de commerce",
+    "category": "Negócio",
+    "module": 7,
+    "text": "Contexte : j'ai cette idée de commerce : [idée], à [quartier/ville], pour [clients].\nRésultat : 10 questions à poser à des clients potentiels et une liste des données de marché que je dois vérifier.\nInstructions : les questions doivent porter sur ce que les clients font aujourd'hui et combien ils paient, pas sur le fait qu'ils aiment l'idée ou non. Pour chaque donnée de marché, indique où je peux la vérifier. N'invente pas de chiffres.\nÉvaluer : à la fin, dis-moi quelles réponses des clients montreraient que l'idée ne marche pas.\nÉcris en français."
+  },
+  {
+    "title": "Calculer le prix",
+    "category": "Negócio",
+    "module": 7,
+    "text": "Contexte : je vends [produit/service]. Coûts par unité : [liste avec les montants en Kz]. Je mets [heures] par unité et je veux payer mon temps [montant] Kz de l'heure. Coûts fixes par mois : [liste]. Je vends environ [nombre] unités par mois.\nRésultat : un tableau avec les coûts variables, le temps, la part des coûts fixes, le coût total, une marge de [pourcentage] % et le prix final.\nInstructions : montre tous les calculs étape par étape pour que je puisse les vérifier. S'il manque un coût courant dans ce type de commerce, demande-moi.\nÉvaluer : à la fin, dis-moi le prix minimum en dessous duquel je perds de l'argent.\nÉcris en français."
+  },
+  {
+    "title": "Proposition de service",
+    "category": "Negócio",
+    "module": 7,
+    "text": "Contexte : je sais faire [compétence] et je veux proposer le service à [client potentiel], qui a ce problème : [problème].\nRésultat : une proposition courte avec le service, ce qu'il comprend, le délai, un prix de [montant] Kz, le mode de paiement, la durée de validité et un échantillon gratuit.\nInstructions : langage simple, 1 page maximum. Ne promets pas de revenus, de bénéfices ni de résultats garantis : promets seulement ce que je contrôle. Avant d'écrire, pose-moi les questions dont tu as besoin.\nÉvaluer : à la fin, propose un message court pour envoyer la proposition.\nÉcris en français."
+  },
+  {
+    "title": "Arbre à problèmes",
+    "category": "Problemas",
+    "module": 8,
+    "text": "Contexte : j'ai ce problème : [décris-le avec des faits : qui est touché, quand, où, combien].\nRésultat : un arbre à problèmes avec le problème central, les causes (racines) et les conséquences (feuilles).\nInstructions : avant de construire l'arbre, pose-moi jusqu'à 5 questions pour mieux comprendre la situation. Ne propose pas de solutions avant d'avoir terminé l'arbre. Ensuite, propose la cause à traiter en premier et explique pourquoi.\nÉvaluer : à la fin, indique quelles données me manquent pour confirmer les causes.\nÉcris en français."
+  },
+  {
+    "title": "Créer une automatisation simple",
+    "category": "Problemas",
+    "module": 8,
+    "text": "Contexte : je fais cette tâche répétitive : [tâche], environ [nombre] fois par [jour/semaine]. J'utilise [WhatsApp Business/tableur/formulaire/autre outil].\nRésultat : une automatisation sans code (réponses rapides, formule ou formulaire simple) avec les étapes pour la créer.\nInstructions : explique chaque étape comme si je ne l'avais jamais fait. Si c'est une formule, explique chaque partie et dis dans quelles cellules la mettre. Demande seulement les données strictement nécessaires.\nÉvaluer : à la fin, propose un test avec peu de données et ce que je dois voir pour savoir que ça marche.\nÉcris en français."
+  }
+]

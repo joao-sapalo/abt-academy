@@ -1,0 +1,200 @@
+[
+  {
+    "title": "Prepare a client brief",
+    "category": "Diagnóstico",
+    "module": 1,
+    "text": "Context: I'm a social media manager and I'm going to talk for the first time with the owner of [type of business] in [neighbourhood/city]. All I know is this: [what you already know].\nResult: a list of 12 to 15 brief questions, grouped into: the business, the customers, the current presence, the goal, the limits.\nInstructions: short questions, no jargon, that a small business owner would understand. Include a question about who currently has access to the accounts. Don't suggest any strategy yet.\nAssess: at the end, mark the 5 essential questions if the conversation can only last 10 minutes.\nWrite in English."
+  },
+  {
+    "title": "Likely weak points of a page (CRIA Moment)",
+    "category": "Diagnóstico",
+    "module": 1,
+    "text": "Context: I'm analysing the page of [business], which sells [products]. Current bio: [paste the bio]. The last 9 posts are: [for each one: type, summarised text, date].\nResult: the 3 most likely weak points, in order of impact on messages and orders.\nInstructions: base your answer only on what I've described. For each weak point, say which information in my description supports it. If you lack the information to assess something (for example, response time), say you don't know.\nAssess: I'll then check your answer against my 10-point checklist: tell me what I should check directly on the page.\nWrite in English."
+  },
+  {
+    "title": "Compare with 3 competitors",
+    "category": "Diagnóstico",
+    "module": 1,
+    "text": "Context: I'm comparing [business] with 3 competitors. My observation notes (public information) are: [notes on each competitor: what they show, consistency, replies, call to action, comments].\nResult: a comparison table with 5 columns (what they show, consistency, replies, call to action, what customers praise) and 3 opportunities for my client.\nInstructions: don't make up data that isn't in my notes. The opportunities should be adaptations, not copies.\nAssess: tell me which opportunity would bring contacts fastest, and why.\nWrite in English."
+  },
+  {
+    "title": "Write the audit report",
+    "category": "Diagnóstico",
+    "module": 1,
+    "text": "Context: I've done the audit of [business]. 10-point checklist with scores and evidence: [paste]. Competitor analysis: [paste].\nResult: a one-page audit report for the owner: overall score, 3 strengths, 3 weaknesses with evidence, 3 recommendations in order of priority with the first step.\nInstructions: short sentences, no acronyms, respectful tone. Don't criticise the owner, criticise the page. Don't promise results.\nAssess: reread and flag any sentence the owner might find offensive or hard to understand.\nWrite in English."
+  },
+  {
+    "title": "From wish to business goal",
+    "category": "Estratégia",
+    "module": 2,
+    "text": "Context: the owner of [business] says: “[wish, e.g. I want more followers]”. Today they get about [no.] messages and [no.] orders per [week/month] (their own numbers).\nResult: 3 business goal proposals, each with a number, a deadline and a channel, and the communication goals that serve them.\nInstructions: the goals must be realistic based on the current numbers; don't make up market figures. Explain each proposal in one sentence the owner can understand.\nAssess: say which one you recommend to start with and what I need to confirm with the owner.\nWrite in English."
+  },
+  {
+    "title": "Generate 3 personas from conversations (CRIA Moment)",
+    "category": "Estratégia",
+    "module": 2,
+    "text": "Context: I talked with customers of [business]. My notes (no names): [paste the notes from 3 to 5 conversations].\nResult: 3 different personas, each with: profile, need, where they spend time on social media, what makes them hesitate, the message that convinces them.\nInstructions: use only what is in the notes; mark anything you infer with [to be confirmed]. Don't add made-up personal details.\nAssess: at the end, say which persona the notes support best and what question I should ask a real customer to validate it.\nWrite in English."
+  },
+  {
+    "title": "One-sentence promise and pillars",
+    "category": "Estratégia",
+    "module": 2,
+    "text": "Context: business: [description]. Audience: [chosen persona]. Difference from competitors: [what sets it apart].\nResult: 5 versions of the promise in the format “For [audience] who [need], [business] offers [what], [difference]” and a proposal of 3 to 4 content pillars with a percentage and 2 examples each.\nInstructions: avoid superlatives that can't be proven (“the best”, “the only”). Pillars the business can keep feeding every week.\nAssess: choose the clearest promise for a customer who has never heard of the business and explain why.\nWrite in English."
+  },
+  {
+    "title": "Map the customer journey",
+    "category": "Estratégia",
+    "module": 2,
+    "text": "Context: strategy for [business]: goal [goal], audience [audience], pillars [pillars], channels [channels].\nResult: a table with the 6 stages of the customer journey (visibility, interest, trust, contact, sale, loyalty), with the content or action and the indicator for each stage.\nInstructions: add two columns: “depends on the manager” and “depends on the business”. Be honest about what the manager doesn't control (price, quality, stock, delivery).\nAssess: flag the weakest stage today and what to do first.\nWrite in English."
+  },
+  {
+    "title": "Choose the channels",
+    "category": "Plataformas",
+    "module": 3,
+    "text": "Context: business: [description]. Audience: [persona]. The owner has [time available] a week and I have [time]. Current channels: [list].\nResult: a recommendation of 1 to 3 channels from WhatsApp Business, Facebook, Instagram, TikTok and LinkedIn, with the reasons and the channels to leave aside.\nInstructions: justify it by the audience and the resources, not by how popular the networks are. Don't quote usage statistics.\nAssess: say what would happen if we chose one channel too many.\nWrite in English."
+  },
+  {
+    "title": "Rewrite a bio (CRIA Moment)",
+    "category": "Plataformas",
+    "module": 3,
+    "text": "Context: business: [description], in [area]. Tone of voice: [3 adjectives]. Current bio: [paste]. Contact method: [WhatsApp, message…].\nResult: 3 versions of the bio under 150 characters, each with what, for whom, where and the call to action.\nInstructions: no promises that can't be proven, few emojis. Give the character count for each version.\nAssess: say which one best passes the 30-second test, and why.\nWrite in English."
+  },
+  {
+    "title": "Quick replies for WhatsApp Business",
+    "category": "Plataformas",
+    "module": 3,
+    "text": "Context: business: [description]. Customers' most frequent questions: [list]. Information confirmed by the owner: prices [..], delivery [..], payment [..], opening hours [..].\nResult: 5 to 8 quick replies, each with a short shortcut (e.g. /price), a welcome message and an away message.\nInstructions: answer the question in the first line, in the brand's tone. Use [fields] where the information changes. Don't make up prices or terms.\nAssess: reread and flag any information I should confirm with the owner before saving.\nWrite in English."
+  },
+  {
+    "title": "Account security checklist",
+    "category": "Plataformas",
+    "module": 3,
+    "text": "Context: I'm going to manage the accounts of [business]: [list of accounts]. Currently: [who has access, whether there's two-step verification, who receives the emails].\nResult: a security checklist: owner of each account, collaborator access, two-step verification, recovery email and phone, signs of phishing, procedure for handing over access at the end of the contract.\nInstructions: start from the rule: never ask for or keep the client's password when the platform allows collaborator access. Don't ask me for passwords or codes. If you're not sure of the exact name of a menu, say “to be checked in the app”.\nAssess: order the actions from most to least urgent.\nWrite in English."
+  },
+  {
+    "title": "Define the tone of voice",
+    "category": "Conteúdos",
+    "module": 4,
+    "text": "Context: business: [description]. Audience: [persona]. Examples of messages the owner writes to customers: [paste 2 or 3].\nResult: a tone of voice sheet: 3 adjectives, how to address customers (casual or formal), 5 words to use, 5 to avoid, a rule for emojis, and a sample post.\nInstructions: base it on the way the owner already talks, not on an agency tone. Plain English, without slang the owner wouldn't use.\nAssess: rewrite the sample post in two wrong tones so I can see the difference.\nWrite in English."
+  },
+  {
+    "title": "12 ideas from the pillars (CRIA Moment)",
+    "category": "Conteúdos",
+    "module": 4,
+    "text": "Context: business: [description]. Promise: [promise]. Pillars: [pillars]. Important dates this month: [dates]. Pace: [no.] posts a week.\nResult: 12 post ideas, each with pillar, format (photo, carousel, short video, Story, status), topic and call to action.\nInstructions: ideas the business can produce with a phone and no budget. Vary the formats.\nAssess: after I've chosen 8, critique your own proposal: what is weak, repetitive or hard to produce?\nWrite in English."
+  },
+  {
+    "title": "Write posts in a batch",
+    "category": "Conteúdos",
+    "module": 4,
+    "text": "Context: business: [description]. Tone of voice: [sheet]. Chosen ideas: [list of 4 to 8 ideas with network and format].\nResult: the full text of each post, adapted to the network, with a call to action and a suggested visual.\nInstructions: short texts, the first line has to grab attention. Use [price], [date] and [name] as fields: I'll fill them in with confirmed information. No promises of results.\nAssess: flag in each text what I need to check before sending it to the client for approval.\nWrite in English."
+  },
+  {
+    "title": "Build the 30-day calendar",
+    "category": "Conteúdos",
+    "module": 4,
+    "text": "Context: approved ideas: [list]. Networks: [networks]. Pace: [pace]. Dates this month: [dates]. Starts on [date].\nResult: a table with one row per post: date, network, pillar, format, topic, call to action, status (“idea”).\nInstructions: spread the pillars evenly; no posts on days when the business is closed, if that applies. Format ready to copy into Google Sheets.\nAssess: check whether any pillar has been left out for more than a week.\nWrite in English."
+  },
+  {
+    "title": "10 hooks for the same product (CRIA Moment)",
+    "category": "Vídeo",
+    "module": 5,
+    "text": "Context: product: [description]. Audience: [persona]. Tone: [tone of voice]. Platform: [TikTok, Reels, status].\nResult: 10 different hooks for the first 3 seconds of a short video, each with the words to say, the on-screen text and the opening image.\nInstructions: vary the types: number, question, before and after, striking image, common mistake. No exaggeration the business can't live up to.\nAssess: name the 3 that would work best without sound, and why.\nWrite in English."
+  },
+  {
+    "title": "4-part script",
+    "category": "Vídeo",
+    "module": 5,
+    "text": "Context: chosen hook: [hook]. Product: [description]. Length: [15 to 45] seconds. Resources: just a phone, [filming location].\nResult: a 4-part script (hook, problem, proof, call to action) with the length of each part, what is seen, what is said and the on-screen text, plus the list of shots to film.\nInstructions: shots that are simple to film in natural light. If people appear, flag where permission is needed.\nAssess: say what you would cut if the video had to be 10 seconds shorter.\nWrite in English."
+  },
+  {
+    "title": "Caption with keywords",
+    "category": "Vídeo",
+    "module": 5,
+    "text": "Context: video about [topic] for [business] in [area]. Words customers use: [list]. Call to action: [action].\nResult: 3 versions of a short caption with 2 or 3 keywords, the area and the call to action, plus 3 to 5 relevant hashtags.\nInstructions: no lists of 30 hashtags. Natural language, without repeating the same keyword in every sentence.\nAssess: choose the clearest version for someone discovering the business for the first time.\nWrite in English."
+  },
+  {
+    "title": "Adapt a trend without losing the brand",
+    "category": "Vídeo",
+    "module": 5,
+    "text": "Context: trend I've seen: [describe the format or sound, without copying anyone's video]. Business: [description]. Tone of voice: [sheet].\nResult: 2 adaptations of the trend for the business, with a short script, and an assessment: does it fit the brand? Would the owner be comfortable with it?\nInstructions: the music must come from the platform's approved library. Don't suggest copying someone else's video or using someone's image without permission.\nAssess: say whether or not you recommend joining this trend, and why.\nWrite in English."
+  },
+  {
+    "title": "Template replies to frequent questions",
+    "category": "Comunidade",
+    "module": 6,
+    "text": "Context: business: [description]. Tone: [tone of voice sheet]. Frequent questions: [list]. Confirmed information: [prices, opening hours, area, payment, lead times].\nResult: 10 short template replies, each with a quick reply shortcut, that answer the question in the first line.\nInstructions: use [fields] for what changes. Include a reply to “Price?” that gives a price or a range, never “DM us”.\nAssess: flag the replies that need confirmation from the owner.\nWrite in English."
+  },
+  {
+    "title": "Answer objections without pressure (CRIA Moment)",
+    "category": "Comunidade",
+    "module": 6,
+    "text": "Context: business: [description]. Objections heard: [paste 5 real objections, e.g. “it's expensive”, “I'll think about it”]. What the owner allows: [discounts, smaller options, deadlines].\nResult: for each objection, an honest, short and respectful reply, and the suggested next step.\nInstructions: no false urgency, no discounts the owner hasn't approved, no promises the business can't keep.\nAssess: rate each reply: respectful, too pushy or too weak, and improve the ones that need it.\nWrite in English."
+  },
+  {
+    "title": "3-level crisis protocol",
+    "category": "Comunidade",
+    "module": 6,
+    "text": "Context: business: [description]. Situations that could happen: [list, e.g. negative comment, several complaints about delays, hacked account].\nResult: a crisis protocol with 3 levels (annoyance, problem, crisis): examples, what to do, who decides, response time and a template message for each level.\nInstructions: rules: never argue in public, never delete legitimate criticism, warn the owner in case of a problem or crisis, hide only insults, spam and personal data.\nAssess: state what must be agreed with the owner before starting to manage the accounts.\nWrite in English."
+  },
+  {
+    "title": "Contact tracking table",
+    "category": "Comunidade",
+    "module": 6,
+    "text": "Context: business: [description]. Stages of an order: [stages]. Tools: WhatsApp Business and [Google Sheets/notebook].\nResult: the columns of a tracking table, the matching labels in WhatsApp Business and a follow-up rule (when and how many times).\nInstructions: collect only the data needed for the order. Examples with fictional data (“Customer 1”). Don't include columns for sensitive data.\nAssess: tell me who should have access to the table and where to keep it.\nWrite in English."
+  },
+  {
+    "title": "3 hypotheses from the stats (CRIA Moment)",
+    "category": "Análise",
+    "module": 7,
+    "text": "Context: data for [business] for the month (fictional or provided values): [paste the table: posts, reach, interactions, messages, orders, by format and previous month].\nResult: 3 hypotheses that explain the results, each with the numbers that support it and the numbers that contradict it.\nInstructions: show all the calculations step by step so I can redo them. Separate what the data proves from what it only suggests. Don't use market averages.\nAssess: say which missing piece of data would confirm the most uncertain hypothesis.\nWrite in English."
+  },
+  {
+    "title": "Single-variable test plan",
+    "category": "Análise",
+    "module": 7,
+    "text": "Context: hypothesis to test: [hypothesis]. Current pace: [pace]. Main indicator: [indicator].\nResult: a test plan: the variable (just one), what stays the same, the duration, the indicator, the decision rule and a tracking table.\nInstructions: warn me if the amount of data is too small to draw conclusions.\nAssess: suggest the next test to run after this one.\nWrite in English."
+  },
+  {
+    "title": "Simulated paid campaign",
+    "category": "Análise",
+    "module": 7,
+    "text": "Context: business: [description]. Business goal: [goal]. Audience: [persona and area]. Fictional budget: [amount] Kz. This campaign is a simulation: it will not be paid for.\nResult: a campaign plan: campaign objective, audience, budget, duration, ad text, suggested visual, indicators and a rule for stopping or continuing.\nInstructions: don't make up costs per click or expected results. Remind me that, in real life, the client approves in writing and pays.\nAssess: point out the 2 biggest risks of wasting budget with this plan.\nWrite in English."
+  },
+  {
+    "title": "Monthly report for the owner",
+    "category": "Análise",
+    "module": 7,
+    "text": "Context: data for this month and the previous month: [paste]. This month's goal: [goal]. Hypotheses checked: [paste].\nResult: a one-page report: goal and result, the 4 indicators with their change, what worked, what didn't work, what we learned, 3 actions for next month.\nInstructions: write for the owner: short sentences, no acronyms, rounded numbers. Show the calculations for the changes separately, so I can check them.\nAssess: reread and remove any sentence that promises results for next month.\nWrite in English."
+  },
+  {
+    "title": "Build the 3 offers",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Context: I'm a social media manager in [city]. I can do: [skills]. I have [hours] available a week. Clients I want: [types of business].\nResult: 3 offers (for example Presence, Growth, Performance) with: who it's for, what it includes, what it doesn't include, estimated hours per month.\nInstructions: no market prices: I'll work out the price with my calculator. Offers I can deliver on my own with a phone.\nAssess: check whether the estimated hours are realistic for what's included.\nWrite in English."
+  },
+  {
+    "title": "Check the price calculation",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Context: my assumptions (fictional): [hours] h a month, [rate] Kz an hour, [costs] Kz of costs, a [margin] % margin on the price.\nResult: the monthly price calculated with the formula: price = (hours × hourly rate + costs) ÷ (1 − margin), with the calculations step by step, and the price for 3 clients.\nInstructions: don't add taxes or market prices. Show each step so I can redo it by hand.\nAssess: if an assumption seems inconsistent (for example, few hours for lots of posts), tell me.\nWrite in English."
+  },
+  {
+    "title": "Personalise a proposal and a first message (CRIA Moment)",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Context: my standard proposal: [paste]. Notes on 2 businesses: business A [observation notes], business B [notes].\nResult: for each business, a personalised one-page proposal and a first-contact message of under 60 words.\nInstructions: the message starts with a concrete, honest observation about the business and ends with a simple request. Don't make up facts about the businesses. No promises of followers, sales or going viral.\nAssess: flag any sentence that might sound like a message copied to 50 people.\nWrite in English."
+  },
+  {
+    "title": "Simple service agreement",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Context: service: [offer]. Price: [price]. Duration: [duration]. Payment: [terms]. Client: [type of business].\nResult: a one-page agreement summary: service included and not included, price, payment, duration and notice, access, approval, handover of access at the end.\nInstructions: plain language, no complicated legal terms. Include: collaborator access, never the password; nothing is posted without the client's approval.\nAssess: tell me which points I should explain to the client in person before they accept.\nWrite in English."
+  },
+  {
+    "title": "Organise the week with several clients",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Context: I have [no.] clients: [list with each one's offer]. I have [hours] a week. Tasks: production, approvals, messages, reports, prospecting.\nResult: a standard week, day by day, with batch production blocks, approval deadlines, times for messages and a prospecting block.\nInstructions: stick to the hours I have; if it doesn't all fit, tell me what I need to cut back or turn down.\nAssess: add up the total hours and compare them with the hours sold in the offers.\nWrite in English."
+  }
+]

@@ -2,6 +2,8 @@
 import { revalidatePath } from 'next/cache';
 import { db } from '@/lib/db';
 import { requireUser } from '@/lib/auth';
+import { getLocale } from '@/lib/i18n';
+import { tr } from '@/lib/content';
 
 export async function saveKitItem(id: string, content: string) {
   const u = await requireUser();
@@ -33,7 +35,7 @@ export async function adoptStarter(fd: FormData) {
   const u = await requireUser();
   const s = await db.starterPrompt.findUnique({ where: { id: String(fd.get('id')) } });
   if (!s) return;
-  const title = (s.title as Record<string, string>).pt;
-  await db.promptItem.create({ data: { userId: u.id, title, category: s.category, text: (s.text as Record<string, string>).pt } });
+  const locale = await getLocale();
+  await db.promptItem.create({ data: { userId: u.id, title: tr<string>(s.title, locale), category: s.category, text: tr<string>(s.text, locale) } });
   revalidatePath('/kit/prompts');
 }

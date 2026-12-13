@@ -187,7 +187,10 @@
     "titleField": "Título",
     "textField": "Texto do prompt",
     "certAfter": "Disponível após a validação do percurso",
-    "fromChallenge": "Criado a partir do desafio do módulo {n}. Podes editar e completar."
+    "fromChallenge": "Criado a partir do desafio do módulo {n}. Podes editar e completar.",
+    "eyebrow": "ABT Academy / A minha área",
+    "certAbt": "Certificado ABT",
+    "all": "Todos"
   },
   "project": {
     "title": "Projeto final — Da Ideia à Realidade",
@@ -471,7 +474,12 @@
     "saved": "Guardado",
     "empty": "Começa pelo Contexto…",
     "titleField": "Nome do prompt",
-    "open": "Abrir o construtor CRIA"
+    "open": "Abrir o construtor CRIA",
+    "optAskText": "Antes de responderes, faz-me perguntas, uma de cada vez, para compreenderes bem a minha situação.",
+    "optDoubtText": "Indica claramente o que não tens a certeza, em vez de inventar.",
+    "optTableText": "Apresenta o resultado numa tabela.",
+    "optLangText": "Escreve em português de Angola.",
+    "verifyLine": "Depois da primeira resposta, vou verificar: {a}"
   },
   "share": {
     "image": "Imagem para partilhar",
@@ -533,5 +541,103 @@
     "placement": "Teste de posicionamento",
     "certCheck": "Verificação de certificado",
     "verify": "Verificar certificado"
+  },
+  "faq": {
+    "q1": "Esqueci-me da palavra-passe. E agora?",
+    "a1": "Usa «Esqueci a palavra-passe» na página de entrada, com o código de recuperação que guardaste na inscrição. Perdeste também o código? Fala connosco pelo WhatsApp da ABT Academy: depois de confirmarmos a tua identidade, damos-te uma palavra-passe temporária.",
+    "q2": "A formação é mesmo grátis?",
+    "a2": "Sim. A inscrição, os vídeos, os exercícios e os certificados são gratuitos.",
+    "q3": "Preciso de computador?",
+    "a3": "Não. A ABT Academy foi feita para o telemóvel. Podes instalá-la no ecrã inicial.",
+    "q4": "Como poupo dados móveis?",
+    "a4": "Ativa o modo poupança de dados no teu perfil: os vídeos passam para 240p. Quando tiveres Wi-Fi, guarda os vídeos offline e vê-os depois sem gastar dados.",
+    "q5": "Que ferramenta de IA tenho de usar?",
+    "a5": "Nenhuma é obrigatória. Ensinamos as capacidades da IA; podes usar o assistente gratuito que preferires.",
+    "q6": "Que certificados posso obter?",
+    "a6": "Conclusão (percurso essencial realizado), Competência (quizzes com 80 % ou mais, desafios completos e projeto final com 70/100 ou mais) e Excelência (projeto final com 90/100 ou mais, selecionado por um júri).",
+    "q7": "Os certificados são diplomas?",
+    "a7": "Não. São atestados da ABT Academy, verificáveis por código QR. Não são diplomas reconhecidos pelo Estado.",
+    "q8": "Quem corrige os meus desafios?",
+    "a8": "Os desafios são verificados automaticamente e tu fazes a tua autoavaliação. Uma amostra é revista pela equipa. O projeto final é sempre avaliado por um formador.",
+    "q9": "Já sei usar a IA. Tenho de fazer o tronco comum?",
+    "a9": "Podes fazer o teste de posicionamento. Com 80 % ou mais, ficas dispensado do tronco comum para a certificação das especializações.",
+    "more": "Não encontraste a resposta?",
+    "moreText": "Fala connosco pelo WhatsApp da ABT Academy.",
+    "waMessage": "Olá! Tenho uma pergunta sobre a ABT Academy."
+  },
+  "about": {
+    "p1": "A ABT Academy é o programa de formação gratuita da ABT Foundation, a área de impacto do ecossistema Africa Builds Tech. Ensina os jovens a usar a inteligência artificial e as ferramentas digitais para estudar, trabalhar, encontrar oportunidades, criar e empreender.",
+    "p2": "A formação está organizada por profissões, não por ferramentas. Cada módulo parte de um problema concreto, mostra a solução no telemóvel, põe o jovem a praticar e termina com um desafio.",
+    "academy": "Formação gratuita",
+    "accelerator": "Acompanhamento de projetos até ao mercado",
+    "desafiosName": "Desafios",
+    "desafios": "Desafios de empresas resolvidos por equipas de estudantes"
+  },
+  "consentPage": {
+    "p1": "{name} pediu para se inscrever na ABT Academy, a formação online gratuita da ABT Foundation (inteligência artificial e competências digitais).",
+    "p2": "Recolhemos apenas o necessário: o nome escolhido pelo jovem, o contacto, a data de nascimento, a província (opcional) e o progresso na formação. Não usamos reconhecimento facial, não publicamos o perfil, e o jovem não tem mensagens públicas.",
+    "p3": "Os trabalhos submetidos ficam privados. Só a equipa pedagógica os pode ver. As imagens e vídeos do jovem só são usados com a autorização separada abaixo.",
+    "p4": "Pode retirar esta autorização a qualquer momento através deste mesmo link: a conta é desativada.",
+    "version": "Versão {v}.",
+    "declare": "Declaro que sou {relationship} e representante legal de {name}, e autorizo a inscrição na ABT Academy nas condições acima."
+  },
+  "offline": {
+    "title": "Estás sem ligação",
+    "text": "Os vídeos e as páginas que já abriste continuam disponíveis. Volta a tentar quando tiveres rede.",
+    "videos": "Ver os vídeos guardados",
+    "banner": "Estás sem ligação. Os conteúdos guardados continuam disponíveis."
+  },
+  "suspended": {
+    "title": "Conta suspensa",
+    "text": "Contacta a equipa da ABT Academy."
+  },
+  "certPdf": {
+    "CONCLUSAO": "CONCLUSÃO",
+    "COMPETENCIA": "COMPETÊNCIA",
+    "EXCELENCIA": "EXCELÊNCIA",
+    "bandeau": "CERTIFICADO DE {level}",
+    "textCONCLUSAO": "concluiu o percurso",
+    "textCOMPETENCIA": "demonstrou as competências do percurso",
+    "textEXCELENCIA": "distinguiu-se pela excelência do projeto final no percurso",
+    "certifies": "A ABT Academy certifica que",
+    "skills": "COMPETÊNCIAS CERTIFICADAS",
+    "issued": "Emitido em {date}",
+    "code": "Código {code}",
+    "disclaimer": "Atestado ABT Academy. Não é um diploma reconhecido pelo Estado.",
+    "verify": "Verificar",
+    "docTitle": "Certificado ABT Academy"
+  },
+  "promptCat": {
+    "Problemas": "Problemas",
+    "Vida pessoal": "Vida pessoal",
+    "Estudo": "Estudo",
+    "Trabalho": "Trabalho",
+    "Emprego": "Emprego",
+    "Conteúdos": "Conteúdos",
+    "Negócio": "Negócio",
+    "Diagnóstico": "Diagnóstico",
+    "Estratégia": "Estratégia",
+    "Plataformas": "Plataformas",
+    "Vídeo": "Vídeo",
+    "Comunidade": "Comunidade",
+    "Análise": "Análise",
+    "Comercial": "Comercial",
+    "Direção artística": "Direção artística",
+    "Identidade": "Identidade",
+    "Design gráfico": "Design gráfico",
+    "Fotografia": "Fotografia",
+    "Audiovisual": "Audiovisual",
+    "IA criativa": "IA criativa",
+    "Campanhas": "Campanhas",
+    "Negócio criativo": "Negócio criativo",
+    "Redes sociais": "Redes sociais"
+  },
+  "exKind": {
+    "associar": "associar",
+    "identificar o erro": "identificar o erro",
+    "ordenar": "ordenar",
+    "completar": "completar",
+    "corrigir": "corrigir",
+    "comparar": "comparar"
   }
 }

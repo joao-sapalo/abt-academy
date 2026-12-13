@@ -1,0 +1,388 @@
+{
+  "ia": {
+    "fields": [
+      {
+        "key": "problema",
+        "label": "1. The problem",
+        "help": "In 5 to 10 lines: who is affected, why, and what it costs not to solve it.",
+        "min": 150
+      },
+      {
+        "key": "processo",
+        "label": "2. The CRIA process",
+        "help": "Your main prompts, the iterations and the corrections you made.",
+        "min": 300
+      },
+      {
+        "key": "solucao",
+        "label": "3. The solution",
+        "help": "The document, plan, tool, campaign or process, ready to use.",
+        "min": 300
+      },
+      {
+        "key": "verificacao",
+        "label": "4. The verification",
+        "help": "Sources checked, AI errors found and the test with at least one real person.",
+        "min": 150
+      },
+      {
+        "key": "apresentacao",
+        "label": "5. The presentation (2 minutes)",
+        "help": "Text, or a link to a short audio or video. Choose according to your mobile data.",
+        "min": 100
+      }
+    ],
+    "rubric": [
+      {
+        "key": "problema",
+        "max": 15,
+        "label": "Understanding of the problem",
+        "check": "Real problem, clearly defined, with its causes identified"
+      },
+      {
+        "key": "cria",
+        "max": 15,
+        "label": "Mastery of the CRIA method",
+        "check": "Complete prompts, justified iterations"
+      },
+      {
+        "key": "ferramentas",
+        "max": 20,
+        "label": "Relevant use of AI tools",
+        "check": "At least three capabilities, chosen for good reasons"
+      },
+      {
+        "key": "resultado",
+        "max": 25,
+        "label": "Quality of the result produced",
+        "check": "Solution usable as it is, clear and suited to the context"
+      },
+      {
+        "key": "verificacao",
+        "max": 15,
+        "label": "Verification and critical thinking",
+        "check": "Sources, errors spotted, test with a real person"
+      },
+      {
+        "key": "apresentacao",
+        "max": 10,
+        "label": "Presentation and autonomy",
+        "check": "Clear explanation, decisions owned by the young person"
+      }
+    ]
+  },
+  "redes": {
+    "intro": "**My First Client.** A complete professional assignment, real or simulated: a 30-day strategy and calendar, 2 weeks of execution, a report and a sales proposal for the following month. Marked by a trainer, out of 100 points.\n\n1. Find a business or choose the fictional case\n2. Do the brief and the audit\n3. Build the strategy and the 30-day calendar\n4. Produce 10 pieces of content, including at least 2 short videos\n5. Carry out or simulate 2 weeks of management\n6. Organise messages and contact follow-up\n7. Analyse the real results or the data provided\n8. Present the report and a sales proposal for the following month\n\n- Nothing is published on behalf of a client without human checking and the client's approval.\n- Never ask for or keep a client's password: use collaborator access.\n- No young person spends money: paid advertising is only simulated.\n- No fake reviews, no promises of results or income.\n- Images of people only with permission; never minors without their parents' permission.\n- Buyers' data is protected and does not appear in the project you submit.\n- Prefer text and links to heavy files: the project can be submitted using only a phone.\n\n> No young person is penalised for not having a client, followers or a budget: the mark assesses method, quality and analysis, never the number of followers. Option E can get full marks.",
+    "orientations": [
+      {
+        "key": "A",
+        "label": "A. Real business",
+        "note": "A family or neighbourhood business. Written agreement from the owner; collaborator access, never the password."
+      },
+      {
+        "key": "B",
+        "label": "B. Association",
+        "note": "Church, school, club, NGO. No images of minors without their parents' permission."
+      },
+      {
+        "key": "C",
+        "label": "C. My business",
+        "note": "For those who already sell something."
+      },
+      {
+        "key": "D",
+        "label": "D. My professional brand",
+        "note": "For those who want to show their work. Your own content only."
+      },
+      {
+        "key": "E",
+        "label": "E. Fictional case",
+        "note": "For those without a client. One of the 7 businesses, with 2 weeks of data provided; nothing is published."
+      }
+    ],
+    "fields": [
+      {
+        "key": "orientacao",
+        "label": "0. My option and my client",
+        "help": "The option you chose (A to E), the business in 3 lines and, for a real business, how you got the owner's written agreement (no personal data).",
+        "min": 80
+      },
+      {
+        "key": "auditoria",
+        "label": "1. Brief and audit",
+        "help": "The summary of the brief, the 10-point grid with evidence, the 3 competitors and the 3 priorities.",
+        "min": 300
+      },
+      {
+        "key": "estrategia",
+        "label": "2. The digital strategy",
+        "help": "Business goal, audience and persona, promise, pillars, channels and customer journey, with what depends on you and on the client.",
+        "min": 300
+      },
+      {
+        "key": "conteudos",
+        "label": "3. Calendar and 10 pieces of content",
+        "help": "The 30-day calendar and the 10 pieces of content (full texts, visuals described or linked), with the approval log.",
+        "min": 400
+      },
+      {
+        "key": "videos",
+        "label": "4. The 2 short videos",
+        "help": "The 4-part scripts and the links or shot-by-shot descriptions of the 2 edited and subtitled videos, with the permissions and the music used.",
+        "min": 200
+      },
+      {
+        "key": "gestao",
+        "label": "5. The 2 weeks of management",
+        "help": "What was published or simulated, when, with what approval; the organisation (folder, calendar, collaborator access, two-step verification).",
+        "min": 200
+      },
+      {
+        "key": "comunidade",
+        "label": "6. Messages and follow-up",
+        "help": "Template replies, replies to objections, follow-up table (fictional or anonymised data) and crisis protocol.",
+        "min": 200
+      },
+      {
+        "key": "analise",
+        "label": "7. Analysis of results",
+        "help": "The 4 indicators, the hypotheses checked against the numbers, what worked and what didn't, what you would change.",
+        "min": 250
+      },
+      {
+        "key": "proposta",
+        "label": "8. Report and proposal for the following month",
+        "help": "The one-page report and the sales proposal with the offer, the calculated price (show your working), terms and next steps.",
+        "min": 250
+      },
+      {
+        "key": "etica",
+        "label": "9. Ethics, security and use of AI",
+        "help": "Your main prompts and what you corrected in the AI's answers; the permissions obtained; how you protected access and data.",
+        "min": 150
+      },
+      {
+        "key": "apresentacao",
+        "label": "10. The presentation (2 minutes)",
+        "help": "Text, or a link to a short audio or video. Choose according to your mobile data.",
+        "min": 100
+      }
+    ],
+    "rubric": [
+      {
+        "key": "auditoria",
+        "max": 10,
+        "label": "Audit and understanding of the client",
+        "check": "Complete brief, grid with evidence, competitors analysed, priorities justified (Insufficient 0–4 · Satisfactory 5–6 · Good 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "estrategia",
+        "max": 15,
+        "label": "Digital strategy",
+        "check": "Measurable business goal, validated audience, coherent promise, pillars and customer journey (Insufficient 0–6 · Satisfactory 7–9 · Good 10–12 · Excellent 13–15)"
+      },
+      {
+        "key": "conteudos",
+        "max": 20,
+        "label": "Quality of content",
+        "check": "10 pieces of content in line with the pillars and tone, accurate, readable on a phone, with a call to action (Insufficient 0–9 · Satisfactory 10–13 · Good 14–17 · Excellent 18–20)"
+      },
+      {
+        "key": "video",
+        "max": 10,
+        "label": "Video production",
+        "check": "2 short videos with a 4-part script, strong hook, careful sound and lighting, corrected subtitles, rights respected (Insufficient 0–4 · Satisfactory 5–6 · Good 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "gestao",
+        "max": 10,
+        "label": "Management and organisation",
+        "check": "2 weeks carried out or simulated with a calendar, approval process, organised folder and secure access (Insufficient 0–4 · Satisfactory 5–6 · Good 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "comunidade",
+        "max": 10,
+        "label": "Community and conversion",
+        "check": "Template replies, objections, contact follow-up and crisis protocol (Insufficient 0–4 · Satisfactory 5–6 · Good 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "analise",
+        "max": 10,
+        "label": "Analysis of results",
+        "check": "4 indicators linked to the goal, correct calculations, hypotheses checked, honest conclusions (Insufficient 0–4 · Satisfactory 5–6 · Good 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "proposta",
+        "max": 10,
+        "label": "Sales proposal",
+        "check": "Clear report and proposal, suitable offer, price calculated and explained, no promises of results (Insufficient 0–4 · Satisfactory 5–6 · Good 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "etica",
+        "max": 5,
+        "label": "Ethics, security and use of AI",
+        "check": "Collaborator access, image permissions, protected data, AI used with the CRIA method and checked (Insufficient 0–1 · Satisfactory 2–3 · Good 4 · Excellent 5)"
+      }
+    ]
+  },
+  "design": {
+    "intro": "**My First Brand.** The complete image of a small brand, from brief to delivery: art direction, mini brand guide, 6 graphic pieces, 6 photographs, 1 video, 2 AI visuals and a creative agency portfolio you can show to a real client. Marked by a trainer, out of 100 points.\n\n1. Choose the brand and write the brief\n2. Build the moodboard and justify the art direction\n3. Create the mini brand guide\n4. Produce 6 graphic pieces in at least 2 formats\n5. Shoot a series of 6 photos\n6. Make 1 video of 30 to 60 seconds\n7. Create 2 AI visuals, with the prompts and the declaration\n8. Present the portfolio\n\n- No image, music, font or icon without a licence to use it; the source of every third-party element is stated.\n- Never copy the name, logo or recognisable style of another brand.\n- Written permission from anyone who appears; never minors without their parents' written permission. Permissions are kept outside the portal.\n- Editing and AI never show a product different from the real one.\n- Never generate the face or voice of a real person without their written permission (and never of minors); add “created with AI” when the image could mislead; check the tool's terms for commercial use.\n- On delivery, tell the client what they can do with the files.\n- Nothing is published on behalf of a client without their approval.\n- A serious breach of image rights, consent or intellectual property means the project is sent back for correction before any certificate, whatever the mark.\n- The project is submitted as text, with links to the files in a shared folder in read-only mode: it can be done using only a phone.\n\n> We assess your eye, your method and consistency, never the quality of your phone or the number of followers. No young person is penalised for not having a client or a budget: option E can get full marks.",
+    "orientations": [
+      {
+        "key": "A",
+        "label": "A. Real business",
+        "note": "A family or neighbourhood business. Written agreement from the owner; written permission from anyone who appears; nothing is published without the owner's approval."
+      },
+      {
+        "key": "B",
+        "label": "B. Association",
+        "note": "Church, school, club, NGO. No images of minors without their parents' written permission; prefer illustrations, objects or shots where nobody can be recognised."
+      },
+      {
+        "key": "C",
+        "label": "C. My business",
+        "note": "For those who already sell something."
+      },
+      {
+        "key": "D",
+        "label": "D. My personal brand",
+        "note": "For those who want to show their work. Your own content only: no one else's creation presented as yours."
+      },
+      {
+        "key": "E",
+        "label": "E. Fictional case",
+        "note": "For those without a client. One of the 7 businesses on the portal; nothing is published. The products photographed represent the business and are presented as an exercise."
+      }
+    ],
+    "fields": [
+      {
+        "key": "orientacao",
+        "label": "0. My option and my brand",
+        "help": "The option you chose (A to E), the brand in 3 lines and, for a real business or association, how you got the written agreement of the person in charge (no personal data).",
+        "min": 80
+      },
+      {
+        "key": "direcao",
+        "label": "1. Brief and art direction",
+        "help": "The creative brief, the link to the 9-reference moodboard with the source of each one, and the reasons for the direction you chose.",
+        "min": 250
+      },
+      {
+        "key": "identidade",
+        "label": "2. The mini brand guide",
+        "help": "Positioning, personality, palette with codes and checked contrasts, two fonts with their licence, logo in 3 versions (links) and rules of use.",
+        "min": 250
+      },
+      {
+        "key": "design",
+        "label": "3. The 6 graphic pieces",
+        "help": "For each piece: the link, the format and dimensions, where it will be used and the composition choices. At least 2 different formats. Say how you prepared the pieces for printing.",
+        "min": 250
+      },
+      {
+        "key": "fotografia",
+        "label": "4. The series of 6 photographs",
+        "help": "The shoot plan, the links to the 6 photographs, what gives the series its unity, the before/after of the editing and confirmation of permissions (no full names or contact details).",
+        "min": 200
+      },
+      {
+        "key": "video",
+        "label": "5. The 30 to 60-second video",
+        "help": "The storyboard, the link to the video, the length and format, the music and its licence, the permissions and what you changed in the edit.",
+        "min": 200
+      },
+      {
+        "key": "ia",
+        "label": "6. The 2 AI visuals",
+        "help": "The links, the complete CRIA requests, the flaws found and corrected, and the usage declaration (tool, date, terms for commercial use, “created with AI” label).",
+        "min": 200
+      },
+      {
+        "key": "campanha",
+        "label": "7. Consistency of the whole",
+        "help": "The concept that links the pieces, the photography, the video and the AI visuals; what repeats (colours, fonts, key image) and the alt texts of the main pieces.",
+        "min": 150
+      },
+      {
+        "key": "negocio",
+        "label": "8. Portfolio, quote and delivery",
+        "help": "The portfolio's presentation page, the quote calculated with the portal's price calculator (show your working, with fictional figures if needed), the revision rules and the usage rights explained to the client.",
+        "min": 200
+      },
+      {
+        "key": "ficheiros",
+        "label": "9. List of links to the files",
+        "help": "One line per file delivered: name, format, what it is for and link to the shared folder (read-only). Check that every link opens without asking for a password.",
+        "min": 100
+      },
+      {
+        "key": "etica",
+        "label": "10. Rights, ethics and accessibility",
+        "help": "The source and licence of third-party fonts, music and images; the permissions obtained; what you did so that editing and AI did not change the real product; contrast, alt texts and subtitles.",
+        "min": 150
+      },
+      {
+        "key": "apresentacao",
+        "label": "11. The presentation (2 minutes)",
+        "help": "Text, or a link to a short audio or video in which you present the brand as you would to a client. Choose according to your mobile data.",
+        "min": 100
+      }
+    ],
+    "rubric": [
+      {
+        "key": "direcao",
+        "max": 10,
+        "label": "Brief and art direction",
+        "check": "Complete brief, 9-reference moodboard with sources, direction justified by the brief and the 5 rules (Insufficient 0–4 · Satisfactory 5–6 · Good 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "identidade",
+        "max": 15,
+        "label": "Visual identity",
+        "check": "Positioning, personality, palette with checked contrasts, two free fonts, original logo in 3 versions, usable guide (Insufficient 0–6 · Satisfactory 7–9 · Good 10–12 · Excellent 13–15)"
+      },
+      {
+        "key": "design",
+        "max": 15,
+        "label": "Graphic design and composition",
+        "check": "6 pieces in at least 2 formats, grid and margins, clear hierarchy, readable on a phone, the right files for each use (Insufficient 0–6 · Satisfactory 7–9 · Good 10–12 · Excellent 13–15)"
+      },
+      {
+        "key": "fotografia",
+        "max": 15,
+        "label": "Photography and editing",
+        "check": "6 photographs in the same style, controlled light and focus, suitable angles, restrained editing true to reality (Insufficient 0–6 · Satisfactory 7–9 · Good 10–12 · Excellent 13–15)"
+      },
+      {
+        "key": "video",
+        "max": 15,
+        "label": "Video and editing",
+        "check": "Storyboard, 30 to 60 s, varied shots, steady image, clean sound, corrected subtitles, licensed music (Insufficient 0–6 · Satisfactory 7–9 · Good 10–12 · Excellent 13–15)"
+      },
+      {
+        "key": "ia",
+        "max": 10,
+        "label": "Creating with AI",
+        "check": "2 visuals with CRIA requests, flaws corrected, usage declaration, no fake product and no real face or voice generated without written permission (Insufficient 0–4 · Satisfactory 5–6 · Good 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "campanha",
+        "max": 10,
+        "label": "Campaign consistency",
+        "check": "One concept links all the pieces, the photography, the video and the AI visuals; the identity is respected in every format (Insufficient 0–4 · Satisfactory 5–6 · Good 7–8 · Excellent 9–10)"
+      },
+      {
+        "key": "negocio",
+        "max": 5,
+        "label": "Portfolio, quote and delivery",
+        "check": "Presentable portfolio, quote calculated with the margin formula, revisions and usage rights in writing, complete file list (Insufficient 0–1 · Satisfactory 2–3 · Good 4 · Excellent 5)"
+      },
+      {
+        "key": "etica",
+        "max": 5,
+        "label": "Rights, ethics and accessibility",
+        "check": "Licences stated, written permissions, real product respected, contrast, alt texts and subtitles (Insufficient 0–1 · Satisfactory 2–3 · Good 4 · Excellent 5)"
+      }
+    ]
+  }
+}

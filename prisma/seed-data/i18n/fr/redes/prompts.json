@@ -1,0 +1,200 @@
+[
+  {
+    "title": "Préparer le brief d'un client",
+    "category": "Diagnóstico",
+    "module": 1,
+    "text": "Contexte : je suis gestionnaire de réseaux sociaux et je vais parler pour la première fois avec le patron de [type d'entreprise] à [quartier/ville]. Je sais seulement ceci : [ce que tu sais déjà].\nRésultat : une liste de 12 à 15 questions de brief, regroupées en : l'entreprise, les clients, la présence actuelle, l'objectif, les limites.\nInstructions : des questions courtes, sans jargon, qu'un patron de petite entreprise comprenne. Inclus une question sur qui a aujourd'hui les accès aux comptes. Ne propose encore aucune stratégie.\nÉvaluer : à la fin, signale les 5 questions indispensables si la conversation ne peut durer que 10 minutes.\nÉcris en français."
+  },
+  {
+    "title": "Points faibles probables d'une page (Moment CRIA)",
+    "category": "Diagnóstico",
+    "module": 1,
+    "text": "Contexte : j'analyse la page de [entreprise], qui vend [produits]. Bio actuelle : [colle la bio]. Les 9 dernières publications sont : [pour chacune : type, texte résumé, date].\nRésultat : les 3 points faibles les plus probables, par ordre d'impact sur les messages et les commandes.\nInstructions : appuie-toi seulement sur ce que je t'ai décrit. Pour chaque point faible, dis quelle information de ma description le justifie. S'il te manque une information pour évaluer quelque chose (par exemple, le temps de réponse), dis que tu ne sais pas.\nÉvaluer : je vais ensuite confronter ta réponse à ma grille de 10 points : indique ce que je dois vérifier directement sur la page.\nÉcris en français."
+  },
+  {
+    "title": "Comparer avec 3 concurrents",
+    "category": "Diagnóstico",
+    "module": 1,
+    "text": "Contexte : je compare [entreprise] avec 3 concurrents. Mes notes d'observation (informations publiques) sont : [notes sur chaque concurrent : ce qu'il montre, régularité, réponses, appel à l'action, commentaires].\nRésultat : un tableau comparatif à 5 colonnes (ce qu'ils montrent, régularité, réponse, appel à l'action, ce que les clients apprécient) et 3 opportunités pour mon client.\nInstructions : n'invente pas de données qui ne sont pas dans mes notes. Les opportunités doivent être des adaptations, pas des copies.\nÉvaluer : dis-moi quelle opportunité apporterait des contacts le plus vite, et pourquoi.\nÉcris en français."
+  },
+  {
+    "title": "Rédiger le rapport d'audit",
+    "category": "Diagnóstico",
+    "module": 1,
+    "text": "Contexte : j'ai fait l'audit de [entreprise]. Grille de 10 points avec notes et preuves : [colle]. Analyse de la concurrence : [colle].\nRésultat : un rapport d'audit d'une page pour le patron : note globale, 3 points forts, 3 points faibles avec preuves, 3 recommandations par ordre de priorité avec la première étape.\nInstructions : phrases courtes, sans sigles, ton respectueux. Ne critique pas le patron, critique la page. Ne promets pas de résultats.\nÉvaluer : relis et signale toute phrase que le patron pourrait trouver blessante ou incompréhensible.\nÉcris en français."
+  },
+  {
+    "title": "Du souhait à l'objectif commercial",
+    "category": "Estratégia",
+    "module": 2,
+    "text": "Contexte : le patron de [entreprise] dit : « [souhait, ex. : je veux plus d'abonnés] ». Aujourd'hui, il reçoit environ [nombre] messages et [nombre] commandes par [semaine/mois] (ses propres chiffres).\nRésultat : 3 propositions d'objectif commercial, chacune avec un chiffre, une échéance et un canal, et les objectifs de communication qui les servent.\nInstructions : les objectifs doivent être réalistes à partir des chiffres actuels ; n'invente pas de chiffres de marché. Explique chaque proposition en une phrase que le patron comprenne.\nÉvaluer : indique laquelle tu recommandes pour commencer et ce que je dois confirmer avec le patron.\nÉcris en français."
+  },
+  {
+    "title": "Créer 3 personas à partir de conversations (Moment CRIA)",
+    "category": "Estratégia",
+    "module": 2,
+    "text": "Contexte : j'ai parlé avec des clients de [entreprise]. Mes notes (sans noms) : [colle les notes de 3 à 5 conversations].\nRésultat : 3 personas différentes, chacune avec : profil, besoin, où elle passe du temps sur les réseaux, ce qui la fait hésiter, le message qui la convainc.\nInstructions : utilise seulement ce qui est dans les notes ; marque avec [à confirmer] tout ce que tu déduis. N'ajoute pas de détails personnels inventés.\nÉvaluer : à la fin, dis quelle persona est la mieux appuyée par les notes et quelle question je dois poser à un vrai client pour la valider.\nÉcris en français."
+  },
+  {
+    "title": "Promesse en une phrase et piliers",
+    "category": "Estratégia",
+    "module": 2,
+    "text": "Contexte : entreprise : [description]. Public : [persona choisie]. Différence par rapport aux concurrents : [ce qui la distingue].\nRésultat : 5 versions de la promesse au format « Pour [public] qui [besoin], [entreprise] offre [quoi], [différence] » et une proposition de 3 à 4 piliers de contenu avec un pourcentage et 2 exemples chacun.\nInstructions : évite les superlatifs impossibles à prouver (« le meilleur », « le seul »). Des piliers que l'entreprise peut alimenter chaque semaine.\nÉvaluer : choisis la promesse la plus claire pour un client qui n'a jamais entendu parler de l'entreprise et explique pourquoi.\nÉcris en français."
+  },
+  {
+    "title": "Dessiner le parcours client",
+    "category": "Estratégia",
+    "module": 2,
+    "text": "Contexte : stratégie de [entreprise] : objectif [objectif], public [public], piliers [piliers], canaux [canaux].\nRésultat : un tableau avec les 6 étapes du parcours client (visibilité, intérêt, confiance, contact, vente, fidélisation), avec le contenu ou l'action et l'indicateur de chaque étape.\nInstructions : ajoute deux colonnes : « dépend du gestionnaire » et « dépend de l'entreprise ». Sois honnête sur ce que le gestionnaire ne contrôle pas (prix, qualité, stock, livraison).\nÉvaluer : signale l'étape la plus faible aujourd'hui et ce qu'il faut faire en premier.\nÉcris en français."
+  },
+  {
+    "title": "Choisir les canaux",
+    "category": "Plataformas",
+    "module": 3,
+    "text": "Contexte : entreprise : [description]. Public : [persona]. Le patron a [temps disponible] par semaine et j'ai [temps]. Canaux actuels : [liste].\nRésultat : une recommandation de 1 à 3 canaux parmi WhatsApp Business, Facebook, Instagram, TikTok et LinkedIn, avec la justification et les canaux à laisser de côté.\nInstructions : justifie par le public et les moyens, pas par la popularité des réseaux. Ne cite pas de statistiques d'utilisation.\nÉvaluer : dis ce qui se passerait si on choisissait un canal de trop.\nÉcris en français."
+  },
+  {
+    "title": "Réécrire une bio (Moment CRIA)",
+    "category": "Plataformas",
+    "module": 3,
+    "text": "Contexte : entreprise : [description], à [zone]. Ton : [3 adjectifs]. Bio actuelle : [colle]. Moyen de contact : [WhatsApp, message…].\nRésultat : 3 versions de bio de moins de 150 caractères, chacune avec le quoi, pour qui, où et l'appel à l'action.\nInstructions : pas de promesses impossibles à prouver, peu d'emojis. Indique le nombre de caractères de chaque version.\nÉvaluer : dis laquelle passe le mieux le test des 30 secondes, et pourquoi.\nÉcris en français."
+  },
+  {
+    "title": "Réponses rapides pour WhatsApp Business",
+    "category": "Plataformas",
+    "module": 3,
+    "text": "Contexte : entreprise : [description]. Questions les plus fréquentes des clients : [liste]. Informations confirmées par le patron : prix [..], livraison [..], paiement [..], horaires [..].\nRésultat : 5 à 8 réponses rapides, chacune avec un raccourci court (ex. : /prix), un message de bienvenue et un message d'absence.\nInstructions : réponds à la question dès la première ligne, dans le ton de la marque. Utilise des [champs] là où l'information change. N'invente ni prix ni conditions.\nÉvaluer : relis et signale toute information que je dois confirmer avec le patron avant d'enregistrer.\nÉcris en français."
+  },
+  {
+    "title": "Liste de sécurité des comptes",
+    "category": "Plataformas",
+    "module": 3,
+    "text": "Contexte : je vais gérer les comptes de [entreprise] : [liste des comptes]. Aujourd'hui : [qui a les accès, s'il y a une validation en deux étapes, qui reçoit les e-mails].\nRésultat : une liste de vérification de sécurité : propriétaire de chaque compte, accès collaborateur, validation en deux étapes, e-mail et téléphone de récupération, signes d'hameçonnage (phishing), procédure de remise des accès à la fin du contrat.\nInstructions : pars de la règle : ne jamais demander ni garder le mot de passe du client quand la plateforme permet un accès collaborateur. Ne me demande ni mots de passe ni codes. Si tu n'es pas sûr du nom exact d'un menu, dis « à vérifier dans l'application ».\nÉvaluer : classe les actions de la plus urgente à la moins urgente.\nÉcris en français."
+  },
+  {
+    "title": "Définir le ton de la marque",
+    "category": "Conteúdos",
+    "module": 4,
+    "text": "Contexte : entreprise : [description]. Public : [persona]. Exemples de messages que le patron écrit à ses clients : [colle-en 2 ou 3].\nRésultat : une fiche de ton : 3 adjectifs, façon de s'adresser au client (tu ou vous), 5 mots à utiliser, 5 à éviter, règle pour les emojis, et une publication d'exemple.\nInstructions : appuie-toi sur la façon dont le patron parle déjà, pas sur un ton d'agence. Un français simple, sans argot que le patron n'utiliserait pas.\nÉvaluer : réécris la publication d'exemple dans deux tons inadaptés pour que je voie la différence.\nÉcris en français."
+  },
+  {
+    "title": "12 idées à partir des piliers (Moment CRIA)",
+    "category": "Conteúdos",
+    "module": 4,
+    "text": "Contexte : entreprise : [description]. Promesse : [promesse]. Piliers : [piliers]. Dates importantes du mois : [dates]. Rythme : [nombre] publications par semaine.\nRésultat : 12 idées de publication, chacune avec le pilier, le format (photo, carrousel, vidéo courte, Story, statut), le sujet et l'appel à l'action.\nInstructions : des idées que l'entreprise peut produire avec un téléphone et sans budget. Varie les formats.\nÉvaluer : après que j'en aurai choisi 8, critique ta propre proposition : qu'est-ce qui est faible, répétitif ou difficile à produire ?\nÉcris en français."
+  },
+  {
+    "title": "Rédiger des publications par lot",
+    "category": "Conteúdos",
+    "module": 4,
+    "text": "Contexte : entreprise : [description]. Ton : [fiche]. Idées choisies : [liste de 4 à 8 idées avec le réseau et le format].\nRésultat : le texte complet de chaque publication, adapté au réseau, avec un appel à l'action et une suggestion de visuel.\nInstructions : des textes courts, la première ligne doit accrocher. Utilise [prix], [date] et [nom] comme champs : je les complète avec l'information confirmée. Aucune promesse de résultats.\nÉvaluer : signale dans chaque texte ce que je dois vérifier avant de l'envoyer au client pour validation.\nÉcris en français."
+  },
+  {
+    "title": "Monter le calendrier de 30 jours",
+    "category": "Conteúdos",
+    "module": 4,
+    "text": "Contexte : idées validées : [liste]. Réseaux : [réseaux]. Rythme : [rythme]. Dates du mois : [dates]. Début le [date].\nRésultat : un tableau avec une ligne par publication : date, réseau, pilier, format, sujet, appel à l'action, état (« idée »).\nInstructions : répartis les piliers de façon équilibrée ; aucune publication les jours où l'entreprise est fermée, le cas échéant. Format prêt à copier dans Google Sheets.\nÉvaluer : vérifie si un pilier a été oublié pendant plus d'une semaine.\nÉcris en français."
+  },
+  {
+    "title": "10 accroches pour le même produit (Moment CRIA)",
+    "category": "Vídeo",
+    "module": 5,
+    "text": "Contexte : produit : [description]. Public : [persona]. Ton : [ton de la marque]. Plateforme : [TikTok, Reels, statut].\nRésultat : 10 accroches différentes pour les 3 premières secondes d'une vidéo courte, chacune avec le texte à dire, le texte à l'écran et l'image d'ouverture.\nInstructions : varie les types : chiffre, question, avant-après, image forte, erreur courante. Aucune exagération que l'entreprise ne pourrait pas tenir.\nÉvaluer : indique les 3 qui marcheraient le mieux sans le son, et pourquoi.\nÉcris en français."
+  },
+  {
+    "title": "Script en 4 parties",
+    "category": "Vídeo",
+    "module": 5,
+    "text": "Contexte : accroche choisie : [accroche]. Produit : [description]. Durée : [15 à 45] secondes. Moyens : seulement un téléphone, [lieu de tournage].\nRésultat : un script en 4 parties (accroche, problème, preuve, appel à l'action) avec la durée de chaque partie, ce qu'on voit, ce qu'on dit et le texte à l'écran, et la liste des plans à filmer.\nInstructions : des plans simples à filmer en lumière naturelle. Si des personnes apparaissent, signale où une autorisation est nécessaire.\nÉvaluer : dis ce que tu couperais si la vidéo devait durer 10 secondes de moins.\nÉcris en français."
+  },
+  {
+    "title": "Description avec mots-clés",
+    "category": "Vídeo",
+    "module": 5,
+    "text": "Contexte : vidéo sur [sujet] pour [entreprise] à [zone]. Mots que les clients utilisent : [liste]. Appel à l'action : [action].\nRésultat : 3 versions de description courte avec 2 ou 3 mots-clés, la zone et l'appel à l'action, plus 3 à 5 hashtags pertinents.\nInstructions : pas de listes de 30 hashtags. Un langage naturel, sans répéter le même mot-clé dans chaque phrase.\nÉvaluer : choisis la version la plus claire pour quelqu'un qui découvre l'entreprise.\nÉcris en français."
+  },
+  {
+    "title": "Adapter une tendance sans perdre la marque",
+    "category": "Vídeo",
+    "module": 5,
+    "text": "Contexte : tendance que j'ai vue : [décris le format ou le son, sans copier la vidéo de quelqu'un]. Entreprise : [description]. Ton : [fiche].\nRésultat : 2 adaptations de la tendance à l'entreprise, avec un script court, et une évaluation : est-ce que ça colle à la marque ? Le patron serait-il à l'aise ?\nInstructions : la musique doit venir de la bibliothèque autorisée de la plateforme. Ne propose pas de copier la vidéo de quelqu'un d'autre ni d'utiliser l'image de quelqu'un sans autorisation.\nÉvaluer : dis si tu recommandes ou non de suivre cette tendance, et pourquoi.\nÉcris en français."
+  },
+  {
+    "title": "Réponses types aux questions fréquentes",
+    "category": "Comunidade",
+    "module": 6,
+    "text": "Contexte : entreprise : [description]. Ton : [fiche de ton]. Questions fréquentes : [liste]. Informations confirmées : [prix, horaires, zone, paiement, délais].\nRésultat : 10 réponses types courtes, chacune avec un raccourci de réponse rapide, qui répondent à la question dès la première ligne.\nInstructions : utilise des [champs] pour ce qui change. Inclus une réponse à « Prix ? » qui donne un prix ou une fourchette, jamais « écris-nous en privé ».\nÉvaluer : signale les réponses qui ont besoin d'une confirmation du patron.\nÉcris en français."
+  },
+  {
+    "title": "Répondre aux objections sans pression (Moment CRIA)",
+    "category": "Comunidade",
+    "module": 6,
+    "text": "Contexte : entreprise : [description]. Objections entendues : [colle 5 vraies objections, ex. : « c'est cher », « je vais réfléchir »]. Ce que le patron autorise : [réductions, options plus petites, délais].\nRésultat : pour chaque objection, une réponse honnête, courte et respectueuse, et l'étape suivante proposée.\nInstructions : pas de fausse urgence, pas de réductions que le patron n'a pas autorisées, pas de promesses que l'entreprise ne peut pas tenir.\nÉvaluer : classe chaque réponse : respectueuse, trop insistante ou trop faible, et améliore celles qui en ont besoin.\nÉcris en français."
+  },
+  {
+    "title": "Protocole de crise en 3 niveaux",
+    "category": "Comunidade",
+    "module": 6,
+    "text": "Contexte : entreprise : [description]. Situations qui peuvent arriver : [liste, ex. : commentaire négatif, plusieurs plaintes de retard, compte piraté].\nRésultat : un protocole de crise en 3 niveaux (gêne, problème, crise) : exemples, quoi faire, qui décide, délai de réponse et un message type pour chaque niveau.\nInstructions : règles : ne jamais se disputer en public, ne jamais effacer une critique légitime, prévenir le patron en cas de problème ou de crise, masquer seulement les insultes, le spam et les données personnelles.\nÉvaluer : indique ce qui doit être convenu avec le patron avant de commencer à gérer les comptes.\nÉcris en français."
+  },
+  {
+    "title": "Tableau de suivi des contacts",
+    "category": "Comunidade",
+    "module": 6,
+    "text": "Contexte : entreprise : [description]. Étapes d'une commande : [étapes]. Outils : WhatsApp Business et [Google Sheets/cahier].\nRésultat : les colonnes d'un tableau de suivi, les étiquettes correspondantes dans WhatsApp Business et une règle de relance (quand et combien de fois).\nInstructions : ne recueille que les données nécessaires à la commande. Exemples avec des données fictives (« Client 1 »). N'inclus pas de colonnes pour des données sensibles.\nÉvaluer : dis-moi qui doit avoir accès au tableau et où le ranger.\nÉcris en français."
+  },
+  {
+    "title": "3 hypothèses à partir des statistiques (Moment CRIA)",
+    "category": "Análise",
+    "module": 7,
+    "text": "Contexte : données de [entreprise] pour le mois (valeurs fictives ou fournies) : [colle le tableau : publications, portée, interactions, messages, commandes, par format et mois précédent].\nRésultat : 3 hypothèses qui expliquent les résultats, chacune avec les chiffres qui l'appuient et les chiffres qui la contredisent.\nInstructions : montre tous les calculs étape par étape pour que je puisse les refaire. Distingue ce que les données prouvent de ce qu'elles suggèrent seulement. N'utilise pas de moyennes de marché.\nÉvaluer : dis quelle donnée manquante permettrait de confirmer l'hypothèse la plus incertaine.\nÉcris en français."
+  },
+  {
+    "title": "Plan de test d'une variable",
+    "category": "Análise",
+    "module": 7,
+    "text": "Contexte : hypothèse à tester : [hypothèse]. Rythme actuel : [rythme]. Indicateur principal : [indicateur].\nRésultat : un plan de test : la variable (une seule), ce qui reste identique, la durée, l'indicateur, la règle de décision et un tableau de suivi.\nInstructions : préviens-moi si le volume de données est trop petit pour tirer des conclusions.\nÉvaluer : propose le test suivant, à faire après celui-ci.\nÉcris en français."
+  },
+  {
+    "title": "Campagne payante simulée",
+    "category": "Análise",
+    "module": 7,
+    "text": "Contexte : entreprise : [description]. Objectif commercial : [objectif]. Public : [persona et zone]. Budget fictif : [montant] Kz. Cette campagne est une simulation : elle ne sera pas payée.\nRésultat : un plan de campagne : objectif de la campagne, public, budget, durée, texte de l'annonce, suggestion de visuel, indicateurs et règle pour arrêter ou continuer.\nInstructions : n'invente pas de coûts par clic ni de résultats attendus. Rappelle que, dans la vraie vie, c'est le client qui valide par écrit et qui paie.\nÉvaluer : indique les 2 plus grands risques de gaspiller le budget avec ce plan.\nÉcris en français."
+  },
+  {
+    "title": "Rapport mensuel pour le patron",
+    "category": "Análise",
+    "module": 7,
+    "text": "Contexte : données du mois et du mois précédent : [colle]. Objectif du mois : [objectif]. Hypothèses vérifiées : [colle].\nRésultat : un rapport d'une page : objectif et résultat, les 4 indicateurs avec leur évolution, ce qui a marché, ce qui n'a pas marché, ce que nous avons appris, 3 actions pour le mois suivant.\nInstructions : écris pour le patron : phrases courtes, sans sigles, chiffres arrondis. Montre les calculs des évolutions à part, pour que je les vérifie.\nÉvaluer : relis et retire toute phrase qui promet des résultats pour le mois suivant.\nÉcris en français."
+  },
+  {
+    "title": "Construire les 3 offres",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Contexte : je suis gestionnaire de réseaux sociaux à [ville]. Je sais faire : [compétences]. J'ai [heures] disponibles par semaine. Clients que je vise : [types d'entreprises].\nRésultat : 3 offres (par exemple Présence, Croissance, Performance) avec : pour qui, ce qu'elle comprend, ce qu'elle ne comprend pas, heures estimées par mois.\nInstructions : pas de prix du marché : je calcule le prix avec mon calculateur. Des offres que je peux tenir seul avec un téléphone.\nÉvaluer : vérifie si les heures estimées sont réalistes pour ce qui est inclus.\nÉcris en français."
+  },
+  {
+    "title": "Vérifier le calcul du prix",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Contexte : mes hypothèses (fictives) : [heures] h par mois, [montant] Kz de l'heure, [frais] Kz de frais, marge de [marge] % sur le prix.\nRésultat : le prix mensuel calculé avec la formule : prix = (heures × tarif horaire + frais) ÷ (1 − marge), avec les calculs étape par étape, et le prix pour 3 clients.\nInstructions : n'ajoute ni impôts ni prix du marché. Montre chaque étape pour que je la refasse à la main.\nÉvaluer : si une hypothèse semble incohérente (par exemple, peu d'heures pour beaucoup de publications), dis-le-moi.\nÉcris en français."
+  },
+  {
+    "title": "Personnaliser une proposition et un premier message (Moment CRIA)",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Contexte : ma proposition type : [colle]. Notes sur 2 entreprises : entreprise A [notes d'observation], entreprise B [notes].\nRésultat : pour chaque entreprise, une proposition personnalisée d'une page et un message de premier contact de moins de 60 mots.\nInstructions : le message commence par une observation concrète et honnête sur l'entreprise et se termine par une demande simple. N'invente pas de faits sur les entreprises. Pas de promesses d'abonnés, de ventes ou de viralité.\nÉvaluer : signale toute phrase qui pourrait ressembler à un message copié pour 50 personnes.\nÉcris en français."
+  },
+  {
+    "title": "Accord de service simple",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Contexte : service : [offre]. Prix : [prix]. Durée : [durée]. Paiement : [conditions]. Client : [type d'entreprise].\nRésultat : un résumé d'accord d'une page : service inclus et non inclus, prix, paiement, durée et préavis, accès, validation, remise des accès à la fin.\nInstructions : langage simple, sans termes juridiques compliqués. Inclus : accès collaborateur, jamais le mot de passe ; rien n'est publié sans la validation du client.\nÉvaluer : dis-moi quels points je dois expliquer à l'oral au client avant qu'il accepte.\nÉcris en français."
+  },
+  {
+    "title": "Organiser la semaine avec plusieurs clients",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Contexte : j'ai [nombre] clients : [liste avec l'offre de chacun]. J'ai [heures] par semaine. Tâches : production, validations, messages, rapports, prospection.\nRésultat : une semaine type jour par jour, avec des blocs de production par lot, des délais de validation, des moments pour les messages et un bloc de prospection.\nInstructions : respecte les heures dont je dispose ; si tout ne rentre pas, dis-moi ce que je dois réduire ou refuser.\nÉvaluer : calcule le total des heures et compare-le aux heures vendues dans les offres.\nÉcris en français."
+  }
+]

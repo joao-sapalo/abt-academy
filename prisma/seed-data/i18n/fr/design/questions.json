@@ -1,0 +1,1665 @@
+[
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "L'affiche de Mana Teresa porte le nom de la pâtisserie, la phrase « Gâteaux d'anniversaire sur commande », le prix et le contact, le tout de la même taille et de la même couleur. Quelle règle échoue en premier ?",
+    "options": [
+      "Espace négatif : il y a trop de vide",
+      "Alignement : les textes sont centrés",
+      "Hiérarchie : rien n'indique quoi lire en premier",
+      "Proximité : le contact est à côté du prix"
+    ],
+    "correct": 2,
+    "explanation": "Quand tout a le même poids, l'œil ne sait pas par où commencer. Choisis un élément principal plus grand, un élément secondaire, et laisse les détails plus petits."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Sur une publication du Salão Bela Trança, le texte jaune clair est posé sur une photo à fond beige. On le lit à peine. Quelle est la meilleure correction ?",
+    "options": [
+      "Utiliser un texte foncé ou assombrir le fond, pour créer un contraste fort",
+      "Mettre le texte en italique",
+      "Ajouter deux couleurs de plus au texte",
+      "Déplacer le texte dans le coin de l'image"
+    ],
+    "correct": 0,
+    "explanation": "Le contraste, c'est la différence entre le texte et le fond. Clair sur clair ne se lit pas ; clair sur foncé, ou l'inverse, se lit tout de suite."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Sur le menu de Sabores do Kwanza, les noms des plats sont à gauche et les prix dans une colonne très éloignée, à droite. Les clients confondent les prix. Quelle règle appliques-tu ?",
+    "options": [
+      "Contraste : mettre tous les prix en rouge",
+      "Hiérarchie : agrandir le titre du menu",
+      "Espace négatif : supprimer tous les espaces",
+      "Proximité : rapprocher chaque prix de son plat"
+    ],
+    "correct": 3,
+    "explanation": "Ce qui est proche semble lié. Si le prix est loin du plat, l'œil perd le lien."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Lurdes veut mettre sur une seule affiche de Pano e Estilo 8 photos, 3 phrases, le logo, l'adresse et un motif de pagne sur tout le fond. Quel conseil lui donnes-tu ?",
+    "options": [
+      "Tout mettre, mais en lettres plus petites",
+      "Choisir l'essentiel et laisser de l'espace vide autour, pour que la pièce respire",
+      "Ajouter un autre motif pour que ce soit plus riche",
+      "Utiliser une police différente pour chaque information"
+    ],
+    "correct": 1,
+    "explanation": "L'espace négatif (le vide) n'est pas du gaspillage : il met en valeur ce qui compte et rend la pièce plus soignée."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Sur un dépliant de Frio Certo, le titre est centré, le texte collé à gauche, le contact à droite et le logo un peu de travers. Ça paraît désordonné. Pourquoi ?",
+    "options": [
+      "Il y a peu de couleurs",
+      "Les éléments ne suivent pas un alignement commun",
+      "Le logo est trop petit",
+      "Il manque une photo de M. Adão"
+    ],
+    "correct": 1,
+    "explanation": "Aligner, c'est poser les éléments sur des lignes invisibles communes. Sans cela, même de bons éléments semblent jetés au hasard."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Deux gâteaux identiques : l'un photographié sur un plan de travail plein de vaisselle, l'autre sur un fond uni à la lumière d'une fenêtre. Pourquoi le second semble-t-il venir d'une pâtisserie chère ?",
+    "options": [
+      "Une image soignée augmente la valeur perçue, même avec le même gâteau",
+      "Parce que le gâteau a été remplacé par un plus grand",
+      "Parce que le client voit le prix sur la photo",
+      "Parce que les photos claires ont toujours l'air bon marché"
+    ],
+    "correct": 0,
+    "explanation": "Le client juge d'abord sur l'image. Un fond propre, une bonne lumière et une composition simple font paraître le même produit plus précieux."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Dona Esperança dit qu'elle veut le Salão Bela Trança « moderne, mais africain ». Avant de dessiner quoi que ce soit, que fais-tu ?",
+    "options": [
+      "Je monte un moodboard avec des références et je valide la direction avec elle",
+      "Je dessine tout de suite le logo et je le lui montre",
+      "Je copie la page d'un salon célèbre",
+      "Je lui demande de choisir une police dans une liste"
+    ],
+    "correct": 0,
+    "explanation": "Des mots comme « moderne » veulent dire des choses différentes pour chacun. Le moodboard met l'idée en images et évite les malentendus."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Pour Pano e Estilo, tu veux une direction « identité culturelle africaine contemporaine ». Quelle référence va le mieux dans le moodboard ?",
+    "options": [
+      "Des images de safari avec des animaux et un coucher de soleil",
+      "De vieilles photos sans lien avec les vêtements",
+      "Des motifs de tissus africains avec des fonds épurés et une typographie actuelle",
+      "Des affiches de promotion pleines de couleurs néon"
+    ],
+    "correct": 2,
+    "explanation": "Contemporain veut dire actuel : on valorise la culture avec un traitement moderne, et non avec des clichés qui n'ont rien à voir avec la marque."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Dans le brief créatif de Sabores do Kwanza, quelle question t'aide le plus à créer l'affiche ?",
+    "options": [
+      "Pour qui est l'affiche et que doit faire la personne après l'avoir vue ?",
+      "Quelle est votre couleur préférée ?",
+      "Combien de polices connaissez-vous ?",
+      "Pouvez-vous m'envoyer l'affiche d'un concurrent pour que je la copie ?"
+    ],
+    "correct": 0,
+    "explanation": "Le brief créatif définit le public, l'objectif et le message. À partir de là, les choix visuels se justifient."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Un collègue critique une affiche : « J'aime pas, c'est moche. » Comment rends-tu cette critique utile ?",
+    "options": [
+      "Dire seulement « c'est joli » pour ne pas blesser",
+      "Dire quelle règle échoue et proposer une correction : « On ne lit pas le prix : il manque du contraste ; assombris le fond. »",
+      "Refaire l'affiche sans rien expliquer",
+      "Comparer avec ton style préféré"
+    ],
+    "correct": 1,
+    "explanation": "Une critique professionnelle indique la règle, l'effet sur le public et une solution. Le goût personnel n'aide pas le client."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Moment CRIA : tu as demandé à l'IA trois directions d'univers visuel à partir du brief de Mana Teresa. Comment choisis-tu ?",
+    "options": [
+      "Je choisis la première que l'IA a donnée",
+      "Je compare chaque direction avec le brief et les règles, et je justifie mon choix",
+      "Je choisis celle qui a le plus de couleurs",
+      "Je fusionne les trois pour ne rien perdre"
+    ],
+    "correct": 1,
+    "explanation": "L'IA propose ; toi, tu décides avec le brief et les règles. Tout fusionner détruit la cohérence."
+  },
+  {
+    "module": 1,
+    "type": "multi",
+    "prompt": "L'affiche de Mana Teresa dit « Gâteau d'anniversaire — 15 000 Kz — commande sur WhatsApp ». Quels changements la rendent plus professionnelle ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Mettre le plus en valeur le gâteau et le message principal",
+      "Aligner les textes sur la même marge",
+      "Ajouter 4 polices différentes",
+      "Laisser de l'espace vide autour de la photo du gâteau",
+      "Remplir le fond d'étoiles et de paillettes"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "La hiérarchie, l'alignement et l'espace négatif mettent de l'ordre dans la pièce. Plus de polices et de décorations ne font que du bruit."
+  },
+  {
+    "module": 1,
+    "type": "multi",
+    "prompt": "Quelles références ont du sens dans un moodboard « luxe » pour les gâteaux de mariage de Mana Teresa ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Des couleurs douces et beaucoup d'espace vide",
+      "Des couleurs néon et de grosses lettres de promo",
+      "Des lettres fines et élégantes",
+      "Des détails dorés discrets",
+      "Des photos prises la nuit au flash"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Le luxe vit de calme, d'espace et de détails. Le néon, les lettres qui crient et le flash direct tirent vers le bon marché."
+  },
+  {
+    "module": 1,
+    "type": "order",
+    "prompt": "Mets dans l'ordre le travail de direction artistique pour Doces da Mana Teresa.",
+    "options": [
+      "Faire le brief créatif avec Mana Teresa",
+      "Chercher des références",
+      "Monter le moodboard",
+      "Choisir une direction et la justifier avec les règles",
+      "Présenter la direction à la cliente et ajuster"
+    ],
+    "correct": null,
+    "explanation": "D'abord comprendre la demande, puis chercher et organiser, décider avec des arguments et seulement à la fin présenter."
+  },
+  {
+    "module": 1,
+    "type": "order",
+    "prompt": "Mets dans l'ordre l'analyse d'une pièce graphique.",
+    "options": [
+      "Regarder 3 secondes et noter ce qu'on voit en premier",
+      "Vérifier la hiérarchie et le contraste",
+      "Vérifier l'alignement, la proximité et l'espace négatif",
+      "Écrire ce qui fonctionne et ce qui échoue, avec la règle",
+      "Proposer une correction concrète"
+    ],
+    "correct": null,
+    "explanation": "Commence par la première impression, passe par les règles et termine par une proposition. C'est la grille d'analyse visuelle."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Mana Teresa utilise cinq couleurs et trois polices différentes dans ses publications. Quelle est la conséquence principale ?",
+    "options": [
+      "Les publications coûtent moins cher à faire",
+      "Les gâteaux paraissent plus grands",
+      "La page est automatiquement bloquée",
+      "Personne ne reconnaît ses publications au premier coup d'œil"
+    ],
+    "correct": 3,
+    "explanation": "On reconnaît une marque à la répétition des mêmes couleurs, polices et style. Changer tout le temps efface l'identité."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Laquelle de ces phrases est un positionnement utile pour Doces da Mana Teresa ?",
+    "options": [
+      "Les meilleurs gâteaux du monde",
+      "Gâteaux",
+      "Des gâteaux pas chers pour tout le monde en Angola",
+      "Des gâteaux de fête faits maison, sur commande, pour les familles de Viana"
+    ],
+    "correct": 3,
+    "explanation": "Un bon positionnement dit quoi, pour qui et avec quelle différence. Les phrases vagues ou exagérées n'aident pas à créer l'image."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Frio Certo veut décrocher des contrats avec des bureaux et des cliniques. Quelle personnalité de marque convient le mieux ?",
+    "options": [
+      "Blagueuse et pleine d'emojis",
+      "Sobre, fiable et claire",
+      "Mystérieuse et artistique",
+      "Enfantine et très colorée"
+    ],
+    "correct": 1,
+    "explanation": "La personnalité de la marque dépend du public. Les entreprises cherchent un technicien à qui elles peuvent faire confiance."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Lurdes veut utiliser dans l'identité toutes les couleurs de ses tissus. Que lui proposes-tu ?",
+    "options": [
+      "Une palette courte : 1 ou 2 couleurs principales, 1 couleur d'accent et des neutres pour le texte et le fond",
+      "Toutes les couleurs, en changeant à chaque publication",
+      "Seulement du noir, pour ne pas se tromper",
+      "Une nouvelle couleur pour chaque collection, sans règle"
+    ],
+    "correct": 0,
+    "explanation": "Les tissus apportent déjà beaucoup de couleur. La palette de la marque doit être courte pour être reconnaissable et laisser briller les produits."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "La palette de Mana Teresa comprend rose clair, brun chocolat et crème. Pour écrire le prix sur une publication, quelle combinaison choisis-tu ?",
+    "options": [
+      "Rose clair sur crème",
+      "Brun chocolat sur crème",
+      "Crème sur rose clair",
+      "Rose clair sur blanc"
+    ],
+    "correct": 1,
+    "explanation": "Pour que le texte se lise, associe une couleur foncée et une couleur claire. Deux couleurs claires côte à côte disparaissent presque."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Pour le Salão Bela Trança, quelle association de polices est la plus équilibrée ?",
+    "options": [
+      "Deux polices décoratives très semblables",
+      "Une police avec du caractère pour les titres et une police simple et lisible pour les textes",
+      "Une police manuscrite pour tout, même pour l'adresse",
+      "Quatre polices, une pour chaque service"
+    ],
+    "correct": 1,
+    "explanation": "Deux polices suffisent : l'une donne du caractère, l'autre garantit la lecture. Des polices semblables ou trop nombreuses créent la confusion."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Tu as trouvé une très belle police sur un site inconnu, sans aucune indication de licence. C'est pour le logo d'un client. Que fais-tu ?",
+    "options": [
+      "Je choisis une autre police sous licence libre qui permet l'usage commercial",
+      "Je l'utilise, parce qu'elle était gratuite sur le site",
+      "Je l'utilise et je change le nom du fichier",
+      "Je l'utilise, parce que personne ne fait attention à un logo"
+    ],
+    "correct": 0,
+    "explanation": "Gratuit à télécharger ne veut pas dire libre pour un usage commercial. Pour un travail client, uniquement des polices avec une licence claire."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Le logo de Frio Certo va apparaître en petit sur une carte de visite et en grand sur une camionnette. Quelle proposition fonctionne le mieux ?",
+    "options": [
+      "Une photo de M. Adão avec ombre et reflets",
+      "Un symbole simple et le nom dans une police claire, lisible en petite taille",
+      "Un dessin avec beaucoup de détails fins et 6 couleurs",
+      "Le nom écrit à la main dans une écriture très fine"
+    ],
+    "correct": 1,
+    "explanation": "Un logo simple fonctionne à toutes les tailles et s'imprime facilement. Les détails fins disparaissent quand le logo devient petit."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Le logo de Mana Teresa est brun. Il va apparaître sur une photo sombre d'un gâteau au chocolat. Quelle version utilises-tu ?",
+    "options": [
+      "La version claire (blanche ou crème) du logo",
+      "La version brune, avec une ombre forte",
+      "La version brune, plus petite",
+      "Aucune, on ne peut pas mettre le logo sur des photos"
+    ],
+    "correct": 0,
+    "explanation": "C'est à ça que servent les versions du logo : la principale, une claire pour les fonds foncés, une foncée pour les fonds clairs, et une icône."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Dona Esperança montre le logo d'une marque de cosmétiques célèbre : « Fais pareil, change juste le nom. » Que réponds-tu ?",
+    "options": [
+      "Je le fais, puisque la cliente l'a demandé",
+      "J'explique que je ne peux pas copier le style reconnaissable d'une autre marque et je propose une création originale à partir du moodboard",
+      "Je le fais et je change seulement la couleur",
+      "Je le fais, parce qu'un petit salon n'a jamais de problèmes"
+    ],
+    "correct": 1,
+    "explanation": "Copier le nom, le logo ou le style reconnaissable d'une autre marque est interdit et trompe les clients. Inspire-toi, ne copie pas."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Un collègue va faire les publications de Mana Teresa pendant deux semaines. Que lui remets-tu pour garder la cohérence ?",
+    "options": [
+      "Le mot de passe du compte",
+      "Seulement le logo en JPG",
+      "Le mini-guide de marque : logo et versions, palette, polices et exemples d'utilisation",
+      "La liste des publications qui ont eu le plus de j'aime"
+    ],
+    "correct": 2,
+    "explanation": "Le guide de marque est le document qui permet à n'importe qui d'utiliser l'identité sans l'abîmer."
+  },
+  {
+    "module": 2,
+    "type": "multi",
+    "prompt": "Que doit contenir le mini-guide de marque de Doces da Mana Teresa ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Le mot de passe Instagram",
+      "Le positionnement en une phrase",
+      "La palette avec les codes des couleurs",
+      "Le prix de tous les gâteaux",
+      "Les deux polices et où utiliser chacune"
+    ],
+    "correct": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Le guide résume l'identité : positionnement, couleurs, polices et logo. Les mots de passe et les prix n'ont rien à faire dans un guide de marque."
+  },
+  {
+    "module": 2,
+    "type": "multi",
+    "prompt": "Moment CRIA : l'IA a proposé des palettes à partir du moodboard de Pano e Estilo. Que vérifies-tu avant d'en accepter une ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Si le texte se lit bien sur chaque couleur de fond",
+      "Si la palette respecte la personnalité définie",
+      "Si elle a le plus grand nombre de couleurs possible",
+      "Si elle va avec les vraies photos des tissus",
+      "Si elle est identique à la palette d'une marque célèbre"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Vérifie toi-même le contraste, la cohérence avec la marque et avec les vrais produits. L'IA ne vérifie pas la lisibilité à ta place."
+  },
+  {
+    "module": 2,
+    "type": "order",
+    "prompt": "Mets dans l'ordre la construction de l'identité de Frio Certo.",
+    "options": [
+      "Définir le positionnement et le public",
+      "Choisir la personnalité de la marque",
+      "Construire la palette et vérifier le contraste",
+      "Choisir les deux polices",
+      "Dessiner le logo et ses versions",
+      "Tout résumer dans le mini-guide de marque"
+    ],
+    "correct": null,
+    "explanation": "Du sens vers la forme : d'abord qui est la marque et pour qui, ensuite les couleurs, les polices et le logo, et à la fin le guide."
+  },
+  {
+    "module": 2,
+    "type": "order",
+    "prompt": "Mets dans l'ordre la création d'un logo simple pour Doces da Mana Teresa.",
+    "options": [
+      "Relire le positionnement et la personnalité",
+      "Dessiner plusieurs croquis rapides",
+      "Choisir le croquis le plus simple et le plus lisible",
+      "Tester en petite taille et en une seule couleur",
+      "Créer les versions : principale, claire, foncée et icône"
+    ],
+    "correct": null,
+    "explanation": "Beaucoup de croquis, un choix, un test exigeant (petit et en une couleur) et seulement ensuite les versions."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "M. Adão demande le logo de Frio Certo pour l'imprimer sur une grande bâche. Quel fichier lui envoies-tu ?",
+    "options": [
+      "Une capture d'écran du logo",
+      "Le logo en vectoriel (SVG ou PDF vectoriel)",
+      "Le JPG qui a circulé sur WhatsApp",
+      "La photo de profil de la page"
+    ],
+    "correct": 1,
+    "explanation": "Un fichier vectoriel peut être agrandi sans perte de qualité. Une capture d'écran a peu de pixels et sort floue sur la bâche."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Tu veux mettre le logo de Mana Teresa sur la photo d'un gâteau, sans carré blanc autour. Quel format utilises-tu ?",
+    "options": [
+      "JPG",
+      "PNG avec fond transparent",
+      "PDF avec fond blanc",
+      "Une capture d'écran"
+    ],
+    "correct": 1,
+    "explanation": "Le JPG ne garde pas la transparence : le fond est toujours rempli. Le PNG peut avoir un fond transparent."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Tu vas publier sur Instagram la photo d'un plat de Sabores do Kwanza. Quel est le format le plus adapté ?",
+    "options": [
+      "SVG",
+      "Un document texte",
+      "Un PDF de plusieurs pages",
+      "JPG"
+    ],
+    "correct": 3,
+    "explanation": "Le JPG est fait pour les photos : il reste léger avec une bonne qualité à l'écran. Le SVG sert aux dessins vectoriels, comme les logos."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Dona Rosa veut le menu pour l'apporter à l'imprimerie et aussi pour l'envoyer aux clients sur WhatsApp. Quel format convient dans les deux cas ?",
+    "options": [
+      "PDF",
+      "SVG",
+      "GIF",
+      "Une capture d'écran"
+    ],
+    "correct": 0,
+    "explanation": "Le PDF conserve le texte, les polices et la mise en page. Il s'ouvre sur le téléphone et c'est le format que demandent les imprimeries."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Tu as exporté l'affiche A4 de l'Associação Juventude Ativa en petite taille, pour l'écran. L'imprimerie prévient qu'elle va sortir pixelisée. Que fais-tu ?",
+    "options": [
+      "J'exporte à nouveau pour l'impression, en haute résolution (environ 300 ppp à la taille finale)",
+      "Je demande à l'imprimerie d'imprimer plus grand",
+      "J'envoie une capture d'écran agrandie",
+      "Je passe le fichier en PNG sans changer la taille"
+    ],
+    "correct": 0,
+    "explanation": "L'écran se contente de peu de pixels ; le papier en a besoin de beaucoup plus. Confirme toujours avec l'imprimerie la résolution demandée."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Le fond vert de l'affiche du tournoi allait jusqu'au bord de la feuille. Après la coupe, un filet blanc est apparu d'un côté. Qu'est-ce qui a manqué ?",
+    "options": [
+      "Plus de contraste entre les couleurs",
+      "Une police plus grande",
+      "Le logo en PNG",
+      "Le fond perdu : prolonger le fond de quelques millimètres au-delà de la ligne de coupe"
+    ],
+    "correct": 3,
+    "explanation": "Le massicot ne coupe jamais exactement sur la ligne. Le fond perdu (souvent 3 mm, vérifie avec l'imprimerie) évite le filet blanc."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Sur la carte de visite de Kiala, le numéro de téléphone a été coupé à l'impression. Quelle règle n'a pas été respectée ?",
+    "options": [
+      "La couleur du texte était foncée",
+      "Le fichier était en PDF",
+      "Le texte était hors de la marge de sécurité, trop près de la coupe",
+      "La police était sous licence libre"
+    ],
+    "correct": 2,
+    "explanation": "Les textes et le logo restent toujours à l'intérieur de la marge de sécurité, loin de la ligne de coupe. Seuls les fonds vont jusqu'au fond perdu."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Tu vas monter un catalogue d'1 page avec 6 pièces de Pano e Estilo. Comment organises-tu les photos ?",
+    "options": [
+      "Chaque photo avec une taille et une position différentes, pour donner du mouvement",
+      "Toutes superposées, pour gagner de la place",
+      "Dans une grille de 2 colonnes sur 3 lignes, avec des espaces égaux et des légendes alignées",
+      "Au hasard, puisque les vêtements sont déjà colorés"
+    ],
+    "correct": 2,
+    "explanation": "La grille donne de l'ordre et du rythme. Quand les produits sont très colorés, la composition doit être encore plus calme."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Tu as détouré un sac de Lurdes, mais il reste un contour blanc irrégulier. Quelle est la meilleure correction ?",
+    "options": [
+      "Affiner le contour en zoomant et vérifier sur un fond foncé et sur un fond clair",
+      "Mettre une grosse ombre noire pour cacher",
+      "Publier comme ça, personne ne verra",
+      "Flouter tout le sac"
+    ],
+    "correct": 0,
+    "explanation": "Un détourage raté se voit tout de suite. Zoome, nettoie les bords et teste sur différents fonds avant de l'utiliser."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Tu vas détourer un gâteau pour le mettre sur une affiche. Quelle photo facilite le détourage ?",
+    "options": [
+      "Un gâteau sur une nappe à fleurs colorées",
+      "Un gâteau flou, photographié la nuit",
+      "Un gâteau coupé par le bord de la photo",
+      "Un gâteau net, bien éclairé, sur un fond uni qui contraste avec lui"
+    ],
+    "correct": 3,
+    "explanation": "Le détourage commence à la prise de vue : un fond uni et une bonne netteté rendent les bords faciles à séparer."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Moment CRIA : tu as demandé à l'IA des textes pour l'affiche de la promo du mercredi de Sabores do Kwanza. Tu as reçu 4 phrases longues. Que fais-tu ?",
+    "options": [
+      "Je mets les 4 phrases sur l'affiche",
+      "Je réduis la taille des lettres pour que tout rentre",
+      "Je publie sans lire",
+      "Je demande des versions courtes, j'en choisis une et je teste si elle se lit en 3 secondes"
+    ],
+    "correct": 3,
+    "explanation": "Une affiche se lit en passant. Un texte court, testé et vérifié par toi."
+  },
+  {
+    "module": 3,
+    "type": "multi",
+    "prompt": "M. Adão va recevoir les fichiers du nouveau logo. Que lui remets-tu ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Une capture d'écran du téléphone",
+      "Un SVG pour la bâche et la camionnette",
+      "Seulement le JPG de la photo de profil",
+      "Un PNG avec fond transparent pour les publications",
+      "Un PDF pour l'imprimerie"
+    ],
+    "correct": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "Chaque usage a son format : le vectoriel pour les grandes tailles, le PNG transparent pour l'écran, le PDF pour l'impression."
+  },
+  {
+    "module": 3,
+    "type": "multi",
+    "prompt": "Avant d'envoyer le menu de Sabores do Kwanza à l'imprimerie, que vérifies-tu ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Le fond perdu autour du fond",
+      "Les textes à l'intérieur des marges de sécurité",
+      "La haute résolution des photos",
+      "Que le fichier est une capture d'écran",
+      "Que le menu utilise au moins 5 polices"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Fond perdu, marges et résolution sont les trois vérifications de base avant d'imprimer."
+  },
+  {
+    "module": 3,
+    "type": "order",
+    "prompt": "Mets dans l'ordre la création de l'affiche de la promo du mercredi de Sabores do Kwanza.",
+    "options": [
+      "Lire le brief et le message principal",
+      "Définir le format : A4 pour l'impression",
+      "Monter la grille et les marges",
+      "Placer la photo, le titre et le prix par ordre d'importance",
+      "Vérifier le contraste, l'alignement et les fautes",
+      "Exporter en PDF pour l'impression"
+    ],
+    "correct": null,
+    "explanation": "Message, format, structure, contenu, vérification et, à la fin, l'export dans le bon format."
+  },
+  {
+    "module": 3,
+    "type": "order",
+    "prompt": "Mets dans l'ordre le détourage d'un produit pour le catalogue de Pano e Estilo.",
+    "options": [
+      "Photographier la pièce sur un fond uni avec une bonne lumière",
+      "Supprimer le fond avec l'outil de détourage",
+      "Affiner le contour en zoomant",
+      "Placer la pièce sur le nouveau fond",
+      "Exporter dans le bon format (PNG si le fond doit rester transparent)"
+    ],
+    "correct": null,
+    "explanation": "Une bonne photo facilite le détourage ; on affine le contour avant d'intégrer le produit et d'exporter."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Tu as une fenêtre, un carton blanc et ton téléphone pour photographier un gâteau. Où places-tu le carton ?",
+    "options": [
+      "Entre la fenêtre et le gâteau, pour cacher la lumière",
+      "Du côté opposé à la fenêtre, pour renvoyer de la lumière dans les ombres",
+      "Sous le gâteau, comme support",
+      "Devant l'objectif"
+    ],
+    "correct": 1,
+    "explanation": "La fenêtre éclaire un côté ; le carton blanc renvoie cette lumière de l'autre côté et adoucit les ombres. C'est un réflecteur qui ne coûte rien."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Tu vas photographier des plats de Sabores do Kwanza à midi, avec un soleil fort qui entre par la fenêtre. Que fais-tu ?",
+    "options": [
+      "J'allume le flash du téléphone",
+      "J'attends la nuit et j'utilise l'ampoule de la cuisine",
+      "Je mets le plat en plein soleil pour qu'il soit plus clair",
+      "J'adoucis la lumière avec un rideau fin ou j'éloigne le plat du soleil direct"
+    ],
+    "correct": 3,
+    "explanation": "Le soleil direct crée des ombres dures et des reflets brûlés. Une lumière douce et latérale est la plus belle pour la nourriture."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "La photo d'un gâteau blanc est sortie si claire qu'on ne voit plus les détails du glaçage. Que règles-tu ?",
+    "options": [
+      "J'augmente la saturation",
+      "Je rapproche encore le téléphone",
+      "Je baisse l'exposition jusqu'à ce que les détails du blanc reviennent",
+      "Je règle la balance des blancs vers le bleu"
+    ],
+    "correct": 2,
+    "explanation": "L'exposition, c'est la quantité de lumière de la photo. Un blanc trop clair « brûle » et perd ses détails."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Sur la photo d'un collier de Pano e Estilo, le fond est net et le collier flou. Que fais-tu avant de reprendre la photo ?",
+    "options": [
+      "J'utilise le zoom numérique au maximum",
+      "J'allume le flash",
+      "Je recule et je recadre ensuite",
+      "Je fais la mise au point sur le collier (sur la plupart des téléphones, en le touchant à l'écran) et je tiens le téléphone bien stable"
+    ],
+    "correct": 3,
+    "explanation": "La mise au point doit être sur le produit. Vérifie à l'écran que le collier est net avant de déclencher."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Tu as photographié des beignets salés le soir, sous une ampoule jaune. La pâte paraît orange. Que corriges-tu ?",
+    "options": [
+      "La netteté",
+      "La balance des blancs, pour que les blancs redeviennent blancs",
+      "Le cadrage",
+      "La taille du fichier"
+    ],
+    "correct": 1,
+    "explanation": "La balance des blancs corrige la couleur dominante de la lumière. Une nourriture aux couleurs fausses ne donne plus envie et trompe le client."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Tu veux montrer une table avec plusieurs plats d'amuse-bouches pour les fêtes, côte à côte. Quel angle choisis-tu ?",
+    "options": [
+      "À hauteur de table, de côté",
+      "Du bas vers le haut",
+      "Très près d'un seul amuse-bouche",
+      "Du dessus, avec le téléphone parallèle à la table"
+    ],
+    "correct": 3,
+    "explanation": "La vue du dessus montre l'organisation de plusieurs plats. Pour un grand gâteau à étages, on préfère une vue de côté."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Dona Esperança est tendue et raide pendant le portrait. Comment la diriges-tu ?",
+    "options": [
+      "Je discute avec elle, je lui donne quelque chose à faire (arranger une tresse) et je donne des consignes simples et positives",
+      "Je lui demande de ne pas bouger et j'attends",
+      "Je lui dis « tu es mal, détends-toi »",
+      "Je photographie sans rien lui dire jusqu'à ce qu'elle soit naturelle"
+    ],
+    "correct": 0,
+    "explanation": "Diriger quelqu'un, c'est le mettre à l'aise : la conversation, une action concrète et des compliments sincères donnent des portraits naturels."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Tu vas photographier une cliente du Salão Bela Trança pour montrer ses tresses sur les réseaux. Que fais-tu avant ?",
+    "options": [
+      "Je lui demande une autorisation d'image écrite, qui dit où la photo sera utilisée",
+      "Il suffit qu'elle sourie à l'objectif",
+      "Je demande seulement à Dona Esperança",
+      "Je publie et, si elle se plaint, je supprime"
+    ],
+    "correct": 0,
+    "explanation": "La personne qui apparaît sur une photo décide si elle est publiée. L'autorisation écrite protège la personne, le client et toi."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Une cliente vient avec sa fille de 12 ans et veut que la petite apparaisse sur les photos des tresses. Que fais-tu ?",
+    "options": [
+      "Je ne photographie et ne publie qu'avec l'autorisation écrite de la mère ou du responsable",
+      "Je photographie, puisque la petite le veut",
+      "Je photographie et je publie avec les yeux cachés, sans demander",
+      "Je demande l'autorisation seulement à la petite"
+    ],
+    "correct": 0,
+    "explanation": "On ne publie jamais l'image d'un mineur sans l'autorisation des parents ou du représentant légal."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Lurdes te demande de changer, à la retouche, la couleur d'une robe du rouge au bleu, parce qu'elle pense que le bleu se vend mieux. La vraie robe est rouge. Que réponds-tu ?",
+    "options": [
+      "Je change la couleur, ce n'est que de la retouche",
+      "J'explique que la photo doit montrer le vrai produit ; si elle veut du bleu, on photographie une vraie robe bleue",
+      "Je change et je ne le dis à personne",
+      "Je change seulement sur les photos WhatsApp"
+    ],
+    "correct": 1,
+    "explanation": "La retouche améliore la photo, elle ne change pas le produit. Une cliente qui reçoit une autre couleur se sent trompée."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Sur la photo d'un gâteau, il y a une miette dans l'assiette et un doigt dans le coin de l'image. Quelle retouche est acceptable ?",
+    "options": [
+      "Effacer la miette et recadrer pour enlever le doigt, sans changer le gâteau",
+      "Rendre le gâteau plus haut",
+      "Changer la couleur du glaçage",
+      "Ajouter des fraises que le gâteau n'a pas"
+    ],
+    "correct": 0,
+    "explanation": "Retouche sobre : nettoyer ce qui distrait, sans modifier le vrai produit."
+  },
+  {
+    "module": 4,
+    "type": "multi",
+    "prompt": "Tu vas monter un studio improvisé chez Mana Teresa. De quoi as-tu besoin ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Le flash du téléphone toujours allumé",
+      "Une fenêtre avec de la lumière naturelle",
+      "Un projecteur professionnel cher",
+      "Un carton blanc pour réfléchir la lumière",
+      "Un fond uni, en carton ou en tissu"
+    ],
+    "correct": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "Une fenêtre, un carton blanc et un fond uni : c'est tout ce qu'il te faut. Le flash direct aplatit et crée des reflets."
+  },
+  {
+    "module": 4,
+    "type": "multi",
+    "prompt": "Quelles retouches sont acceptables sur une photo de produit destinée à la vente ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Redresser la photo",
+      "Effacer une rayure sur le produit pour cacher le défaut",
+      "Corriger l'exposition et la balance des blancs",
+      "Changer la forme du produit",
+      "Nettoyer une poussière sur le fond"
+    ],
+    "correct": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Corriger la lumière, les couleurs et le cadrage, c'est retoucher. Cacher un défaut ou changer la forme, c'est tromper le client."
+  },
+  {
+    "module": 4,
+    "type": "order",
+    "prompt": "Mets dans l'ordre une séance photo produit pour Pano e Estilo.",
+    "options": [
+      "Préparer le plan de la séance : liste de photos et accessoires",
+      "Installer le fond près de la fenêtre et le carton réflecteur",
+      "Placer la pièce et ajuster sa position",
+      "Faire la mise au point et régler l'exposition",
+      "Photographier sous plusieurs angles",
+      "Choisir les meilleures et retoucher avec sobriété"
+    ],
+    "correct": null,
+    "explanation": "Planifier, installer la lumière, positionner, régler, photographier et seulement ensuite retoucher."
+  },
+  {
+    "module": 4,
+    "type": "order",
+    "prompt": "Mets dans l'ordre la séance portrait avec Dona Esperança.",
+    "options": [
+      "Expliquer l'objectif et demander l'autorisation écrite",
+      "Choisir un endroit avec une lumière douce",
+      "Faire des photos d'échauffement pour qu'elle se détende",
+      "Donner des consignes de pose simples",
+      "Lui montrer les photos choisies avant de publier"
+    ],
+    "correct": null,
+    "explanation": "L'autorisation vient en premier. Ensuite la lumière, la confiance, la pose, et la personne voit les photos avant leur publication."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Mana Teresa veut une vidéo de 30 secondes pour demain. Tu commences à filmer sans aucun plan. Quel est le plus grand risque ?",
+    "options": [
+      "Que la vidéo ait trop de qualité",
+      "Qu'il manque des plans au montage et que la vidéo n'ait pas d'idée claire",
+      "Que le téléphone perde les couleurs",
+      "Que la musique soit interdite"
+    ],
+    "correct": 1,
+    "explanation": "Une bonne vidéo se décide avant d'appuyer sur enregistrer : le concept, le script et le storyboard disent quoi filmer."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Tu as déjà filmé tous les plans de la vidéo de Sabores do Kwanza. Quelle est l'étape suivante du processus ?",
+    "options": [
+      "Concept",
+      "Livraison",
+      "Préproduction",
+      "Montage"
+    ],
+    "correct": 3,
+    "explanation": "Les 6 étapes : concept, préproduction, tournage, montage, postproduction et livraison. Après le tournage, on monte."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Tu veux montrer, de très près, la crème qui coule sur le gâteau. Quel plan utilises-tu ?",
+    "options": [
+      "Plan de détail",
+      "Plan d'ensemble",
+      "Plan moyen",
+      "Par-dessus l'épaule"
+    ],
+    "correct": 0,
+    "explanation": "Le plan de détail montre une petite partie de très près : la texture, le geste, le détail qui donne envie."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Au début de la vidéo de Sabores do Kwanza, tu veux montrer toute la salle du restaurant. Quel plan utilises-tu ?",
+    "options": [
+      "Gros plan",
+      "Plan de détail",
+      "Plan d'ensemble",
+      "Par-dessus l'épaule"
+    ],
+    "correct": 2,
+    "explanation": "Le plan d'ensemble situe le spectateur : il montre tout l'espace avant d'entrer dans les détails."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Tu veux montrer Lurdes en train de choisir un tissu, en filmant derrière elle pour qu'on voie ce qu'elle voit. Quel plan utilises-tu ?",
+    "options": [
+      "Plongée verticale",
+      "Plan d'ensemble",
+      "Par-dessus l'épaule",
+      "Gros plan"
+    ],
+    "correct": 2,
+    "explanation": "Le plan par-dessus l'épaule met le spectateur à la place de la personne et montre ce qu'elle regarde."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Pour montrer les mains de Mana Teresa en train de décorer un gâteau, tu filmes avec le téléphone juste au-dessus, tourné vers le bas. Quel est ce plan ?",
+    "options": [
+      "Plan moyen",
+      "Par-dessus l'épaule",
+      "Plan d'ensemble",
+      "Plongée verticale"
+    ],
+    "correct": 3,
+    "explanation": "La plongée verticale (plan zénithal) se filme du haut vers le bas, à la verticale. On l'utilise beaucoup pour les recettes et les gestes sur une table."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Les images filmées dans la cuisine tremblent. Tu n'as pas de trépied. Que fais-tu ?",
+    "options": [
+      "J'utilise le zoom numérique",
+      "Je filme en courant pour donner de l'énergie",
+      "Je pose le téléphone sur une surface, ou je le tiens à deux mains près du corps et je bouge lentement",
+      "J'accélère la vidéo au montage pour cacher"
+    ],
+    "correct": 2,
+    "explanation": "La stabilité d'abord : une pile de livres, un mur ou les coudes contre le corps font déjà une grande différence."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Dans la vidéo, M. Bento présente le plat du jour, mais on entend plus la hotte que sa voix. Que fais-tu ?",
+    "options": [
+      "Je mets de la musique forte par-dessus",
+      "J'augmente le volume de tout",
+      "J'enregistre à nouveau plus près de lui, avec la hotte éteinte pendant qu'il parle",
+      "Je laisse comme ça, les sous-titres régleront le problème"
+    ],
+    "correct": 2,
+    "explanation": "Le son se répare mal au montage. Enregistre près de la personne qui parle et dans un endroit sans bruit."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Tu as trouvé une chanson célèbre qui irait parfaitement dans la vidéo de Pano e Estilo. Que fais-tu ?",
+    "options": [
+      "Je l'utilise, puisque ce n'est que 30 secondes",
+      "Je l'utilise et j'écris le nom de l'artiste",
+      "J'utilise une musique avec une licence qui permet de l'utiliser dans la vidéo d'un client",
+      "Je l'utilise moins fort pour que personne ne la reconnaisse"
+    ],
+    "correct": 2,
+    "explanation": "Une durée courte ou la mention de l'artiste ne donnent pas d'autorisation. Utilise uniquement de la musique sous licence pour cet usage."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "La vidéo de 45 secondes de l'Associação Juventude Ativa montre le même plan fixe pendant 15 secondes. Quel ajustement fais-tu au montage ?",
+    "options": [
+      "J'ajoute une transition qui tourne",
+      "J'augmente la luminosité",
+      "Je coupe ce plan et j'alterne avec d'autres plans pour donner du rythme",
+      "J'ajoute encore 15 secondes"
+    ],
+    "correct": 2,
+    "explanation": "Le rythme vient de l'alternance des plans. Un plan fixe trop long fait passer la personne à la vidéo suivante."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Beaucoup de clientes du Salão Bela Trança regardent les vidéos dans le bus, sans le son. Qu'est-ce qui garantit qu'elles comprennent le message ?",
+    "options": [
+      "Une musique plus forte",
+      "Plus d'effets de transition",
+      "Des sous-titres lisibles, bien contrastés et loin des bords de l'écran",
+      "Une vidéo plus longue"
+    ],
+    "correct": 2,
+    "explanation": "Sans le son, le message passe par le texte. Des sous-titres grands, contrastés et dans une zone que l'interface ne cache pas."
+  },
+  {
+    "module": 5,
+    "type": "multi",
+    "prompt": "Tu vas exporter la vidéo de Mana Teresa pour la publier en story et l'envoyer sur WhatsApp. Que vérifies-tu ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Qu'elle a la plus longue durée possible",
+      "Le bon format pour la destination : vertical 9:16",
+      "Que chaque coupe a une transition différente",
+      "Que le fichier n'est pas trop lourd à envoyer",
+      "Que les sous-titres ne sont pas coupés"
+    ],
+    "correct": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "Exporter, c'est choisir le bon format, la bonne qualité et le bon poids pour la destination, et revoir le résultat final."
+  },
+  {
+    "module": 5,
+    "type": "multi",
+    "prompt": "Quels éléments de motion simples ont du sens à la fin de la vidéo de Mana Teresa ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Le logo qui apparaît en douceur",
+      "Le contact en texte animé et lisible",
+      "Vingt effets d'explosion à la suite",
+      "La phrase « Commande sur WhatsApp » qui entre lentement",
+      "Un texte qui clignote très vite"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Motion simple : des mouvements doux qui guident le regard. Les effets en excès et le texte qui clignote fatiguent et ne se lisent pas."
+  },
+  {
+    "module": 5,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les 6 étapes du processus audiovisuel.",
+    "options": [
+      "Concept",
+      "Préproduction",
+      "Tournage",
+      "Montage",
+      "Postproduction",
+      "Livraison"
+    ],
+    "correct": null,
+    "explanation": "Réfléchir, préparer, filmer, monter, finaliser (couleur, son, sous-titres, motion) et livrer dans le bon format."
+  },
+  {
+    "module": 5,
+    "type": "order",
+    "prompt": "Mets dans l'ordre le montage de la vidéo de Sabores do Kwanza.",
+    "options": [
+      "Importer et choisir les meilleurs plans",
+      "Monter dans l'ordre du storyboard",
+      "Ajuster le rythme des coupes",
+      "Corriger la couleur et le son",
+      "Ajouter les sous-titres et le logo animé",
+      "Exporter et compresser"
+    ],
+    "correct": null,
+    "explanation": "D'abord l'histoire et le rythme ; ensuite la finition ; à la fin l'export."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "L'IA a généré un gâteau parfait en 30 secondes. Mana Teresa veut le publier comme si c'était un de ses gâteaux, pour recevoir des commandes. Que lui dis-tu ?",
+    "options": [
+      "Elle peut, si le gâteau est ressemblant",
+      "Elle peut, si elle enlève le filigrane",
+      "Elle peut, mais seulement sur WhatsApp",
+      "Que non : une image générée ne se présente jamais comme la vraie photo du produit ; on photographie le vrai gâteau"
+    ],
+    "correct": 3,
+    "explanation": "La cliente commande ce qu'elle voit. Si le vrai gâteau est différent, la confiance est perdue. Pour vendre, on utilise toujours la vraie photo."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Dans la demande « Doces da Mana Teresa, pâtisserie maison à Viana, pour les mamans qui organisent des anniversaires », quelle lettre de CRIA — Création visuelle es-tu en train de remplir ?",
+    "options": [
+      "R — Résultat",
+      "I — Instructions",
+      "A — Évaluer et ajuster",
+      "C — Contexte"
+    ],
+    "correct": 3,
+    "explanation": "Le Contexte dit à l'IA la marque, le produit, le public et l'objectif. Sans lui, l'image reste générique."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "L'image générée a six doigts à une main et les lettres de l'affiche mélangées. À quelle étape de CRIA es-tu et que fais-tu ?",
+    "options": [
+      "C — Contexte : je change de marque",
+      "R — Résultat : j'accepte et je publie",
+      "A — Évaluer et ajuster : je signale les défauts et je demande une nouvelle version",
+      "I — Instructions : j'efface la demande et j'abandonne"
+    ],
+    "correct": 2,
+    "explanation": "L'IA se trompe souvent sur les mains et les textes. Évaluer, c'est chercher ces défauts ; ajuster, c'est les corriger ou générer à nouveau."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Demande : « Photographie d'une robe en pagne africain sur fond neutre. » Il manque presque tout le I — Instructions. Quel ajout est le plus utile ?",
+    "options": [
+      "« Fais quelque chose de joli »",
+      "« Dans le style d'une marque de luxe célèbre »",
+      "« Lumière douce latérale, vue de face, motif du tissu net, sans personne »",
+      "« Très, très réaliste »"
+    ],
+    "correct": 2,
+    "explanation": "Les Instructions décrivent le sujet, la composition, la lumière, les couleurs et l'angle. Les mots vagues ne guident pas l'IA."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Lurdes a une vraie photo d'une chemise et veut mettre derrière un décor de plage généré. Qu'est-ce qui est acceptable ?",
+    "options": [
+      "Générer une nouvelle chemise avec un motif plus joli",
+      "Générer un mannequin avec le visage d'un chanteur connu qui la porte",
+      "Changer le fond et la couleur de la chemise pour vendre plus",
+      "Changer seulement le fond, garder la vraie chemise identique et indiquer « décor créé avec l'IA » si cela peut tromper"
+    ],
+    "correct": 3,
+    "explanation": "Le remplacement de fond est utile, à condition que le vrai produit reste exactement identique et que personne ne soit trompé."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Kiala veut une image, créée avec l'IA, d'un acteur angolais célèbre tenant son appareil photo, pour une publicité. Que lui réponds-tu ?",
+    "options": [
+      "Qu'il peut, s'il indique « créée avec l'IA »",
+      "Que non, sans l'autorisation écrite de l'acteur pour cet usage",
+      "Qu'il peut, parce que c'est une personnalité publique",
+      "Qu'il peut, si c'est seulement pour le portfolio"
+    ],
+    "correct": 1,
+    "explanation": "On ne génère le visage d'une personne réelle qu'avec son autorisation écrite pour cet usage, et toujours avec la mention « créé avec l'IA ». Être célèbre n'est pas une autorisation : sans elle, on ferait croire que cette personne recommande le service."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Pour l'Associação Juventude Ativa, tu as créé avec l'IA un personnage illustré, une jeune bénévole fictive, pour 5 publications. Comment gardes-tu le personnage identique dans toutes ?",
+    "options": [
+      "Je change la description à chaque publication",
+      "Je garde une description fixe (traits, vêtements, couleurs, style) et je la répète à chaque demande, avec une image de référence si l'outil le permet",
+      "J'utilise la photo d'une vraie bénévole comme modèle, sans lui demander",
+      "J'écris seulement « la même que tout à l'heure »"
+    ],
+    "correct": 1,
+    "explanation": "L'IA ne se souvient pas toute seule du personnage. La cohérence vient d'une description fixe et d'une référence."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Tu vas remettre à M. Adão un visuel créé avec un outil d'IA gratuit. Que vérifies-tu avant ?",
+    "options": [
+      "Les conditions d'utilisation de l'outil : si elles permettent l'usage commercial des images",
+      "Si l'image a beaucoup de couleurs",
+      "Si l'outil est le plus connu",
+      "Rien : si c'est gratuit, on peut l'utiliser pour tout"
+    ],
+    "correct": 0,
+    "explanation": "Gratuit ne veut pas dire usage commercial libre. Lis les conditions avant de livrer à un client."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Un collègue te dit que, pour le certificat, tu dois faire une pub avec une voix créée par IA. Est-ce vrai ?",
+    "options": [
+      "Oui, c'est la partie la plus importante du module",
+      "Oui, mais seulement avec la voix clonée d'un client",
+      "Non : la vidéo et la voix avec l'IA servent seulement à découvrir ; l'obligatoire, c'est générer et retoucher des images",
+      "Oui, et elle doit remplacer tous les tournages"
+    ],
+    "correct": 2,
+    "explanation": "Au niveau débutant, générer et retoucher des images avec un outil gratuit est obligatoire ; la vidéo et la voix avec l'IA sont seulement montrées."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Une vraie photo d'un plat de Sabores do Kwanza est horizontale et tu en as besoin à la verticale, pour une story. Quel usage de l'IA est adapté ?",
+    "options": [
+      "Élargir seulement le décor autour, en préservant le vrai plat tel qu'il est",
+      "Générer un nouveau plat, plus joli, au format vertical",
+      "Ajouter au plat des ingrédients qu'il n'a pas",
+      "Étirer la photo jusqu'à remplir l'écran"
+    ],
+    "correct": 0,
+    "explanation": "Élargir un décor est une retouche utile, à condition que le vrai produit ne change pas. Vérifie toujours le plat à la fin."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Tu as demandé une image pour la campagne de Mana Teresa. Dans quelle partie de CRIA écris-tu « préserver la forme et les couleurs du logo » ?",
+    "options": [
+      "C — Contexte",
+      "R — Résultat",
+      "A — Évaluer et ajuster",
+      "I — Instructions"
+    ],
+    "correct": 3,
+    "explanation": "Les Instructions incluent ce qui doit être préservé. Le dire dès le départ évite que l'IA invente un autre logo."
+  },
+  {
+    "module": 6,
+    "type": "multi",
+    "prompt": "Quand dois-tu indiquer « créée avec l'IA » sur une pièce ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Sur une photo à toi, retouchée seulement pour la lumière",
+      "Sur un décor généré derrière une vraie photo du produit",
+      "Sur une affiche faite par toi, avec des polices libres",
+      "Sur une personne fictive générée qui ressemble à une vraie photo",
+      "Sur une illustration générée qui ressemble à la photo d'un vrai événement"
+    ],
+    "correct": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "On l'indique quand l'image peut tromper sur ce qui est réel. Une photo à toi, simplement corrigée, n'en a pas besoin."
+  },
+  {
+    "module": 6,
+    "type": "multi",
+    "prompt": "Quels usages de l'IA sont acceptables dans la collection de créations pour Pano e Estilo ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Générer un décor de fête derrière la vraie photo d'une robe, avec la mention",
+      "Effacer un fil qui dépasse au fond d'une photo",
+      "Générer une robe que la boutique ne vend pas et la publier comme nouveauté",
+      "Élargir le décor d'une photo pour le format story",
+      "Générer le visage d'une actrice connue portant les vêtements"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Retoucher et composer autour du vrai produit, c'est acceptable. Inventer des produits ou utiliser des visages réels, non."
+  },
+  {
+    "module": 6,
+    "type": "order",
+    "prompt": "Mets dans l'ordre les lettres de CRIA — Création visuelle.",
+    "options": [
+      "C — Contexte : marque, produit, public, objectif",
+      "R — Résultat : type d'image, format et destination",
+      "I — Instructions : sujet, composition, lumière, couleurs, ce qu'il faut préserver",
+      "A — Évaluer et ajuster : fidélité, défauts, nouvelle version"
+    ],
+    "correct": null,
+    "explanation": "D'abord dire pour qui et pour quoi, ensuite ce qu'on veut, comment on le veut, et enfin vérifier et corriger."
+  },
+  {
+    "module": 6,
+    "type": "order",
+    "prompt": "Mets dans l'ordre la composition d'une vraie photo avec un décor généré.",
+    "options": [
+      "Photographier le vrai produit avec une bonne lumière",
+      "Détourer le produit",
+      "Générer le décor avec une demande CRIA, avec une lumière semblable",
+      "Assembler le produit et le décor, en ajustant l'ombre et la couleur",
+      "Comparer avec le vrai produit et indiquer « décor créé avec l'IA »"
+    ],
+    "correct": null,
+    "explanation": "On part toujours du vrai produit. L'IA crée seulement ce qui est autour ; à la fin, on vérifie et on le déclare."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Nádia te montre 5 belles publications, chacune avec un message et un style différents. Pourquoi ce n'est pas une campagne ?",
+    "options": [
+      "Parce qu'il y a peu de publications",
+      "Il manque une idée centrale qui relie toutes les pièces",
+      "Parce qu'il n'y a pas de pubs payantes",
+      "Parce que les photos sont trop belles"
+    ],
+    "correct": 1,
+    "explanation": "Une campagne naît d'un concept : une idée forte que toutes les pièces racontent, chacune à sa manière."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Brief : collecte de fournitures scolaires de l'Associação Juventude Ativa. Laquelle de ces propositions est un concept ?",
+    "options": [
+      "Publier 5 fois par semaine",
+      "Utiliser du bleu et du jaune",
+      "« Un cahier, un avenir » : chaque pièce suit un cahier donné jusqu'aux mains d'un élève",
+      "Faire une affiche A4"
+    ],
+    "correct": 2,
+    "explanation": "Un concept est une idée qu'on peut raconter en images. Les couleurs, les formats et la fréquence sont des décisions d'exécution."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "L'affiche A4 de la campagne doit passer en story 9:16. Que fais-tu ?",
+    "options": [
+      "J'étire l'affiche jusqu'à ce qu'elle rentre",
+      "Je réorganise les éléments pour le format vertical, en gardant le concept, les couleurs et les polices",
+      "Je crée une pièce totalement différente",
+      "Je mets l'affiche en petit au milieu, sur fond noir"
+    ],
+    "correct": 1,
+    "explanation": "Décliner, c'est adapter la composition à chaque format sans perdre l'identité de la campagne."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Dans une campagne de 5 pièces pour Pano e Estilo, qu'est-ce qui doit rester identique dans toutes ?",
+    "options": [
+      "La taille exacte de toutes les pièces",
+      "La même photo partout",
+      "L'idée centrale, la palette, les polices et le ton",
+      "Le même texte, mot pour mot"
+    ],
+    "correct": 2,
+    "explanation": "La cohérence vient du concept et de l'identité. Les photos, les textes et les formats peuvent varier."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Quel texte alternatif est le plus utile pour une photo de la campagne de l'Associação ?",
+    "options": [
+      "« Trois jeunes bénévoles remettent des cahiers à des élèves dans une salle de classe du quartier. »",
+      "« Image »",
+      "« Belle photo #éducation #jeunesse »",
+      "« IMG_2034.jpg »"
+    ],
+    "correct": 0,
+    "explanation": "Le texte alternatif décrit ce qu'on voit pour les personnes qui ne voient pas l'image (par exemple avec un lecteur d'écran). Court, concret et utile."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Dans une story de la campagne, le texte est dans une police fine et petite, gris clair sur blanc. Quelle correction aide le plus de personnes à lire ?",
+    "options": [
+      "Mettre le texte en écriture cursive",
+      "Un texte plus grand, plus gras et foncé sur le fond clair",
+      "Ajouter plus de texte",
+      "Faire clignoter le texte"
+    ],
+    "correct": 1,
+    "explanation": "Taille, graisse et contraste : trois réglages simples qui rendent une pièce lisible pour beaucoup plus de personnes."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Sur l'affiche du tournoi, les matchs annulés sont seulement en rouge et les matchs confirmés seulement en vert, sans aucune autre indication. Quel est le problème ?",
+    "options": [
+      "Le rouge et le vert sont des couleurs moches",
+      "L'affiche a trop de couleurs",
+      "Le vert devrait être bleu",
+      "Les personnes qui distinguent mal ces couleurs ne comprennent pas : il manque un mot ou une icône"
+    ],
+    "correct": 3,
+    "explanation": "Ne donne jamais une information seulement par la couleur. Ajoute toujours un mot (« Annulé ») ou un symbole."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Moment CRIA : l'IA a proposé 5 concepts pour la campagne de Noël de Mana Teresa. Comment choisis-tu ?",
+    "options": [
+      "Je choisis le plus drôle",
+      "Je réunis les 5 dans une seule campagne",
+      "Je choisis le premier de la liste",
+      "Je compare avec le brief (public, objectif, personnalité de la marque) et je choisis celui qui y répond le mieux"
+    ],
+    "correct": 3,
+    "explanation": "Le brief est le critère. Un concept drôle qui ne sert pas l'objectif n'est pas un bon concept."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Tu vas présenter la campagne à Dona Esperança. Par quoi commences-tu ?",
+    "options": [
+      "Par le concept en une phrase et la façon dont il répond au brief ; ensuite je montre les pièces",
+      "Par toutes les pièces, sans expliquer",
+      "Par le prix",
+      "Par les demandes que j'ai faites à l'IA"
+    ],
+    "correct": 0,
+    "explanation": "Quand on comprend l'idée, on évalue mieux les pièces. La présentation raconte l'histoire de la campagne."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "La campagne de Sabores do Kwanza a besoin d'une affiche pour la vitrine, d'une publication pour le fil et d'un statut WhatsApp. Quels formats prépares-tu ?",
+    "options": [
+      "9:16 pour tout",
+      "A4 pour tout, envoyé aussi sur WhatsApp",
+      "16:9 horizontal pour tout",
+      "A4 vertical pour l'impression, 4:5 pour le fil, 9:16 pour le statut"
+    ],
+    "correct": 3,
+    "explanation": "Chaque destination a son format. Un seul format pour tout sera coupé ou trop petit quelque part."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Pour la campagne de l'Associação, tu as une super photo d'enfants au tournoi, mais les parents n'ont pas donné leur autorisation. Que fais-tu ?",
+    "options": [
+      "Je n'utilise pas la photo : j'en choisis une autre sans mineurs identifiables ou je demande une autorisation écrite aux parents",
+      "Je l'utilise, parce que c'est pour une bonne cause",
+      "Je l'utilise, en floutant un peu",
+      "Je l'utilise, parce que c'était dans un lieu public"
+    ],
+    "correct": 0,
+    "explanation": "Jamais de mineurs sans l'autorisation des parents, quels que soient la cause ou le lieu."
+  },
+  {
+    "module": 7,
+    "type": "multi",
+    "prompt": "Quels éléments rendent les pièces d'une campagne plus accessibles ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Un texte très petit, pour faire rentrer plus d'informations",
+      "Un contraste fort entre le texte et le fond",
+      "Des sous-titres dans les vidéos",
+      "Une information donnée seulement par la couleur",
+      "Un texte alternatif sur les images publiées"
+    ],
+    "correct": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Le contraste, les sous-titres et le texte alternatif ouvrent la campagne à plus de personnes. Les lettres minuscules et la couleur seule la ferment."
+  },
+  {
+    "module": 7,
+    "type": "multi",
+    "prompt": "La campagne « Un cahier, un avenir » aura 5 pièces. Lesquelles sont des déclinaisons cohérentes ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Une affiche A4 pour l'école, avec le même titre et les mêmes couleurs",
+      "Une story 9:16 avec la même idée adaptée au vertical",
+      "Une publication avec un autre slogan et une autre palette, pour varier",
+      "Un statut WhatsApp avec la date et le lieu de la collecte, dans le même style",
+      "Un dépliant avec le logo d'une marque célèbre pour donner de la crédibilité"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Une déclinaison change le format, pas l'idée ni l'identité. Et on n'utilise jamais la marque des autres sans accord."
+  },
+  {
+    "module": 7,
+    "type": "order",
+    "prompt": "Mets dans l'ordre la construction d'une campagne.",
+    "options": [
+      "Lire le brief",
+      "Trouver le concept",
+      "Raconter l'histoire en 5 images",
+      "Décliner dans les différents formats",
+      "Vérifier l'accessibilité et les droits",
+      "Présenter au client"
+    ],
+    "correct": null,
+    "explanation": "Du brief au concept, du concept à l'histoire, puis les formats, les vérifications et la présentation."
+  },
+  {
+    "module": 7,
+    "type": "order",
+    "prompt": "Mets dans l'ordre l'histoire en 5 images de la campagne de Noël de Mana Teresa.",
+    "options": [
+      "La famille prépare la table de Noël",
+      "Il manque le dessert : quelqu'un prend son téléphone",
+      "Mana Teresa prépare le gâteau dans la cuisine",
+      "Le gâteau arrive sur la table et tout le monde sourit",
+      "Contact et délai : « Commande avant le 20 décembre »"
+    ],
+    "correct": null,
+    "explanation": "Situation, problème, solution, résultat et quoi faire ensuite : une histoire simple qui vend sans crier."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Kiala a 400 photos dans son téléphone et veut montrer son travail à de nouveaux clients. Que fais-tu d'abord ?",
+    "options": [
+      "J'envoie les 400 photos",
+      "Je montre seulement les plus récentes, qu'elles soient bonnes ou non",
+      "J'ajoute des photos d'un autre photographe pour compléter",
+      "Je choisis les meilleurs travaux, classés par type de service, avec une ligne de contexte pour chacun"
+    ],
+    "correct": 3,
+    "explanation": "Le client achète ce qu'il voit que tu as déjà fait. Un portfolio court, choisi et expliqué convainc plus que des centaines de photos en vrac."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Dans ton portfolio, tu as le travail que tu as fait pour le cas fictif de Doces da Mana Teresa. Comment le présentes-tu ?",
+    "options": [
+      "Comme une vraie cliente, pour inspirer confiance",
+      "Comme un travail pour une marque célèbre",
+      "Comme un exercice de formation, clairement indiqué, sans dire que c'était une vraie cliente",
+      "Je ne le montre pas : seuls les clients payants comptent"
+    ],
+    "correct": 2,
+    "explanation": "Un cas fictif montre ta méthode, à condition de dire la vérité sur ce que c'est."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Laquelle de ces prestations un débutant peut-il vendre avec ce qu'il a appris dans ce parcours ?",
+    "options": [
+      "Une campagne télé nationale",
+      "Une boutique en ligne complète avec paiements",
+      "Un menu simple et des photos de produits pour un petit restaurant",
+      "Un film d'animation 3D"
+    ],
+    "correct": 2,
+    "explanation": "Commence par ce que tu sais bien faire : identité simple, affiches, menus, photo de produit, portraits, vidéo courte, invitations et présentations."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Affiche et publication pour Sabores do Kwanza : 6 heures à 2 000 Kz de l'heure, 3 000 Kz de frais, marge de 25 % sur le prix. Quel est le prix ? Formule : prix = (heures × tarif horaire + frais) ÷ (1 − marge).",
+    "options": [
+      "20 000 Kz",
+      "15 000 Kz",
+      "18 750 Kz",
+      "18 000 Kz"
+    ],
+    "correct": 0,
+    "explanation": "6 × 2 000 = 12 000 ; + 3 000 = 15 000 ; 15 000 ÷ 0,75 = 20 000 Kz. La marge (5 000 Kz) fait bien 25 % du prix."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Mini-identité pour Frio Certo : 10 heures à 1 500 Kz de l'heure, 4 000 Kz de frais, marge de 20 % sur le prix. Quel est le prix ? Formule : prix = (heures × tarif horaire + frais) ÷ (1 − marge).",
+    "options": [
+      "23 750 Kz",
+      "22 800 Kz",
+      "19 000 Kz",
+      "25 000 Kz"
+    ],
+    "correct": 0,
+    "explanation": "10 × 1 500 = 15 000 ; + 4 000 = 19 000 ; 19 000 ÷ 0,8 = 23 750 Kz. Multiplier par 1,2 donnerait 22 800 Kz, une marge inférieure à 20 %."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Un collègue calcule : temps et frais = 20 000 Kz ; marge de 20 % ; prix = 20 000 × 1,2 = 24 000 Kz. Qu'est-ce qui ne va pas ?",
+    "options": [
+      "Rien, le calcul est juste",
+      "La marge porte sur le prix : 20 000 ÷ 0,8 = 25 000 Kz",
+      "Ce devrait être 20 000 + 20 = 20 020 Kz",
+      "Ce devrait être 20 000 × 0,8 = 16 000 Kz"
+    ],
+    "correct": 1,
+    "explanation": "Avec 24 000 Kz, la marge est de 4 000 Kz, soit environ 17 % du prix. Avec 25 000 Kz, les 5 000 Kz font exactement 20 %."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Mana Teresa demande une 4e série de modifications du logo ; la proposition en prévoyait 2. Que fais-tu ?",
+    "options": [
+      "Je fais tout sans rien dire, toujours",
+      "J'arrête de lui répondre",
+      "Je rappelle gentiment ce qui a été convenu et je propose les révisions supplémentaires avec un prix et un délai",
+      "Je livre la première version et je clôture"
+    ],
+    "correct": 2,
+    "explanation": "Limiter les révisions dans la proposition protège ton temps. Quand on les dépasse, on propose un supplément, calmement."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "À la fin du projet d'identité de Frio Certo, que remets-tu à M. Adão ?",
+    "options": [
+      "Une capture d'écran du logo",
+      "Les fichiers de travail, sans explication",
+      "Un lien qui ne fonctionne plus le lendemain, sans prévenir",
+      "Les fichiers finaux dans les bons formats (SVG, PNG transparent, PDF, JPG), le mini-guide de marque et une note sur les droits d'utilisation"
+    ],
+    "correct": 3,
+    "explanation": "Une livraison professionnelle est organisée, complète et expliquée : le client sait ce qu'il a et ce qu'il peut en faire."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Lurdes demande : « Est-ce que je peux utiliser les photos que tu as faites sur mes affiches et sur le site ? » Qu'est-ce qui évite les malentendus ?",
+    "options": [
+      "Dire oui au téléphone et oublier",
+      "Dire que les photos sont à toi et qu'elle ne peut pas les utiliser",
+      "Écrire dans le résumé de l'accord ce qu'elle peut faire avec les fichiers : où, pendant combien de temps et si elle peut les modifier",
+      "Ne pas en parler"
+    ],
+    "correct": 2,
+    "explanation": "Les droits d'utilisation se conviennent par écrit, avant ou à la livraison. Comme ça, personne n'est surpris."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Sur l'affiche que tu vas vendre à Sabores do Kwanza, tu as utilisé une photo d'une banque d'images. Que vérifies-tu ?",
+    "options": [
+      "Si la photo est belle",
+      "Si la photo a beaucoup de vues",
+      "Rien : si c'est sur Internet, on peut l'utiliser",
+      "Si la licence permet l'usage commercial et l'impression"
+    ],
+    "correct": 3,
+    "explanation": "Images, musiques, polices et icônes, uniquement avec une licence pour l'usage que tu vas en faire. Être sur Internet ne donne pas d'autorisation."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "Dans la proposition pour le Salão Bela Trança, quelle phrase dois-tu éviter ?",
+    "options": [
+      "« Comprend 2 séries de révisions. »",
+      "« Avec cette identité, tu auras deux fois plus de clientes en un mois. »",
+      "« Livraison sous 7 jours ouvrables après l'accord. »",
+      "« Tu reçois les fichiers en PNG, PDF et SVG. »"
+    ],
+    "correct": 1,
+    "explanation": "On vend un résultat concret (pièces, fichiers, délais), jamais une promesse de ventes que tu ne contrôles pas."
+  },
+  {
+    "module": 8,
+    "type": "multi",
+    "prompt": "Que doit contenir le résumé de l'accord avec Dona Rosa ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Ce qui est inclus et le délai",
+      "Le nombre de révisions incluses",
+      "Le prix et le mode de paiement",
+      "La promesse de plus de ventes",
+      "Les droits d'utilisation des fichiers"
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "L'accord dit quoi, quand, combien de révisions, combien ça coûte et ce que le client peut faire avec les fichiers. Il ne promet jamais de ventes."
+  },
+  {
+    "module": 8,
+    "type": "multi",
+    "prompt": "Kiala veut mettre dans son portfolio des photos d'un mariage qu'il a photographié. De quoi a-t-il besoin ? Sélectionne toutes les bonnes réponses.",
+    "options": [
+      "Seulement que les photos soient belles",
+      "L'autorisation des mariés pour montrer les photos",
+      "Mettre aussi des photos d'un autre photographe du même mariage",
+      "L'autorisation des parents pour montrer les enfants qui apparaissent",
+      "Choisir les meilleures et expliquer le contexte"
+    ],
+    "correct": [
+      1,
+      3,
+      4
+    ],
+    "explanation": "Montrer des personnes exige une autorisation, et pour les enfants celle des parents. Et on ne montre que son propre travail, bien choisi."
+  },
+  {
+    "module": 8,
+    "type": "order",
+    "prompt": "Mets dans l'ordre le travail avec un nouveau client.",
+    "options": [
+      "Faire le brief avec le client",
+      "Calculer le prix et envoyer la proposition",
+      "Signer le résumé de l'accord",
+      "Produire et faire les révisions convenues",
+      "Livrer les fichiers et expliquer les droits d'utilisation",
+      "Demander l'autorisation de montrer le travail dans le portfolio"
+    ],
+    "correct": null,
+    "explanation": "Écouter, proposer, se mettre d'accord, produire, livrer et, seulement avec l'accord du client, montrer."
+  },
+  {
+    "module": 8,
+    "type": "order",
+    "prompt": "Mets dans l'ordre le calcul du prix d'une prestation.",
+    "options": [
+      "Estimer les heures de travail",
+      "Multiplier les heures par le tarif horaire",
+      "Ajouter les frais",
+      "Diviser le total par (1 − marge)",
+      "Arrondir et écrire le prix dans la proposition"
+    ],
+    "correct": null,
+    "explanation": "C'est la formule de la calculatrice du portail : (heures × tarif horaire + frais) ÷ (1 − marge)."
+  }
+]

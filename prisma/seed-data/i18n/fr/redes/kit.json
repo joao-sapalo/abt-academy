@@ -1,0 +1,205 @@
+[
+  {
+    "numero": 1,
+    "slug": "redes-kit-briefing",
+    "title": "Brief du client",
+    "format": "Formulaire",
+    "module": 1,
+    "modules": [
+      1
+    ],
+    "description": "Les questions à poser au propriétaire avant de publier quoi que ce soit : entreprise, clients, présence actuelle, objectif et limites.",
+    "challengeKitType": "redes-auditoria",
+    "template": "# Brief du client\n\n**Entreprise :** ______________________  **Date :** ___/___/______\n**Personne contactée (fonction) :** ______________________  **Gestionnaire :** ______________________\n\n## 1. L'entreprise\n- Que vend-elle ? ______________________\n- Les 3 produits ou services qu'elle vend le plus : 1. ________ 2. ________ 3. ________\n- Prix (ou fourchettes) : ______________________\n- Horaires : ______________________  Zone de livraison / d'intervention : ______________________\n- Comment commande-t-on ou prend-on rendez-vous aujourd'hui ? ______________________\n\n## 2. Les clients\n- Qui achète aujourd'hui (âge approximatif, activité, quartier) ? ______________________\n- Comment ont-ils découvert l'entreprise ? ______________________\n- Pourquoi reviennent-ils ? ______________________\n- Qu'est-ce qui les fait hésiter ? ______________________\n\n## 3. La présence actuelle\n| Compte | Existe ? | Qui est le propriétaire | Qui répond aux messages | Validation en deux étapes |\n|---|---|---|---|---|\n| WhatsApp / WhatsApp Business | | | | |\n| Facebook | | | | |\n| Instagram | | | | |\n| TikTok | | | | |\n| LinkedIn | | | | |\n\n- Qu'ont-ils déjà essayé qui n'a pas marché ? ______________________\n\n## 4. L'objectif\n- Ce que le propriétaire veut dans 3 mois (avec ses mots) : ______________________\n- Objectif commercial proposé (chiffre, délai, canal) : ______________________\n\n## 5. Les limites\n- Budget disponible (publicité comprise ou non) : ______________________\n- Temps du propriétaire pour valider les contenus par semaine : ______________________\n- Ce que le propriétaire ne veut pas voir publié : ______________________\n- Personnes qui peuvent apparaître sur les photos et vidéos (avec autorisation) : ______________________\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 2,
+    "slug": "redes-kit-auditoria",
+    "title": "Audit numérique",
+    "format": "Grille de 10 points",
+    "module": 1,
+    "modules": [
+      1
+    ],
+    "description": "La grille de 10 points pour évaluer une présence numérique, avec le test des 30 secondes et les priorités.",
+    "challengeKitType": "redes-auditoria",
+    "template": "# Audit numérique — grille de 10 points\n\n**Entreprise :** ______________________  **Compte(s) analysé(s) :** ______________________  **Date :** ___/___/______\n\n## Test des 30 secondes\n| Question | Réponse trouvée en 30 s ? (oui/non) | Où |\n|---|---|---|\n| Que vend-elle ? | | |\n| Où se trouve-t-elle et dans quelles zones livre-t-elle ? | | |\n| Comment je commande ou je prends rendez-vous ? | | |\n\n## Grille (0 = absent · 1 = faible · 2 = bon)\n| N° | Point | Note | Preuve (ce que j'ai vu, dans quelle publication, à quelle date) |\n|---|---|---|---|\n| 1 | Nom et photo | | |\n| 2 | Bio | | |\n| 3 | Contact visible | | |\n| 4 | Produits et prix | | |\n| 5 | Régularité | | |\n| 6 | Qualité visuelle | | |\n| 7 | Variété des contenus | | |\n| 8 | Appel à l'action | | |\n| 9 | Confiance et preuves | | |\n| 10 | Réponse aux commentaires et aux messages | | |\n| | **Total** | **___ / 20** | |\n\n## Synthèse\n- 3 points forts : 1. ________ 2. ________ 3. ________\n- 3 points faibles : 1. ________ 2. ________ 3. ________\n\n## 3 recommandations prioritaires\n| Priorité | Recommandation | Point faible qu'elle règle | Première étape | Délai |\n|---|---|---|---|---|\n| 1 | | | | |\n| 2 | | | | |\n| 3 | | | | |\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 3,
+    "slug": "redes-kit-concorrencia",
+    "title": "Analyse de la concurrence",
+    "format": "Tableau",
+    "module": 1,
+    "modules": [
+      1
+    ],
+    "description": "Le tableau pour comparer le client à 3 concurrents, uniquement avec des informations publiques, et en tirer des opportunités sans copier.",
+    "challengeKitType": "redes-auditoria",
+    "template": "# Analyse de la concurrence\n\n**Entreprise analysée :** ______________________  **Date :** ___/___/______\n\nRègle : uniquement des informations publiques. Pas de faux comptes, pas de messages trompeurs.\n\n| | Mon client | Concurrent proche | Concurrent plus grand | Autre secteur qui communique bien |\n|---|---|---|---|---|\n| Nom / type | | | | |\n| Canaux | | | | |\n| Ce qu'ils montrent | | | | |\n| Régularité (2 dernières semaines) | | | | |\n| Appel à l'action utilisé | | | | |\n| Comment ils répondent aux commentaires | | | | |\n| Ce que les clients apprécient | | | | |\n| Ce que les clients critiquent | | | | |\n\n## Conclusions\n- Ce que mon client fait mieux et ne montre pas encore : ______________________\n- Ce que les clients cherchent et que personne ne propose : ______________________\n- 3 opportunités (adapter, pas copier) :\n  1. ______________________\n  2. ______________________\n  3. ______________________\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 4,
+    "slug": "redes-kit-estrategia",
+    "title": "Stratégie numérique",
+    "format": "Fiche d'1 page",
+    "module": 2,
+    "modules": [
+      2
+    ],
+    "description": "La stratégie sur une page : objectif commercial, public, promesse, piliers, parcours commercial et répartition des responsabilités.",
+    "challengeKitType": "redes-estrategia",
+    "template": "# Stratégie numérique\n\n**Entreprise :** ______________________  **Période :** du ___/___ au ___/___\n\n## Objectif commercial (chiffre + délai + canal)\n______________________\n\n## Objectifs de communication qui le servent\n- Portée : ________  · Interactions : ________  · Messages : ________\n\n## Public (le client du client)\n| Persona | |\n|---|---|\n| Profil | |\n| Besoin ou envie | |\n| Où elle passe du temps sur les réseaux, à quelles heures | |\n| Ce qui la fait hésiter | |\n| Validée par une vraie conversation ? (date, sans nom) | |\n\n## Promesse en une phrase\nPour ________ qui ________, ________ propose ________, ________.\n\n## Piliers de contenu\n| Pilier | % indicatif | Exemple 1 | Exemple 2 |\n|---|---|---|---|\n| | | | |\n| | | | |\n| | | | |\n| | | | |\n\n## Canaux choisis et pourquoi\n______________________\n\n## Parcours commercial\n| Étape | Contenu ou action | Indicateur |\n|---|---|---|\n| 1. Visibilité | | |\n| 2. Intérêt | | |\n| 3. Confiance | | |\n| 4. Contact | | |\n| 5. Vente | | |\n| 6. Fidélisation | | |\n\n## Responsabilités\n| Dépend du gestionnaire | Dépend de l'entreprise |\n|---|---|\n| | |\n\n## Mots-clés des clients\n______________________\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 5,
+    "slug": "redes-kit-calendario",
+    "title": "Calendrier éditorial",
+    "format": "Tableau de 30 jours",
+    "module": 4,
+    "modules": [
+      4
+    ],
+    "description": "Le calendrier de 30 jours avec le pilier, le format, l'appel à l'action et l'état de chaque publication, plus la fiche de ton et le registre de validation.",
+    "challengeKitType": "redes-calendario",
+    "template": "# Calendrier éditorial — 30 jours\n\n**Entreprise :** ______________________  **Mois :** ________  **Rythme :** ___ publications par semaine\n**Dates importantes du mois :** ______________________\n\n## Ton\n- 3 adjectifs : ________ · ________ · ________\n- Tutoiement ou vouvoiement : tu / vous\n- Mots à utiliser : ______________________\n- Mots à éviter : ______________________\n- Emojis : ______________________\n\n## Calendrier\nÉtats : idée → brouillon → à valider → validé → programmé → publié\n\n| Date | Réseau | Pilier | Format | Sujet | Texte (lien ou résumé) | Visuel | Appel à l'action | État |\n|---|---|---|---|---|---|---|---|---|\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n\n## Registre de validation\n| Publication | Envoyée au client le | Réponse (validé / modifications) | Validée par (fonction) | Programmée pour |\n|---|---|---|---|---|\n| | | | | |\n\nRègle : rien n'est publié sans vérification humaine et validation écrite du client.\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 6,
+    "slug": "redes-kit-biblioteca-cria",
+    "title": "Bibliothèque CRIA",
+    "format": "Prompts par tâche",
+    "module": 4,
+    "modules": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "description": "Les prompts du parcours classés par tâche, au format CRIA, avec des [champs] à compléter. La version complète se trouve dans la Bibliothèque CRIA du portail.",
+    "challengeKitType": null,
+    "template": "# Bibliothèque CRIA du gestionnaire de réseaux sociaux\n\nMéthode CRIA (module 2 de L'IA au quotidien) : **C**ontexte · **R**ésultat · **I**nstructions · **É**valuer et ajuster.\nAvant de coller un texte, retire les noms, les téléphones et les données des acheteurs. Vérifie toujours les prix, les dates et les chiffres.\n\n| Tâche | Module | Prompt de base (complète les [champs]) |\n|---|---|---|\n| Préparer un brief | 1 | Contexte : je vais parler au propriétaire de [entreprise]. Résultat : 12 à 15 questions de brief par thème. Instructions : inclus qui détient les accès. Évaluer : les 5 indispensables. |\n| Points faibles d'une page | 1 | Contexte : bio [..] et 9 publications [..]. Résultat : 3 points faibles probables. Instructions : uniquement avec ce que j'ai décrit ; dis ce que tu ne sais pas. Évaluer : ce que je dois vérifier sur la page. |\n| Objectif commercial | 2 | Contexte : le propriétaire dit « [souhait] » ; chiffres actuels [..]. Résultat : 3 objectifs avec chiffre, délai et canal. Évaluer : lequel recommandes-tu. |\n| Personas | 2 | Contexte : notes de conversations [..]. Résultat : 3 personas. Instructions : marque [à confirmer] ce que tu déduis. Évaluer : quelle question pour valider. |\n| Bio et réponses rapides | 3 | Contexte : entreprise, ton, bio actuelle [..]. Résultat : 3 bios < 150 caractères et 5 réponses rapides. Évaluer : ce qu'il faut confirmer avec le propriétaire. |\n| Idées et textes en série | 4 | Contexte : piliers, promesse, ton [..]. Résultat : 12 idées, puis les textes des 8 choisies. Évaluer : critique ta proposition. |\n| Accroches et scripts | 5 | Contexte : produit, public, plateforme [..]. Résultat : 10 accroches, puis un script en 4 parties. Évaluer : les 3 meilleures sans le son. |\n| Objections | 6 | Contexte : 5 vraies objections [..]. Résultat : des réponses honnêtes sans pression. Évaluer : insistante ou faible ? |\n| Hypothèses sur les chiffres | 7 | Contexte : tableau de statistiques [..]. Résultat : 3 hypothèses avec les chiffres pour et contre. Instructions : montre les calculs. |\n| Proposition personnalisée | 8 | Contexte : proposition type et notes sur 2 entreprises [..]. Résultat : une proposition et un premier message pour chacune. Évaluer : est-ce que ça sonne comme un message copié ? |\n\n## Mes prompts\n| Tâche | Prompt | Résultat obtenu | Ce que j'ai ajusté |\n|---|---|---|---|\n| | | | |\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 7,
+    "slug": "redes-kit-guioes",
+    "title": "Scripts vidéo",
+    "format": "Modèle en 4 parties",
+    "module": 5,
+    "modules": [
+      5
+    ],
+    "description": "Le modèle de script en 4 parties (accroche, problème, preuve, appel à l'action), avec la liste des plans et la vérification des droits.",
+    "challengeKitType": "redes-portefolio-conteudos",
+    "template": "# Script de vidéo courte\n\n**Entreprise :** ______________________  **Plateforme :** ______________________  **Durée visée :** ___ s\n**Objectif de la vidéo :** ______________________\n\n| Partie | Temps | Ce qu'on voit | Ce qu'on dit | Texte à l'écran |\n|---|---|---|---|---|\n| 1. Accroche | 0–3 s | | | |\n| 2. Problème | 3–10 s | | | |\n| 3. Preuve | 10–25 s | | | |\n| 4. Appel à l'action | 25–30 s | | | |\n\n## Liste des plans à filmer\n| N° | Plan (large, moyen, gros plan) | Lieu | Lumière | Filmé (3 prises) ? |\n|---|---|---|---|---|\n| 1 | | | | |\n| 2 | | | | |\n| 3 | | | | |\n\n## Description et mots-clés\n- Description : ______________________\n- Mots-clés : ______________________\n- Hashtags (3 à 5) : ______________________\n\n## Droits et autorisations\n- [ ] Musique de la bibliothèque autorisée de la plateforme ou de l'application : ________\n- [ ] Autorisation de chaque personne qui apparaît (comment et quand) : ________\n- [ ] Aucun mineur sans autorisation écrite des parents ou des responsables légaux\n- [ ] Aucune adresse, plaque d'immatriculation, reçu ou numéro de téléphone visible\n- [ ] Sous-titres corrigés mot à mot\n- [ ] Version légère envoyée au client pour validation\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 8,
+    "slug": "redes-kit-mensagens",
+    "title": "Gestion des messages",
+    "format": "Réponses types et objections",
+    "module": 6,
+    "modules": [
+      6
+    ],
+    "description": "Les réponses types aux questions fréquentes, les réponses aux objections et le tableau de suivi des contacts.",
+    "challengeKitType": "redes-contactos",
+    "template": "# Gestion des messages\n\n**Entreprise :** ______________________  **Délai de réponse convenu :** ______________________\n**Horaires du service client :** ______________________\n\n## Réponses types\n| Raccourci | Question fréquente | Réponse (la première ligne répond à la question) | Confirmée par le propriétaire ? |\n|---|---|---|---|\n| /prix | | | |\n| /livraison | | | |\n| /paiement | | | |\n| /delai | | | |\n| /horaires | | | |\n| /zone | | | |\n| | | | |\n| | | | |\n| | | | |\n| | | | |\n\n## Objections\n| Objection entendue | Réponse honnête, sans pression | Étape suivante | Ce que le propriétaire autorise |\n|---|---|---|---|\n| « C'est cher » | | | |\n| « Je vais réfléchir » | | | |\n| « Je ne connais pas la boutique » | | | |\n| | | | |\n| | | | |\n\n## Étiquettes (WhatsApp Business)\nNouveau · Devis envoyé · Commande · Payé · Livré · À recontacter · ________\n\n## Tableau de suivi\nRègle de suivi : ______________________ (ex. : 1 message, le lendemain, et j'arrête)\n\n| Date | Client (prénom ou n°) | Canal | Demande | État | Prochaine action | Date de la prochaine action |\n|---|---|---|---|---|---|---|\n| | | | | | | |\n\nDonnées : uniquement ce qui est nécessaire pour la commande. Le tableau n'est partagé qu'avec le propriétaire. Ne jamais utiliser ces données à d'autres fins.\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 9,
+    "slug": "redes-kit-crise",
+    "title": "Protocole de crise",
+    "format": "Échelle à 3 niveaux",
+    "module": 6,
+    "modules": [
+      6
+    ],
+    "description": "L'échelle de crise à 3 niveaux, avec qui décide, le délai et le message type de chaque niveau, ainsi que les règles de modération.",
+    "challengeKitType": "redes-contactos",
+    "template": "# Protocole de crise\n\n**Entreprise :** ______________________  **Contact du propriétaire pour les urgences :** (enregistré dans le téléphone, pas ici)\n\n| Niveau | Exemples dans cette entreprise | Que faire | Qui décide | Délai | Message type |\n|---|---|---|---|---|---|\n| 1. Désagrément | | Répondre en public calmement, proposer de continuer en privé | Gestionnaire | | |\n| 2. Problème | | Prévenir le propriétaire le jour même, convenir de la réponse et de la solution | Propriétaire avec le gestionnaire | | |\n| 3. Crise | | Arrêter les publications programmées, prévenir le propriétaire tout de suite, ne rien supprimer, publier uniquement le message validé | Propriétaire | | |\n\n## Règles fixes\n- Ne jamais se disputer en public. Ne jamais répondre à chaud.\n- Ne jamais supprimer une critique légitime.\n- Masquer ou supprimer uniquement : insultes, spam, arnaques, liens suspects, données personnelles exposées.\n- En cas de compte piraté : prévenir le propriétaire, suivre les procédures de récupération de la plateforme depuis le compte du propriétaire, prévenir les abonnés seulement après avoir récupéré l'accès.\n\n## Règles de modération convenues avec le propriétaire\n| Ce qui est masqué | Ce qui reçoit une réponse | Ce qui est remonté |\n|---|---|---|\n| | | |\n\n## Registre des incidents\n| Date | Niveau | Ce qui s'est passé | Ce qui a été fait | Qui a validé | Leçon |\n|---|---|---|---|---|---|\n| | | | | | |\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 10,
+    "slug": "redes-kit-relatorio",
+    "title": "Rapport mensuel",
+    "format": "Modèle d'1 page",
+    "module": 7,
+    "modules": [
+      7
+    ],
+    "description": "Le rapport mensuel d'une page pour le propriétaire, avec les 4 indicateurs, les hypothèses vérifiées, le plan de test et la campagne simulée.",
+    "challengeKitType": "redes-relatorio",
+    "template": "# Rapport mensuel\n\n**Entreprise :** ______________________  **Mois :** ________  **Préparé par :** ______________________\n\n## Objectif du mois et résultat\n- Objectif : ______________________\n- Résultat : atteint / partiellement / non atteint\n\n## Les 4 indicateurs\n| Indicateur | Ce mois-ci | Mois précédent | Variation (%) |\n|---|---|---|---|\n| Portée | | | |\n| Interactions | | | |\n| Messages | | | |\n| Ventes déclarées | | | |\n\nVariation = (ce mois-ci − mois précédent) ÷ mois précédent × 100. Calculs refaits à la main : [ ]\n\n## Ce qui a marché (avec 1 exemple)\n______________________\n\n## Ce qui n'a pas marché (avec 1 exemple)\n______________________\n\n## Ce que nous avons appris (hypothèses vérifiées)\n| Hypothèse | Chiffres pour | Chiffres contre | Conclusion |\n|---|---|---|---|\n| | | | |\n\n## Pour le mois suivant\n1. ______________________\n2. ______________________\n3. ______________________\n\n## Test du mois suivant\n| Variable testée (une seule) | Ce qui reste identique | Durée | Indicateur | Règle de décision |\n|---|---|---|---|---|\n| | | | | |\n\n## Campagne payante simulée (facultatif)\n| Objectif | Public | Budget (validé et payé par le client) | Durée | Annonce | Quand on arrête |\n|---|---|---|---|---|---|\n| | | | | | |\n\n> Aucun résultat n'est garanti. Les chiffres d'exemple des cas du parcours sont fictifs.\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 11,
+    "slug": "redes-kit-calculadora",
+    "title": "Calculatrice de prix",
+    "format": "Outil sur le portail",
+    "module": 8,
+    "modules": [
+      8
+    ],
+    "description": "La version papier de la calculatrice de prix ABT (marge sur le prix), à remplir ou à reproduire dans un tableur.",
+    "challengeKitType": "redes-comercial",
+    "template": "# Calculatrice de prix ABT\n\nFormule (marge sur le prix, la même qu'au module 7 de L'IA au quotidien) :\n\n**Prix mensuel = (heures × taux horaire + coûts) ÷ (1 − marge)**\n\n## Exemple (valeurs fictives, ce ne sont pas des prix du marché)\n| Hypothèse | Valeur |\n|---|---|\n| Heures par client et par mois | 20 h |\n| Taux horaire | 3 000 Kz |\n| Coûts par client (données, transport) | 15 000 Kz |\n| Marge sur le prix | 25 % |\n| Prix mensuel calculé | (20 × 3 000 + 15 000) ÷ (1 − 0,25) = 75 000 ÷ 0,75 = 100 000 Kz |\n| Avec 3 clients | 300 000 Kz pour 60 h de travail |\n\n## Mes hypothèses\n| | Présence | Croissance | Performance |\n|---|---|---|---|\n| Heures par mois (A) | | | |\n| Taux horaire (B) | | | |\n| Coûts par mois (C) | | | |\n| Marge sur le prix (D, en %) | | | |\n| A × B + C | | | |\n| Prix = (A × B + C) ÷ (1 − D) | | | |\n| Prix arrondi | | | |\n\n## Détail des heures (pour ne rien oublier)\n| Tâche | Heures par mois |\n|---|---|\n| Réunions et validations | |\n| Planification | |\n| Production (textes, visuels, vidéos) | |\n| Publication et programmation | |\n| Messages et commentaires | |\n| Rapport | |\n| Déplacements | |\n| **Total** | |\n\n## Dans le tableur\nB1 = heures · B2 = taux horaire · B3 = coûts · B4 = marge (en %) · B5 : =(B1*B2+B3)/(1-B4)\n\n> Simulation indicative, sans impôts ni charges, qui ne garantit ni clients ni revenus.\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 12,
+    "slug": "redes-kit-proposta",
+    "title": "Proposition commerciale",
+    "format": "Modèle d'1 page",
+    "module": 8,
+    "modules": [
+      8
+    ],
+    "description": "La proposition d'une page à présenter à une entreprise : contexte, objectif, offre, prix, conditions et prochaines étapes.",
+    "challengeKitType": "redes-comercial",
+    "template": "# Proposition de gestion des réseaux sociaux\n\n**Pour :** ______________________  **De :** ______________________  **Date :** ___/___/______\n**Validité de la proposition :** ___ jours\n\n## 1. Ce que j'ai observé\n(3 à 5 lignes, à partir de l'audit : ce qui va bien et ce qui freine les contacts)\n______________________\n\n## 2. L'objectif que je propose\n(chiffre, délai, canal — à confirmer avec vous)\n______________________\n\n## 3. L'offre recommandée : ________\n| Inclus | Non inclus |\n|---|---|\n| | |\n\n## 4. Prix et conditions\n- Prix mensuel : ________ Kz\n- Paiement : ______________________\n- Durée : ________  · Préavis pour arrêter : ________\n\n## 5. Comment nous allons travailler\n- Accès collaborateur aux comptes (jamais le mot de passe).\n- Contenus envoyés pour validation avant le ________ ; rien n'est publié sans votre validation.\n- Rapport mensuel d'une page.\n\n## 6. Prochaines étapes\n1. ______________________\n2. ______________________\n\n> Je ne promets ni abonnés, ni ventes, ni résultats garantis : je m'engage sur le travail décrit et sur un rapport honnête.\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 13,
+    "slug": "redes-kit-acordo",
+    "title": "Accord de service",
+    "format": "Résumé simple : service inclus, prix, durée, paiement",
+    "module": 8,
+    "modules": [
+      8
+    ],
+    "description": "Le résumé simple de l'accord entre le gestionnaire et le client, accepté par écrit par les deux parties. Il ne remplace pas un contrat rédigé par un juriste.",
+    "challengeKitType": "redes-comercial",
+    "template": "# Accord de service — résumé\n\n**Client (entreprise) :** ______________________  **Représenté par (fonction) :** ______________________\n**Gestionnaire :** ______________________  **Date de début :** ___/___/______\n\n## 1. Service inclus\n______________________\n\n## 2. Non inclus\n______________________\n\n## 3. Prix et paiement\n- Prix : ________ Kz par mois\n- Mode et dates de paiement : ______________________\n- Budget publicitaire (s'il y en a un) : payé directement par le client, validé par écrit.\n\n## 4. Durée\n- Durée : ________  · Renouvellement : ________  · Préavis pour arrêter : ________\n\n## 5. Accès et sécurité\n- Le client reste propriétaire de tous les comptes.\n- Le gestionnaire reçoit un accès collaborateur ; le client ne lui donne jamais le mot de passe quand la plateforme permet ce type d'accès.\n- La validation en deux étapes reste activée sur le téléphone du client.\n- À la fin de l'accord, le client retire les accès du gestionnaire et reçoit tous les fichiers produits.\n\n## 6. Validation et contenus\n- Rien n'est publié sans la validation du client.\n- Images de personnes : seulement avec autorisation ; jamais de mineurs sans l'autorisation des parents.\n- Les données des acheteurs servent uniquement aux commandes et ne sortent pas de l'entreprise.\n\n## 7. Acceptation\nAccepté par : Client ______________ (date ___/___) · Gestionnaire ______________ (date ___/___)\n(Un message écrit de chaque partie disant « J'accepte cet accord » vaut aussi acceptation.)\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 14,
+    "slug": "redes-kit-gestao-clientes",
+    "title": "Gestion des clients",
+    "format": "Tableau : accès, délais, validations, paiements",
+    "module": 8,
+    "modules": [
+      3,
+      8
+    ],
+    "description": "Le tableau de suivi de tous les clients : comptes et accès collaborateur, délais, validations et paiements. Sans mots de passe.",
+    "challengeKitType": "redes-configuracao",
+    "template": "# Gestion des clients\n\n## 1. Comptes et accès (une ligne par compte)\n| Client | Compte | Propriétaire | Mon type d'accès | Deux étapes activées ? | Date d'entrée | Date de sortie (accès retiré) |\n|---|---|---|---|---|---|---|\n| | | | collaborateur | | | |\n\nRègle : ne jamais écrire ici de mots de passe, de codes ni de PIN.\n\n## 2. Délais de la semaine\n| Client | Contenus à valider avant le | Publications programmées avant le | Rapport avant le |\n|---|---|---|---|\n| | | | |\n\n## 3. Validations\n| Client | Série (semaine) | Envoyée le | Validée le | Modifications demandées |\n|---|---|---|---|---|\n| | | | | |\n\n## 4. Paiements\n| Client | Offre | Prix mensuel | Date prévue | Date de réception | État |\n|---|---|---|---|---|---|\n| | | | | | |\n\n## 5. Dossier de chaque client (Google Drive)\n01 Brief · 02 Stratégie · 03 Contenus · 04 Validations · 05 Rapports\n\n## 6. Semaine type\n| Lundi | Mardi | Mercredi | Jeudi | Vendredi |\n|---|---|---|---|---|\n| Planifier | Produire en série | Produire en série | Envoyer pour validation | Rapports et prospection |\nMessages et commentaires : tous les jours, aux horaires convenus.\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  },
+  {
+    "numero": 15,
+    "slug": "redes-kit-portefolio",
+    "title": "Portfolio professionnel",
+    "format": "Page de présentation",
+    "module": 8,
+    "modules": [
+      8
+    ],
+    "description": "La page de présentation du gestionnaire : qui il est, ce qu'il fait, ses offres, ses cas (fictifs, signalés comme tels) et son contact.",
+    "challengeKitType": "redes-comercial",
+    "template": "# Portfolio professionnel\n\n## Qui je suis\n(2 à 3 lignes : nom, ville, ce que je fais et pour qui)\n______________________\n\n## Ce que je fais\n- Diagnostic et stratégie\n- Calendrier et contenus (textes, visuels, vidéos courtes)\n- Gestion des messages et de la communauté\n- Rapport mensuel\n\n## Mes offres\n| Offre | Pour qui | Ce qu'elle comprend |\n|---|---|---|\n| Présence | | |\n| Croissance | | |\n| Performance | | |\n\n## Cas\n| Cas | Type (réel avec autorisation / fictif / ma propre marque) | Ce que j'ai fait | Ce que j'ai appris |\n|---|---|---|---|\n| | | | |\n| | | | |\n\nMontrer les chiffres ou les contenus d'un vrai client uniquement avec son autorisation écrite. Indiquer « cas fictif » quand c'est le cas.\n\n## Certificats\n- ABT Academy — L'IA au quotidien (________)\n- ABT Academy — Gestionnaire de réseaux sociaux (________)\n\n## Contact\n(le moyen de contact que tu choisis de rendre public)\n______________________\n\n\n> Modèle du Social Media Kit de l'ABT Academy. N'écris ici ni mots de passe, ni codes, ni données personnelles des acheteurs."
+  }
+]

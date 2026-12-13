@@ -1,0 +1,145 @@
+{
+  "modules": [
+    {
+      "slug": "descobre-o-poder-da-ia",
+      "title": "Découvre le pouvoir de l'IA",
+      "hook": "Tu savais qu'avec ton téléphone et un outil gratuit, tu peux créer un business plan, préparer un entretien d'embauche, apprendre l'anglais ou organiser les comptes de ton entreprise ? Aujourd'hui, je vais te montrer comment commencer.",
+      "competency": "Choisir la bonne capacité de l'IA pour chaque tâche et en reconnaître les limites",
+      "objectives": [
+        "Expliquer comment fonctionne un assistant IA : un modèle de langage qui génère le texte pas à pas, auquel certains outils ajoutent la recherche, les fichiers, les images ou le calcul",
+        "Reconnaître les 11 capacités de l'IA et choisir la plus adaptée à une tâche",
+        "Utiliser au moins deux modes différents : voix, image, document, recherche",
+        "Repérer les quatre risques : information inventée, dépassée, biaisée, exposition de données personnelles",
+        "Vérifier une information dans une source fiable"
+      ],
+      "process": "Tâche → Quelle capacité ? → Quel outil ai-je ? → Utiliser → Vérifier",
+      "deliverable": "Carte personnelle des capacités et des outils",
+      "summary": "### Les 11 capacités\n- Conversation écrite · Conversation vocale · Analyse d'images · Analyse de documents\n- Recherche sur internet avec sources · Analyse de données · Raisonnement étape par étape\n- Création de tableaux · Création d'images · Simulation · Programmation assistée\n\n### Les quatre risques\n- **Information inventée** : l'IA peut affirmer avec assurance quelque chose de faux.\n- **Information dépassée** : vérifie les prix, les dates et les actualités.\n- **Biais** : la réponse peut refléter des préjugés.\n- **Données personnelles** : ne partage jamais tes mots de passe, tes codes ou ton BI (carte d'identité).\n\n> Les fonctionnalités gratuites varient d'un outil à l'autre et d'un pays à l'autre. Aucune marque n'est obligatoire."
+    },
+    {
+      "slug": "aprende-a-comunicar-com-a-ia",
+      "title": "Apprends à communiquer avec l'IA",
+      "hook": "La même IA peut te donner une réponse inutile ou un plan d'action complet. La différence, c'est la façon dont tu lui parles.",
+      "competency": "Maîtriser la méthode CRIA et travailler avec l'IA comme avec une collaboratrice",
+      "objectives": [
+        "Construire une demande CRIA complète : Contexte, Résultat, Instructions, Évaluer et ajuster",
+        "Utiliser six techniques : donner un rôle, donner un exemple, découper en étapes, imposer un format, demander les doutes de l'IA, demander des alternatives",
+        "Demander à l'IA de poser des questions avant de répondre, de critiquer un travail et de t'entraîner",
+        "Améliorer une réponse en au moins trois itérations",
+        "Transformer un bon prompt en modèle réutilisable avec des [champs]"
+      ],
+      "process": "Contexte → Résultat → Instructions → Première réponse → Évaluer → Ajuster → Garder comme modèle",
+      "deliverable": "Bibliothèque personnelle de prompts",
+      "summary": "### La méthode CRIA\n- **C — Contexte** : qui je suis, pour qui c'est, quelle est la situation, quelles données concrètes j'ai.\n- **R — Résultat** : format, longueur, ton, langue (« en français ») et destination.\n- **I — Instructions** : rôle, exemple, étapes, format, doutes, alternatives.\n- **A — Évaluer et ajuster** : lis, vérifie et demande des améliorations.\n\n> Ne demande pas tout de suite la solution : « D'abord, pose-moi des questions, une à la fois. »"
+    },
+    {
+      "slug": "estuda-e-aprende-com-a-ia",
+      "title": "Étudie et apprends avec l'IA",
+      "hook": "Et si tu avais un répétiteur disponible à toute heure, gratuit, qui ne perd jamais patience ? Aujourd'hui, tu apprends à l'utiliser sans tricher.",
+      "competency": "Apprendre seul avec l'IA comme tuteur, sans tricher",
+      "objectives": [
+        "Transformer un programme ou un PDF en plan d'étude réaliste",
+        "Utiliser l'IA comme tuteur : explications par niveaux, questions de vérification, correction des erreurs",
+        "Analyser un document : idées principales, notions clés, ce qu'il faut retenir par cœur et ce qu'il faut comprendre",
+        "Créer des questions d'entraînement, des fiches de révision et des simulations d'oral",
+        "S'entraîner à une langue étrangère par conversation vocale",
+        "Respecter l'intégrité académique"
+      ],
+      "process": "Diagnostic → Plan → Explication → Pratique → Autoévaluation → Révision espacée",
+      "deliverable": "Programme personnel d'apprentissage",
+      "summary": "### L'IA comme tuteur\n- Demande des explications par niveaux : « explique comme si j'avais 12 ans », puis « maintenant comme à un examen ».\n- Demande des questions de vérification plutôt que des réponses toutes faites.\n- Demande-lui de te corriger et de te dire où est l'erreur.\n\n### Intégrité académique\nÉcris ton travail toi-même, utilise l'IA pour le critiquer et l'améliorer, et déclare l'usage de l'IA quand on te le demande."
+    },
+    {
+      "slug": "trabalha-melhor-com-a-ia",
+      "title": "Travaille mieux avec l'IA",
+      "hook": "Osvaldo passait son vendredi après-midi à rédiger le compte rendu de la réunion. Aujourd'hui, il le fait en 15 minutes, et le compte rendu est meilleur.",
+      "competency": "Produire des documents et des tableaux professionnels et organiser son travail",
+      "objectives": [
+        "Produire des e-mails formels, des comptes rendus avec décisions et responsables, des rapports courts et des procédures",
+        "Transformer des notes en désordre ou une note vocale en document structuré",
+        "Créer un tableau de travail et le transférer dans un tableur",
+        "Organiser la semaine et les priorités (urgent ou important)",
+        "Revoir le ton, l'orthographe et la grammaire",
+        "Protéger la confidentialité avant de coller un texte dans l'IA"
+      ],
+      "process": "Recueillir → Structurer → Rédiger → Relire → Mettre en forme → Garder comme modèle",
+      "deliverable": "Modèles de documents professionnels",
+      "summary": "### Avant de coller un texte de travail dans l'IA\n- Retire ou remplace les noms, les numéros de téléphone, les montants et les données d'identification.\n- Vérifie que l'entreprise autorise cet usage.\n\n### Un bon compte rendu\nParticipants (par fonction), décisions prises, actions avec un responsable et une échéance, points en attente. Aucune décision inventée."
+    },
+    {
+      "slug": "encontra-oportunidades-com-a-ia",
+      "title": "Trouve des opportunités avec l'IA",
+      "hook": "Edvânia a envoyé 30 candidatures et n'a reçu aucune réponse. Le problème, ce n'était pas elle, c'était la méthode.",
+      "competency": "Postuler à une offre de façon ciblée et préparer l'entretien",
+      "objectives": [
+        "Analyser une offre d'emploi et la comparer avec tes compétences",
+        "Adapter le CV et la lettre sans inventer d'expérience ni de compétences",
+        "Préparer un entretien avec une simulation vocale et la critique de l'IA",
+        "Chercher des opportunités et reconnaître les signes d'arnaque",
+        "Repérer les compétences qui manquent et prévoir comment les acquérir",
+        "Écrire un court profil professionnel"
+      ],
+      "process": "Offre → Analyse de correspondance → CV adapté → Lettre → Simulation d'entretien → Suivi",
+      "deliverable": "Kit de recherche d'emploi",
+      "summary": "### Signes d'arnaque dans une offre\n- On te demande de l'argent pour « réserver le poste » ou pour une formation obligatoire.\n- Salaire trop beau pour le poste, urgence, contact par une adresse e-mail personnelle.\n- On te demande des documents, des codes ou ton code PIN avant tout entretien.\n\n> On ne ment jamais dans un CV. Si l'IA ajoute une compétence que tu n'as pas, retire-la."
+    },
+    {
+      "slug": "cria-e-comunica-com-a-ia",
+      "title": "Crée et communique avec l'IA",
+      "hook": "Un mois de publications, de visuels et de vidéos pour un petit commerce, préparés en un après-midi, avec ton téléphone. On y va ?",
+      "competency": "Planifier et produire une communication numérique cohérente",
+      "objectives": [
+        "Définir l'objectif, le public et le message principal",
+        "Construire un calendrier de contenus sur 30 jours",
+        "Écrire des publications adaptées à chaque plateforme et des scripts de vidéos courtes",
+        "Créer et corriger des images avec l'IA en connaissant ses limites",
+        "Structurer une courte présentation de 5 à 7 diapositives",
+        "Respecter l'éthique : transparence, consentement, aucun faux contenu"
+      ],
+      "process": "Objectif → Public → Message → Calendrier → Production → Relecture → Publication → Mesure",
+      "deliverable": "Kit de création de contenus",
+      "summary": "### Images créées avec l'IA : vérifie toujours\n- Texte illisible ou plein de fautes, mains et visages déformés.\n- Logos qui ressemblent à des marques existantes.\n\n### Éthique\nN'utilise jamais l'image ou la voix d'une personne réelle sans autorisation. Indique « créé avec l'IA » quand c'est utile."
+    },
+    {
+      "slug": "empreende-e-vende-com-a-ia",
+      "title": "Entreprends et vends avec l'IA",
+      "hook": "Djamila vendait beaucoup de gâteaux… et gagnait peu. Personne ne lui avait appris à calculer le coût réel. Aujourd'hui, tu vas apprendre à faire ce calcul, et à mieux vendre.",
+      "competency": "Calculer les coûts et les prix, construire une offre et vendre",
+      "objectives": [
+        "Valider une idée en posant des questions à des clients potentiels",
+        "Faire une étude de marché rapide avec des sources vérifiées",
+        "Calculer le coût d'un produit ou d'un service et fixer un prix avec une marge",
+        "Construire une offre commerciale et un devis",
+        "Préparer la prospection et s'entraîner à une négociation à l'oral",
+        "Noter les ventes et les dépenses et analyser le mois",
+        "Transformer tes compétences en un service vendable, sans capital"
+      ],
+      "process": "Idée → Validation → Coûts et prix → Offre → Prospection → Vente → Suivi → Analyse",
+      "deliverable": "Mini-plan commercial et modèle de gestion financière",
+      "summary": "### Transforme tes compétences en revenus\nRepère un service que tu sais rendre → trouve un client potentiel → construis l'offre → fixe le prix → produis un échantillon gratuit → présente la proposition.\n\n### Coût réel d'un produit\nIngrédients ou matière première + énergie ou gaz + emballage + transport + ton temps. Vérifie la somme ligne par ligne.\n\n> Situations et montants fictifs et donnés à titre d'illustration. Aucun revenu n'est promis."
+    },
+    {
+      "slug": "resolve-problemas-com-a-ia",
+      "title": "Résous des problèmes avec l'IA",
+      "hook": "Dona Teresa perdait de l'argent tous les mois sans savoir pourquoi. Avec son téléphone et quatre capacités de l'IA, elle a construit un système qui fonctionne en 15 minutes par semaine.",
+      "competency": "Combiner plusieurs capacités dans un processus reproductible",
+      "objectives": [
+        "Décomposer un problème complexe en arbre à problèmes",
+        "Combiner plusieurs capacités dans une séquence de travail",
+        "Créer de petites automatisations sans programmer",
+        "Demander à l'IA un outil simple et le tester avec des données d'exemple",
+        "Tester la solution avec une vraie personne et l'améliorer",
+        "Documenter le processus pour qu'une autre personne puisse le refaire"
+      ],
+      "process": "Problème → Décomposition → Plan → Exécution avec plusieurs capacités → Test → Documentation → Amélioration",
+      "deliverable": "Processus de travail reproductible",
+      "summary": "### Avant d'utiliser un outil créé par l'IA\nTeste-le avec 5 lignes et des valeurs que tu connais. Vérifie les résultats. Ensuite seulement, élargis.\n\n### Documenter un processus\nÉtapes, prompts utilisés, résultat obtenu et limites connues, sur une page."
+    }
+  ],
+  "sequenceTitles": [
+    "Le cas",
+    "L'idée clé",
+    "Démonstration et Moment CRIA",
+    "L'erreur de l'IA et ta mission"
+  ]
+}

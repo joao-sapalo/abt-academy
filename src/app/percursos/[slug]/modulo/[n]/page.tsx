@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { db } from '@/lib/db';
 import { requireUser } from '@/lib/auth';
-import { getT, getLocale } from '@/lib/i18n';
+import { getT, getLocale, labelOf } from '@/lib/i18n';
 import { getModule } from '@/lib/queries';
 import { tr } from '@/lib/content';
 import { trackProgress } from '@/lib/rules';
@@ -172,7 +172,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
           });
           return (
             <section key={ex.id} className="card p-5 sm:p-6">
-              <p className="eyebrow mb-1">{idx + 1} · {ex.kind}</p>
+              <p className="eyebrow mb-1">{idx + 1} · {labelOf(t, 'exKind', ex.kind)}</p>
               <h2 className="h3">{tr(ex.title, locale)}</h2>
               <p className="mb-6 mt-1 muted">{tr(ex.instructions, locale)}</p>
               <ExerciseRunner quem={trainer.quem} id={ex.id} questions={qs} labels={L} lastScore={last.find((r) => r.exerciseId === ex.id)?.score ?? null} />

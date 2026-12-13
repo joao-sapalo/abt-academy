@@ -92,3 +92,11 @@ Nada é publicado sem a validação de Leslie DIBY, Diretora-Geral da ABT Founda
 - `npm run admin:create`: cria a conta de administração (ou de formador) com palavra-passe temporária mostrada uma vez.
 - `SEED_DEMO=false npm run db:seed`: carrega os conteúdos sem criar as contas de demonstração.
 - Testado localmente: arranque pelo `app.js` após `npm run build`, seed sem contas de demonstração, criação de administrador, cópia de segurança lida por `pg_restore`.
+
+## Atualização de 13/12/2026 — portal em três línguas
+
+- Decisão: lançamento em português, francês e inglês.
+- Conteúdos traduzidos (primeira versão, a rever por falantes nativos): 3 percursos, 24 módulos, 352 perguntas, 104 exercícios, 24 desafios, prompts, modelos do kit, casos práticos e projetos finais. Ficheiros paralelos em `prisma/seed-data/i18n/<língua>/` e `src/lib/i18n-content/<língua>/`; o seed grava cada texto como `{ pt, fr, en }`.
+- `npm run i18n:check`: confirma que cada tradução tem a mesma estrutura que o português e que os identificadores e as respostas certas não mudaram.
+- Interface: FAQ, «Sobre», autorização parental, página offline, construtor CRIA, categorias de prompts, tipos de exercício e certificado PDF passam a seguir a língua escolhida.
+- Por traduzir: Termos e Privacidade (depois da validação jurídica) e legendas dos vídeos. Glossário e decisões a rever em `docs/traducao/`.

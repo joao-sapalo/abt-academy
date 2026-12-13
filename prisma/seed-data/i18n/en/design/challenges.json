@@ -1,0 +1,505 @@
+[
+  {
+    "module": 1,
+    "title": "My art direction file",
+    "instructions": "Choose a real brand you know (with the owner's agreement) or one of the 7 fictional businesses in the track, and prepare its art direction. The pieces you analyse can be public, but the moodboard is a working document: note where each reference comes from and don't publish it as your own. Put your work in a shared folder (for example, on a cloud storage service) in view-only mode, and paste the links here: the portal accepts text and links, not heavy files.",
+    "essential": {
+      "minutes": 30,
+      "fields": [
+        {
+          "key": "analise_3_pecas",
+          "label": "Analysis of 3 pieces",
+          "type": "textarea",
+          "minLength": 250,
+          "help": "Choose 3 pieces (poster, post, packaging, menu). For each one: a description without judging, the 5 rules (hierarchy, contrast, alignment, proximity, negative space) with what works and what doesn't, the link to the goal and one concrete improvement. Describe the piece or paste its public link."
+        },
+        {
+          "key": "briefing",
+          "label": "The creative brief",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "The brand and what it sells, audience, goal, piece requested, format and destination (screen or print), main message, must-haves, must-nots, deadline. If you use a fictional case, start from the case sheet."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 60,
+      "fields": [
+        {
+          "key": "moodboard",
+          "label": "The 9-reference moodboard",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "The link to the moodboard in the shared folder and the list of the 9 references: what each one shows (light, colour, mood, lettering) and where it comes from (author or link, licence if you know it). Add the 3 to 5 colours and the 2 fonts you plan to use."
+        },
+        {
+          "key": "justificacao",
+          "label": "Explaining your choices",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Why this visual world serves the brief: link each choice (colours, light, type of photography, lettering) to the audience and the goal, and say which references you left out and why."
+        },
+        {
+          "key": "cria_direcoes",
+          "label": "CRIA Moment: three visual directions",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Your CRIA request, the 3 directions the AI proposed (in summary) and the direction you chose, justified with the brief and the 5 rules. What you corrected or rejected in the AI's answer."
+        }
+      ]
+    },
+    "checklist": [
+      "I wrote the brief before choosing the references",
+      "Each critique uses the 5 rules and suggests a concrete improvement",
+      "I noted where each moodboard reference comes from",
+      "I didn't copy the name, logo or recognisable style of another brand",
+      "My links open in view-only mode"
+    ],
+    "reference": "Nzinga's example (art direction for Doces da Mana Teresa, fictional case)\n\nAnalysis of 3 pieces:\n1. Mana Teresa's current post (chocolate cake). Description: the eye goes first to the flowery tablecloth, then to the cake, and only at the end to the text. Hierarchy: fails, the cake is not the strongest element. Contrast: yellow text on a light background, unreadable in the sun. Alignment: three texts with different alignments. Proximity: the price is far from the cake. Negative space: none, the image is full. Goal: sell party cakes; the piece makes the cake look ordinary. Improvement: plain background, cake in the centre and price right next to it, in dark lettering.\n2. Poster for a fictional patisserie in the city centre. Clear hierarchy (huge cake, short title), lots of empty space, two colours. It works for luxury; it would feel cold for Mana Teresa.\n3. Juice packaging (description of a generic brand, no logo). Strong contrast and bright colours, but the text is too small.\n\nThe creative brief:\nBrand: Doces da Mana Teresa, a home bakery in Viana. Audience: families in the neighbourhood who are preparing birthdays. Goal: make the cakes look festive without losing their home-made feel. Piece: art direction for the photos and posts. Destination: phone screen, then an A4 poster. Message: “the taste of home, ready for the party”. Must-haves: Mana Teresa's real cakes. Must-nots: images of cakes that aren't hers, a messy kitchen. Deadline: 2 weeks.\n\nThe moodboard (file ManaTeresa_moodboard.png in the shared folder):\n1. My own photo: cake on light wood, window light.\n2. My own photo: hands decorating a cake (Mana Teresa's hands, with her permission).\n3. Stock image with a free licence: blurred orange balloons.\n4 to 9. Cream tablecloth, cups, African fabric patterns (photographed by me in a shop, with permission), candles, handwriting, party table.\nColours: brown #7A3E2B, cream #F4E6D0, orange #E07A2F. Fonts: a rounded sans serif and a handwritten one for short words.\n\nExplanation: the “home-made, warm, festive” world speaks to families. The wood and the window light say “made at home”; the orange and the balloons say “party”. I removed the luxury references (black background, gold): they would push away customers from the neighbourhood.\n\nCRIA Moment: I gave the AI the brief and asked for 3 directions with 5 words, 3 colours and a type of photography. It proposed “Sweet luxury”, “Pop party” and “Warm home”. I chose “Warm home”, but I rejected the suggestion to shoot “in a rustic magazine kitchen”: the real kitchen is small, and the brief forbids showing it messy.",
+    "kitItem": {
+      "type": "design-direcao-artistica",
+      "title": "Art direction file"
+    }
+  },
+  {
+    "module": 2,
+    "title": "My mini brand guide",
+    "instructions": "Create a simple identity for a brand: a real business (with the owner's agreement), your personal brand or one of the 7 fictional businesses. Use only fonts and icons with a free licence that allows commercial use, and never copy the name, logo or recognisable style of another brand. Put your work in a shared folder (for example, on a cloud storage service) in view-only mode, and paste the links here: the portal accepts text and links, not heavy files.",
+    "essential": {
+      "minutes": 35,
+      "fields": [
+        {
+          "key": "posicionamento",
+          "label": "Positioning and personality",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "The positioning sentence (For [audience], [brand] is [what] that [difference]) and the 3 personality words, with one sentence on what they call for visually."
+        },
+        {
+          "key": "paleta",
+          "label": "The colour palette",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "3 to 5 colours with their hex code and the role of each (primary, secondary, accent, neutrals). Give the contrast ratio you checked for the text/background pairs you will use."
+        },
+        {
+          "key": "fontes",
+          "label": "The two fonts",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "The name of the heading font and the body font, where you found them, the type of licence and why they match the personality."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 70,
+      "fields": [
+        {
+          "key": "logotipo",
+          "label": "The logo in 3 versions",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "The link to the 3 versions (main, compact, monochrome) and a description of each. Show that the logo is readable when small and works in a single colour. Give the source and licence of any icon used."
+        },
+        {
+          "key": "exemplos_uso",
+          "label": "Usage examples and rules",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "2 examples of use (post, business card, packaging, shopfront) with a link, and 3 “do” rules and 3 “don't” rules from your guide."
+        },
+        {
+          "key": "cria_paletas",
+          "label": "CRIA Moment: generated and checked palettes",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "The CRIA request, the palettes the AI proposed and the result of your contrast check: which pairs you accepted, rejected or corrected."
+        }
+      ]
+    },
+    "checklist": [
+      "The positioning fits in one sentence and the personality in 3 words",
+      "Each colour has its code and its role",
+      "I checked the contrast of the text/background pairs",
+      "Both fonts have a licence that allows commercial use",
+      "The logo is original and readable when small"
+    ],
+    "reference": "Valter's example (mini brand guide for Frio Certo, fictional case)\n\nPositioning: “For offices, shops and clinics in Luanda, Frio Certo is the air-conditioning technician who arrives on time and puts everything in writing.”\nPersonality: reliable, technical, approachable. It calls for cool, sober colours, straight clean lettering, real photos of Mr Adão at work, no effects.\n\nThe palette:\n- Primary: petrol blue #0F4C5C (logo, headings).\n- Secondary: light blue #9FC9D3 (highlight backgrounds).\n- Accent: orange #F28C28 (only the contact button and the word “Urgent”).\n- Neutrals: dark grey #2B2B2B (text) and ice white #F5F7F8 (backgrounds).\nContrasts checked with a free checker: #2B2B2B on #F5F7F8, about 13 to 1 (small text, passed). White on #0F4C5C, about 9 to 1 (passed). White on the orange #F28C28, about 2.4 to 1: rejected for text, so the text on the orange button becomes dark grey.\n\nThe fonts: headings in a geometric sans serif, body text in a very readable sans serif, both from a free-licence library (OFL licence, commercial use allowed). I chose two sans serifs because the brand is technical and modern; the difference in weight (bold for headings, regular for text) is enough to create hierarchy.\n\nThe logo (shared folder, files FrioCerto_logo_principal.png, FrioCerto_logo_compacto.png, FrioCerto_logo_mono.png):\n- Main: “FRIO CERTO” in bold petrol blue, with a simple snowflake I drew myself with 6 strokes.\n- Compact: the snowflake inside a circle, for the profile picture.\n- Monochrome: all in black, for stamps and invoices.\nI tested the compact version at the size of a fingernail on the screen: it is readable. No stock icon: the snowflake is mine.\n\nUsage examples: a sticker for the van (described and mocked up on my own photo of the van, with Mr Adão's permission) and a “Quarterly maintenance” post.\nDo: always leave clear space around the logo; orange only for contact; real photos.\nDon't: stretch the logo; put text on very detailed photos; use more than two fonts.\n\nCRIA Moment: I described the moodboard (clean workshops, blues, metal) and asked for 3 palettes of 5 colours. The AI proposed a lemon yellow on white for headings: the contrast was about 1.1 to 1, so I rejected it. I kept the second palette and changed the accent to orange.",
+    "kitItem": {
+      "type": "design-guia-marca",
+      "title": "Mini brand guide"
+    }
+  },
+  {
+    "module": 3,
+    "title": "My graphic collection",
+    "instructions": "Create graphic pieces using the identity from your module 2 (or the brand guide of one of the fictional cases). Images, fonts and icons only with a licence; a cut-out product must stay the same as the real one. For each piece, give the format, the dimensions and the destination. Put your work in a shared folder (for example, on a cloud storage service) in view-only mode, and paste the links here: the portal accepts text and links, not heavy files.",
+    "essential": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "cartaz",
+          "label": "The poster",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "The link to the poster and its description: format and dimensions, reading order (title, image, information, call to action), grid and margins used, colours and fonts from the guide."
+        },
+        {
+          "key": "publicacao",
+          "label": "The post",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "The link to the post and what you changed from the poster for the phone screen (less text, a different layout, lettering size)."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 75,
+      "fields": [
+        {
+          "key": "menu_catalogo",
+          "label": "The 1-page menu or catalogue",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "The link and the description: categories, price alignment, number of products, how you cut out and placed the products (tool, shadow, checking the edges), without changing the real product."
+        },
+        {
+          "key": "ficheiros",
+          "label": "The exported files",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "The list of files delivered, each with its name, format (JPG, PNG, PDF, SVG), dimensions or resolution and destination (screen or print). Explain where you used transparency and how you prepared the bleed and the safety margins."
+        },
+        {
+          "key": "cria_textos",
+          "label": "CRIA Moment: the short texts",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "The CRIA request, the headlines and calls to action the AI proposed, and the ones you chose after testing them on the piece, at real screen size."
+        }
+      ]
+    },
+    "checklist": [
+      "The pieces follow the brand guide (colours, fonts, logo)",
+      "The key message can be read in 3 seconds on a phone screen",
+      "The texts stay inside the safety margins",
+      "Each file has the right format for its destination",
+      "The cut-out products stay the same as the real ones"
+    ],
+    "reference": "Marisa's example (graphic collection for Sabores do Kwanza, fictional case)\n\nThe poster (SaboresKwanza_cartaz_quarta_A4_impressao.pdf, in the shared folder):\nA4 portrait format, 210 × 297 mm, with 3 mm bleed and a 10 mm safety margin. Reading order: title “Wednesday is dish + juice day” in the top third, photo of the dish of the day (taken by me at the restaurant, with Dona Rosa's permission) in the centre, price “2 500 Kz” (fictional amount) in orange next to the dish, opening hours and location below, logo and “Book on WhatsApp” at the bottom. 2-column grid; everything left-aligned. Colours and fonts from the restaurant's guide.\n\nThe post (SaboresKwanza_quarta_1080x1350.png):\nI removed the opening hours and the address (they go in the caption), made the title and the price bigger and let the dish fill half the image. I tested it on my phone in the sun: the price is readable.\n\nThe 1-page menu (SaboresKwanza_menu_A4.pdf):\n3 categories (Dishes of the day, Weekend grills, Drinks), names on the left and prices right-aligned in the same column, 14 lines. 3 dish photos cut out with a free background-removal tool: I fixed by hand the edge of the calulu plate (an Angolan fish and vegetable dish), which had been cut off, and added a soft shadow. I didn't change the colour or the portions.\n\nThe exported files:\n- SaboresKwanza_cartaz_quarta_A4_impressao.pdf: print PDF, with bleed and crop marks, for the print shop.\n- SaboresKwanza_cartaz_quarta_ecra.jpg: 1240 × 1754 px, to send on WhatsApp.\n- SaboresKwanza_quarta_1080x1350.png: portrait post.\n- SaboresKwanza_menu_A4.pdf: to print and laminate.\n- SaboresKwanza_logo_transparente.png: 2000 px wide, transparent background, to place on photos.\nMy free version doesn't export SVG: I explained to Dona Rosa that, for a large banner, the PDF and the large PNG are the best I can deliver, and that a vector file can be made later.\n\nCRIA Moment: I asked for 5 headlines of 5 words at most and 3 calls to action for the Wednesday poster. I chose “Wednesday is dish + juice day” (clear and short). I rejected “The best lunch in Luanda”: it's a promise nobody can prove.",
+    "kitItem": {
+      "type": "design-colecao-grafica",
+      "title": "Graphic collection"
+    }
+  },
+  {
+    "module": 4,
+    "title": "My photo series",
+    "instructions": "Photograph the products or dishes of a real business (with the owner's agreement), your own business, or objects that represent a fictional case. No recognisable person without written permission; no minor without their parents' written permission. Editing never changes the real product. Don't put signed permission forms or personal data on the portal: just say that you have them. Put your work in a shared folder (for example, on a cloud storage service) in view-only mode, and paste the links here: the portal accepts text and links, not heavy files.",
+    "essential": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "plano_sessao",
+          "label": "The shoot plan",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "The place, the time, the light source, the background, the reflector, the props and the list of planned shots (with the angle of each one)."
+        },
+        {
+          "key": "serie_6",
+          "label": "The 6 photos in the same style",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "The link to the series and, for each photo: what it shows, the angle and why. At the end, what gives the series its unity (light, background, colours, editing)."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 75,
+      "fields": [
+        {
+          "key": "retratos",
+          "label": "The 2 portraits with permission",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "The link to the 2 portraits, the light and background used, how you directed the person, and confirmation that you have written permission (no full names or contact details)."
+        },
+        {
+          "key": "antes_depois",
+          "label": "The before/after of the editing",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "The link to 2 before/after pairs and the list of adjustments made (crop, light, colour, selective retouching), with proof that the product and the people still look as they do in real life."
+        },
+        {
+          "key": "cria_plano",
+          "label": "CRIA Moment: the shoot plan with the AI",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "The CRIA request, the plan the AI proposed and what you changed to fit your space, your light and your equipment."
+        }
+      ]
+    },
+    "checklist": [
+      "I used a single light source, no flash",
+      "The 6 photos look like they come from the same shoot",
+      "I have written permission from every recognisable person",
+      "The editing doesn't change the colour, size or quantity of the product",
+      "I didn't put signed permission forms or personal data on the portal"
+    ],
+    "reference": "Edmilson's example (photo series for Doces da Mana Teresa and portraits for Salão Bela Trança, fictional cases)\n\nThe shoot plan:\nMana Teresa's living room, Saturday at 9 a.m., east-facing window with a thin white curtain. Background: cream card curved between the table and the wall. Reflector: white A3 sheet on the right-hand side. Props: wooden board, orange napkin, a candle. Shots: whole cake from the front; whole cake at 45 degrees; slice from above (overhead); close-up of the icing; hands placing the candle (with permission); set of 3 cakes from above.\n\nThe 6 photos (folder ManaTeresa_serie):\n1. Chocolate cake from the front, at cake height, to show the 3 layers.\n2. The same cake at 45 degrees, as seen by someone sitting at the table.\n3. Slice on the board, from above, with the napkin in the corner.\n4. Close-up of the icing, very near, to show the texture.\n5. Mana Teresa's hands placing the candle (hands only, no face; written permission).\n6. Three cakes from above, lined up diagonally.\nUnity: same window, same cream background, same orange napkin, the same editing applied to all of them (slightly warmer, contrast +10).\n\nThe 2 portraits (Salão Bela Trança):\nDona Esperança and a braider, side-on to the salon window, with the plain wall behind them. I asked them to turn their shoulders slightly and showed them the photos as I went. I have both written permissions, signed using the Creative Kit template, kept off the portal.\n\nThe before/after:\n- Slice: I straightened, cropped, corrected the temperature (the photo was bluish) and removed two crumbs from the plate. The colour of the cake is still the same as the real cake; I compared it with the cake on the table.\n- Portrait: only light and cropping. I didn't smooth the skin or change the shape of the face.\n\nCRIA Moment: I asked for a plan of 8 shots with angles and props. The AI suggested a “marble background” and “fresh flowers”: I have neither, so I swapped them for the board and the napkin. It also suggested shooting at midday “with lots of light”: I changed it to 9 a.m., because at midday the sun comes straight in through the window.",
+    "kitItem": {
+      "type": "design-serie-fotografica",
+      "title": "Photo series"
+    }
+  },
+  {
+    "module": 5,
+    "title": "My promotional video",
+    "instructions": "Make a promotional video for a real business (with the owner's agreement), for your own business or for one of the fictional cases. Music, images and effects only with a licence; written permission from anyone who appears; no minor without their parents' permission. Put the video in the shared folder (or on a platform in unlisted mode, if the client agrees) and paste the link here. Put your work in a shared folder (for example, on a cloud storage service) in view-only mode, and paste the links here: the portal accepts text and links, not heavy files.",
+    "essential": {
+      "minutes": 45,
+      "fields": [
+        {
+          "key": "storyboard",
+          "label": "The storyboard",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "The concept in one sentence and the shots, one per line: number, type of shot, duration, action and on-screen text or voice. Add the link if you drew it."
+        },
+        {
+          "key": "video",
+          "label": "The 30 to 60-second subtitled video",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "The link to the video, the duration, the format, the music used and its licence, the permissions obtained (no personal data) and what you changed from the storyboard during editing."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 80,
+      "fields": [
+        {
+          "key": "logotipo_animado",
+          "label": "The animated logo",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "The link and a description of the animation: keyframes used (start and end), duration, and where it appears in the video."
+        },
+        {
+          "key": "versao_horizontal",
+          "label": "The landscape version",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "The link to the 16:9 version and what you recomposed (reshot shots, crops, position of subtitles and titles), and the export settings (format, resolution, frames per second, file size)."
+        },
+        {
+          "key": "cria_storyboard",
+          "label": "CRIA Moment: from concept to storyboard",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "The CRIA request, the storyboard the AI proposed and what you changed so that you could film everything yourself, at the real location."
+        }
+      ]
+    },
+    "checklist": [
+      "I wrote the storyboard before filming",
+      "The video uses at least 4 different types of shot",
+      "The image is steady and the voice is clear",
+      "The subtitles were corrected line by line",
+      "The music is licensed and everyone who appears gave written permission"
+    ],
+    "reference": "Suzana's example (promotional video for Sabores do Kwanza, fictional case)\n\nThe storyboard (concept: “The dish of the day, from pot to table, in 40 seconds”):\n1. Wide shot, 4 s: the restaurant's dining room empty at 11 a.m. Text: “Wednesday, 11 a.m.”\n2. Detail, 4 s: the lid of the pot opening, steam. No text.\n3. Medium shot, 6 s: Mr Bento stirring the pot. Voice: “Here the dish of the day is made in the morning.”\n4. Overhead, 6 s: hands serving the dish and putting the juice next to it. Text: “Dish + juice.”\n5. Over the shoulder, 6 s: Dona Rosa putting the dish down in front of a customer (seen from behind, with permission). No text.\n6. Close-up, 6 s: the dish served. Text: “Every Wednesday.”\n7. End, 8 s: animated logo and “Book on WhatsApp”.\n\nThe video (SaboresKwanza_quarta_vertical.mp4, shared folder): 42 seconds, 9:16, subtitled. Background music from the editing app's library, marked as allowed for commercial use. Written permissions from Mr Bento, Dona Rosa and the customer seen from behind. During editing, I cut shot 1 down to 3 seconds (it was slow) and swapped the order of shots 4 and 5.\n\nThe animated logo: logo on one layer, a keyframe at the start (60% size, transparent) and another 1 second later (normal size, opaque), followed by 2 seconds still. It appears in the last shot.\n\nThe landscape version (SaboresKwanza_quarta_horizontal.mp4): I reshot shots 1 and 3 in landscape; the others were cropped. Subtitles moved up so the player controls don't cover them. Export MP4, 1080p, 30 frames per second, about 18 MB (approximate figure).\n\nCRIA Moment: I asked for a 6-shot storyboard for 30 to 45 seconds. The AI suggested “a drone flying over the restaurant” and “customers raising a toast”: I don't have a drone and I didn't want to show recognisable customers. I replaced them with a wide shot of the dining room and an over-the-shoulder shot.",
+    "kitItem": {
+      "type": "design-video-promocional",
+      "title": "Promotional video"
+    }
+  },
+  {
+    "module": 6,
+    "title": "My AI creations collection",
+    "instructions": "Create visuals with a free AI assistant for a real brand (with the owner's agreement), your own brand or a fictional case. Never present a generated image as a real photo of a product, never generate the face or voice of a real person without their written permission, add “made with AI” when the image could mislead, and check the tool's terms for commercial use. AI video and voice are not required. Put your work in a shared folder (for example, on a cloud storage service) in view-only mode, and paste the links here: the portal accepts text and links, not heavy files.",
+    "essential": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "visuais_3",
+          "label": "The 3 visuals with their prompts",
+          "type": "textarea",
+          "minLength": 250,
+          "help": "For each visual: the link, the full CRIA request (Context, Result, Instructions, Assess and adjust), the flaws you found and the correction request. Say what each visual is for (background, illustration, scene)."
+        },
+        {
+          "key": "declaracao",
+          "label": "The usage statement",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "The tool used, the date, what the terms say about commercial use, where the “made with AI” label will appear and why no visual can be mistaken for a real photo of the product."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 70,
+      "fields": [
+        {
+          "key": "composicao",
+          "label": "The real photo + generated scene composite",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "The links to the before (real photo of the product, generated scene) and the after (composite). Explain what was kept unchanged in the product, how you matched the light and shadow, and the label that goes with the image."
+        },
+        {
+          "key": "coerencia",
+          "label": "Style consistency",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "The fixed description you repeated in your requests (style, colours, line work, illustrated character) and how you checked that the visuals look like the same family."
+        }
+      ]
+    },
+    "checklist": [
+      "Each visual has its CRIA request saved",
+      "No visual shows a product different from the real one",
+      "No real person's face or voice was generated without their written permission",
+      "I added “made with AI” wherever the image could mislead",
+      "I checked the tool's terms for commercial use"
+    ],
+    "reference": "Dorivaldo's example (AI creations for Pano e Estilo, fictional case)\n\nThe 3 visuals (folder PanoEstilo_IA):\n1. Background scene for the catalogue. Request: “Context: clothing shop with African fabrics in Luanda, cheerful urban brand, palette terracotta #C1502E, mustard #E3A72F, dark green #1F4D3A. Result: 16:9 landscape background for a catalogue, no people, no clothes and no text. Instructions: terracotta plaster wall with soft late-afternoon light coming from the right, a wooden bench, a plant, empty space on the left to place the real photo of a garment. Assess: tell me what I should check.” Flaw: unreadable letters appeared on a poster on the wall. Correction: “keep everything, remove the poster from the wall”.\n2. Illustration of a character for Status updates: a stylised figure, flat line work, no detailed face, wearing a shirt with an invented pattern. Flaw: the hand had six fingers. Correction requested and checked.\n3. Graphic pattern for the banner at the top of the page, inspired by the brand colours, without copying any existing fabric or any artist's work.\n\nThe usage statement: free assistant with image generation, used in December 2026. I read the terms: commercial use of generated images is allowed in the version I used, but terms can change, so I kept a note of the date. Visuals 1 and 3 are backgrounds and patterns, they don't mislead anyone. The character is clearly an illustration. The composite (below) carries the label “Scene made with AI, real garment photographed”.\n\nThe composite: I photographed Lurdes's real shirt on a hanger, against a white wall, in window light. I cut it out and placed it on scene 1. I adjusted the shadow to come from the right, like the light in the scene. I didn't change the colour or the pattern of the fabric: I compared the composite with the real shirt, side by side. Before: PanoEstilo_camisa_original.jpg and PanoEstilo_cenario_IA.png. After: PanoEstilo_camisa_composicao.png.\n\nConsistency: I repeated the sentence “flat illustration style, soft outlines, terracotta, mustard and dark green palette, late-afternoon light” in every request. I put the three visuals side by side: the colours and the light match; the character is the only illustration with line work, so I only use it in Status updates.",
+    "kitItem": {
+      "type": "design-criacoes-ia",
+      "title": "AI creations collection"
+    }
+  },
+  {
+    "module": 7,
+    "title": "My multi-format campaign",
+    "instructions": "Build a campaign for a real brand or association (with the agreement of the person in charge), for your own brand or for a fictional case. Use the brand's identity. No recognisable child without their parents' written permission: prefer illustrations, objects or shots where nobody can be recognised. Nothing is published without the client's approval. Put your work in a shared folder (for example, on a cloud storage service) in view-only mode, and paste the links here: the portal accepts text and links, not heavy files.",
+    "essential": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "conceito",
+          "label": "From brief to concept",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "A summary of the brief (audience, goal, message), the theme, the concept in one sentence and the slogan. Explain why this concept answers the brief and can produce several pieces."
+        },
+        {
+          "key": "pecas_3",
+          "label": "The first 3 pieces",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "The links to 3 pieces and, for each one, the format, its role in the story (situation, problem, change, result, invitation) and what comes from the brand identity."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 80,
+      "fields": [
+        {
+          "key": "pecas_5",
+          "label": "The 5 pieces in at least 2 formats",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "The links to the 5 pieces of the story, in at least 2 formats. For the adaptations: what stayed the same (concept, colours, key image, logo) and what you recomposed."
+        },
+        {
+          "key": "texto_alternativo",
+          "label": "Accessibility and alt text",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "The alt text for each piece (1 or 2 sentences) and what you checked: contrast, minimum text size, information that doesn't depend on colour alone, subtitles on videos."
+        },
+        {
+          "key": "apresentacao",
+          "label": "The presentation page",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "The link to the page and its text: goal and audience, concept, story in 5 images, pieces by format, schedule and what you are asking the client to approve."
+        }
+      ]
+    },
+    "checklist": [
+      "The concept fits in one sentence and answers the brief",
+      "The pieces tell a story, they aren't just pretty",
+      "The adaptations were recomposed, not stretched",
+      "Each piece has alt text and checked contrast",
+      "No child can be recognised without their parents' permission"
+    ],
+    "reference": "Telma's example (campaign for Associação Juventude Ativa, fictional case)\n\nFrom brief to concept:\nBrief: Nádia wants to collect school supplies before the start of the school year. Audience: families and shopkeepers in Cacuaco. Goal: get people to bring exercise books and pencils to the collection point on Saturdays in January. Message: a small gesture changes a child's year.\nTheme: school supplies. Concept: “Every exercise book is a whole year of future.” Slogan: “One book, one future.”\nWhy: the concept turns a cheap object into a symbol, and it gives lots of images (exercise books, school bags, blank pages) without showing children.\n\nThe 5 pieces (folder JuventudeAtiva_campanha):\n1. Situation: empty school bag on a school desk (my own photo, in a room at the association). Post 1080 × 1350.\n2. Problem: a school supplies list with nothing ticked off, as a flat illustration. Post.\n3. Change: hands of adult volunteers filling a box (written permissions). Post and 9:16 Status.\n4. Result: the same school bag, full. Post and A4 poster to put up in shops.\n5. Invitation: “Drop off your exercise book at the collection point, Saturdays in January, 9 a.m. to 12 noon.” Status and A4 poster.\nAdaptations: I kept the slogan, the association's blue and yellow, the school bag as the key image and the logo at the bottom right. On the A4 poster the school bag moved to the centre and the text to the bottom; in the Status the slogan moved up to the top third, away from the buttons.\n\nAccessibility and alt text:\n1. “Blue school bag, empty, on a classroom desk.”\n2. “Illustration of a school supplies list: exercise books, pencils, ruler, no item ticked off.”\n3. “Adult hands putting exercise books into a cardboard box.”\n4. “The same blue school bag, now full of exercise books and pencils. Text: One book, one future.”\n5. “Yellow poster with the text: Drop off your exercise book at the collection point, Saturdays in January, 9 a.m. to 12 noon.”\nI checked: dark blue text on yellow at about 8 to 1; no text below 32 px in the posts; the date and time are written out, not shown by colour alone.\n\nThe presentation page: one A4 page with the goal, the concept, the 5 pieces as thumbnails in story order, the schedule (one piece a week, from December to January) and 3 approval requests for Nádia: the slogan, the exact address of the collection point and the volunteers' permissions.",
+    "kitItem": {
+      "type": "design-campanha",
+      "title": "Multi-format campaign"
+    }
+  },
+  {
+    "module": 8,
+    "title": "My business pack",
+    "instructions": "Prepare your business pack as a beginner creator. Work done on the fictional cases counts as training exercises; work for real clients only with their permission. No made-up results and no promises of income. Work out the price with the portal's price calculator and show the calculation. Put your work in a shared folder (for example, on a cloud storage service) in view-only mode, and paste the links here: the portal accepts text and links, not heavy files.",
+    "essential": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "portefolio",
+          "label": "The 6-project portfolio",
+          "type": "textarea",
+          "minLength": 250,
+          "help": "The link to the portfolio and, for each of the 6 projects: the client (or “training exercise, fictional case”), the request, what you did and why, and the link to the final image. Say whether you have permission to show each real project."
+        },
+        {
+          "key": "proposta",
+          "label": "A quote with a calculated price",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "For a client (real or fictional): the request, the list of what you deliver, the deadline, the price calculated with the margin formula (show the calculation) and the payment terms."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 70,
+      "fields": [
+        {
+          "key": "revisoes",
+          "label": "The revision rules",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "How many rounds of revisions are included, how the client sends corrections, what counts as a change of direction and how it is quoted separately."
+        },
+        {
+          "key": "resumo_acordo",
+          "label": "The agreement summary and usage rights",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Service included, deadline, price and payment, revisions, usage rights for the files (where, for how long), third-party licences (fonts, music, images, AI) and permission to show the work in your portfolio."
+        },
+        {
+          "key": "lista_entrega",
+          "label": "The delivery list",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "The files delivered, with the name, format and use of each one, and how the folder shared with the client is organised."
+        },
+        {
+          "key": "cria_propostas",
+          "label": "CRIA Moment: presentation and tailored quotes",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "The CRIA request, the portfolio presentation and the 2 tailored quotes generated, and what you corrected (made-up information, promises, tone)."
+        }
+      ]
+    },
+    "checklist": [
+      "The 6 projects are presented as case studies",
+      "The fictional exercises are labelled as such",
+      "The price is based on real time and costs, with the calculation shown",
+      "The number of revisions and the usage rights are in writing",
+      "No made-up results, no promises of income"
+    ],
+    "reference": "Adelino's example (business pack, fictional figures)\n\nThe portfolio (Adelino_portefolio.pdf, 8 pages, in the shared folder):\n1. Mini brand guide for Frio Certo. Training exercise, fictional case. Request: a sober identity for business clients. I did the palette, the fonts and the logo in 3 versions.\n2. Menu for Sabores do Kwanza. Training exercise, fictional case. A4 menu with aligned prices and 3 cut-out dishes.\n3. Series of 6 cake photos. Training exercise, fictional case (Doces da Mana Teresa), using my aunt's cakes, with her permission.\n4. Digital invitation for my cousin's birthday. Real project, the family's permission to show it, no photos of children.\n5. Poster for the football tournament on my street. Real volunteer project, the organiser's permission.\n6. 40-second video of my neighbour's sewing workshop. Real project, written permission from her and from everyone who appears.\nFor each project: the request, my choices, the final image and, for the first 2, the before/after.\n\nThe quote (for the dressmaker, a real client):\nRequest: a simple identity for the workshop. I deliver: logo in 3 versions, palette and fonts, a 2-page mini brand guide, 2 post templates. Deadline: 10 days after the brief is approved.\nPrice (portal calculator, fictional figures): 12 h × 2 500 Kz = 30 000 Kz; costs (mobile data, transport) 6 000 Kz; total 36 000 Kz; margin 25%; price = 36 000 ÷ (1 − 0.25) = 36 000 ÷ 0.75 = 48 000 Kz.\nPayment: 50% when the quote is approved, 50% on delivery.\n\nThe revision rules: 2 rounds included. In each round, the client sends all the corrections in a single message. A change of direction after the brief is approved (a different name, a different style) is quoted separately, using the same formula.\n\nThe agreement summary: service, deadline, price and payment as above. Usage rights: the client can use the logo and the pieces with no time limit on social media, on the shopfront, on printed material and packaging; she can't resell the logo as a template. The fonts have a free licence (links in the folder). I didn't use AI-generated images in this project. I'm asking for permission to show it in my portfolio.\n\nThe delivery list: 01 Logo (transparent PNG, JPG, PDF for each version; no SVG, explained to the client), 02 Guide (PDF), 03 Post templates (PNG 1080 × 1350 and the link to the editable template), 04 Licences (list of fonts). Shared folder in view-only mode only.\n\nCRIA Moment: I gave the AI my notes on the dressmaker and on a barber's shop, plus my standard quote. The AI wrote that the barber's shop “already has 2 000 followers” and promised “more customers in 30 days”. I removed both sentences: the number was made up and the promise isn't mine to make.",
+    "kitItem": {
+      "type": "design-comercial",
+      "title": "Business pack"
+    }
+  }
+]

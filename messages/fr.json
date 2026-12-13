@@ -187,7 +187,10 @@
     "titleField": "Titre",
     "textField": "Texte du prompt",
     "certAfter": "Disponible après la validation du parcours",
-    "fromChallenge": "Créé à partir du défi du module {n}. Tu peux le modifier et le compléter."
+    "fromChallenge": "Créé à partir du défi du module {n}. Tu peux le modifier et le compléter.",
+    "eyebrow": "ABT Academy / Mon espace",
+    "certAbt": "Certificat ABT",
+    "all": "Tous"
   },
   "project": {
     "title": "Projet final — De l'idée à la réalité",
@@ -471,7 +474,12 @@
     "saved": "Enregistré",
     "empty": "Commence par le Contexte…",
     "titleField": "Nom du prompt",
-    "open": "Ouvrir le constructeur CRIA"
+    "open": "Ouvrir le constructeur CRIA",
+    "optAskText": "Avant de répondre, pose-moi des questions, une à la fois, pour bien comprendre ma situation.",
+    "optDoubtText": "Indique clairement ce dont tu n'es pas sûr, au lieu d'inventer.",
+    "optTableText": "Présente le résultat dans un tableau.",
+    "optLangText": "Écris en français.",
+    "verifyLine": "Après ta première réponse, je vais vérifier : {a}"
   },
   "share": {
     "image": "Image à partager",
@@ -533,5 +541,103 @@
     "placement": "Test de positionnement",
     "certCheck": "Vérification de certificat",
     "verify": "Vérifier un certificat"
+  },
+  "faq": {
+    "q1": "J'ai oublié mon mot de passe. Que faire ?",
+    "a1": "Utilise « Mot de passe oublié » sur la page de connexion, avec le code de récupération que tu as gardé à l'inscription. Tu as aussi perdu le code ? Écris-nous sur le WhatsApp d'ABT Academy : après avoir confirmé ton identité, nous te donnons un mot de passe temporaire.",
+    "q2": "La formation est-elle vraiment gratuite ?",
+    "a2": "Oui. L'inscription, les vidéos, les exercices et les certificats sont gratuits.",
+    "q3": "Ai-je besoin d'un ordinateur ?",
+    "a3": "Non. ABT Academy est conçue pour le téléphone. Tu peux l'installer sur ton écran d'accueil.",
+    "q4": "Comment économiser mes données mobiles ?",
+    "a4": "Active le mode économie de données dans ton profil : les vidéos passent en 240p. Quand tu as du Wi-Fi, enregistre les vidéos hors ligne et regarde-les ensuite sans consommer de données.",
+    "q5": "Quel outil d'IA dois-je utiliser ?",
+    "a5": "Aucun n'est obligatoire. Nous enseignons les capacités de l'IA ; tu peux utiliser l'assistant gratuit que tu préfères.",
+    "q6": "Quels certificats puis-je obtenir ?",
+    "a6": "Fin de formation (parcours essentiel terminé), Compétence (quiz à 80 % ou plus, défis complets et projet final à 70/100 ou plus) et Excellence (projet final à 90/100 ou plus, sélectionné par un jury).",
+    "q7": "Les certificats sont-ils des diplômes ?",
+    "a7": "Non. Ce sont des attestations d'ABT Academy, vérifiables par code QR. Ce ne sont pas des diplômes reconnus par l'État.",
+    "q8": "Qui corrige mes défis ?",
+    "a8": "Les défis sont vérifiés automatiquement et tu fais ton auto-évaluation. Un échantillon est relu par l'équipe. Le projet final est toujours évalué par un formateur.",
+    "q9": "Je sais déjà utiliser l'IA. Dois-je suivre le tronc commun ?",
+    "a9": "Tu peux passer le test de positionnement. Avec 80 % ou plus, tu es dispensé du tronc commun pour la certification des spécialisations.",
+    "more": "Tu n'as pas trouvé la réponse ?",
+    "moreText": "Écris-nous sur le WhatsApp d'ABT Academy.",
+    "waMessage": "Bonjour ! J'ai une question sur ABT Academy."
+  },
+  "about": {
+    "p1": "ABT Academy est le programme de formation gratuite d'ABT Foundation, le pôle impact de l'écosystème Africa Builds Tech. Elle apprend aux jeunes à utiliser l'intelligence artificielle et les outils numériques pour étudier, travailler, trouver des opportunités, créer et entreprendre.",
+    "p2": "La formation est organisée par métiers, pas par outils. Chaque module part d'un problème concret, montre la solution sur le téléphone, fait pratiquer le jeune et se termine par un défi.",
+    "academy": "Formation gratuite",
+    "accelerator": "Accompagnement de projets jusqu'au marché",
+    "desafiosName": "Défis",
+    "desafios": "Défis d'entreprises résolus par des équipes d'étudiants"
+  },
+  "consentPage": {
+    "p1": "{name} a demandé à s'inscrire à ABT Academy, la formation en ligne gratuite d'ABT Foundation (intelligence artificielle et compétences numériques).",
+    "p2": "Nous ne recueillons que le nécessaire : le nom choisi par le jeune, le contact, la date de naissance, la province (facultative) et la progression dans la formation. Nous n'utilisons pas de reconnaissance faciale, nous ne publions pas le profil et le jeune n'a pas de messages publics.",
+    "p3": "Les travaux remis restent privés. Seule l'équipe pédagogique peut les voir. Les images et vidéos du jeune ne sont utilisées qu'avec l'autorisation séparée ci-dessous.",
+    "p4": "Vous pouvez retirer cette autorisation à tout moment avec ce même lien : le compte est alors désactivé.",
+    "version": "Version {v}.",
+    "declare": "Je déclare être {relationship} et représentant légal de {name}, et j'autorise l'inscription à ABT Academy dans les conditions ci-dessus."
+  },
+  "offline": {
+    "title": "Tu n'as pas de connexion",
+    "text": "Les vidéos et les pages déjà ouvertes restent disponibles. Réessaie quand tu auras du réseau.",
+    "videos": "Voir les vidéos enregistrées",
+    "banner": "Tu n'as pas de connexion. Les contenus enregistrés restent disponibles."
+  },
+  "suspended": {
+    "title": "Compte suspendu",
+    "text": "Contacte l'équipe d'ABT Academy."
+  },
+  "certPdf": {
+    "CONCLUSAO": "FIN DE FORMATION",
+    "COMPETENCIA": "COMPÉTENCE",
+    "EXCELENCIA": "EXCELLENCE",
+    "bandeau": "CERTIFICAT {level}",
+    "textCONCLUSAO": "a terminé le parcours",
+    "textCOMPETENCIA": "a démontré les compétences du parcours",
+    "textEXCELENCIA": "s'est distingué·e par l'excellence de son projet final dans le parcours",
+    "certifies": "ABT Academy certifie que",
+    "skills": "COMPÉTENCES CERTIFIÉES",
+    "issued": "Délivré le {date}",
+    "code": "Code {code}",
+    "disclaimer": "Attestation ABT Academy. Ce n'est pas un diplôme reconnu par l'État.",
+    "verify": "Vérifier",
+    "docTitle": "Certificat ABT Academy"
+  },
+  "promptCat": {
+    "Problemas": "Problèmes",
+    "Vida pessoal": "Vie personnelle",
+    "Estudo": "Études",
+    "Trabalho": "Travail",
+    "Emprego": "Emploi",
+    "Conteúdos": "Contenus",
+    "Negócio": "Entreprise",
+    "Diagnóstico": "Diagnostic",
+    "Estratégia": "Stratégie",
+    "Plataformas": "Plateformes",
+    "Vídeo": "Vidéo",
+    "Comunidade": "Communauté",
+    "Análise": "Analyse",
+    "Comercial": "Commercial",
+    "Direção artística": "Direction artistique",
+    "Identidade": "Identité",
+    "Design gráfico": "Design graphique",
+    "Fotografia": "Photographie",
+    "Audiovisual": "Audiovisuel",
+    "IA criativa": "IA créative",
+    "Campanhas": "Campagnes",
+    "Negócio criativo": "Activité créative",
+    "Redes sociais": "Réseaux sociaux"
+  },
+  "exKind": {
+    "associar": "associer",
+    "identificar o erro": "trouver l'erreur",
+    "ordenar": "remettre dans l’ordre",
+    "completar": "compléter",
+    "corrigir": "corriger",
+    "comparar": "comparer"
   }
 }

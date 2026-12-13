@@ -1,0 +1,145 @@
+{
+  "modules": [
+    {
+      "slug": "descobre-o-poder-da-ia",
+      "title": "Discover the power of AI",
+      "hook": "Did you know that with your phone and a free tool, you can create a business plan, prepare for a job interview, learn English or sort out your company's accounts? Today I'll show you how to get started.",
+      "competency": "Choose the right AI capability for each task and recognise its limits",
+      "objectives": [
+        "Explain how an AI assistant works: a language model that generates text step by step, to which some tools add search, files, images or calculation",
+        "Recognise the 11 AI capabilities and choose the most suitable one for a task",
+        "Use at least two different modes: voice, image, document, search",
+        "Identify the four risks: made-up, out-of-date or biased information, and exposure of personal data",
+        "Check a piece of information in a reliable source"
+      ],
+      "process": "Task → Which capability? → Which tool do I have? → Use it → Check",
+      "deliverable": "Personal map of capabilities and tools",
+      "summary": "### The 11 capabilities\n- Written conversation · Voice conversation · Image analysis · Document analysis\n- Internet search with sources · Data analysis · Step-by-step reasoning\n- Creating tables · Creating images · Simulation · Assisted programming\n\n### The four risks\n- **Made-up information**: the AI can confidently state something false.\n- **Out-of-date information**: check prices, dates and news.\n- **Bias**: the answer may reflect prejudice.\n- **Personal data**: never share passwords, codes or your BI (identity card).\n\n> Free features vary between tools and from country to country. No brand is compulsory."
+    },
+    {
+      "slug": "aprende-a-comunicar-com-a-ia",
+      "title": "Learn to communicate with AI",
+      "hook": "The same AI can give you a useless answer or a complete action plan. The difference is in how you talk to it.",
+      "competency": "Master the CRIA method and work with AI as a collaborator",
+      "objectives": [
+        "Build a complete CRIA request: Context, Result, Instructions, Assess and adjust",
+        "Use six techniques: give a role, give an example, break it into steps, set a format, ask for the AI's doubts, ask for alternatives",
+        "Ask the AI to ask questions before answering, to critique a piece of work and to coach you",
+        "Improve an answer over at least three iterations",
+        "Turn a good prompt into a reusable template with [fields]"
+      ],
+      "process": "Context → Result → Instructions → First answer → Assess → Adjust → Save as a template",
+      "deliverable": "Personal prompt library",
+      "summary": "### The CRIA method\n- **C — Context**: who I am, who it's for, what the situation is, what concrete data I have.\n- **R — Result**: format, length, tone, language (“in English”) and where it will be used.\n- **I — Instructions**: role, example, steps, format, doubts, alternatives.\n- **A — Assess and adjust**: read, check and ask for improvements.\n\n> Don't ask for the solution straight away: “First, ask me questions, one at a time.”"
+    },
+    {
+      "slug": "estuda-e-aprende-com-a-ia",
+      "title": "Study and learn with AI",
+      "hook": "What if you had a tutor available at any time, for free, who never loses patience? Today you'll learn to use one without cheating.",
+      "competency": "Learn on your own with AI as a tutor, without cheating",
+      "objectives": [
+        "Turn a syllabus or a PDF into a realistic study plan",
+        "Use AI as a tutor: explanations at different levels, check questions, correction of mistakes",
+        "Analyse a document: main ideas, key concepts, what to memorise and what to understand",
+        "Create practice questions, flashcards and mock oral exams",
+        "Practise a foreign language through voice conversation",
+        "Respect academic integrity"
+      ],
+      "process": "Diagnosis → Plan → Explanation → Practice → Self-assessment → Spaced revision",
+      "deliverable": "Personal learning programme",
+      "summary": "### AI as a tutor\n- Ask for explanations at different levels: “explain it as if I were 12”, then “now as if for an exam”.\n- Ask for check questions instead of ready-made answers.\n- Ask it to correct you and tell you where the mistake is.\n\n### Academic integrity\nWrite your own work, use AI to critique and improve it, and declare your use of AI when you're asked to."
+    },
+    {
+      "slug": "trabalha-melhor-com-a-ia",
+      "title": "Work better with AI",
+      "hook": "Osvaldo used to spend his Friday afternoon writing up the meeting minutes. Now he does it in 15 minutes, and the minutes are better.",
+      "competency": "Produce professional documents and tables and organise your work",
+      "objectives": [
+        "Produce formal emails, minutes with decisions and people responsible, short reports and procedures",
+        "Turn messy notes or a voice note into a structured document",
+        "Create a working table and transfer it to a spreadsheet",
+        "Organise your week and priorities (urgent or important)",
+        "Review tone, spelling and grammar",
+        "Protect confidentiality before pasting a text into the AI"
+      ],
+      "process": "Gather → Structure → Draft → Review → Format → Save as a template",
+      "deliverable": "Professional document templates",
+      "summary": "### Before pasting a work text into the AI\n- Remove or replace names, phone numbers, amounts and identification data.\n- Make sure the company allows this use.\n\n### Good minutes\nParticipants (by role), decisions taken, actions with a person responsible and a deadline, outstanding points. No made-up decisions."
+    },
+    {
+      "slug": "encontra-oportunidades-com-a-ia",
+      "title": "Find opportunities with AI",
+      "hook": "Edvânia sent out 30 applications and didn't get a single reply. The problem wasn't her, it was her method.",
+      "competency": "Apply for a job in a targeted way and prepare for the interview",
+      "objectives": [
+        "Analyse a job offer and compare it with your skills",
+        "Adapt your CV and cover letter without making up experience or skills",
+        "Prepare for an interview with a voice simulation and feedback from the AI",
+        "Look for opportunities and recognise the signs of a scam",
+        "Identify the skills you're missing and plan how to gain them",
+        "Write a short professional profile"
+      ],
+      "process": "Offer → Match analysis → Adapted CV → Letter → Mock interview → Follow-up",
+      "deliverable": "Job search kit",
+      "summary": "### Signs of a scam in a job offer\n- They ask for money to “reserve the position” or for compulsory training.\n- A salary too good for the role, pressure to hurry, contact from a personal email address.\n- They ask for documents, codes or your PIN before any interview.\n\n> Never lie on a CV. If the AI adds a skill you don't have, take it out."
+    },
+    {
+      "slug": "cria-e-comunica-com-a-ia",
+      "title": "Create and communicate with AI",
+      "hook": "A month of posts, visuals and videos for a small business, prepared in one afternoon, on your phone. Shall we get started?",
+      "competency": "Plan and produce consistent digital communication",
+      "objectives": [
+        "Define the goal, the audience and the main message",
+        "Build a 30-day content calendar",
+        "Write posts adapted to each platform and scripts for short videos",
+        "Create and fix images with AI, knowing its limits",
+        "Structure a short presentation of 5 to 7 slides",
+        "Act ethically: transparency, consent, no fake content"
+      ],
+      "process": "Goal → Audience → Message → Calendar → Production → Review → Publishing → Measuring",
+      "deliverable": "Content creation kit",
+      "summary": "### AI-generated images: always check\n- Illegible text or text with mistakes, distorted hands and faces.\n- Logos that look like existing brands.\n\n### Ethics\nNever use a real person's image or voice without permission. Say “created with AI” when it's relevant."
+    },
+    {
+      "slug": "empreende-e-vende-com-a-ia",
+      "title": "Start a business and sell with AI",
+      "hook": "Djamila sold lots of cakes… and earned very little. Nobody had taught her to work out the real cost. Today you'll learn to do that calculation, and to sell better.",
+      "competency": "Calculate costs and prices, build an offer and sell",
+      "objectives": [
+        "Test an idea by asking potential customers questions",
+        "Do quick market research with verified sources",
+        "Calculate the cost of a product or service and set a price with a margin",
+        "Build a sales offer and a quote",
+        "Prepare your outreach and practise a negotiation by voice",
+        "Record sales and expenses and analyse the month",
+        "Turn your skills into a service you can sell, without capital"
+      ],
+      "process": "Idea → Testing → Costs and price → Offer → Outreach → Sale → Follow-up → Analysis",
+      "deliverable": "Mini business plan and financial management template",
+      "summary": "### Turn your skills into income\nIdentify a service you know how to provide → find a potential customer → build the offer → set the price → produce a free sample → present the proposal.\n\n### The real cost of a product\nIngredients or raw materials + power or gas + packaging + transport + your time. Check the total line by line.\n\n> Situations and amounts are fictional and for illustration only. No income is promised."
+    },
+    {
+      "slug": "resolve-problemas-com-a-ia",
+      "title": "Solve problems with AI",
+      "hook": "Dona Teresa was losing money every month without knowing why. With her phone and four AI capabilities, she built a system that works in 15 minutes a week.",
+      "competency": "Combine several capabilities into a repeatable process",
+      "objectives": [
+        "Break a complex problem down into a problem tree",
+        "Combine several capabilities into a work sequence",
+        "Create small automations without coding",
+        "Ask the AI for a simple tool and test it with sample data",
+        "Test the solution with a real person and improve it",
+        "Document the process so someone else can repeat it"
+      ],
+      "process": "Problem → Breakdown → Plan → Carry out with several capabilities → Test → Documentation → Improvement",
+      "deliverable": "Repeatable work process",
+      "summary": "### Before using a tool created by AI\nTest it with 5 rows and values you know. Check the results. Only then scale it up.\n\n### Documenting a process\nSteps, prompts used, result obtained and known limits, on one page."
+    }
+  ],
+  "sequenceTitles": [
+    "The case",
+    "The key idea",
+    "Demonstration and CRIA Moment",
+    "The AI's mistake and your mission"
+  ]
+}

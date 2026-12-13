@@ -23,7 +23,7 @@ export default async function Page() {
 
   return (
     <div className="wrap py-8 sm:py-10">
-      <p className="eyebrow mb-1">ABT Academy / A minha área</p>
+      <p className="eyebrow mb-1">{t('kit.eyebrow')}</p>
       <h1 className="h2">{t('kit.title')}</h1>
       <p className="muted mt-1">{t('kit.lead')}</p>
       <div className="mt-5 flex max-w-md items-center gap-4"><div className="flex-1"><Progress value={(done / 9) * 100} /></div><span className="text-2xl font-extrabold">{done}/9</span></div>
@@ -59,7 +59,7 @@ export default async function Page() {
         <li>
           <Link href="/certificados" className="card flex h-full items-start gap-4 p-5">
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-areia"><Icon name="qr" className="h-5 w-5" /></span>
-            <span><span className="block font-extrabold">Certificado ABT</span><span className="mt-1 block text-sm muted">{cert ? t('kit.available') : t('kit.certAfter')}</span></span>
+            <span><span className="block font-extrabold">{t('kit.certAbt')}</span><span className="mt-1 block text-sm muted">{cert ? t('kit.available') : t('kit.certAfter')}</span></span>
           </Link>
         </li>
       </ul>

@@ -1,0 +1,668 @@
+[
+  {
+    "slug": "doces-da-mana-teresa",
+    "nome": "Doces da Mana Teresa",
+    "setor": "Pâtisserie maison",
+    "competencia": "Vente de produits et commandes par WhatsApp",
+    "modulos": [
+      "todos"
+    ],
+    "responsavel": "Mana Teresa, propriétaire et pâtissière, travaille chez elle avec sa nièce",
+    "localizacao": "Viana, Luanda (quartier fictif)",
+    "oferta": "Gâteaux d'anniversaire sur commande (3 tailles), gâteaux de mariage simples, salés et douceurs pour les fêtes. Livraison à Viana et dans les environs le week-end ; retrait à domicile en semaine. Commandes 48 heures à l'avance.",
+    "clientes": "Mères et pères de famille qui organisent des anniversaires, petites entreprises du quartier pour les fêtes de fin d'année, voisins qui commandent des salés le week-end. La plupart ont connu Mana Teresa par le bouche-à-oreille.",
+    "canais": "Page Facebook, compte Instagram (personnel, pas professionnel), WhatsApp personnel pour les commandes.",
+    "problema": "Elle publie une photo de gâteau tous les jours, presque toujours sans prix ni indication sur la façon de commander. Les « j'aime » ont augmenté, mais les commandes sont restées les mêmes. Elle répond aux messages le soir, quand elle a fini de cuisiner : beaucoup de clients ont déjà commandé ailleurs. La bio ne dit pas où elle livre ni le délai de commande.",
+    "dadosMes": {
+      "periodo": "Un mois fictif de 4 semaines (28 jours)",
+      "publicacoes": 28,
+      "alcance": 6000,
+      "interacoes": 910,
+      "mensagens": 48,
+      "encomendas": 11,
+      "encomendasSignificam": "Commandes que Mana Teresa déclare venues des réseaux ou de WhatsApp après une publication",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 7,
+          "alcance": 1350,
+          "interacoes": 190,
+          "mensagens": 13,
+          "encomendas": 3
+        },
+        {
+          "semana": 2,
+          "publicacoes": 7,
+          "alcance": 1500,
+          "interacoes": 220,
+          "mensagens": 11,
+          "encomendas": 2
+        },
+        {
+          "semana": 3,
+          "publicacoes": 7,
+          "alcance": 1450,
+          "interacoes": 230,
+          "mensagens": 12,
+          "encomendas": 3
+        },
+        {
+          "semana": 4,
+          "publicacoes": 7,
+          "alcance": 1700,
+          "interacoes": 270,
+          "mensagens": 12,
+          "encomendas": 3
+        }
+      ],
+      "mesAnterior": {
+        "publicacoes": 20,
+        "alcance": 4600,
+        "interacoes": 590,
+        "mensagens": 45,
+        "encomendas": 11
+      },
+      "detalheInteracoes": {
+        "gostos": 765,
+        "comentarios": 70,
+        "partilhas": 35,
+        "guardados": 40
+      },
+      "porFormato": [
+        {
+          "formato": "Photo du gâteau sans prix",
+          "publicacoes": 16,
+          "alcance": 2500,
+          "interacoes": 500,
+          "mensagens": 9
+        },
+        {
+          "formato": "Reel court (décoration ou découpe du gâteau)",
+          "publicacoes": 4,
+          "alcance": 2100,
+          "interacoes": 260,
+          "mensagens": 12
+        },
+        {
+          "formato": "Carrousel avec prix et « commande par WhatsApp »",
+          "publicacoes": 4,
+          "alcance": 900,
+          "interacoes": 90,
+          "mensagens": 21
+        },
+        {
+          "formato": "Coulisses (cuisine, ingrédients)",
+          "publicacoes": 4,
+          "alcance": 500,
+          "interacoes": 60,
+          "mensagens": 6
+        }
+      ],
+      "notaAlcance": "La portée par format est la somme de la portée de chaque publication ; une même personne peut avoir vu plusieurs publications.",
+      "tempoMedioResposta": "environ 9 heures",
+      "mensagensSemResposta": 7
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Données fournies pour l'orientation E du projet final : les 2 semaines suivantes, après une gestion simulée. Elles servent à l'analyse ; rien n'est publié.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 4,
+          "alcance": 1500,
+          "interacoes": 200,
+          "mensagens": 19,
+          "encomendas": 5
+        },
+        {
+          "semana": 2,
+          "publicacoes": 4,
+          "alcance": 1750,
+          "interacoes": 240,
+          "mensagens": 22,
+          "encomendas": 6
+        }
+      ],
+      "total": {
+        "publicacoes": 8,
+        "alcance": 3250,
+        "interacoes": 440,
+        "mensagens": 41,
+        "encomendas": 11
+      }
+    },
+    "aviso": "Entreprise, personnes et chiffres fictifs, créés à des fins pédagogiques. Toute ressemblance avec une entreprise réelle est involontaire."
+  },
+  {
+    "slug": "salao-bela-tranca",
+    "nome": "Salão Bela Trança",
+    "setor": "Salon de beauté",
+    "competencia": "Rendez-vous et fidélisation",
+    "modulos": [
+      2,
+      5
+    ],
+    "responsavel": "Dona Esperança, propriétaire du salon, et deux tresseuses",
+    "localizacao": "Cazenga, Luanda (rue fictive)",
+    "oferta": "Tresses (plusieurs styles), soins capillaires, manucure. Accueil sur rendez-vous, du mardi au samedi. Forfait « mariée » sur commande.",
+    "clientes": "Jeunes femmes et femmes adultes du quartier et des quartiers voisins, étudiantes avant les fêtes et la rentrée des classes, mariées et demoiselles d'honneur.",
+    "canais": "Instagram professionnel, TikTok créé récemment, WhatsApp Business sans catalogue.",
+    "problema": "Les vidéos de tresses sont vues, mais les clientes posent toujours les mêmes questions (prix, durée, disponibilités) et beaucoup ne viennent pas au rendez-vous. Presque aucune nouvelle cliente ne revient une deuxième fois : il n'y a ni rappel ni suivi après la prestation.",
+    "dadosMes": {
+      "periodo": "Un mois fictif de 4 semaines (28 jours)",
+      "publicacoes": 12,
+      "alcance": 3800,
+      "interacoes": 420,
+      "mensagens": 36,
+      "encomendas": 14,
+      "encomendasSignificam": "Rendez-vous confirmés venus des réseaux (dont 4 de nouvelles clientes) ; 3 clientes ne sont pas venues sans prévenir",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 3,
+          "alcance": 800,
+          "interacoes": 90,
+          "mensagens": 8,
+          "encomendas": 3
+        },
+        {
+          "semana": 2,
+          "publicacoes": 3,
+          "alcance": 1100,
+          "interacoes": 120,
+          "mensagens": 10,
+          "encomendas": 4
+        },
+        {
+          "semana": 3,
+          "publicacoes": 3,
+          "alcance": 900,
+          "interacoes": 100,
+          "mensagens": 9,
+          "encomendas": 3
+        },
+        {
+          "semana": 4,
+          "publicacoes": 3,
+          "alcance": 1000,
+          "interacoes": 110,
+          "mensagens": 9,
+          "encomendas": 4
+        }
+      ],
+      "faltasSemAviso": 3,
+      "clientesNovas": 4
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Données fournies pour l'orientation E du projet final : les 2 semaines suivantes, après une gestion simulée. Elles servent à l'analyse ; rien n'est publié.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 3,
+          "alcance": 1000,
+          "interacoes": 115,
+          "mensagens": 11,
+          "encomendas": 5
+        },
+        {
+          "semana": 2,
+          "publicacoes": 3,
+          "alcance": 1150,
+          "interacoes": 130,
+          "mensagens": 12,
+          "encomendas": 5
+        }
+      ],
+      "total": {
+        "publicacoes": 6,
+        "alcance": 2150,
+        "interacoes": 245,
+        "mensagens": 23,
+        "encomendas": 10
+      }
+    },
+    "aviso": "Entreprise, personnes et chiffres fictifs, créés à des fins pédagogiques. Toute ressemblance avec une entreprise réelle est involontaire."
+  },
+  {
+    "slug": "sabores-do-kwanza",
+    "nome": "Sabores do Kwanza",
+    "setor": "Restaurant",
+    "competencia": "Visibilité locale et promotions",
+    "modulos": [
+      2,
+      6
+    ],
+    "responsavel": "M. Bento (cuisine) et Dona Rosa (salle et caisse)",
+    "localizacao": "Talatona, Luanda (rue fictive)",
+    "oferta": "Plats du jour à midi, grillades le week-end, plats à emporter et réservations pour les groupes. Promotion « plat du jour + jus » le mercredi.",
+    "clientes": "Employés des bureaux voisins à midi, familles le week-end, groupes de collègues pour des célébrations.",
+    "canais": "Page Facebook, publications partagées dans des groupes du quartier, WhatsApp personnel de Dona Rosa.",
+    "problema": "Il publie les photos des plats le soir, après le service, quand les gens ont déjà dîné. La page n'indique ni l'adresse exacte ni les horaires. La promotion du mercredi est annoncée le jour même, trop tard. Quelques commentaires négatifs sur l'attente sont restés sans réponse.",
+    "dadosMes": {
+      "periodo": "Un mois fictif de 4 semaines (28 jours)",
+      "publicacoes": 8,
+      "alcance": 5200,
+      "interacoes": 610,
+      "mensagens": 22,
+      "encomendas": 9,
+      "encomendasSignificam": "Commandes à emporter et réservations de groupe faites par message",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 2,
+          "alcance": 1000,
+          "interacoes": 110,
+          "mensagens": 4,
+          "encomendas": 2
+        },
+        {
+          "semana": 2,
+          "publicacoes": 2,
+          "alcance": 1600,
+          "interacoes": 190,
+          "mensagens": 7,
+          "encomendas": 3
+        },
+        {
+          "semana": 3,
+          "publicacoes": 2,
+          "alcance": 1200,
+          "interacoes": 140,
+          "mensagens": 5,
+          "encomendas": 2
+        },
+        {
+          "semana": 4,
+          "publicacoes": 2,
+          "alcance": 1400,
+          "interacoes": 170,
+          "mensagens": 6,
+          "encomendas": 2
+        }
+      ],
+      "comentariosNegativosSemResposta": 3
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Données fournies pour l'orientation E du projet final : les 2 semaines suivantes, après une gestion simulée. Elles servent à l'analyse ; rien n'est publié.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 3,
+          "alcance": 1500,
+          "interacoes": 170,
+          "mensagens": 8,
+          "encomendas": 4
+        },
+        {
+          "semana": 2,
+          "publicacoes": 3,
+          "alcance": 1650,
+          "interacoes": 185,
+          "mensagens": 9,
+          "encomendas": 4
+        }
+      ],
+      "total": {
+        "publicacoes": 6,
+        "alcance": 3150,
+        "interacoes": 355,
+        "mensagens": 17,
+        "encomendas": 8
+      }
+    },
+    "aviso": "Entreprise, personnes et chiffres fictifs, créés à des fins pédagogiques. Toute ressemblance avec une entreprise réelle est involontaire."
+  },
+  {
+    "slug": "frio-certo",
+    "nome": "Frio Certo",
+    "setor": "Entretien de climatiseurs",
+    "competencia": "Prospection de clients professionnels",
+    "modulos": [
+      3,
+      6
+    ],
+    "responsavel": "M. Adão, technicien et propriétaire, avec un aide",
+    "localizacao": "Luanda (intervient dans plusieurs zones)",
+    "oferta": "Installation, nettoyage et entretien de climatiseurs. Contrats d'entretien trimestriels pour les bureaux, les boutiques et les cliniques.",
+    "clientes": "Aujourd'hui : surtout des particuliers qui appellent quand l'appareil tombe en panne. Souhaité : des petites entreprises avec plusieurs appareils, qui ont besoin d'un entretien régulier.",
+    "canais": "Page Facebook peu active, WhatsApp personnel. Pas de compte LinkedIn.",
+    "problema": "Les publications sont des promotions génériques pleines d'emojis, pensées pour les particuliers. Aucune entreprise ne sait que Frio Certo propose des contrats d'entretien. Il n'y a ni preuves de travaux réalisés ni information sur la zone d'intervention. Les demandes de devis arrivent sans information (combien d'appareils, quelle marque, où).",
+    "dadosMes": {
+      "periodo": "Un mois fictif de 4 semaines (28 jours)",
+      "publicacoes": 4,
+      "alcance": 900,
+      "interacoes": 45,
+      "mensagens": 7,
+      "encomendas": 3,
+      "encomendasSignificam": "Demandes de devis reçues par message (dont 1 a abouti à un contrat trimestriel avec une petite boutique)",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 1,
+          "alcance": 200,
+          "interacoes": 10,
+          "mensagens": 1,
+          "encomendas": 1
+        },
+        {
+          "semana": 2,
+          "publicacoes": 1,
+          "alcance": 250,
+          "interacoes": 12,
+          "mensagens": 2,
+          "encomendas": 0
+        },
+        {
+          "semana": 3,
+          "publicacoes": 1,
+          "alcance": 180,
+          "interacoes": 8,
+          "mensagens": 1,
+          "encomendas": 1
+        },
+        {
+          "semana": 4,
+          "publicacoes": 1,
+          "alcance": 270,
+          "interacoes": 15,
+          "mensagens": 3,
+          "encomendas": 1
+        }
+      ],
+      "contratosAssinados": 1
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Données fournies pour l'orientation E du projet final : les 2 semaines suivantes, après une gestion simulée. Elles servent à l'analyse ; rien n'est publié.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 2,
+          "alcance": 320,
+          "interacoes": 20,
+          "mensagens": 3,
+          "encomendas": 1
+        },
+        {
+          "semana": 2,
+          "publicacoes": 2,
+          "alcance": 380,
+          "interacoes": 26,
+          "mensagens": 4,
+          "encomendas": 2
+        }
+      ],
+      "total": {
+        "publicacoes": 4,
+        "alcance": 700,
+        "interacoes": 46,
+        "mensagens": 7,
+        "encomendas": 3
+      }
+    },
+    "aviso": "Entreprise, personnes et chiffres fictifs, créés à des fins pédagogiques. Toute ressemblance avec une entreprise réelle est involontaire."
+  },
+  {
+    "slug": "pano-e-estilo",
+    "nome": "Pano e Estilo",
+    "setor": "Boutique de vêtements",
+    "competencia": "Catalogue et présentation des produits",
+    "modulos": [
+      1,
+      5
+    ],
+    "responsavel": "Lurdes, propriétaire de la boutique, vend aussi dans les foires",
+    "localizacao": "Maianga, Luanda (petite boutique fictive)",
+    "oferta": "Vêtements pour femmes et hommes en tissus africains, pièces sur mesure, accessoires. Livraison à Luanda ; envoi dans les provinces par transporteur.",
+    "clientes": "Femmes et hommes de 20 à 40 ans pour les fêtes, les mariages et le travail ; clients des provinces qui achètent à distance.",
+    "canais": "Instagram professionnel, WhatsApp Business sans catalogue, statuts WhatsApp tous les jours.",
+    "problema": "Les photos sont prises dans la boutique avec peu de lumière et sans montrer la pièce portée. Il n'y a ni prix ni tailles : chaque publication reçoit les mêmes questions, et Lurdes passe des heures à répondre « prix ? taille ? ». Il n'existe pas de catalogue organisé.",
+    "dadosMes": {
+      "periodo": "Un mois fictif de 4 semaines (28 jours)",
+      "publicacoes": 20,
+      "alcance": 4500,
+      "interacoes": 700,
+      "mensagens": 60,
+      "encomendas": 12,
+      "encomendasSignificam": "Pièces vendues par message après une publication ou un statut",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 5,
+          "alcance": 1000,
+          "interacoes": 150,
+          "mensagens": 14,
+          "encomendas": 3
+        },
+        {
+          "semana": 2,
+          "publicacoes": 5,
+          "alcance": 1200,
+          "interacoes": 190,
+          "mensagens": 16,
+          "encomendas": 3
+        },
+        {
+          "semana": 3,
+          "publicacoes": 5,
+          "alcance": 1100,
+          "interacoes": 170,
+          "mensagens": 15,
+          "encomendas": 3
+        },
+        {
+          "semana": 4,
+          "publicacoes": 5,
+          "alcance": 1200,
+          "interacoes": 190,
+          "mensagens": 15,
+          "encomendas": 3
+        }
+      ],
+      "perguntasRepetidasPrecoTamanho": "environ 2 messages sur 3"
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Données fournies pour l'orientation E du projet final : les 2 semaines suivantes, après une gestion simulée. Elles servent à l'analyse ; rien n'est publié.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 4,
+          "alcance": 1250,
+          "interacoes": 195,
+          "mensagens": 15,
+          "encomendas": 4
+        },
+        {
+          "semana": 2,
+          "publicacoes": 4,
+          "alcance": 1350,
+          "interacoes": 210,
+          "mensagens": 16,
+          "encomendas": 5
+        }
+      ],
+      "total": {
+        "publicacoes": 8,
+        "alcance": 2600,
+        "interacoes": 405,
+        "mensagens": 31,
+        "encomendas": 9
+      }
+    },
+    "aviso": "Entreprise, personnes et chiffres fictifs, créés à des fins pédagogiques. Toute ressemblance avec une entreprise réelle est involontaire."
+  },
+  {
+    "slug": "associacao-juventude-ativa",
+    "nome": "Associação Juventude Ativa",
+    "setor": "Association de quartier",
+    "competencia": "Communication associative",
+    "modulos": [
+      4
+    ],
+    "responsavel": "Nádia, coordinatrice bénévole, et une équipe de 6 bénévoles",
+    "localizacao": "Cacuaco, Luanda (quartier fictif)",
+    "oferta": "Cours de soutien gratuits le samedi, nettoyages du quartier, tournoi de football annuel, collectes de fournitures scolaires.",
+    "clientes": "Jeunes du quartier (participants et bénévoles), familles, commerçants du coin qui soutiennent par de petits dons en nature.",
+    "canais": "Page Facebook, groupe WhatsApp des bénévoles.",
+    "problema": "L'association ne publie que le jour de chaque activité, avec beaucoup de photos, dont plusieurs d'enfants sans l'autorisation des parents. Pendant des semaines, il n'y a rien. Les commerçants ne savent pas comment aider et les jeunes découvrent les activités trop tard.",
+    "dadosMes": {
+      "periodo": "Un mois fictif de 4 semaines (28 jours)",
+      "publicacoes": 6,
+      "alcance": 1500,
+      "interacoes": 160,
+      "mensagens": 10,
+      "encomendas": 8,
+      "encomendasSignificam": "Inscriptions de participants et de bénévoles reçues par message",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 0,
+          "alcance": 100,
+          "interacoes": 5,
+          "mensagens": 0,
+          "encomendas": 0
+        },
+        {
+          "semana": 2,
+          "publicacoes": 1,
+          "alcance": 200,
+          "interacoes": 20,
+          "mensagens": 1,
+          "encomendas": 1
+        },
+        {
+          "semana": 3,
+          "publicacoes": 1,
+          "alcance": 250,
+          "interacoes": 25,
+          "mensagens": 2,
+          "encomendas": 1
+        },
+        {
+          "semana": 4,
+          "publicacoes": 4,
+          "alcance": 950,
+          "interacoes": 110,
+          "mensagens": 7,
+          "encomendas": 6
+        }
+      ],
+      "alertaImagem": "La semaine 4, des photos d'enfants ont été publiées sans l'autorisation des parents : elles doivent être retirées avant tout autre travail."
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Données fournies pour l'orientation E du projet final : les 2 semaines suivantes, après une gestion simulée. Elles servent à l'analyse ; rien n'est publié.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 2,
+          "alcance": 450,
+          "interacoes": 45,
+          "mensagens": 3,
+          "encomendas": 2
+        },
+        {
+          "semana": 2,
+          "publicacoes": 2,
+          "alcance": 520,
+          "interacoes": 55,
+          "mensagens": 4,
+          "encomendas": 3
+        }
+      ],
+      "total": {
+        "publicacoes": 4,
+        "alcance": 970,
+        "interacoes": 100,
+        "mensagens": 7,
+        "encomendas": 5
+      }
+    },
+    "aviso": "Entreprise, personnes et chiffres fictifs, créés à des fins pédagogiques. Toute ressemblance avec une entreprise réelle est involontaire."
+  },
+  {
+    "slug": "kiala-fotografia",
+    "nome": "Kiala Fotografia",
+    "setor": "Professionnel indépendant (photographe)",
+    "competencia": "Marque personnelle",
+    "modulos": [
+      3
+    ],
+    "responsavel": "Kiala, photographe indépendant, travaille seul",
+    "localizacao": "Luanda, se déplace sur les événements",
+    "oferta": "Photographie de mariages, d'anniversaires, portraits professionnels et événements d'entreprise. Livraison des photos retouchées en 10 jours, en format numérique.",
+    "clientes": "Futurs mariés, familles, professionnels qui ont besoin d'une photo pour leur CV ou pour LinkedIn, petites entreprises pour leurs événements.",
+    "canais": "Instagram personnel utilisé comme portfolio, WhatsApp personnel. Pas de LinkedIn.",
+    "problema": "Les photos sont belles, mais la bio ne dit pas ce qu'il fait, où, ni comment réserver. Kiala n'apparaît jamais : personne ne sait qui est le photographe. Il publie des photos de clients sans leur demander. Il ne s'adresse pas aux entreprises, alors qu'il veut travailler sur des événements d'entreprise.",
+    "dadosMes": {
+      "periodo": "Un mois fictif de 4 semaines (28 jours)",
+      "publicacoes": 10,
+      "alcance": 2600,
+      "interacoes": 380,
+      "mensagens": 9,
+      "encomendas": 2,
+      "encomendasSignificam": "Séances réservées par message",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 3,
+          "alcance": 700,
+          "interacoes": 100,
+          "mensagens": 2,
+          "encomendas": 1
+        },
+        {
+          "semana": 2,
+          "publicacoes": 2,
+          "alcance": 500,
+          "interacoes": 70,
+          "mensagens": 2,
+          "encomendas": 0
+        },
+        {
+          "semana": 3,
+          "publicacoes": 3,
+          "alcance": 800,
+          "interacoes": 120,
+          "mensagens": 3,
+          "encomendas": 1
+        },
+        {
+          "semana": 4,
+          "publicacoes": 2,
+          "alcance": 600,
+          "interacoes": 90,
+          "mensagens": 2,
+          "encomendas": 0
+        }
+      ],
+      "fotosDeClientesSemAutorizacao": "plusieurs, sans trace d'autorisation"
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Données fournies pour l'orientation E du projet final : les 2 semaines suivantes, après une gestion simulée. Elles servent à l'analyse ; rien n'est publié.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 3,
+          "alcance": 750,
+          "interacoes": 115,
+          "mensagens": 3,
+          "encomendas": 1
+        },
+        {
+          "semana": 2,
+          "publicacoes": 3,
+          "alcance": 820,
+          "interacoes": 125,
+          "mensagens": 4,
+          "encomendas": 1
+        }
+      ],
+      "total": {
+        "publicacoes": 6,
+        "alcance": 1570,
+        "interacoes": 240,
+        "mensagens": 7,
+        "encomendas": 2
+      }
+    },
+    "aviso": "Entreprise, personnes et chiffres fictifs, créés à des fins pédagogiques. Toute ressemblance avec une entreprise réelle est involontaire."
+  }
+]

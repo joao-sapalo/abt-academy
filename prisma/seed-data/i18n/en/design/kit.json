@@ -1,0 +1,217 @@
+[
+  {
+    "numero": 1,
+    "slug": "design-kit-briefing-criativo",
+    "title": "Creative brief",
+    "format": "Form",
+    "module": 1,
+    "modules": [
+      1
+    ],
+    "description": "The questions to ask the client before creating: brand, audience, goal, piece, format, destination, must-haves and no-gos.",
+    "challengeKitType": "design-direcao-artistica",
+    "template": "# Creative brief\n\n**Brand / client:** ______________________  **Date:** ___/___/______\n**Contact person (role):** ______________________  **Creator:** ______________________\n\n## 1. The brand\n- What does it sell? ______________________\n- The 3 main products or services: 1. ________ 2. ________ 3. ________\n- Personality in 3 words: ________ · ________ · ________\n- Is there already a logo, colours, fonts? (link) ______________________\n\n## 2. The audience\n- Who buys (approximate age, occupation, neighbourhood)? ______________________\n- What are they looking for? What makes them hesitate? ______________________\n\n## 3. The request\n- Goal (what should happen after people see the piece): ______________________\n- Piece requested (logo, poster, menu, photos, video, campaign): ______________________\n- Main message, in one sentence: ______________________\n\n## 4. Format and destination\n| Piece | Format / size | Destination (screen or print) | Quantity |\n|---|---|---|---|\n| | | | |\n| | | | |\n\n## 5. Must-haves and no-gos\n- Must include (logo, contact details, price, real products): ______________________\n- Not allowed (colours, images, words, places): ______________________\n- Images available and who appears in them (consent?): ______________________\n\n## 6. Deadline and budget\n- Delivery date: ___/___/______  Revision rounds planned: ____\n- Budget given by the client: ______________________\n\n**Brief approved by the client on:** ___/___/______\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 2,
+    "slug": "design-kit-grelha-analise-visual",
+    "title": "Visual analysis grid",
+    "format": "5-rule grid in 4 steps",
+    "module": 1,
+    "modules": [
+      1,
+      3,
+      7
+    ],
+    "description": "Analyse any piece using the 5 basic rules and suggest a concrete improvement.",
+    "challengeKitType": "design-direcao-artistica",
+    "template": "# Visual analysis grid\n\n**Piece analysed:** ______________________  **Brand:** ______________________\n**Type and format:** ______________________  **Link or description:** ______________________\n\n## Step 1 — Describe without judging\n- What I see first: ______________________\n- Second: ______________________\n- Third: ______________________\n\n## Step 2 — The 5 rules\n| Rule | Does it work? (yes / partly / no) | Why, in one sentence |\n|---|---|---|\n| Hierarchy: the most important thing is seen first | | |\n| Contrast: the text can be read on a small screen, in the sun | | |\n| Alignment: the elements follow invisible lines | | |\n| Proximity: what belongs together is together | | |\n| Negative space: the piece has room to breathe | | |\n\n## Step 3 — Link it to the goal\n- What the brand wants to sell, and to whom: ______________________\n- Does the piece serve that goal? Why? ______________________\n\n## Step 4 — One concrete improvement\n- What I change first: ______________________\n- Why it's the change with the most impact: ______________________\n\n> Reminder: “I don't like it” isn't a critique. Every opinion is based on one of the 5 rules.\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 3,
+    "slug": "design-kit-moodboard",
+    "title": "Moodboard template",
+    "format": "9-reference grid",
+    "module": 1,
+    "modules": [
+      1,
+      2
+    ],
+    "description": "Gather 9 references, plus the colours and fonts of a visual world, with the source of each image.",
+    "challengeKitType": "design-direcao-artistica",
+    "template": "# Moodboard template\n\n**Brand:** ______________________  **Personality (3 words):** ________ · ________ · ________\n**Visual world in 3 words:** ________ · ________ · ________\n\n## The 9 references\n| No. | What it shows (light, colour, mood, lettering, texture) | Source (my photo / licensed image bank / link) | Licence or permission |\n|---|---|---|---|\n| 1 | | | |\n| 2 | | | |\n| 3 | | | |\n| 4 | | | |\n| 5 | | | |\n| 6 | | | |\n| 7 | | | |\n| 8 | | | |\n| 9 | | | |\n\n## Planned colours\n| Colour | Hex code | Role |\n|---|---|---|\n| | # | |\n| | # | |\n| | # | |\n\n## Planned fonts\n- Headings: ______________________  Body text: ______________________\n\n## Justification\n- Why this visual world serves the brief: ______________________\n- References I removed, and why: ______________________\n\n**Link to the finished moodboard (shared folder):** ______________________\n\n> A moodboard is a working document: take inspiration, don't copy, and don't publish it as your own.\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 4,
+    "slug": "design-kit-guia-de-marca",
+    "title": "Brand guide",
+    "format": "1- to 2-page guide (palette and typography included)",
+    "module": 2,
+    "modules": [
+      2,
+      3,
+      7
+    ],
+    "description": "Positioning, personality, palette with codes, two fonts, logo in 3 versions and usage rules.",
+    "challengeKitType": "design-guia-marca",
+    "template": "# Brand guide\n\n**Brand:** ______________________  **Version:** ____  **Date:** ___/___/______\n\n## 1. Positioning and personality\n- For ______________________, [brand] is ______________________ that ______________________.\n- Personality: ________ · ________ · ________\n\n## 2. Palette\n| Role | Name | Hex code | Use |\n|---|---|---|---|\n| Primary | | # | |\n| Secondary | | # | |\n| Accent | | # | Only for price, button, call to action |\n| Light neutral | | # | Backgrounds |\n| Dark neutral | | # | Text |\n\n**Contrast checked**\n| Text | Background | Ratio | Approved for |\n|---|---|---|---|\n| | | : 1 | Small text (≥ 4.5 : 1) / Headings (≥ 3 : 1) |\n| | | : 1 | |\n\n## 3. Typography\n| Use | Font | Family | Licence (link) |\n|---|---|---|---|\n| Headings | | | |\n| Body text | | | |\n\n## 4. Logo\n| Version | File | When to use |\n|---|---|---|\n| Primary | | |\n| Compact | | Profile picture, icon |\n| Single-colour | | Dark backgrounds, stamp, one-colour printing |\n- Clear space around the logo: ______________________\n- Minimum size: ______________________\n\n## 5. Do / don't\n| Do | Don't |\n|---|---|\n| | Stretch or distort the logo |\n| | Use more than two fonts |\n| | |\n\n## 6. Usage examples\n- Example 1 (link): ______________________\n- Example 2 (link): ______________________\n\n> The logo, icons and fonts are original or have a free licence that allows commercial use.\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 5,
+    "slug": "design-kit-formatos-ficheiros",
+    "title": "Formats, sizes and files",
+    "format": "Reference table",
+    "module": 3,
+    "modules": [
+      3,
+      5,
+      8
+    ],
+    "description": "Which format, size and resolution for each destination, screen or print.",
+    "challengeKitType": "design-colecao-grafica",
+    "template": "# Formats, sizes and files\n\n## File formats\n| Format | What for | Transparency | Watch out |\n|---|---|---|---|\n| JPG | Photos, posts | No | Loses quality if saved many times |\n| PNG | Logos, pieces for screens | Yes | Heavier file |\n| PDF | Printing, menus, documents | Possible | Choose the print option |\n| SVG | Logos that will be enlarged | Yes | Vector; not all free versions can export it |\n| MP4 | Video | — | 1080p, 30 frames per second is enough for almost everything |\n\n## Common sizes\n| Destination | Size | Notes |\n|---|---|---|\n| Square post | 1080 × 1080 px | |\n| Vertical post | 1080 × 1350 px | |\n| Story or status | 1080 × 1920 px | Text away from the top and bottom |\n| Horizontal video | 1920 × 1080 px | |\n| A4 sheet | 210 × 297 mm (about 2480 × 3508 px at 300 dpi) | + 3 mm bleed if it has a coloured background |\n| A3 sheet | 297 × 420 mm | Check with the print shop |\n\n## Words to know\n- **Resolution**: number of dots (pixels). Screen: 1080 px wide is enough. Print: 300 dots per inch (dpi).\n- **Bleed**: extra strip (usually 3 mm) around a printed piece, trimmed off by the print shop.\n- **Safe margin**: inner strip with no text, so nothing important gets cut off.\n- **Transparency**: invisible background, for placing a logo on top of a photo.\n\n## My request\n| Piece | Destination | Format | Size / resolution | Bleed? | File name |\n|---|---|---|---|---|---|\n| | | | | | |\n| | | | | | |\n\n> Never send a screenshot for printing. Always check the sizes required by the print shop or the platform.\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 6,
+    "slug": "design-kit-verificacao-composicao",
+    "title": "Composition checklist",
+    "format": "Checklist",
+    "module": 3,
+    "modules": [
+      3,
+      7
+    ],
+    "description": "The points to check before delivering a graphic piece.",
+    "challengeKitType": "design-colecao-grafica",
+    "template": "# Composition checklist\n\n**Piece:** ______________________  **Format:** ______________________  **Date:** ___/___/______\n\n## Composition\n- [ ] Equal margins, respected on all sides\n- [ ] The elements line up on a simple grid (2 or 3 columns)\n- [ ] The main element is on a strong point (rule of thirds) or in the centre, on purpose\n- [ ] There's negative space around the title and the product\n\n## Hierarchy and text\n- [ ] Clear reading order: title → image → information → call to action\n- [ ] The essentials can be read in 3 seconds on a phone screen\n- [ ] Two fonts at most, the ones in the brand guide\n- [ ] Spelling checked, prices and dates confirmed with the client\n\n## Colour and contrast\n- [ ] Brand guide colours, with the right codes\n- [ ] Text contrast checked\n- [ ] No information conveyed by colour alone\n\n## Images\n- [ ] Own images or licensed ones; source noted\n- [ ] Products identical to the real ones (colour, shape, size)\n- [ ] Written consent from anyone who appears\n\n## Export\n- [ ] Right format and size for the destination\n- [ ] For printing: PDF with bleed and text inside the safe margin\n- [ ] Clear file name\n\n**Checked by:** ______________________\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 7,
+    "slug": "design-kit-sessao-fotografica",
+    "title": "Photo shoot plan and lighting guide",
+    "format": "Shoot plan with lighting guide",
+    "module": 4,
+    "modules": [
+      4
+    ],
+    "description": "Prepare a shoot: place, time, light, background, reflector, props, shot list and consent.",
+    "challengeKitType": "design-serie-fotografica",
+    "template": "# Photo shoot plan and lighting guide\n\n**Client:** ______________________  **Date and time:** ______________________\n**Place:** ______________________  **Subject (product, dish, portrait):** ______________________\n\n## Lighting guide\n| Situation | What to do |\n|---|---|\n| Direct sun through the window | Thin curtain or tracing paper; or change the time |\n| Harsh shadows on one side | White card (reflector) on the side opposite the window |\n| Yellowish or bluish colours | Switch off the light bulbs: a single light source |\n| Dark photo | Move closer to the window; adjust exposure on the screen |\n| “Blown-out” whites | Lower the exposure; move away from the light |\n| Flash | Off |\n\n## Equipment\n- [ ] Phone charged, lens clean, free storage space\n- [ ] Plain background: ______________________\n- [ ] Reflector (white card): ______________________\n- [ ] Phone stand or support: ______________________\n- [ ] Props (2 or 3 at most): ______________________\n\n## Shot list\n| No. | Subject | Angle (front / 45° / from above / detail) | Props | Done |\n|---|---|---|---|---|\n| 1 | | | | |\n| 2 | | | | |\n| 3 | | | | |\n| 4 | | | | |\n| 5 | | | | |\n| 6 | | | | |\n| 7 | | | | |\n| 8 | | | | |\n\n## People\n- Recognisable people expected (roles, no contact details): ______________________\n- [ ] Written consent signed before the shoot\n- [ ] No minors without their parents' written consent\n\n## Planned editing\n- Adjustments common to the whole series: ______________________\n- [ ] The product stays identical to the real one\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 8,
+    "slug": "design-kit-autorizacao-imagem",
+    "title": "Image consent form",
+    "format": "Consent template to sign",
+    "module": 4,
+    "modules": [
+      4,
+      5,
+      7
+    ],
+    "description": "Written consent from anyone who appears in a photo or video, with a section for the parents of a minor.",
+    "challengeKitType": "design-serie-fotografica",
+    "template": "# Image consent form\n\nI, ______________________ (full name), authorise ______________________ (creator's name) and ______________________ (brand or client) to use my image (photos and/or videos) taken on ___/___/______ at ______________________ (place).\n\n## For which uses\n- [ ] Posts on the brand's social media\n- [ ] Printed pieces (posters, menus, catalogues)\n- [ ] The brand's website or online shop\n- [ ] The creator's portfolio\n- [ ] Other: ______________________\n\n## For how long\n- [ ] Until ___/___/______  [ ] With no time limit, until I withdraw my consent in writing\n\n## Conditions\n- My image will not be altered in a way that changes my body, my face or the colour of my skin.\n- Use with artificial intelligence: [ ] I do not authorise  [ ] I authorise, only for the use described above, with the label “created with AI”. Never to attribute words or endorsements to me that I have not approved.\n- I can ask for the images to be withdrawn from future uses at any time.\n- This consent is given free of charge / paid as follows: ______________________\n\n**Signature:** ______________________  **Date:** ___/___/______\n\n## If the person is a minor\nI, ______________________, father / mother / legal guardian of ______________________, authorise the use of their image under the conditions above.\n\n**Guardian's signature:** ______________________  **Date:** ___/___/______\n\n> Keep the signed original (paper or a photo of the sheet) somewhere safe, outside the portal and outside folders shared with other people.\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 9,
+    "slug": "design-kit-storyboard-guiao",
+    "title": "Storyboard and video script",
+    "format": "Shot-by-shot table",
+    "module": 5,
+    "modules": [
+      5,
+      7
+    ],
+    "description": "Concept, script and storyboard for a short video, shot by shot, with timing, action, text and sound.",
+    "challengeKitType": "design-video-promocional",
+    "template": "# Storyboard and video script\n\n**Client:** ______________________  **Planned length:** ____ s  **Format:** [ ] 9:16 vertical [ ] 16:9 horizontal\n**Concept (in one sentence):** ______________________\n**Audience and goal:** ______________________\n**Final call to action:** ______________________\n\n## Storyboard\n| No. | Type of shot (wide, medium, close-up, detail, overhead, over-the-shoulder) | Length | Action / what you see | Voice | On-screen text | Sketch or reference |\n|---|---|---|---|---|---|---|\n| 1 | | s | | | | |\n| 2 | | s | | | | |\n| 3 | | s | | | | |\n| 4 | | s | | | | |\n| 5 | | s | | | | |\n| 6 | | s | | | | |\n| **Total** | | **s** | | | | |\n\n## Sound\n- Voice (who speaks, where it's recorded): ______________________\n- Music (title, library, commercial use licence): ______________________\n\n## Pre-production\n- Place and time: ______________________\n- People and written consent: ______________________\n- Equipment: ______________________\n\n> About 2 words per second for the voice. Shots of 2 to 6 seconds in a promotional video.\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 10,
+    "slug": "design-kit-montagem-exportacao",
+    "title": "Editing and export checklist",
+    "format": "Checklist",
+    "module": 5,
+    "modules": [
+      5
+    ],
+    "description": "The points to check when editing, post-producing and exporting a video.",
+    "challengeKitType": "design-video-promocional",
+    "template": "# Editing and export checklist\n\n**Video:** ______________________  **Version:** ____  **Date:** ___/___/______\n\n## Editing\n- [ ] The shots follow the storyboard (or there's a reason for the change)\n- [ ] Pace: no shot lasts longer than it needs to\n- [ ] At least 4 different types of shot\n- [ ] The first few seconds show the essentials straight away\n\n## Colour and sound\n- [ ] The colours of the shots look like they're from the same day\n- [ ] The voice is clear; the music stays underneath\n- [ ] Music with a licence that allows commercial use (title: ____________)\n- [ ] No loud noise (wind, fan, street)\n\n## Text and motion\n- [ ] Subtitles corrected line by line (names, Angolan words)\n- [ ] Text inside the safe zone, away from the app's buttons\n- [ ] Brand guide fonts and colours\n- [ ] Discreet animated logo, not distorted\n\n## Rights\n- [ ] Written consent from anyone who appears; no minors without their parents' consent\n- [ ] Licensed images and effects\n- [ ] App watermark removed only if the terms allow it\n\n## Export\n| Version | Format | Resolution | Frames per second | File size | File name |\n|---|---|---|---|---|---|\n| Vertical | MP4 | 1080 × 1920 | 30 | | |\n| Horizontal | MP4 | 1920 × 1080 | 30 | | |\n\n- [ ] Whole video reviewed on the phone, with and without sound, before delivery\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 11,
+    "slug": "design-kit-biblioteca-cria",
+    "title": "CRIA visual prompt library",
+    "format": "Prompts by task",
+    "module": 6,
+    "modules": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "description": "Templates for requests to AI in the CRIA — Visual Creation format, for each stage of creative work.",
+    "challengeKitType": "design-criacoes-ia",
+    "template": "# CRIA visual prompt library\n\n## The CRIA method — Visual Creation\n| Letter | What to tell the AI |\n|---|---|\n| C — Context | Brand, product, audience, business goal, references |\n| R — Result | Poster, photo, advert, illustration; format and destination |\n| I — Instructions | Subject, composition, light, colours, angle, mood, textures, what must be kept unchanged |\n| A — Assess and adjust | Accuracy to the real product, flaws, fixes, new version |\n\n## Basic template\nContext: [brand], which sells [product] to [audience]; goal: [goal]; references: [moodboard].\nResult: [type of image], [square / 9:16 / 16:9] format, for [destination].\nInstructions: subject [..]; composition [..]; light [direction, time of day]; colours [codes]; angle [..]; mood [..]; textures [..]; keep unchanged [..]; I don't want [real people, text, logos].\nAssess and adjust: [what to check]; fix: “keep everything, but [one single change]”.\n\n## My prompts\n| Date | Task | Tool | Prompt (summary) | Flaws found | Fix | File |\n|---|---|---|---|---|---|---|\n| | | | | | | |\n| | | | | | | |\n\n## The rules\n- Never present a generated image as a real photo of a product.\n- A real person's face or voice: only with their written consent, for an agreed use, never minors, always “created with AI”.\n- “Created with AI” when the image could mislead.\n- Neither another brand's logo nor the recognisable style of a living artist.\n- Tool's commercial use terms checked on: ___/___/______\n\n> The track's full visual prompt library is on the portal, organised by module.\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 12,
+    "slug": "design-kit-campanha",
+    "title": "Campaign template",
+    "format": "1-page campaign plan",
+    "module": 7,
+    "modules": [
+      7
+    ],
+    "description": "From brief to concept, the story in 5 images, the adaptations, accessibility and the schedule.",
+    "challengeKitType": "design-campanha",
+    "template": "# Campaign template\n\n**Client:** ______________________  **Period:** from ___/___/______ to ___/___/______\n\n## Brief summary\n- Audience: ______________________\n- Concrete goal: ______________________\n- Message: ______________________\n\n## Concept\n- Theme: ______________________\n- Concept (in one sentence): ______________________\n- Slogan: ______________________\n- Why it answers the brief: ______________________\n\n## The story in 5 images\n| No. | Role | What you see | Text on the image | Alt text |\n|---|---|---|---|---|\n| 1 | Situation | | | |\n| 2 | Problem | | | |\n| 3 | Change | | | |\n| 4 | Result | | | |\n| 5 | Invitation | | | |\n\n## Adaptations\n| Piece | Post | 9:16 status | A4 poster | Horizontal banner | Video |\n|---|---|---|---|---|---|\n| | | | | | |\n\n- Always stays the same: concept, slogan, palette, fonts, key image, logo.\n- Changes: ______________________\n\n## Accessibility\n- [ ] Contrast checked  [ ] Text ≥ 28 px on a 1080 px piece  [ ] Nothing said by colour alone\n- [ ] Alt text on every image  [ ] Subtitles on videos  [ ] Plain language\n\n## Schedule and approval\n| Date | Piece | Channel | Approved by the client on |\n|---|---|---|---|\n| | | | |\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 13,
+    "slug": "design-kit-portefolio",
+    "title": "Professional portfolio",
+    "format": "Introduction page and case sheets",
+    "module": 8,
+    "modules": [
+      8
+    ],
+    "description": "Present 6 to 10 pieces of work as case studies, with consent and no made-up results.",
+    "challengeKitType": "design-comercial",
+    "template": "# Professional portfolio\n\n## Introduction (5 lines)\n- Name: ______________________  City: ______________________\n- What I do (services): ______________________\n- Who for: ______________________\n- How I work (brief, deadlines, revisions): ______________________\n- Professional contact: ______________________\n\n## Case sheet (repeat for each piece of work)\n| | |\n|---|---|\n| Title | |\n| Client | Client's name / “Training exercise, fictional case” |\n| Request | |\n| What I did and why | |\n| Tools | |\n| Final image (link) | |\n| Before/after (link, if relevant) | |\n| Permission to show | [ ] Yes, in writing on ___/___/______ [ ] Fictional case |\n| Use of AI | [ ] No [ ] Yes: ______________________ |\n\n## My work\n| No. | Title | Type (identity, poster, photo, video...) | Real or exercise | Link |\n|---|---|---|---|---|\n| 1 | | | | |\n| 2 | | | | |\n| 3 | | | | |\n| 4 | | | | |\n| 5 | | | | |\n| 6 | | | | |\n\n> No made-up results (“sales doubled”). A light PDF or a shared folder that opens on a phone.\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 14,
+    "slug": "design-kit-proposta-acordo",
+    "title": "Business proposal and agreement summary",
+    "format": "1-page template and agreement summary",
+    "module": 8,
+    "modules": [
+      8
+    ],
+    "description": "The proposal with the calculated price and a simple summary of the agreement: service, deadline, price, payment, revisions and usage rights.",
+    "challengeKitType": "design-comercial",
+    "template": "# Business proposal and agreement summary\n\n## Proposal\n**To:** ______________________  **From:** ______________________  **Date:** ___/___/______\n\n- What you asked me for: ______________________\n- What I deliver (list): ______________________\n- What isn't included: ______________________\n- Deadline: ____ days after the brief is approved\n\n### The price (portal price calculator)\n**Price = (hours × hourly rate + costs) ÷ (1 − margin)**\n\n| Assumption | Value |\n|---|---|\n| Hours (A) | |\n| Hourly rate (B) | |\n| Costs (C) | |\n| Margin on price (D) | % |\n| Price = (A × B + C) ÷ (1 − D) | |\n\nExample (made-up figures, not market prices): (12 × 2,500 + 6,000) ÷ (1 − 0.25) = 36,000 ÷ 0.75 = 48,000 Kz.\n\n- Payment: ____ % on approval, ____ % on delivery\n- Proposal valid until: ___/___/______\n\n## Agreement summary\n| | |\n|---|---|\n| Service included | |\n| Delivery deadline | |\n| Price and payment | |\n| Revision rounds included | ____ (corrections sent in a single message per round) |\n| Change of direction after the brief is approved | Quoted separately |\n| Usage rights (where, for how long) | |\n| What the client can't do | |\n| Third-party licences (fonts, music, images, AI) | |\n| Showing the work in the portfolio | [ ] Allowed [ ] Not allowed |\n\n**Client's agreement (message or signature) on:** ___/___/______\n\n> An indicative simulation, without taxes or charges. It doesn't guarantee clients or income. This summary doesn't replace a contract or legal advice.\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  },
+  {
+    "numero": 15,
+    "slug": "design-kit-lista-entrega",
+    "title": "Client delivery checklist",
+    "format": "Checklist and delivery folder",
+    "module": 8,
+    "modules": [
+      3,
+      5,
+      8
+    ],
+    "description": "The files to deliver, their names, how the folder is organised and the usage rights explained.",
+    "challengeKitType": "design-comercial",
+    "template": "# Client delivery checklist\n\n**Client:** ______________________  **Project:** ______________________  **Delivery date:** ___/___/______\n\n## The delivery folder\n- 01 Logo\n- 02 Graphic pieces\n- 03 Photos\n- 04 Video\n- 05 Guide and licences\n\nNaming rule: Brand_piece_format_destination.extension (example: “Brand_logo_primary_transparent.png”).\n\n## The files\n| File | Format | Size / resolution | What it's for | Delivered |\n|---|---|---|---|---|\n| Primary logo | Transparent PNG, JPG, PDF (SVG if possible) | | Screen and print | [ ] |\n| Compact logo | PNG | | Profile picture | [ ] |\n| Single-colour logo | PNG, PDF | | Dark backgrounds, stamp | [ ] |\n| Graphic pieces | PNG / JPG and print PDF | | | [ ] |\n| Photos | High-resolution JPG | | | [ ] |\n| Video | MP4 1080p | | | [ ] |\n| Brand guide | PDF | | | [ ] |\n| List of fonts and licences | Text | | | [ ] |\n\n## Before sending\n- [ ] I opened every file on the phone to check it\n- [ ] Shared folder set to view only\n- [ ] No working files with other people's personal data\n- [ ] Image consent forms kept by me, outside the folder\n\n## Usage rights explained to the client\n- You can: ______________________\n- You can't: ______________________\n- Third-party fonts, music and images: they follow their own licences (list in folder 05).\n- AI-generated images: ______________________\n- I can show the work in my portfolio: [ ] Yes [ ] No\n\n**Receipt confirmed by the client on:** ___/___/______\n\n> ABT Academy Creative Kit template. Don't write passwords or unnecessary personal data here; signed consent forms are kept outside the portal."
+  }
+]

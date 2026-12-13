@@ -187,7 +187,10 @@
     "titleField": "Title",
     "textField": "Prompt text",
     "certAfter": "Available once the track is passed",
-    "fromChallenge": "Created from the module {n} challenge. You can edit and expand it."
+    "fromChallenge": "Created from the module {n} challenge. You can edit and expand it.",
+    "eyebrow": "ABT Academy / My area",
+    "certAbt": "ABT certificate",
+    "all": "All"
   },
   "project": {
     "title": "Final project — From Idea to Reality",
@@ -471,7 +474,12 @@
     "saved": "Saved",
     "empty": "Start with the Context…",
     "titleField": "Prompt name",
-    "open": "Open the CRIA builder"
+    "open": "Open the CRIA builder",
+    "optAskText": "Before you answer, ask me questions, one at a time, so you fully understand my situation.",
+    "optDoubtText": "Say clearly what you're not sure about, instead of making things up.",
+    "optTableText": "Present the result in a table.",
+    "optLangText": "Write in English.",
+    "verifyLine": "After your first answer, I'll check: {a}"
   },
   "share": {
     "image": "Image to share",
@@ -533,5 +541,103 @@
     "placement": "Placement test",
     "certCheck": "Certificate verification",
     "verify": "Verify a certificate"
+  },
+  "faq": {
+    "q1": "I forgot my password. What now?",
+    "a1": "Use “Forgot password” on the sign-in page, with the recovery code you saved when you signed up. Lost the code too? Message us on the ABT Academy WhatsApp: once we have confirmed who you are, we will give you a temporary password.",
+    "q2": "Is the training really free?",
+    "a2": "Yes. Signing up, the videos, the exercises and the certificates are all free.",
+    "q3": "Do I need a computer?",
+    "a3": "No. ABT Academy is made for your phone. You can install it on your home screen.",
+    "q4": "How do I save mobile data?",
+    "a4": "Turn on data saver mode in your profile: videos switch to 240p. When you have Wi-Fi, save videos offline and watch them later without using data.",
+    "q5": "Which AI tool do I have to use?",
+    "a5": "None is required. We teach AI capabilities; you can use whichever free assistant you prefer.",
+    "q6": "Which certificates can I get?",
+    "a6": "Completion (essential track finished), Competency (quizzes at 80% or more, complete challenges and a final project scoring 70/100 or more) and Excellence (final project scoring 90/100 or more, selected by a jury).",
+    "q7": "Are the certificates diplomas?",
+    "a7": "No. They are ABT Academy certificates of attainment, verifiable by QR code. They are not state-recognised diplomas.",
+    "q8": "Who marks my challenges?",
+    "a8": "Challenges are checked automatically and you do your own self-assessment. A sample is reviewed by the team. The final project is always assessed by a trainer.",
+    "q9": "I already know how to use AI. Do I have to do the core track?",
+    "a9": "You can take the placement test. With 80% or more, you are exempt from the core track for specialisation certificates.",
+    "more": "Didn't find the answer?",
+    "moreText": "Message us on the ABT Academy WhatsApp.",
+    "waMessage": "Hello! I have a question about ABT Academy."
+  },
+  "about": {
+    "p1": "ABT Academy is the free training programme of ABT Foundation, the impact arm of the Africa Builds Tech ecosystem. It teaches young people to use artificial intelligence and digital tools to study, work, find opportunities, create and start businesses.",
+    "p2": "The training is organised by job, not by tool. Each module starts from a real problem, shows the solution on a phone, gets the learner practising and ends with a challenge.",
+    "academy": "Free training",
+    "accelerator": "Support for projects all the way to market",
+    "desafiosName": "Challenges",
+    "desafios": "Company challenges solved by student teams"
+  },
+  "consentPage": {
+    "p1": "{name} has asked to sign up for ABT Academy, the free online training from ABT Foundation (artificial intelligence and digital skills).",
+    "p2": "We only collect what is needed: the name chosen by the young person, their contact, date of birth, province (optional) and training progress. We do not use facial recognition, we do not publish the profile, and the young person has no public messages.",
+    "p3": "Submitted work stays private. Only the teaching team can see it. Images and videos of the young person are only used with the separate permission below.",
+    "p4": "You can withdraw this consent at any time using this same link: the account is then deactivated.",
+    "version": "Version {v}.",
+    "declare": "I declare that I am the {relationship} and legal guardian of {name}, and I consent to their registration with ABT Academy under the conditions above."
+  },
+  "offline": {
+    "title": "You're offline",
+    "text": "The videos and pages you have already opened are still available. Try again when you have a signal.",
+    "videos": "See saved videos",
+    "banner": "You're offline. Saved content is still available."
+  },
+  "suspended": {
+    "title": "Account suspended",
+    "text": "Contact the ABT Academy team."
+  },
+  "certPdf": {
+    "CONCLUSAO": "COMPLETION",
+    "COMPETENCIA": "COMPETENCY",
+    "EXCELENCIA": "EXCELLENCE",
+    "bandeau": "CERTIFICATE OF {level}",
+    "textCONCLUSAO": "has completed the track",
+    "textCOMPETENCIA": "has demonstrated the skills of the track",
+    "textEXCELENCIA": "has distinguished themselves with an excellent final project in the track",
+    "certifies": "ABT Academy certifies that",
+    "skills": "CERTIFIED SKILLS",
+    "issued": "Issued on {date}",
+    "code": "Code {code}",
+    "disclaimer": "ABT Academy certificate of attainment. Not a state-recognised diploma.",
+    "verify": "Verify",
+    "docTitle": "ABT Academy certificate"
+  },
+  "promptCat": {
+    "Problemas": "Problems",
+    "Vida pessoal": "Personal life",
+    "Estudo": "Study",
+    "Trabalho": "Work",
+    "Emprego": "Jobs",
+    "Conteúdos": "Content",
+    "Negócio": "Business",
+    "Diagnóstico": "Diagnosis",
+    "Estratégia": "Strategy",
+    "Plataformas": "Platforms",
+    "Vídeo": "Video",
+    "Comunidade": "Community",
+    "Análise": "Analysis",
+    "Comercial": "Sales",
+    "Direção artística": "Art direction",
+    "Identidade": "Identity",
+    "Design gráfico": "Graphic design",
+    "Fotografia": "Photography",
+    "Audiovisual": "Video production",
+    "IA criativa": "Creative AI",
+    "Campanhas": "Campaigns",
+    "Negócio criativo": "Creative business",
+    "Redes sociais": "Social media"
+  },
+  "exKind": {
+    "associar": "match",
+    "identificar o erro": "spot the error",
+    "ordenar": "put in order",
+    "completar": "complete",
+    "corrigir": "correct",
+    "comparar": "compare"
   }
 }

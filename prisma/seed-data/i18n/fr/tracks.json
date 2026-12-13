@@ -1,0 +1,62 @@
+{
+  "ia-no-dia-a-dia": {
+    "tagline": "Utilise l'IA sur ton téléphone pour étudier, travailler, trouver un emploi, créer et entreprendre.",
+    "description": "Le tronc commun de l'ABT Academy. En 8 modules et un projet final, tu apprends à utiliser l'intelligence artificielle comme une collaboratrice, avec la méthode CRIA : Contexte, Résultat, Instructions, Évaluer et ajuster.\n\nChaque module produit une pièce de ton ABT AI Starter Kit : tes outils de travail, à garder et à utiliser après la formation.",
+    "competencies": [
+      "Choisir et utiliser les capacités de l'IA avec esprit critique",
+      "Communiquer avec l'IA grâce à la méthode CRIA",
+      "Apprendre en autonomie avec l'IA",
+      "Produire des documents et des tableaux professionnels",
+      "Préparer une candidature ciblée",
+      "Planifier et produire une communication numérique",
+      "Calculer des coûts et des prix et construire une offre",
+      "Résoudre un problème avec un processus reproductible"
+    ]
+  },
+  "gestor-de-redes-sociais": {
+    "tagline": "Apprends à gérer des réseaux sociaux, à attirer des clients, à développer des activités et à transformer tes compétences en métier.",
+    "description": "Nous formons des gestionnaires de la présence numérique des petits commerces : des personnes capables de prendre en charge un client, de le rendre visible, de lui apporter des contacts, de contribuer à ses ventes, de mesurer et de facturer leur travail.\n\nEn 8 modules avec Elísio, ton formateur virtuel, et un projet final, « Mon premier client », tu construis ton Social Media Kit : 15 modèles de travail, un calculateur de prix et un portfolio. Il te faut seulement un téléphone. Prérequis : le tronc commun L'IA au quotidien.",
+    "competencies": [
+      "Diagnostiquer la présence numérique d'un commerce et sa concurrence",
+      "Construire une stratégie numérique liée aux ventes",
+      "Configurer, gérer et protéger les comptes d'un client",
+      "Planifier et produire 30 jours de contenus en lot avec l'IA",
+      "Écrire, tourner et monter des vidéos courtes",
+      "Transformer des conversations en ventes et gérer des crises",
+      "Mesurer, tester et simuler une campagne payante",
+      "Construire des offres, prospecter, contractualiser et gérer plusieurs clients"
+    ]
+  },
+  "design-e-conteudo": {
+    "tagline": "Apprends à créer des marques, des photos, des vidéos et des contenus professionnels avec ton téléphone et l'intelligence artificielle. Transforme ta créativité en occasions de travail et de revenus.",
+    "description": "Nous formons des créateurs débutants capables d'imaginer, de produire, de présenter et de vendre l'image d'une petite marque : direction artistique, identité, design graphique, photo, vidéo et création avec l'IA, avec seulement un téléphone et des applications gratuites.\n\nEn 8 modules avec Gabriela et un projet final, « Ma première marque », tu construis ton Creative Kit et un dossier d'agence créative que tu peux montrer à un client. Prérequis : le tronc commun L'IA au quotidien.",
+    "competencies": [
+      "Analyser un visuel, construire un moodboard et un brief créatif",
+      "Créer l'identité visuelle simple et cohérente d'une marque",
+      "Composer des visuels lisibles et livrer les bons fichiers",
+      "Photographier des produits, des plats et des portraits dans un studio improvisé et retoucher avec sobriété",
+      "Concevoir, filmer, monter et animer une vidéo courte",
+      "Générer, retoucher et composer des images avec l'IA de façon responsable",
+      "Construire une campagne créative cohérente et accessible",
+      "Présenter un portfolio, faire un devis, gérer les retouches et livrer"
+    ]
+  },
+  "atendimento-e-vendas-digitais": {
+    "tagline": "Accueille les clients et vends sur les canaux numériques."
+  },
+  "assistente-administrativo-digital": {
+    "tagline": "Organise les documents, les agendas et les processus d'une organisation."
+  },
+  "analise-de-dados-e-automacao": {
+    "tagline": "Lis les chiffres et automatise les tâches répétitives."
+  },
+  "desenvolvimento-web": {
+    "tagline": "Crée des sites et des applications web."
+  },
+  "programacao-com-python": {
+    "tagline": "Apprends à programmer avec Python."
+  },
+  "empreendedorismo": {
+    "tagline": "De l'idée au premier client."
+  }
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "title": "Analyser une pièce avec les 5 règles",
+    "category": "Direção artística",
+    "module": 1,
+    "text": "Contexte : j'apprends le design et j'analyse une pièce de [marque ou commerce] qui vend [produit] à [public]. La pièce est [affiche, publication, emballage] et montre : [décris l'image, les textes, les couleurs, l'ordre des éléments].\nRésultat : une analyse en 4 parties : description sans jugement, les 5 règles (hiérarchie, contraste, alignement, proximité, espace négatif), lien avec l'objectif, une amélioration concrète.\nInstructions : base-toi uniquement sur ma description. Pour chaque règle, dis si elle fonctionne ou non et pourquoi, en une phrase. Vocabulaire simple, sans jargon.\nÉvaluer et ajuster : à la fin, indique les 2 choses que je dois vérifier directement sur la pièce, parce que tu ne peux pas les voir. Si ma description ne suffit pas pour évaluer une règle, dis que tu ne sais pas.\nÉcris en français."
+  },
+  {
+    "title": "Trois directions d'univers visuel (Moment CRIA)",
+    "category": "Direção artística",
+    "module": 1,
+    "text": "Contexte : brief de [marque] : vend [produit] à [public] à [quartier/ville] ; objectif : [objectif] ; personnalité souhaitée : [3 mots] ; interdit : [ce que le client ne veut pas].\nRésultat : 3 directions d'univers visuel différentes, chacune avec un nom, 5 mots, 3 couleurs avec le code hexadécimal, un type de photographie (lumière, fond, angle) et un type de police (avec ou sans empattement).\nInstructions : les directions doivent être réalisables avec un téléphone et de la lumière naturelle. Ne cite pas de marques existantes ni d'artistes vivants. Ne propose pas de décors que le client n'a pas.\nÉvaluer et ajuster : pour chaque direction, dis le principal risque par rapport au brief. Ensuite je choisis une direction et je la justifie avec les 5 règles ; ne choisis pas à ma place.\nÉcris en français."
+  },
+  {
+    "title": "Préparer les questions du brief créatif",
+    "category": "Direção artística",
+    "module": 1,
+    "text": "Contexte : je vais rencontrer [propriétaire ou responsable] de [type de commerce] qui m'a demandé [pièce : logo, affiche, photos, vidéo]. Je sais déjà : [ce que tu sais].\nRésultat : une liste de 12 à 15 questions de brief créatif, regroupées en : marque, public, objectif, pièce et format, destination (écran ou impression), obligatoire et interdit, délai et budget.\nInstructions : des questions courtes, sans jargon, qu'un patron de petit commerce comprenne. Inclus une question sur les images et photos que le client a déjà et sur les personnes qui y apparaissent.\nÉvaluer et ajuster : signale les 6 questions indispensables si la conversation ne peut durer que 10 minutes.\nÉcris en français."
+  },
+  {
+    "title": "Décrire un moodboard",
+    "category": "Direção artística",
+    "module": 1,
+    "text": "Contexte : j'ai monté un moodboard de 9 références pour [marque], avec la personnalité [3 mots]. Les références sont : [décris chacune en une ligne].\nRésultat : un texte de 5 à 7 lignes pour présenter le moodboard au client, et une liste des références qui semblent hors de l'univers.\nInstructions : explique l'univers avec des mots simples (lumière, couleurs, ambiance, police). N'invente pas de références que je n'ai pas décrites.\nÉvaluer et ajuster : dis-moi si une référence peut être confondue avec le style reconnaissable d'une autre marque, pour que je la retire.\nÉcris en français."
+  },
+  {
+    "title": "Positionnement et personnalité d'une marque",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Contexte : [marque] vend [produit ou service] à [public] à [lieu]. Ce qui la distingue selon le propriétaire : [différence]. Ce que disent les clients : [phrases entendues].\nRésultat : 3 propositions de phrase de positionnement sur le modèle « Pour [public], [marque] est [quoi] qui [différence] » et 3 ensembles de 3 mots de personnalité.\nInstructions : des phrases courtes et concrètes, sans superlatifs que personne ne peut prouver (« le meilleur », « le seul »). Pour chaque ensemble de mots, dis ce qu'il demande en couleurs et en polices.\nÉvaluer et ajuster : indique quelle phrase est la plus facile à valider avec les vrais clients et pourquoi.\nÉcris en français."
+  },
+  {
+    "title": "Générer des palettes et vérifier le contraste (Moment CRIA)",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Contexte : marque [nom], personnalité [3 mots], moodboard avec [description courte : lumière, matières, couleurs dominantes].\nRésultat : 3 palettes de 5 couleurs (principale, secondaire, accent, neutre claire, neutre foncée), chaque couleur avec le code hexadécimal.\nInstructions : pour chaque palette, propose les paires texte/fond à utiliser. N'utilise pas de couleurs trop proches les unes des autres.\nÉvaluer et ajuster : donne une estimation du rapport de contraste de chaque paire, mais rappelle-moi que je dois le vérifier avec un vérificateur gratuit, parce que tes estimations peuvent être fausses.\nÉcris en français."
+  },
+  {
+    "title": "Associer deux polices sous licence libre",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Contexte : marque [nom], personnalité [3 mots], public [public]. La pièce principale sera [publications, affiches, emballages].\nRésultat : 3 paires de polices (une pour les titres, une pour le texte), choisies parmi des polices sous licence libre qui permettent l'usage commercial.\nInstructions : pour chaque paire, dis la famille (avec empattement, sans empattement, manuscrite) et pourquoi elle va avec la personnalité. Préfère des polices lisibles sur un petit écran.\nÉvaluer et ajuster : rappelle-moi de vérifier la licence dans la bibliothèque où je vais chercher la police ; si tu n'es pas sûr qu'une police est libre, dis-le-moi.\nÉcris en français."
+  },
+  {
+    "title": "Idées de logo simple",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Contexte : marque [nom], qui vend [produit], personnalité [3 mots], palette [codes].\nRésultat : 6 idées de logo simple décrites avec des mots (ne dessine pas) : nom avec une police choisie, symbole éventuel, disposition.\nInstructions : chaque idée doit se lire à la taille d'un ongle et fonctionner en une seule couleur. Ne t'inspire du logo d'aucune marque existante et n'utilise pas de symboles religieux ou nationaux protégés.\nÉvaluer et ajuster : pour chaque idée, indique la version compacte (photo de profil) et le risque de ressembler à quelque chose qui existe déjà.\nÉcris en français."
+  },
+  {
+    "title": "Relire un mini-guide de marque",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Contexte : j'ai écrit le mini-guide de marque de [marque] : [colle le texte : positionnement, palette, polices, règles d'utilisation].\nRésultat : une liste de points manquants ou peu clairs, et 3 règles « à faire » et 3 « à ne pas faire » que je pourrais ajouter.\nInstructions : imagine qu'une autre personne va créer une publication uniquement avec ce guide. Qu'est-ce qu'elle ne saurait pas faire ?\nÉvaluer et ajuster : ne réécris pas tout le guide : indique seulement ce qui manque, par ordre d'importance.\nÉcris en français."
+  },
+  {
+    "title": "Titres et appels à l'action courts (Moment CRIA)",
+    "category": "Design gráfico",
+    "module": 3,
+    "text": "Contexte : pièce : [affiche, menu, publication] pour [marque], qui vend [produit] à [public]. Informations obligatoires : [prix, date, lieu]. Ton : [personnalité].\nRésultat : 5 titres de 5 mots maximum et 3 appels à l'action de 4 mots maximum.\nInstructions : pas de promesses impossibles à prouver, pas de points d'exclamation en excès. Des mots de tous les jours, compréhensibles en Angola.\nÉvaluer et ajuster : dis-moi quelle combinaison tester en premier sur la pièce et rappelle-moi de la regarder à la taille réelle de l'écran du téléphone.\nÉcris en français."
+  },
+  {
+    "title": "Organiser le contenu d'un menu",
+    "category": "Design gráfico",
+    "module": 3,
+    "text": "Contexte : restaurant ou café [nom], avec ces produits et ces prix (valeurs fictives) : [liste].\nRésultat : la structure d'un menu d'1 page : catégories, ordre des produits et descriptions de 6 mots maximum.\nInstructions : ne change pas les prix et n'ajoute pas de produits. Regroupe par catégorie logique pour le client.\nÉvaluer et ajuster : indique quelles catégories sont trop longues pour une page et ce que tu proposes de couper ou de regrouper.\nÉcris en français."
+  },
+  {
+    "title": "Vérifier la composition d'une pièce",
+    "category": "Design gráfico",
+    "module": 3,
+    "text": "Contexte : j'ai fait une pièce [type et dimensions] pour [marque]. Description : [position du titre, de l'image, du prix, du logo ; couleurs ; taille des lettres].\nRésultat : une vérification avec la liste : marges, grille, hiérarchie, contraste, espace négatif, lisibilité sur téléphone.\nInstructions : base-toi uniquement sur ma description et dis, pour chaque point, « semble bien », « à vérifier » ou « à corriger », avec la raison.\nÉvaluer et ajuster : propose au maximum 3 corrections, par ordre d'impact.\nÉcris en français."
+  },
+  {
+    "title": "Choisir les formats de fichier",
+    "category": "Design gráfico",
+    "module": 3,
+    "text": "Contexte : le client [nom] va utiliser son logo et les pièces sur : [réseaux sociaux, bâche, menu imprimé, façade, WhatsApp].\nRésultat : un tableau : pour chaque usage, le format de fichier conseillé (JPG, PNG, PDF, SVG), les dimensions ou la résolution, et s'il faut de la transparence ou du fond perdu.\nInstructions : explique chaque terme technique en une phrase simple. Rappelle que toutes les versions gratuites n'exportent pas en SVG et dis quoi livrer dans ce cas.\nÉvaluer et ajuster : indique l'erreur la plus fréquente pour chaque usage (par exemple, envoyer une capture d'écran pour l'impression).\nÉcris en français."
+  },
+  {
+    "title": "Plan de séance photo (Moment CRIA)",
+    "category": "Fotografia",
+    "module": 4,
+    "text": "Contexte : je vais photographier [produits ou plats] pour [marque], dans le style [description du moodboard]. Matériel disponible : un téléphone, [fenêtre orientée vers..., fonds, cartons]. Espace : [description].\nRésultat : un plan de séance avec 8 plans (angle, cadrage, accessoires), le meilleur moment de la journée pour la lumière et la liste du matériel.\nInstructions : uniquement de la lumière naturelle et du matériel bon marché ou que j'ai déjà. Indique où placer le réflecteur. Aucune personne dans les plans, sauf si je dis que j'ai l'autorisation.\nÉvaluer et ajuster : signale ce qui peut mal tourner (soleil direct, reflets, ombres dures) et la solution pour chaque cas.\nÉcris en français."
+  },
+  {
+    "title": "Diriger un portrait avec respect",
+    "category": "Fotografia",
+    "module": 4,
+    "text": "Contexte : je vais faire un portrait professionnel de [profession] pour [usage]. La personne est mal à l'aise devant l'objectif. J'ai une fenêtre et un fond uni.\nRésultat : 10 consignes simples et bienveillantes que je peux dire à la personne pendant la séance, et 5 phrases pour la mettre à l'aise.\nInstructions : ne jamais proposer de toucher la personne sans lui demander. Des consignes sur les épaules, le regard, les mains, la respiration. Rien sur changer le corps.\nÉvaluer et ajuster : rappelle-moi de demander l'autorisation écrite avant de commencer et de montrer les photos à la personne.\nÉcris en français."
+  },
+  {
+    "title": "Diagnostiquer une photo ratée",
+    "category": "Fotografia",
+    "module": 4,
+    "text": "Contexte : j'ai pris une photo de [produit] et le résultat est : [sombre, jaunâtre, floue, avec des ombres dures, des reflets]. Conditions : [lumière, heure, position du téléphone].\nRésultat : les 3 causes les plus probables et ce qu'il faut changer pour la prochaine photo.\nInstructions : explique l'exposition, la mise au point et la balance des blancs avec des mots simples. Préfère corriger à la prise de vue plutôt qu'à la retouche.\nÉvaluer et ajuster : dis-moi ce que la retouche peut corriger et ce qu'elle ne peut pas, sans changer le vrai produit.\nÉcris en français."
+  },
+  {
+    "title": "Plan de retouche sobre",
+    "category": "Fotografia",
+    "module": 4,
+    "text": "Contexte : j'ai une série de 6 photos de [produit] avec [problèmes : blancs bleutés, légère inclinaison, miettes]. J'utilise un éditeur photo gratuit.\nRésultat : un ordre de retouche en 5 étapes, identique pour les 6 photos, et la liste de ce qu'il est permis de retoucher.\nInstructions : retouche sélective uniquement des défauts accidentels. Ne jamais changer la couleur, la taille ou la quantité du produit ; sur un portrait, jamais la forme du corps ni la couleur de la peau.\nÉvaluer et ajuster : donne-moi un test simple pour vérifier, à la fin, que la photo reste fidèle au vrai produit.\nÉcris en français."
+  },
+  {
+    "title": "Du concept au storyboard de 6 plans (Moment CRIA)",
+    "category": "Audiovisual",
+    "module": 5,
+    "text": "Contexte : vidéo promotionnelle pour [marque], qui vend [produit] à [public]. Concept : [idée en une phrase]. Lieu disponible : [description]. Personnes qui ont accepté d'apparaître : [rôles, sans noms].\nRésultat : un storyboard de 6 plans pour [30 à 60] secondes : type de plan, durée, action et texte à l'écran ou voix.\nInstructions : varie les plans (plan d'ensemble, plan moyen, gros plan, plan de détail, plongée verticale, par-dessus l'épaule). Tout doit pouvoir être filmé avec un téléphone, sans drone ni matériel cher.\nÉvaluer et ajuster : vérifie que la somme des durées est juste et indique le plan le plus difficile à filmer et une alternative plus simple.\nÉcris en français."
+  },
+  {
+    "title": "Script de voix et textes à l'écran",
+    "category": "Audiovisual",
+    "module": 5,
+    "text": "Contexte : storyboard de la vidéo de [marque] : [colle les plans].\nRésultat : le texte de la voix (s'il y en a une) et les textes à l'écran, plan par plan, pour [durée] secondes.\nInstructions : des phrases courtes, parlées, au rythme d'environ 2 mots par seconde. Pas de promesses impossibles à prouver. Termine par un appel à l'action clair.\nÉvaluer et ajuster : compte les mots par plan et dis-moi où le texte est trop long pour la durée.\nÉcris en français."
+  },
+  {
+    "title": "Liste des plans et préparation du tournage",
+    "category": "Audiovisual",
+    "module": 5,
+    "text": "Contexte : je vais filmer la vidéo de [marque] à [lieu] le [date]. Storyboard : [résumé].\nRésultat : une liste de vérification du tournage : matériel, batterie et espace sur le téléphone, autorisations, lumière, son, plans à tourner et plans supplémentaires.\nInstructions : explique comment filmer stable sans trépied et comment enregistrer un son propre. Rappelle l'autorisation écrite des personnes qui apparaissent et celle des parents pour les mineurs.\nÉvaluer et ajuster : signale les 3 choses les plus souvent oubliées lors d'un premier tournage.\nÉcris en français."
+  },
+  {
+    "title": "Idées d'animation simple pour un logo",
+    "category": "Audiovisual",
+    "module": 5,
+    "text": "Contexte : logo de [marque] : [description]. Personnalité : [3 mots]. Éditeur vidéo gratuit sur téléphone, avec images clés.\nRésultat : 3 idées d'animation de 1 à 2 secondes, décrites avec les images clés (position, taille, transparence au début et à la fin).\nInstructions : des animations discrètes, qui respectent le logo : pas de déformation, pas de rotations multiples, pas de changement de couleurs.\nÉvaluer et ajuster : indique l'idée la plus facile pour un débutant et l'erreur à éviter.\nÉcris en français."
+  },
+  {
+    "title": "Décor à composer avec une vraie photo",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Contexte : marque [nom], qui vend [produit], personnalité [3 mots], palette [codes hexadécimaux]. Je vais placer par-dessus la vraie photo du produit, détourée.\nRésultat : un décor [vertical 9:16 / carré / horizontal 16:9] pour le fond, sans le produit, sans personnes et sans texte.\nInstructions : décris la surface, l'ambiance, la lumière (direction et heure), les couleurs, et laisse un espace vide [position] pour le produit. N'inclus ni logos ni marques existantes.\nÉvaluer et ajuster : après avoir généré, dis-moi ce que je dois vérifier (lettres inventées, objets déformés, lumière incohérente avec ma photo) et attends ma correction.\nÉcris en français."
+  },
+  {
+    "title": "Illustration au style cohérent",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Contexte : marque [nom], public [public]. Je veux une série d'illustrations pour [statuts, affiche, catalogue]. Description fixe du style : [style, trait, couleurs, ambiance].\nRésultat : une illustration [format] qui montre [scène], dans le style décrit.\nInstructions : répète exactement la description fixe du style. Des personnages stylisés, sans le visage d'aucune personne réelle. N'imite pas le style reconnaissable d'un artiste vivant.\nÉvaluer et ajuster : vérifie les mains, les doigts et les proportions. S'il y a un défaut, je demande une correction précise et on ne change qu'une chose à la fois.\nÉcris en français."
+  },
+  {
+    "title": "Améliorer ma demande d'image (Moment CRIA)",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Contexte : j'ai écrit cette demande d'image : [colle la demande]. Le résultat a eu ces problèmes : [décris].\nRésultat : ma demande réécrite avec les 4 parties de CRIA — Création visuelle : Contexte, Résultat, Instructions, Évaluer et ajuster.\nInstructions : ajoute ce qui manquait (composition, lumière, angle, couleurs, ce qui doit être préservé, ce que je ne veux pas). Ne change pas l'intention de la demande.\nÉvaluer et ajuster : explique en 3 lignes ce que tu as changé et pourquoi, pour que j'apprenne à mieux écrire.\nÉcris en français."
+  },
+  {
+    "title": "Retoucher sans tromper",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Contexte : j'ai une vraie photo de [produit] pour [marque]. Je veux [effacer un élément, changer le fond, élargir le décor].\nRésultat : les instructions pour l'outil de retouche d'image avec IA et la liste de ce qui doit rester exactement identique.\nInstructions : le produit ne peut pas changer : couleur, forme, taille, quantité, étiquette. Seuls le fond ou les éléments accidentels peuvent être modifiés.\nÉvaluer et ajuster : à la fin, dis-moi comment comparer l'avant et l'après et quand je dois indiquer « image retouchée avec l'IA ».\nÉcris en français."
+  },
+  {
+    "title": "Déclaration d'utilisation de l'IA",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Contexte : j'ai créé [nombre] visuels avec [type d'outil] pour [marque] : [description de chacun et où ils vont apparaître].\nRésultat : une courte déclaration d'utilisation, à remettre au client, et la mention à placer à côté des images qui peuvent tromper.\nInstructions : langage simple : quel outil, quand, pour quoi faire, ce qui est réel et ce qui est généré. Rappelle que les conditions d'usage commercial doivent être vérifiées dans l'outil lui-même.\nÉvaluer et ajuster : signale si l'un de mes visuels peut être confondu avec une vraie photo d'un produit ou d'une personne.\nÉcris en français."
+  },
+  {
+    "title": "Cinq concepts de campagne (Moment CRIA)",
+    "category": "Campanhas",
+    "module": 7,
+    "text": "Contexte : brief : [marque ou association], public [public], objectif [objectif concret], message [message], durée [période], formats prévus [liste].\nRésultat : 5 concepts différents, chacun avec une phrase de concept, un slogan de 5 mots maximum et 3 idées d'image.\nInstructions : les concepts doivent répondre au brief et être réalisables avec un téléphone. Pas de promesses exagérées. Si le thème concerne des enfants, propose des images sans enfants reconnaissables.\nÉvaluer et ajuster : pour chaque concept, dis le point fort et le risque. Je choisis avec le brief, ensuite je demande les déclinaisons.\nÉcris en français."
+  },
+  {
+    "title": "L'histoire en 5 images",
+    "category": "Campanhas",
+    "module": 7,
+    "text": "Contexte : campagne de [marque], concept [phrase], slogan [slogan].\nRésultat : une histoire en 5 images : situation, problème, changement, résultat, invitation. Pour chaque image : ce qu'on voit, le texte sur l'image et le texte de la légende.\nInstructions : des textes courts et lisibles sur téléphone. La dernière image a un appel à l'action concret (quand, où, comment).\nÉvaluer et ajuster : vérifie que les 5 images racontent une seule histoire et dis laquelle est la plus faible.\nÉcris en français."
+  },
+  {
+    "title": "Décliner une pièce en plusieurs formats",
+    "category": "Campanhas",
+    "module": 7,
+    "text": "Contexte : pièce mère de la campagne [nom] : [description de la composition, des couleurs, du titre, de l'image clé, du logo].\nRésultat : les instructions de déclinaison pour [publication 1080 × 1350, statut 9:16, affiche A4, bannière horizontale].\nInstructions : pour chaque format, dis ce qui reste identique et ce qui change (position du titre, recadrage de l'image, quantité de texte). N'étire pas la pièce : recompose-la.\nÉvaluer et ajuster : indique, pour chaque format, la zone où le texte risque d'être caché ou coupé.\nÉcris en français."
+  },
+  {
+    "title": "Textes alternatifs pour les pièces",
+    "category": "Campanhas",
+    "module": 7,
+    "text": "Contexte : campagne de [marque]. Les pièces sont : [décris chacune : image et texte visible].\nRésultat : un texte alternatif d'1 ou 2 phrases pour chaque pièce.\nInstructions : décris ce que montre l'image et pourquoi elle est là, sans commencer par « image de ». Inclus le texte écrit sur l'image. Langage simple.\nÉvaluer et ajuster : dis-moi si une pièce dépend uniquement de la couleur pour faire passer une information, pour que je la corrige.\nÉcris en français."
+  },
+  {
+    "title": "Présentation du portfolio et propositions personnalisées (Moment CRIA)",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Contexte : je suis créateur débutant à [ville]. Mes travaux : [liste courte, en indiquant lesquels sont des exercices de formation]. Deux clients possibles : [client 1 : type de commerce et ce que j'ai observé] ; [client 2 : idem]. Ma proposition type : [colle].\nRésultat : une présentation du portfolio en 5 lignes et une version personnalisée de la proposition pour chaque client.\nInstructions : n'invente pas de chiffres, d'abonnés, de résultats ni de travaux que je n'ai pas faits. Pas de promesses de ventes. Ton professionnel et proche, phrases courtes.\nÉvaluer et ajuster : signale tout ce que je dois confirmer avec le client avant d'envoyer.\nÉcris en français."
+  },
+  {
+    "title": "Liste de ce qu'il faut livrer dans une prestation",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Contexte : je vais proposer [prestation : identité simple, menu, séance photo, vidéo promotionnelle, invitation numérique] à [type de client].\nRésultat : la liste précise de ce qui est inclus, de ce qui n'est pas inclus et des fichiers livrés, avec le format de chacun.\nInstructions : un langage qu'un patron de petit commerce comprend. Inclus le nombre de séries de révisions et le délai sous forme d'espaces à remplir.\nÉvaluer et ajuster : indique les 2 choses qui créent souvent des conflits avec les clients si elles ne sont pas écrites.\nÉcris en français."
+  },
+  {
+    "title": "Détailler les heures avant de calculer le prix",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Contexte : je vais calculer le prix de [prestation] avec la calculatrice de prix du portail : prix = (heures × tarif horaire + frais) ÷ (1 − marge).\nRésultat : la liste des tâches de la prestation avec une estimation des heures pour un débutant, et la liste des frais à ne pas oublier.\nInstructions : inclus les réunions, les déplacements, les révisions et la préparation des fichiers. Ne propose pas de prix du marché : les valeurs sont les miennes.\nÉvaluer et ajuster : dis-moi quelles tâches les débutants oublient souvent et rappelle-moi de vérifier le calcul dans la calculatrice.\nÉcris en français."
+  },
+  {
+    "title": "Expliquer les droits d'utilisation au client",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Contexte : je vais remettre à [client] [liste des fichiers]. J'ai utilisé [des polices sous licence libre, de la musique de la bibliothèque d'une application, des images générées par IA, mes propres photos].\nRésultat : un paragraphe simple qui explique au client ce qu'il peut faire avec les fichiers, où, pendant combien de temps, et ce qu'il ne peut pas faire.\nInstructions : mentionne que les polices, les musiques et les images de tiers suivent leurs licences et que les images d'IA dépendent des conditions de l'outil. Demande l'autorisation de montrer le travail dans mon portfolio.\nÉvaluer et ajuster : rappelle-moi que cela ne remplace pas un conseil juridique et signale ce que je dois confirmer.\nÉcris en français."
+  },
+  {
+    "title": "Répondre à une demande de révision",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Contexte : le client [type] a validé le brief et demande maintenant : [colle les corrections]. L'accord prévoit [nombre] séries de révisions ; celle-ci est la série [numéro].\nRésultat : une réponse polie qui sépare les corrections incluses des changements de direction à chiffrer à part.\nInstructions : ton calme et professionnel. Remercie, confirme ce que tu vas faire et le délai, et explique le changement de direction sans accuser le client.\nÉvaluer et ajuster : vérifie que la réponse ne promet rien qui ne soit pas dans l'accord.\nÉcris en français."
+  }
+]

@@ -1,0 +1,306 @@
+[
+  {
+    "slug": "olhar-criativo-e-direcao-artistica",
+    "title": "Creative eye and art direction",
+    "hook": "Two identical cakes, two different images. One looks homemade, the other looks like it comes from an expensive bakery. The difference isn't the cake. Today you'll learn to see what separates an amateur design from a professional one, and to explain why.",
+    "competency": "Analyse a design, build a moodboard and a creative brief",
+    "objectives": [
+      "Recognise the 5 basic rules of any visual design: hierarchy, contrast, alignment, proximity and negative space",
+      "Analyse a design in 4 steps and back up your critique with the rules, instead of stopping at “I like it” or “I don't like it”",
+      "Explain how the image changes the value a customer puts on a product",
+      "Build a moodboard of 9 references with known licences and justify your choices",
+      "Write a complete creative brief before creating anything"
+    ],
+    "process": "Observe → Apply the 5 rules → Link to the goal → Look for references → Moodboard → Creative brief",
+    "deliverable": "Art direction file",
+    "sequences": [
+      {
+        "title": "1.1 Why some designs look professional and others don't",
+        "description": "Gabriela shows two photos of the same cake from Doces da Mana Teresa: one looks homemade, the other looks like it comes from an expensive bakery. She explains what art direction is and how the image changes the price a customer thinks is fair.",
+        "durationSec": 150
+      },
+      {
+        "title": "1.2 The rules you see everywhere",
+        "description": "Hierarchy, contrast, alignment, proximity and negative space, shown on a generic phone with before/after comparisons of fictional posters and posts. Gabriela analyses a design in 4 steps.",
+        "durationSec": 180
+      },
+      {
+        "title": "1.3 References and moodboard",
+        "description": "Four visual worlds: luxury, youth, technology and contemporary African cultural identity. Extra case: the moodboard for Salão Bela Trança. CRIA Moment: Gabriela asks the AI for three visual-world directions and picks one, justifying it with the rules.",
+        "durationSec": 240
+      },
+      {
+        "title": "1.4 The creative brief",
+        "description": "The questions to ask the client before creating: brand, audience, goal, piece, format, destination, must-haves and must-nots. Gabriela fills in Mana Teresa's brief. Mission: your art direction file.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### Why some designs look professional\nTwo identical cakes, two different photos. The difference is in the choices: the light, the background, the framing, the colours, the space around. A creator doesn't “make it pretty”: they decide, and they can explain why.\n\nThis work is called **art direction**: imagining a brand's visual world (colours, light, mood, lettering, photo style) and making sure every piece follows it. The image changes the **perceived value**, the price the customer thinks is fair before even tasting: a dark photo makes a good cake look cheap.\n\n### The 5 rules you see everywhere\n| Rule | What it means | The question to ask |\n|---|---|---|\n| Hierarchy | The most important thing is seen first: bigger, stronger, more isolated | What do I see first, second, third? |\n| Contrast | A clear difference between light and dark, big and small | Can the text be read on a small screen, in the sun? |\n| Alignment | Elements follow invisible lines | Do all the texts start on the same line? |\n| Proximity | Things that belong together stay together | Is the price next to the right product? |\n| Negative space | The empty space around the elements | Does the piece breathe or is it cramped? |\n\n### Analysing a design in 4 steps\n1. **Describe without judging**: what you see and the order your eye moves through it.\n2. **Apply the 5 rules**: for each one, does it work or not, and why.\n3. **Link it to the goal**: does the piece serve what the brand wants to sell, and to whom?\n4. **Suggest a concrete improvement** that can be made right away.\n\n“I don't like it” is not a critique. “The price gets lost because it's the same size as the rest of the text” is.\n\n### References and moodboard\nA **reference** is an image that shows an idea: a light, a colour, a mood, a type of lettering. A **moodboard** brings 9 references together on a single page to show the direction before creating. Four worlds to train your eye:\n- **Luxury**: lots of empty space, few colours, thin lettering, soft light.\n- **Youth**: bright colours, movement, big text, bold angles.\n- **Technology**: clean lines, blues and greys, screens, geometric shapes.\n- **Contemporary African cultural identity**: patterns, fabrics, earth tones and bright colours, people and places of today, without falling into cliché or copying an artist's work.\n\nReferences are there to inspire, not to copy. Note where each image comes from (author, link). The moodboard is a working document between you and the client: you don't publish it as if it were your own.\n\n### The creative brief\nIt's the written summary of the request, approved by the client before you start: brand, audience, goal, piece, format and destination (screen or print), main message, must-haves, must-nots, deadline and budget. Without a brief, the client asks for endless revisions. Use the “Creative brief” template in the Creative Kit.\n\n### CRIA Moment — Visual Creation\n| Letter | What to tell the AI |\n|---|---|\n| C — Context | Brand, product, audience, business goal, references |\n| R — Result | Poster, photo, advert, illustration; format and destination |\n| I — Instructions | Subject, composition, light, colours, angle, mood, textures, what must be preserved |\n| A — Assess and adjust | Faithfulness to the real product, flaws, corrections, new version |\n\nGive the AI Mana Teresa's brief and ask for three different visual-world directions, each with 5 words, 3 colours and a type of photo. Choose one and justify it with the brief and the 5 rules. The decision is yours, not the AI's.\n\n### Rights and ethics\n- An image you can see on the internet is not free to use. In a final piece, use your own photos or images with a free licence.\n- Never copy another brand's name, logo or recognisable style.\n\n### Step by step on your phone\n**Putting together a 9-reference moodboard in Canva**\n1. Open Canva and create a square or A4 design.\n2. Look in the elements for a 3 × 3 grid and add it to the page.\n3. Drag a reference into each square: your own photos or library images with a stated licence.\n4. Below the grid, add 3 to 5 colour squares and write the names of 2 fonts.\n5. Write 3 words that sum up the world (for example: “homemade, warm, festive”).\n6. Export as PNG to share or as PDF to present.\n\nTo save data, keep the reference links in a note instead of downloading dozens of images.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nFictional, illustrative situations and figures."
+  },
+  {
+    "slug": "identidade-visual-e-branding",
+    "title": "Visual identity and branding",
+    "hook": "Mana Teresa uses five colours and three different fonts. Nobody recognises her posts. Today you'll learn to build a simple, consistent identity that people recognise in a second.",
+    "competency": "Create a simple, consistent identity for a brand",
+    "objectives": [
+      "Define a brand's positioning and personality in a few words",
+      "Build a consistent palette of 3 to 5 colours with enough contrast to be readable",
+      "Pair two free-licence fonts, one for headings and one for body text",
+      "Create a simple logo, readable at small sizes, in 3 versions",
+      "Sum it all up in a mini brand guide that someone else can follow"
+    ],
+    "process": "Positioning → Personality → Palette → Contrast → Fonts → Logo → Mini brand guide",
+    "deliverable": "Mini brand guide",
+    "sequences": [
+      {
+        "title": "2.1 Positioning and personality",
+        "description": "Gabriela shows Mana Teresa's posts, each with different colours and fonts. She explains what a brand is, positioning in one sentence and personality in 3 words.",
+        "durationSec": 150
+      },
+      {
+        "title": "2.2 Colour theory and contrast",
+        "description": "Main, secondary and accent colours, the 60-30-10 rule and the contrast between text and background. Extra case: Frio Certo's sober identity for business clients. CRIA Moment: generating palettes from the moodboard and checking the contrast by hand.",
+        "durationSec": 240
+      },
+      {
+        "title": "2.3 Typography and a simple logo",
+        "description": "Font families, how to pair two free-licence fonts and how to design a simple logo in Canva without copying anyone. Before/after comparison of three fictional logos.",
+        "durationSec": 180
+      },
+      {
+        "title": "2.4 The mini brand guide and consistency",
+        "description": "Bringing positioning, palette, fonts, logo and usage examples together on one page. Gabriela applies the guide to three of Mana Teresa's posts. Mission: your mini brand guide.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### What a brand is\nA brand isn't just a logo. It's the idea people keep of a business: what it sells, to whom, in what style. The **visual identity** is the part you can see: logo, colours, lettering, photo style. When every post uses different colours and fonts, like Mana Teresa's, the brand never sticks in people's minds.\n\n### Positioning and personality\n**Positioning** states the brand's place in the customer's mind, in one sentence:\nFor [audience], [brand] is [what] that [difference].\nFictional example: “For families in Viana, Doces da Mana Teresa is the party bakery with a homemade taste, delivered on the day.”\n\n**Personality** is summed up in 3 words that guide every visual choice. “Homely, warm, festive” calls for warm colours and rounded letters. “Reliable, technical, fast”, as at Frio Certo, calls for blues, greys and straight, sober letters.\n\n### Colour theory and contrast\nA simple palette has 3 to 5 colours:\n- **Main colour**: the one people associate with the brand.\n- **Secondary colour**: goes with the main one.\n- **Accent colour**: only for what needs to stand out (price, button, call to action).\n- **Two neutral colours**: one light and one dark for backgrounds and text.\n\nThe **60-30-10 rule** helps you balance: about 60% dominant colour, 30% secondary, 10% accent. It's a starting point, not a law.\n\nEach colour has a **hex code**, a # followed by 6 letters or numbers (for example #7A3E2B). This code makes sure the same colour appears on every piece.\n\n**Contrast** is the difference in brightness between text and background. Yellow text on white can't be read, especially in the sun. Free contrast checkers give a ratio: for small text, aim for at least 4.5 to 1; for large headings, at least 3 to 1.\n\n### Typography\n| Family | Look | Conveys |\n|---|---|---|\n| Serif | Small “feet” on the letters | Tradition, elegance |\n| Sans serif | Clean letters, no feet | Modernity, clarity |\n| Script | Looks handwritten | Warmth, celebration; only for short words |\n\nUse two fonts at most: one for headings, one for body text. Choose them from free-licence libraries and check that the licence allows commercial use.\n\n### The simple logo\nA good beginner's logo is simple: the name in a well-chosen font, maybe with a small symbol. Test it like this: can it be read at the size of a fingernail? Does it work in a single colour? Prepare 3 versions:\n1. **Main**, in colour.\n2. **Compact**, just the symbol or initials, for the profile picture.\n3. **Monochrome**, black or white, for dark backgrounds, stamps and cheap printing.\n\nNever copy another brand's name, logo or recognisable style, and never use an icon without a licence. A copied logo can force the client to change everything.\n\n### The mini brand guide\nOne or two pages anyone can follow: positioning, personality, palette with the codes, the two fonts, the 3 logo versions, dos and don'ts, and 2 usage examples. Use the “Brand guide” template in the Creative Kit.\n\n### CRIA Moment\nDescribe your moodboard and the brand's personality to the AI and ask for 3 palettes of 5 colours with the hex codes. Then check the contrast of each text/background pair yourself in a free checker. The AI often gets contrast wrong: checking is your job.\n\n### Step by step on your phone\n**Saving the brand's palette and fonts in Canva**\n1. Create a blank design and call it “Guide — brand name”.\n2. Draw 5 squares and tap each one to change its colour: type the hex code in the colour field.\n3. Under each square, write its code and its role (main, secondary, accent, neutrals).\n4. Write a heading and a paragraph in the two chosen fonts.\n5. If your free version doesn't save a brand kit, duplicate this page at the start of each new design.\n\n**Checking contrast**\n1. Open a free contrast checker in your browser.\n2. Paste the text colour code and the background colour code and read the ratio shown.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nFictional, illustrative situations and figures."
+  },
+  {
+    "slug": "design-grafico-profissional",
+    "title": "Professional graphic design",
+    "hook": "The client asked for the logo to print on a banner. They got a screenshot. The banner came out blurry. Today you'll learn to lay out readable designs and to always deliver the right file for the right place.",
+    "competency": "Lay out readable designs and deliver the right files",
+    "objectives": [
+      "Lay out a design with a grid, margins and negative space",
+      "Create a poster, a simple menu or catalogue and a post with the same identity",
+      "Cut a product out of its background and place it without changing what it is",
+      "Choose the right format: JPG, PNG, PDF, SVG, with or without transparency",
+      "Prepare a design for print: resolution, safety margins and bleed"
+    ],
+    "process": "Brief → Format and destination → Grid and margins → Hierarchy → Image → Text → Check → Export",
+    "deliverable": "Graphic collection",
+    "sequences": [
+      {
+        "title": "3.1 Grid and composition",
+        "description": "Gabriela shows the blurry banner and starts from the beginning: margins, columns, the rule of thirds and negative space, with before/after comparisons on a generic phone.",
+        "durationSec": 150
+      },
+      {
+        "title": "3.2 Poster, menu and post",
+        "description": "The reading order of a poster, organising a menu with aligned prices, and adapting it into a post. Extra case: the menu at Sabores do Kwanza. CRIA Moment: writing and testing the short texts for each piece.",
+        "durationSec": 240
+      },
+      {
+        "title": "3.3 Cutting out and placing a product",
+        "description": "Taking photos that are easier to cut out, removing the background, adding a soft shadow and putting together a simple catalogue for Pano e Estilo, without changing the real product.",
+        "durationSec": 150
+      },
+      {
+        "title": "3.4 File formats, screen and print",
+        "description": "JPG, PNG, PDF, SVG, transparency, resolution and bleed explained with examples. Gabriela prepares the banner again, properly this time. Mission: your graphic collection.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### Grid and composition\nA professional design looks simple because it's organised. Three tools:\n- **Margins**: an empty strip around the design where you don't put text. On a 1080 px post, leave at least 60 to 80 px on each side.\n- **Grid**: invisible columns that line up the elements. To start, 2 or 3 columns are enough.\n- **Rule of thirds**: divide the design into 3 × 3 and put the main element on one of the intersections.\n\n**Negative space** isn't wasted space: it lets the eye rest and makes the important things stand out.\n\n### Poster, menu and post\nA poster is read in 3 seconds, from a distance. Reading order:\n1. Short **headline** (what).\n2. Strong **image** (the product or the situation).\n3. Essential **information** (when, where, price).\n4. **Call to action** (how to order or take part) and logo.\n\nA menu is organised by category, with names on the left and prices aligned on the right, in the same column. A one-page catalogue shows 4 to 6 products with the same background, the same size and the same information. A post picks up the poster's identity, but with less text: on a phone, nobody reads a paragraph in an image.\n\n### Cutting out and placing a product\n**Cutting out** means separating the product from its background to put it on another one. To cut out well:\n- Photograph the product on a plain background, in a different colour from the product.\n- Use a free background-removal tool: some photo editors and AI assistants can do it. In Canva, this feature may be limited to the paid version.\n- Check the edges (fibres on a fabric, the edges of a cake) and fix them with the eraser.\n- Add a soft shadow underneath, so the product doesn't look like it's floating.\n\nThe cut-out product must stay the same as the real one: same colour, same shape, same relative size.\n\n### File formats\n| Format | What for | Watch out |\n|---|---|---|\n| JPG | Photos, posts | No transparency; loses quality if saved many times |\n| PNG | Logos and designs for screen | Supports **transparency** (invisible background) |\n| PDF | Print, menus, documents | Keeps text sharp; choose the print option |\n| SVG | Logos that will be enlarged | **Vector** file: drawn with lines and shapes, it scales up without losing quality |\n\nNot all free versions export to SVG. If so, deliver a large PNG with transparency and a print PDF, and explain this to the client.\n\n### Screen and print\n- **Resolution** is the number of dots (pixels) in an image. For screen, 1080 px wide is enough. For print, count on 300 dots per inch: an A4 needs about 2480 × 3508 px.\n- A screenshot has low resolution: it's never good enough for printing.\n- **Bleed** is an extra strip, usually 3 mm, around a printed design with a coloured background. The printer trims within this strip, so no thin white edge is left.\n- The **safety margin** is the inner strip where you don't put text, so nothing important gets cut off.\n\n| Destination | Usual dimensions |\n|---|---|\n| Square post | 1080 × 1080 px |\n| Portrait post | 1080 × 1350 px |\n| Story or status | 1080 × 1920 px |\n| A4 sheet | 210 × 297 mm |\n\n### CRIA Moment\nGive the AI the brief and the piece (poster, menu or post) and ask for 5 headlines of 5 words at most and 3 calls to action. Test the best ones on the design, at the real size of a phone screen, and cut what can't be read.\n\n### Step by step on your phone\n**Preparing an A4 poster for print in Canva**\n1. Create a design measuring 210 × 297 mm.\n2. In the view options, turn on rulers, margins and bleed, if available.\n3. Stretch background images to the edge of the bleed and keep text inside the margins.\n4. Export as a print PDF, with crop marks and bleed if the printer asks for them.\n5. For screen, export the same piece as PNG or JPG.\n\n**Giving files clear names**\n- Example: “ManaTeresa_poster_A4_print.pdf”, “ManaTeresa_logo_transparent.png”.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nFictional, illustrative situations and figures."
+  },
+  {
+    "slug": "fotografia-e-edicao-profissional",
+    "title": "Professional photography and editing",
+    "hook": "A window, a white card and a phone. That's all you need for a studio. Today you'll learn to photograph products, dishes and portraits in natural light, and to edit without ever misleading the customer.",
+    "competency": "Photograph products, dishes and portraits in a makeshift studio and edit with restraint",
+    "objectives": [
+      "Set up a makeshift studio with a window, a plain background and a white card",
+      "Control light, exposure, focus and white balance with your phone",
+      "Choose the right angle for a product, a dish and a portrait",
+      "Direct a person respectfully and get their written consent",
+      "Edit with restraint and selective retouching, without changing the real product"
+    ],
+    "process": "Shoot plan → Studio and light → Exposure, focus and white balance → Angles → Shooting → Selection → Editing → Delivery",
+    "deliverable": "Photo series",
+    "sequences": [
+      {
+        "title": "4.1 The makeshift studio and natural light",
+        "description": "Gabriela sets up a studio next to a window with a sheet of card and a white card, and shows the difference between direct light, soft light and flash on Mana Teresa's cakes.",
+        "durationSec": 150
+      },
+      {
+        "title": "4.2 Exposure, focus, white balance and angles",
+        "description": "Tapping to focus, adjusting exposure, avoiding mixed light and choosing the angle: straight on, at 45 degrees or from above. CRIA Moment: preparing the shoot plan with the AI, with the shot list, props and lighting.",
+        "durationSec": 210
+      },
+      {
+        "title": "4.3 Product, dish and portrait",
+        "description": "Photographing a dish at Sabores do Kwanza and a portrait at Salão Bela Trança, with written consent. How to direct a person without making them uncomfortable.",
+        "durationSec": 180
+      },
+      {
+        "title": "4.4 Editing and retouching",
+        "description": "Straightening, cropping, correcting light and colour, removing a crumb, but never changing the product or someone's body. Before/after comparison. Mission: your photo series.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### The makeshift studio\nYou don't need expensive equipment. You need:\n- **A window** with daylight, but no direct sun (or with a thin curtain that softens the sun).\n- **A plain background**: a sheet of card curved between the table and the wall, an ironed cloth, a wooden board.\n- **A white card** (card, polystyrene, an A3 sheet) to act as a **reflector**: placed opposite the window, it bounces light back and brightens the shadows.\n- **A stand** for your phone: a pile of books, a glass, a cheap tripod if you have one.\n\nTurn off the flash. Switch off the room lights: mixing the yellow light from bulbs with the bluish light from the window gives strange colours. Clean the lens with a soft cloth before you start.\n\n### Exposure, focus and white balance\n- **Exposure** is the amount of light the photo receives. Too much: the whites are “blown out”, with no detail. Too little: the image is dark and grainy.\n- **Focus** is the sharp area of the image. Tap the screen on the product so the phone focuses there; on most phones, you then slide your finger up or down to adjust the exposure.\n- **White balance** is the balance of colours so that white looks white, not yellow or blue. The best way to get it right is to use a single light source.\n\nAvoid digital zoom: move closer to the product. Turn on the camera grid in the settings to level the horizon and apply the rule of thirds.\n\n### Angles\n| Subject | Angle | Why |\n|---|---|---|\n| Bottles, tall cakes, clothes | Straight on, at product height | Shows height and shape |\n| Dishes, drinks in a glass | At about 45 degrees | Like someone sitting at the table |\n| Flat dishes, sets | From above (flat lay) | Shows everything and creates compositions |\n| Textures, details | Very close (close-up) | Shows quality |\n\n### Product, dish and portrait\n- **Product**: clean, dust-free, labels straight. Shoot several positions and one detail.\n- **Dish**: serve it hot and shoot quickly. Wipe the rim of the plate. One or two props (cutlery, napkin), no more.\n- **Portrait**: the person near the window, side-on or facing the light, with a simple background. Talk to them, show them the photos, ask for small changes: “turn your shoulders a little”, “look towards the window”. Never touch the person without asking.\n\n### Consent and ethics\n- Ask every recognisable person for **written consent** before using their image. Use the “Image consent” template in the Creative Kit.\n- Never photograph minors for a brand without written consent from their parents or guardian.\n- Editing never changes the real product: not the colour, not the size, not the quantity. In a portrait, don't change the shape of the body or the colour of the skin.\n\n### Editing and retouching\nWorking order, with a free photo editor:\n1. **Straighten and crop** the framing.\n2. **Light**: brightness and contrast, in moderation.\n3. **Colour**: temperature (warmer or cooler) until the whites look white; slight saturation.\n4. **Selective retouching**: removing a crumb, a stain on the table, a loose thread. Only what's accidental.\n5. **Consistency**: apply the same adjustments to the whole series, so all 6 photos look like they come from the same shoot.\n\nGood editing goes unnoticed. Always compare with the original: if the product looks different from what the customer will receive, you've gone too far.\n\n### CRIA Moment\nGive the AI the brief and the product and ask for the shoot plan: a list of 8 shots with angle and props, the time of day with the best light at your window, and the equipment list. Correct what you don't have and what doesn't make sense in your space.\n\n### Step by step on your phone\n**Before shooting**\n1. In the camera settings, turn on the grid and turn off the flash.\n2. Tap the product to focus and slide your finger to adjust the exposure.\n3. Take 3 photos of each shot: you'll choose later.\n\n**Editing in a free photo editor (for example, Snapseed)**\n1. Open the photo and look for the crop and straighten tool.\n2. In the image adjustment tool, change the brightness, contrast, saturation and warmth (temperature).\n3. Use the healing tool to remove small flaws by tapping on them.\n4. Export a copy: the original stays saved.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nFictional, illustrative situations and figures."
+  },
+  {
+    "slug": "producao-audiovisual-e-motion-design",
+    "title": "Video production and motion design",
+    "hook": "A good 30-second video is decided before you press record. Today you'll learn the production process, the language of shots and the editing moves that make a video look professional.",
+    "competency": "Plan, shoot, edit and animate a short video",
+    "objectives": [
+      "Follow the 6-stage process: concept, pre-production, shooting, editing, post-production and delivery",
+      "Use the shot types: wide, medium, close-up, extreme close-up, overhead and over-the-shoulder",
+      "Shoot steadily, with clean light and sound",
+      "Edit with rhythm, correct colour, add subtitles and animate a text and a logo",
+      "Export and compress the video for the right destination"
+    ],
+    "process": "Concept → Script and storyboard → Shooting → Editing → Colour, sound and subtitles → Simple motion → Export",
+    "deliverable": "Promotional video",
+    "sequences": [
+      {
+        "title": "5.1 Concept, script and storyboard",
+        "description": "Gabriela presents the 6 stages of production and turns an idea for Sabores do Kwanza into a concept, a script and a storyboard. CRIA Moment: an idea turned into a 6-shot storyboard with timings and text.",
+        "durationSec": 210
+      },
+      {
+        "title": "5.2 Shots and shooting",
+        "description": "The 6 shot types shown in the kitchen at Sabores do Kwanza, how to shoot steadily without a tripod, with window light and clean sound, and why you should always shoot extra.",
+        "durationSec": 180
+      },
+      {
+        "title": "5.3 Editing, colour and sound",
+        "description": "Cutting with rhythm, ordering the shots, matching colours and balancing the voice with licensed music, in a free video editor on a generic phone.",
+        "durationSec": 150
+      },
+      {
+        "title": "5.4 Subtitles, simple motion and export",
+        "description": "Correcting auto-generated subtitles, animating a title and a logo with two keyframes, exporting and compressing. Mission: your promotional video.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### The 6 stages of a production\n1. **Concept**: the idea of the video in one sentence. Fictional example: “Today's dish at Sabores do Kwanza, from pot to table, in 30 seconds.”\n2. **Pre-production**: script, storyboard, shot list, location, time, consents, equipment.\n3. **Shooting**: recording all the planned shots, plus a few extra.\n4. **Editing**: choosing, ordering and cutting the shots.\n5. **Post-production**: colour, sound, subtitles, titles and animations.\n6. **Delivery**: exporting in the right format and handing it over to the client.\n\n### Script and storyboard\nThe **script** sets out what you hear and what you read: the voice, the on-screen text, the music. The **storyboard** shows what you see, shot by shot: a simple drawing or a description, with the length and text of each shot. A 6-shot storyboard for 30 seconds gives about 5 seconds per shot.\n\n### Shots\n| Shot | What it shows | What for |\n|---|---|---|\n| Wide | The whole place | Setting the scene: where we are |\n| Medium | A person from the waist up | Showing an action, a conversation |\n| Close-up | A face or a product filling the screen | Emotion, attention |\n| Extreme close-up | A very small part: the sauce, a seam | Quality, desire |\n| Overhead | Seen from directly above | Tables, hands at work |\n| Over-the-shoulder | The scene seen from behind someone | Putting the viewer in the person's place |\n\nVarying the shots creates rhythm. Three wide shots in a row are boring.\n\n### Shooting well with your phone\n- **Orientation**: decide beforehand. Vertical for statuses and short videos; horizontal for screens and presentations.\n- **Stability**: hold the phone with both hands, elbows against your body, or rest it on a piece of furniture. Move slowly.\n- **Light**: the same as in module 4. Facing the window, never with your back to it.\n- **Sound**: record in a quiet place, away from the street and fans, with the phone close to whoever is speaking. Earphones with a mic already help a lot.\n- Record each shot for at least 5 seconds, and start recording 2 seconds before the action.\n\n### Editing, colour and sound\n- **Rhythm**: shots of 2 to 4 seconds in a promotional video. Cut as soon as the idea has come across.\n- **Colour**: match the temperature of the shots so they look like they were filmed on the same day.\n- **Sound**: clear voice first; the music stays low underneath the voice.\n- **Music**: only with a licence. Use the app's library and check that commercial use is allowed.\n\n### Subtitles and simple motion\nLots of people watch videos with the sound off: always add subtitles. Auto-generated subtitles get names and Angolan words wrong, so correct them line by line.\n\n**Motion design** means giving movement to text and shapes. To start, animating a title and the logo with **keyframes** is enough: points in time where you say “here the logo is small and invisible” and “one second later it's big and visible”. The app works out the movement between the two.\n\n### Exporting and compressing\nExport as MP4, at 1080p resolution and 30 frames per second: that's enough for almost every use. **Compressing** means reducing the file size so it sends faster. Check whether the free version adds a watermark or an ending with the app's logo, and only remove it if the terms allow.\n\n### Rights\nWritten consent from anyone who appears; never minors without their parents' consent; music and images only with a licence.\n\n### CRIA Moment\nGive the AI the concept and the brief and ask for a 6-shot storyboard, with the shot type, length, action and on-screen text. Check that you can film all of it yourself, with your phone, in the real location.\n\n### Step by step on your phone\n**Editing in a free video editor (for example, CapCut or VN)**\n1. Create a project and choose the format (9:16 vertical or 16:9 horizontal).\n2. Import the shots in storyboard order.\n3. Tap each shot and trim the start and end; split a shot in two to remove a part.\n4. Add music from the app's library and lower the volume.\n5. Generate automatic subtitles and correct each line.\n6. To animate the logo, put it on a layer, add a keyframe at the start (small, transparent) and another one second later (normal size, opaque).\n7. Export at 1080p and 30 frames per second.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nFictional, illustrative situations and figures."
+  },
+  {
+    "slug": "inteligencia-artificial-criativa",
+    "title": "Creative artificial intelligence",
+    "hook": "AI draws a perfect cake in 30 seconds. But it isn't Mana Teresa's cake, and the customer will notice. Today you'll learn to generate, edit and compose images with AI in a way that is useful and honest.",
+    "competency": "Generate, edit and compose images with AI responsibly",
+    "objectives": [
+      "Use CRIA — Visual Creation to write a precise image request",
+      "Generate images from text with a free tool",
+      "Transform an existing image: change the background, create variations, remove an element, extend a scene",
+      "Keep a character or a style consistent across several images",
+      "Know what exists in AI video and audio and the rules that come with them"
+    ],
+    "process": "Brief → CRIA request → Generation → Assessment → Adjustment → Composing with the real → Usage statement",
+    "deliverable": "AI creations collection",
+    "sequences": [
+      {
+        "title": "6.1 What creative AI does well and badly",
+        "description": "Gabriela generates a “perfect” cake and compares it with Mana Teresa's real cake. What AI does well (moods, illustrations, variations) and badly (hands, text, real products, logos).",
+        "durationSec": 150
+      },
+      {
+        "title": "6.2 Text to image with CRIA — Visual Creation",
+        "description": "Context, Result, Instructions, Assess and adjust applied to an image request. CRIA Moment: Gabriela writes, assesses and corrects three versions of the same request in a free assistant.",
+        "durationSec": 240
+      },
+      {
+        "title": "6.3 Editing, composing and keeping consistency",
+        "description": "Changing the background, removing an element, extending a scene and combining the real photo of a Pano e Estilo garment with a generated scene, without altering the product. How to keep the same style from one image to the next.",
+        "durationSec": 180
+      },
+      {
+        "title": "6.4 Discovery: AI video and audio, and the rules",
+        "description": "What exists today in AI-generated video and voice, shown but not required. The rules: a real person's face or voice only with their written consent, “created with AI” when it could mislead, commercial use terms. Mission: your AI creations collection.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### What creative AI does well and badly\n| Does well | Does badly |\n|---|---|\n| Moods, scenes, backgrounds | Reproducing a real product exactly as it is |\n| Illustrations and graphic styles | Hands, fingers, small objects |\n| Quick variations on an idea | Text written inside the image |\n| Exploring visual directions | Logos and brands (risk of copying) |\n| Extending or cleaning up an image | Keeping the same character without help |\n\nAI doesn't know Mana Teresa's cake. When you ask for “a birthday cake”, it makes one up. That's why a generated image **never** replaces the real photo of the product the customer is going to buy.\n\n### Required and discovery\nIn this track, generating and editing images with a free tool is required. AI-generated video and voice are only shown: nobody has to use them to get the certificate.\n\n### Text to image with CRIA — Visual Creation\n- **C — Context**: brand, product, audience, business goal, moodboard references.\n- **R — Result**: what type of image (illustration, scene, background, poster without text), format (square, vertical) and destination.\n- **I — Instructions**: subject, composition, light, colours (with the palette codes), angle, mood, textures, and what must be preserved.\n- **A — Assess and adjust**: check faithfulness, look for flaws (hands, distorted objects, made-up lettering), ask for a precise correction and generate a new version.\n\nExample request (fictional case): “Context: home-style bakery in Viana, warm and festive brand, palette brown #7A3E2B, cream #F4E6D0, orange #E07A2F. Result: vertical 9:16 scene to use as a status background, with no text and no cake. Instructions: light wooden table next to a window, soft morning light coming from the left, cream tablecloth, blurred orange balloons in the background, empty space in the centre to place the real photo of the cake. Assess: I don't want people or lettering; tell me what I should check.”\n\nNotice: the AI creates the scene, and the real cake goes in afterwards, photographed.\n\n### Editing and composing\n- **Change the background** of a real photo, without touching the product.\n- **Create variations** of an illustration or a scene.\n- **Remove an element** that distracts (a thread, an object on the table).\n- **Extend a scene**: the AI adds image around the edges to go from square to vertical.\n- **Compose**: combine the real cut-out photo of a product with a generated scene, with consistent shadow and light. Always show the before and after.\n\n### Keeping consistency\nWrite a fixed description (style, colours, line, the character's clothes) and copy it unchanged into every request; use the first approved image as a reference, if the tool allows it; change only one thing at a time.\n\n### The rules\n- Never present a generated image as a real photo of a product.\n- A real person's face or voice: only with their written consent, for a use agreed with them, always labelled as created with AI. Never minors, never someone who hasn't consented (including famous people), never to put words or recommendations in their mouth that they haven't approved.\n- Say “created with AI” when the image could mislead whoever sees it.\n- Don't ask for the recognisable style of a living artist or another brand's logo.\n- Check the tool's commercial use terms before delivering to the client, and keep the prompt for every image you deliver.\n\n### Discovery: AI video and audio\nThere are already tools that animate an image, generate a video from text or create a voice. Many are paid and use a lot of data. The same rules apply: never a real person's voice or face without their written consent, always a note that they were generated.\n\n### CRIA Moment\nWrite a CRIA request for a scene for your brand, generate 3 versions, note the flaws in each and write the corrected request. Keep all three requests: they're part of your challenge.\n\n### Step by step on your phone\n**Generating and correcting an image in a free AI assistant**\n1. Open the assistant and check in the terms whether image generation is free and whether commercial use is allowed.\n2. Write the full CRIA request in a single message.\n3. Look at the image full size: hands, edges, lettering, objects.\n4. Reply with a precise correction: “keep everything, but remove the lettering from the tablecloth”.\n5. Save the image and copy the request into a note with the date.\n\n**Composing in Canva**\n1. Place the generated scene as the background.\n2. Add the real, already cut-out photo of the product on top.\n3. Add a soft shadow and adjust the size without distorting the product.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nFictional, illustrative situations and figures."
+  },
+  {
+    "slug": "storytelling-e-campanhas-criativas",
+    "title": "Storytelling and creative campaigns",
+    "hook": "Five nice posts don't make a campaign. One strong idea does. Today you'll learn to go from a brief to a concept, and from a concept to several pieces that tell the same story and that everyone can read.",
+    "competency": "Build a consistent, accessible campaign in several formats",
+    "objectives": [
+      "Go from a brief to a creative concept in one sentence",
+      "Tell a story in 5 images",
+      "Adapt a piece into several formats without losing consistency",
+      "Make the pieces accessible: contrast, text size, alt text and subtitles",
+      "Present the campaign to the client on one page"
+    ],
+    "process": "Brief → Concepts → Choice → Story in 5 images → Master piece → Adaptations → Accessibility → Presentation",
+    "deliverable": "Multi-format campaign",
+    "sequences": [
+      {
+        "title": "7.1 From brief to concept",
+        "description": "Gabriela receives the brief from Associação Juventude Ativa for a school supplies collection campaign. She explains the difference between a theme, a concept and a slogan. CRIA Moment: generating 5 concepts, choosing one with the brief and adapting it.",
+        "durationSec": 210
+      },
+      {
+        "title": "7.2 The story in 5 images",
+        "description": "Situation, problem, change, result, invitation: the structure applied to the association's campaign and to a party campaign for Mana Teresa.",
+        "durationSec": 150
+      },
+      {
+        "title": "7.3 Adaptations and consistency",
+        "description": "The master piece and its adaptations as a post, a status, an A4 poster and a horizontal banner: what stays the same and what changes. Before/after comparison on a generic phone.",
+        "durationSec": 150
+      },
+      {
+        "title": "7.4 Accessibility and presentation",
+        "description": "Contrast, text size, colour that doesn't say everything on its own, alt text and subtitles. Gabriela presents the campaign on one page. Mission: your multi-format campaign.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### From brief to concept\nA campaign is a set of pieces that tell the same idea over a set period, for one goal. Three words people mix up:\n- **Theme**: the subject. “School supplies.”\n- **Concept**: the creative idea that gives the theme a twist. “Every exercise book is a whole year of future.”\n- **Slogan**: the short line that sums up the concept on the pieces. “One book, one future.”\n\nA good concept answers the brief (audience, goal, message), is easy to explain in one sentence and can produce lots of different pieces. Test it like this: can you already picture 5 different images from it? If not, look for another one.\n\n### The story in 5 images\nA simple structure that works in a carousel, a series of statuses or a video:\n1. **Situation**: who the character is and where they are.\n2. **Problem**: what they're missing or what worries them.\n3. **Change**: what happens (the brand's action, the community's help).\n4. **Result**: what the situation looks like afterwards.\n5. **Invitation**: what the audience can do now.\n\nFictional example for Associação Juventude Ativa: an empty school bag on a desk; a supplies list with nothing ticked off; volunteers' hands filling boxes; the same bag, full; “Drop off your exercise book at the collection point, Saturday, 9am to 12pm.”\n\n### Master piece and adaptations\nThe **master piece** is the campaign's main piece, where you set the concept, the key image, the slogan and the composition. The **adaptations** are its versions in other formats.\n\n| Always stays the same | Changes with each format |\n|---|---|\n| Concept and slogan | Composition and position of elements |\n| Brand palette and fonts | Amount of text |\n| Key image or character | Size of elements |\n| Logo and call to action | Image crop |\n\nUsual formats: square or portrait post, status (9:16), A4 poster to put up, horizontal banner for a cover or a screen. Don't just stretch the piece: recompose it for each format.\n\n### Accessibility\nAn accessible piece can be read by as many people as possible, including people who can't see well, who read slowly or who watch with the sound off.\n- Enough **contrast** between text and background (module 2).\n- **Text size**: on a 1080 px post, nothing below about 28 px; the essentials much bigger.\n- **Colour doesn't say everything on its own**: if “green = available”, write the word as well.\n- **Alt text**: a short description of the image, read aloud by screen readers. Say what the image shows and why it's there, in 1 or 2 sentences, without starting with “image of”.\n- **Subtitles** on every video.\n- **Plain language**: short sentences, everyday words.\n\nAlt text example: “Blue school bag, full of exercise books and pencils, on a classroom desk. Above it, the text: One book, one future.”\n\n### Presenting the campaign\nOne page is enough: the goal and audience, the concept in one sentence, the story in 5 images, the pieces in each format, the posting schedule and what you need the client to approve. Explain your choices with the brief, not with your own taste.\n\n### People and minors\nChildren often appear in community campaigns. Without written consent from their parents, don't show them: use illustrations, objects, the hands of adult volunteers who have given consent, or shots where nobody can be recognised and that the family has agreed to.\n\n### CRIA Moment\nGive the AI the brief and ask for 5 different concepts, each with a concept sentence, a slogan and 3 image ideas. Choose one with the help of the brief and ask it for adaptations in 3 formats. Correct anything that sounds false or exaggerated.\n\n### Step by step on your phone\n**Adapting a piece in Canva**\n1. Finish the master piece and make a copy of the design.\n2. In the copy, change the dimensions to the new format; if your free version can't resize, create a new design and copy the elements over.\n3. Recompose: move the heading, crop the image, cut down the text.\n4. Repeat for each format and place all the pieces side by side to check consistency.\n\n**Writing alt text**\n1. When you post an image, look in the advanced options for the alt text field.\n2. Write the short description and check that it doesn't just repeat the caption.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nFictional, illustrative situations and figures."
+  },
+  {
+    "slug": "portefolio-clientes-e-negocio-criativo",
+    "title": "Portfolio, clients and creative business",
+    "hook": "Clients don't buy your talent. They buy what they can see you've already done. Today you'll learn to show your work, work out a fair price, manage revisions and deliver the right files with the rights explained.",
+    "competency": "Present, quote, manage revisions and deliver",
+    "objectives": [
+      "Know the services a beginner creator can sell, and to whom",
+      "Put together a portfolio of 6 to 10 pieces of work presented as case studies",
+      "Work out the price with the portal's calculator, based on real time and costs",
+      "Write a proposal with the revision rules and deadlines",
+      "Deliver the right files and explain the usage rights to the client"
+    ],
+    "process": "Services → Portfolio → First contact → Brief → Price → Proposal → Revisions → Delivery and rights",
+    "deliverable": "Business pack",
+    "sequences": [
+      {
+        "title": "8.1 What to sell and to whom",
+        "description": "Gabriela presents the services within a beginner's reach (simple identity, posters, menus, product photography, portraits, promotional video, digital invitations, presentations) and the possible clients near you.",
+        "durationSec": 150
+      },
+      {
+        "title": "8.2 The portfolio",
+        "description": "Choosing your best work, presenting it as case studies and asking permission to show it. Extra case: the Kiala Fotografia portfolio. CRIA Moment: writing the portfolio introduction and a personalised proposal for 2 clients.",
+        "durationSec": 240
+      },
+      {
+        "title": "8.3 Price, proposal and revisions",
+        "description": "Working out the price with the portal's calculator, writing the proposal and setting the number of included revisions, with fictional figures.",
+        "durationSec": 180
+      },
+      {
+        "title": "8.4 Delivery and usage rights",
+        "description": "The delivery folder, file names, formats for each use and what the client can and can't do with them. Mission: your business pack.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### What to sell and to whom\nWith what you've learned on this track, you can offer simple, useful services:\n- simple visual identity (logo, palette, mini brand guide);\n- posters, menus, one-page catalogues;\n- product or food photography;\n- professional portraits;\n- short promotional video;\n- digital invitations (weddings, birthdays, events);\n- presentations.\n\nYour first clients are often close by: neighbourhood businesses, associations, churches, schools, people organising parties. Sell a result (“a clear menu customers can read in 10 seconds”), not just hours of work.\n\n### The portfolio\nThe portfolio is proof of what you can do. Simple rules:\n- **6 to 10 pieces of work**, the best ones, not all of them.\n- Each piece presented as a **case study**: the client (or “fictional case”), the request, what you did and why, the final image and, where it makes sense, the before and after.\n- Exercises done with the portal's fictional businesses are labelled as **training exercises**.\n- To show work for a real client, ask their permission. Never make up results (“sales doubled”) that you can't prove.\n- Light format: a PDF of a few pages or a well-organised shared folder that opens on a phone.\n\n### The price\nThe price always starts from your real time and costs. Use the portal's price calculator, which applies the margin on the price:\n\n**Price = (hours × hourly rate + costs) ÷ (1 − margin)**\n\n| Assumption (fictional figures) | Simple visual identity |\n|---|---|\n| Hours (brief, creation, revisions, delivery) | 12 h |\n| Hourly rate | 2,500 Kz |\n| Costs (mobile data, transport) | 6,000 Kz |\n| Margin on price | 25% |\n| Calculated price | (12 × 2,500 + 6,000) ÷ (1 − 0.25) = 36,000 ÷ 0.75 = 48,000 Kz |\n\nFictional figures, not market prices. Count every hour: meetings, travel, revisions and preparing files are work too.\n\n### The proposal and revisions\nThe proposal fits on one page: what the client asked for, what you'll deliver (a precise list), the deadline, the price, the payment terms (for example, part up front and the rest on delivery), the number of included revisions and what isn't included.\n\nA **revision** is a round of corrections requested by the client. Put in writing how many are included (for example, 2) and that a complete change of direction, after the brief has been approved, is quoted separately. Gather the corrections into a single message for each round, so you're not working in bits and pieces.\n\n### Delivery and usage rights\nDeliver an organised folder, with clear file names:\n- **Logo**: PNG with transparency, JPG, PDF and SVG if your tool allows it, in each version.\n- **Graphic pieces**: PNG or JPG for screen, PDF for print.\n- **Photos**: high-resolution JPG.\n- **Video**: MP4 at 1080p.\n- **Brand guide** and the list of fonts with a link to their licence.\n\n**Usage rights** say what the client can do with the files: use them on social media, print them, put them on the shopfront, and for how long. Write them in the summary of the agreement. Also explain that fonts, music and stock images follow their own licences, and that AI-generated images depend on the tool's terms. Ask whether you can show the work in your portfolio.\n\n### CRIA Moment\nGive the AI your notes on 2 different clients (for example, a salon and a services company) and your standard proposal. Ask for a 5-line introduction to your portfolio and a personalised version of the proposal for each client. Check that nothing has been made up about the clients or your work.\n\n### Step by step on your phone\n**Organising the delivery folder in a cloud storage service**\n1. Create a folder with the client's name and subfolders: 01 Logo, 02 Graphics, 03 Photos, 04 Video, 05 Guide and licences.\n2. Use clear names: “FrioCerto_logo_main_transparent.png”.\n3. Share the folder with the client as view-only.\n4. Send the delivery list and the usage rights summary with the folder.\n\n**Working out the price**\n1. Open the portal's price calculator.\n2. Enter the hours, hourly rate, costs and margin, and change one assumption at a time.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nFictional, illustrative situations and figures. No income is promised."
+  }
+]

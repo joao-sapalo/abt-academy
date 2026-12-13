@@ -47,6 +47,13 @@ export async function getT(locale?: Locale) {
 }
 export type T = Awaited<ReturnType<typeof getT>>;
 
+/** Rótulo traduzido de um valor guardado em português (categoria, tipo de exercício); o próprio valor se não houver tradução. */
+export function labelOf(t: T, prefix: string, value: string) {
+  const k = `${prefix}.${value}`;
+  const r = t(k);
+  return r === k ? value : r;
+}
+
 /** Título da página (separador do navegador) na língua escolhida: export const generateMetadata = pageMetadata('meta.x'). */
 export function pageMetadata(key: string, extra: Metadata = {}) {
   return async (): Promise<Metadata> => ({ ...extra, title: (await getT())(key) });

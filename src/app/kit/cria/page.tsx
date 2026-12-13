@@ -5,7 +5,7 @@ import { CriaBuilder } from '@/components/client/cria';
 import { Icon } from '@/components/ui';
 
 export const generateMetadata = pageMetadata('meta.cria');
-const KEYS = ['C', 'Cq', 'R', 'Rq', 'I', 'Iq', 'A', 'Aq', 'opts', 'optAsk', 'optDoubt', 'optTable', 'optLang', 'preview', 'copy', 'save', 'saved', 'empty', 'titleField'];
+const KEYS = ['C', 'Cq', 'R', 'Rq', 'I', 'Iq', 'A', 'Aq', 'opts', 'optAsk', 'optDoubt', 'optTable', 'optLang', 'preview', 'copy', 'save', 'saved', 'empty', 'titleField', 'optAskText', 'optDoubtText', 'optTableText', 'optLangText', 'verifyLine'];
 export default async function Page() {
   await requireUser();
   const t = await getT();

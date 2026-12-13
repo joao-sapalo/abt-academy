@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { db } from '@/lib/db';
 import { requireUser } from '@/lib/auth';
-import { getT, getLocale } from '@/lib/i18n';
+import { getT, getLocale, labelOf } from '@/lib/i18n';
 import { tr } from '@/lib/content';
 import { savePrompt, deletePrompt, adoptStarter } from '@/app/actions/kit';
 import { CopyButton } from '@/components/client/kit';
@@ -26,8 +26,8 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ c
         <span className="flex-1 font-extrabold">{t('cria.open')}</span><Icon name="arrow" />
       </Link>
       <div className="mt-4 flex flex-wrap gap-2">
-        <Link href="/kit/prompts" className={`rounded-full px-3 py-1.5 text-sm font-bold ${!sp.cat ? 'bg-noite text-areia' : 'bg-white border border-filete'}`}>Todos</Link>
-        {CATS.map((c) => <Link key={c} href={`/kit/prompts?cat=${encodeURIComponent(c)}`} className={`rounded-full px-3 py-1.5 text-sm font-bold ${sp.cat === c ? 'bg-noite text-areia' : 'border border-filete bg-white'}`}>{c}</Link>)}
+        <Link href="/kit/prompts" className={`rounded-full px-3 py-1.5 text-sm font-bold ${!sp.cat ? 'bg-noite text-areia' : 'bg-white border border-filete'}`}>{t('kit.all')}</Link>
+        {CATS.map((c) => <Link key={c} href={`/kit/prompts?cat=${encodeURIComponent(c)}`} className={`rounded-full px-3 py-1.5 text-sm font-bold ${sp.cat === c ? 'bg-noite text-areia' : 'border border-filete bg-white'}`}>{labelOf(t, 'promptCat', c)}</Link>)}
       </div>
 
       <form action={savePrompt} className="card mt-6 space-y-3 p-5">
@@ -35,7 +35,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ c
         <input type="hidden" name="id" value={editing?.id ?? ''} />
         <div className="grid gap-3 sm:grid-cols-[1fr_200px]">
           <input className="field" name="title" placeholder={t('kit.titleField')} defaultValue={editing?.title} />
-          <select className="field" name="category" defaultValue={editing?.category ?? 'Estudo'}>{CATS.map((c) => <option key={c}>{c}</option>)}</select>
+          <select className="field" name="category" defaultValue={editing?.category ?? 'Estudo'}>{CATS.map((c) => <option key={c} value={c}>{labelOf(t, 'promptCat', c)}</option>)}</select>
         </div>
         <textarea className="field min-h-[120px]" name="text" placeholder={t('kit.textField')} defaultValue={editing?.text} required />
         <button className="btn-primary btn-sm">{t('kit.save')}</button>
@@ -44,7 +44,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ c
       <ul className="mt-6 space-y-3">
         {mine.map((p) => (
           <li key={p.id} className="card p-5">
-            <div className="flex items-start justify-between gap-3"><p className="font-extrabold">{p.title}</p><Bandeau tone="filete">{p.category}</Bandeau></div>
+            <div className="flex items-start justify-between gap-3"><p className="font-extrabold">{p.title}</p><Bandeau tone="filete">{labelOf(t, 'promptCat', p.category)}</Bandeau></div>
             <p className="mt-2 whitespace-pre-line text-[15px]">{p.text}</p>
             <div className="mt-3 flex flex-wrap gap-2">
               <CopyButton text={p.text} labels={L} />
@@ -60,7 +60,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ c
       <ul className="space-y-3">
         {starters.map((s) => (
           <li key={s.id} className="card p-5">
-            <div className="flex items-start justify-between gap-3"><p className="font-extrabold">{tr(s.title, locale)}</p><Bandeau tone="filete">{s.category}</Bandeau></div>
+            <div className="flex items-start justify-between gap-3"><p className="font-extrabold">{tr(s.title, locale)}</p><Bandeau tone="filete">{labelOf(t, 'promptCat', s.category)}</Bandeau></div>
             <p className="mt-2 whitespace-pre-line text-[15px] text-ardosia">{tr(s.text, locale)}</p>
             <div className="mt-3 flex gap-2">
               <CopyButton text={tr(s.text, locale)} labels={L} />

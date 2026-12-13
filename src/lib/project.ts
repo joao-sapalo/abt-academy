@@ -1,5 +1,7 @@
 import { REDES_PROJECT } from './project-redes';
 import { DESIGN_PROJECT } from './project-design';
+import projectFr from './i18n-content/fr/project.json';
+import projectEn from './i18n-content/en/project.json';
 
 export const ORIENTATIONS = ['EDUCACAO', 'EMPREGO', 'PRODUTIVIDADE', 'EMPREENDEDORISMO', 'IMPACTO_SOCIAL'] as const;
 export const NEXT_STEPS = ['EMPREGO', 'INDEPENDENTE', 'PROJETO', 'FORMACAO', 'DESAFIO'] as const; // 'MISSAO' (ABT Studio) retirado até decisão
@@ -29,6 +31,17 @@ export type ProjectSpec = {
   rubric: readonly { key: string; max: number; label: string; check: string }[];
 };
 const IA_PROJECT: ProjectSpec = { orientations: ORIENTATIONS.map((key) => ({ key })), fields: PROJECT_FIELDS, rubric: RUBRIC };
-/** Projeto final de cada percurso: orientações, campos a entregar e grelha de avaliação. */
 const SPECS: Record<string, ProjectSpec> = { 'gestor-de-redes-sociais': REDES_PROJECT, 'design-e-conteudo': DESIGN_PROJECT };
-export const projectSpec = (slug: string): ProjectSpec => SPECS[slug] ?? IA_PROJECT;
+
+// Traduções (mesma estrutura, verificada por npm run i18n:check): src/lib/i18n-content/<língua>/project.json
+type Tr = { ia: Pick<ProjectSpec, 'fields' | 'rubric'>; redes: ProjectSpec; design: ProjectSpec };
+const TR: Record<string, Tr> = { fr: projectFr as Tr, en: projectEn as Tr };
+const TR_KEY: Record<string, 'redes' | 'design'> = { 'gestor-de-redes-sociais': 'redes', 'design-e-conteudo': 'design' };
+
+/** Projeto final de cada percurso (orientações, campos a entregar, grelha de avaliação), na língua pedida. As chaves e os pontos são iguais em todas as línguas. */
+export function projectSpec(slug: string, locale = 'pt'): ProjectSpec {
+  const tr = TR[locale];
+  if (!tr) return SPECS[slug] ?? IA_PROJECT;
+  const k = TR_KEY[slug];
+  return k ? tr[k] : { ...IA_PROJECT, ...tr.ia };
+}

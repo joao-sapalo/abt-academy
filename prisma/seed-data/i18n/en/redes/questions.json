@@ -1,0 +1,1662 @@
+[
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Mana Teresa posts photos of her cakes every day, but almost nobody orders. She hired you yesterday. What is your first step?",
+    "options": [
+      "Start posting twice a day",
+      "Launch a 30 % discount straight away to attract customers",
+      "Do the brief with her and audit the page before changing anything",
+      "Open a TikTok account and post the same photos there"
+    ],
+    "correct": 2,
+    "explanation": "Posting more of the same won't fix a problem you don't understand yet. First you ask and diagnose, then you decide."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "An uncle asks you: “So what does a social media manager actually do?” Which answer is the most accurate?",
+    "options": [
+      "They help the business get seen, get contacts and sell, and they measure what works",
+      "They post nice photos whenever the owner asks",
+      "They guarantee a fixed number of sales per month",
+      "They answer messages instead of the owner, nothing more"
+    ],
+    "correct": 0,
+    "explanation": "The manager is a sales partner: they work on visibility, contacts and measurement. They can't guarantee sales, because they don't control everything."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "In the brief with the owner of Pano e Estilo, which question is most useful before you post anything?",
+    "options": [
+      "“What colour do you want the posts to be?”",
+      "“How many followers does the competing shop have?”",
+      "“Can you send me the Instagram password so I can get started?”",
+      "“Which items do you most want to sell this month, and who usually buys them?”"
+    ],
+    "correct": 3,
+    "explanation": "The brief is for finding out what to sell and to whom. You never ask for the password: the owner adds you as a collaborator."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "Mr Bento, from Sabores do Kwanza, tells you in the brief: “I want to be seen more.” What is the best question to ask next?",
+    "options": [
+      "“On which networks do you want to be seen?”",
+      "“And when people see you, what do you want them to do: book, order, come for lunch?”",
+      "“How much do you want to spend on advertising?”",
+      "“Do you prefer videos or photos?”"
+    ],
+    "correct": 1,
+    "explanation": "“Being seen” is not a goal. The right question links visibility to an action that brings sales."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "You open the Pano e Estilo page as a customer seeing it for the first time. Bio: “Welcome to our page ❤️”. No address, no number, nice photos. What is the weakest point?",
+    "options": [
+      "The photos should have more filters",
+      "The bio is missing an emoji",
+      "In 30 seconds the visitor doesn't know what the shop sells, where it is or how to contact it",
+      "The bio should be in English to look more modern"
+    ],
+    "correct": 2,
+    "explanation": "Anyone who lands on the page must understand in seconds what, where and how to get in touch. Without that, good photos don't sell."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "In the audit of Doces da Mana Teresa, the last 9 posts are: 6 motivational quotes, 1 meme and 2 photos of cakes with no price. Which point on the checklist is weakest?",
+    "options": [
+      "The link between the content and the offer: products, prices and how to order",
+      "The profile photo",
+      "The page name",
+      "The number of hashtags"
+    ],
+    "correct": 0,
+    "explanation": "A sales page that hardly shows the products or prices gives people no reason to order."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "The Salão Bela Trança page had 12 posts in the first week of the month and none in the following 3 weeks. What do you note on the audit checklist?",
+    "options": [
+      "Good consistency: 12 posts in a month is a lot",
+      "Poor consistency: posts bunched together, then 3 weeks of silence",
+      "Nothing, consistency doesn't count",
+      "Poor visual quality"
+    ],
+    "correct": 1,
+    "explanation": "Consistency means posting at a steady pace. Lots of posts followed by silence counts as inconsistency."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "What is the analysis of 3 competitors for in the diagnosis?",
+    "options": [
+      "Copying the posts that get the most likes",
+      "Showing the client that the competitors are worse",
+      "Choosing which competitor to criticise in the comments",
+      "Seeing what customers already find at other businesses and where your client can stand out"
+    ],
+    "correct": 3,
+    "explanation": "Analysing the competition means learning and finding a difference, not copying or attacking."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "In the competitor analysis for Mana Teresa: bakery A has 5 000 followers and almost no comments; B has 900 followers and each post gets about 15 comments asking for prices. What do you conclude?",
+    "options": [
+      "A definitely sells more, because it has more followers",
+      "B has a more interested community; the number of followers alone doesn't show interest",
+      "They both sell the same",
+      "B should buy followers to catch up with A"
+    ],
+    "correct": 1,
+    "explanation": "Comments asking for prices are signs of interest. Followers alone don't tell you who buys."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "In the CRIA Moment, the AI named “uses few hashtags” as a page's weak point. But your checklist shows the page has no contact number. What do you do?",
+    "options": [
+      "You follow the AI, because it has analysed more pages than you",
+      "You give both points the same priority",
+      "You check the AI against the checklist and prioritise the missing contact",
+      "You delete the checklist and ask the AI for another analysis"
+    ],
+    "correct": 2,
+    "explanation": "The AI gives hypotheses. The checklist and your own eye decide: without a contact, no customer can order."
+  },
+  {
+    "module": 1,
+    "type": "single",
+    "prompt": "The audit of Doces da Mana Teresa shows: no WhatsApp number in the bio, slightly dark photos, no highlights, 3 posts a week. What is the first recommendation?",
+    "options": [
+      "Put the WhatsApp number and how to order in the bio",
+      "Buy a phone with a better camera",
+      "Create 10 highlights",
+      "Move to 7 posts a week"
+    ],
+    "correct": 0,
+    "explanation": "You start with what blocks the sale. Without a contact, more posts or better photos won't bring orders."
+  },
+  {
+    "module": 1,
+    "type": "multi",
+    "prompt": "What information should you collect in the brief with a new client? Select all the correct answers.",
+    "options": [
+      "The products or services they most want to sell",
+      "Who the current customers are and where they are",
+      "The account passwords, to save time",
+      "What the business has already tried on social media, and the result"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "The brief brings together the offer, the customers and the history. The password never goes into the brief: you ask for collaborator access."
+  },
+  {
+    "module": 1,
+    "type": "multi",
+    "prompt": "In the Pano e Estilo audit, which signs show the page isn't selling? Select all the correct answers.",
+    "options": [
+      "The posts don't give the price or how to order",
+      "The last post is 2 months old",
+      "The clothes are shown being worn, in good light",
+      "There are questions in the comments that have gone unanswered for a week"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "With no price, no activity and no replies, the customer gives up. Clothes worn in good light are a strong point."
+  },
+  {
+    "module": 1,
+    "type": "order",
+    "prompt": "Put the steps for diagnosing a new client in order.",
+    "options": [
+      "Do the brief with the owner",
+      "Look at the page as a customer seeing it for the first time",
+      "Fill in the 10-point audit checklist",
+      "Analyse 3 competitors",
+      "Choose 3 priority recommendations",
+      "Present the report to the client"
+    ],
+    "correct": null,
+    "explanation": "First listen, then observe and measure with the checklist, compare, decide on priorities and only at the end present."
+  },
+  {
+    "module": 1,
+    "type": "order",
+    "prompt": "Put the brief conversation with Dona Esperança, from Salão Bela Trança, in order.",
+    "options": [
+      "Introduce yourself and explain what the conversation is for",
+      "Ask what services she offers and to which customers",
+      "Ask about the goal: how many bookings she wants and by when",
+      "Ask what she has already tried on social media and what worked",
+      "Sum up what you understood and confirm it with her"
+    ],
+    "correct": null,
+    "explanation": "You start by building trust, then gather the facts, and finish by confirming what you understood."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Mana Teresa says: “I want more followers.” What is the best way to turn this wish into a goal?",
+    "options": [
+      "“Get 10 000 followers”",
+      "“Be the most famous bakery in Luanda”",
+      "“Post every day”",
+      "“Get 10 orders a week through WhatsApp within 2 months”"
+    ],
+    "correct": 3,
+    "explanation": "A useful goal measures sales or contacts and has a deadline. Followers don't pay the rent."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Salão Bela Trança is full on Saturdays and empty on Tuesdays and Wednesdays. Which communication goal is linked to this sales goal?",
+    "options": [
+      "Get more likes on the Saturday photos",
+      "Get 15 booking requests a week for Tuesday and Wednesday",
+      "Post 3 trend videos a week",
+      "Change the salon's logo"
+    ],
+    "correct": 1,
+    "explanation": "The communication goal serves the sales goal: filling the empty days, measured in booking requests."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Which of these descriptions is a useful persona for Doces da Mana Teresa?",
+    "options": [
+      "“Women aged 18 to 65”",
+      "“Everyone who likes sweets”",
+      "“Joana, 32, mother of 2, works until 6 pm, orders birthday cakes through WhatsApp and wants home delivery”",
+      "“Customers with money”"
+    ],
+    "correct": 2,
+    "explanation": "A persona describes a real-seeming person: routine, need and way of buying. It helps you choose what to say and when."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "What is the best one-sentence promise for Sabores do Kwanza?",
+    "options": [
+      "“Home-style Angolan lunch served in 15 minutes, close to your work.”",
+      "“The best restaurant in the world.”",
+      "“Good food.”",
+      "“Promotions every day, for ever.”"
+    ],
+    "correct": 0,
+    "explanation": "The promise says what the customer gets, and it's something the restaurant can deliver."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Which set of pillars is most balanced for Doces da Mana Teresa?",
+    "options": [
+      "Promotion, promotion, discount and promotion",
+      "Motivational quotes, memes, news and football",
+      "Cake photos, cake photos and cake photos",
+      "Cakes with prices, behind the scenes in the kitchen, real customer reviews and party tips"
+    ],
+    "correct": 3,
+    "explanation": "The pillars mix selling, showing, building trust and being useful. Only promotions gets tiring; topics unrelated to the business don't sell."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Two 30-second videos by Mana Teresa. On A, people stay for 4 seconds on average; on B, 18 seconds. What is most likely?",
+    "options": [
+      "A gets shown to more people, because it's quicker to watch",
+      "B gets shown to more people, because it holds attention for longer",
+      "Both get shown the same way",
+      "A gets shown to more people, if it has more hashtags"
+    ],
+    "correct": 1,
+    "explanation": "Social networks tend to show more of the content that keeps people watching. Retention and watch time are strong signals."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "The post “5 cake ideas for your child's party” got few likes, but lots of saves. How do you read this?",
+    "options": [
+      "It failed, because it got few likes",
+      "People didn't understand the post",
+      "It's useful content people want to come back to: a good sign, worth repeating",
+      "Saves are worth nothing"
+    ],
+    "correct": 2,
+    "explanation": "Saving means “this will come in handy”. It's a sign of value, often stronger than a like."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Which caption helps Salão Bela Trança most to be found by people looking for the service?",
+    "options": [
+      "“Gorgeous ✨✨✨”",
+      "“Braids with extensions in Cazenga. Book on WhatsApp.”",
+      "“Just look at this!!!”",
+      "“Another day at work.”"
+    ],
+    "correct": 1,
+    "explanation": "Keywords (the service and the place) help search, and help the networks understand what the content is about."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "A customer watches a video by Mana Teresa, visits the profile, reads good reviews… but finds no way to contact her. At which stage of the customer journey is she lost?",
+    "options": [
+      "Visibility",
+      "Interest",
+      "Contact",
+      "Loyalty"
+    ],
+    "correct": 2,
+    "explanation": "She has already seen, become interested and trusted. She got stuck at contact: the number or the message button is missing."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Mana Teresa's page gets lots of messages, but several customers complain that cakes arrived 2 hours late, and orders are dropping. What do you do?",
+    "options": [
+      "You post more to make up for it",
+      "You delete the negative comments",
+      "You promise delivery within 1 hour in the next posts",
+      "You show Mana Teresa that the problem is the delivery, which is up to her, and adjust the communication while she sorts it out"
+    ],
+    "correct": 3,
+    "explanation": "The manager doesn't control delivery. Say honestly what depends on the client and never promise what the business can't deliver."
+  },
+  {
+    "module": 2,
+    "type": "single",
+    "prompt": "Which action belongs to the loyalty stage for Doces da Mana Teresa?",
+    "options": [
+      "A video for people who don't know the bakery yet",
+      "A message to people who ordered a month ago, with the month's new item and a request for feedback",
+      "Putting the WhatsApp number in the bio",
+      "Posting the price of each cake"
+    ],
+    "correct": 1,
+    "explanation": "Building loyalty means getting people who have already bought to come back and recommend you."
+  },
+  {
+    "module": 2,
+    "type": "multi",
+    "prompt": "Which signals help content get shown to more people? Select all the correct answers.",
+    "options": [
+      "People watching the video to the end",
+      "Shares with friends",
+      "Likes bought from a services page",
+      "Posts saved to look at later",
+      "Reposting the same video 5 times on the same day"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Retention, shares and saves show real interest. Bought likes and repeats don't bring customers and can harm the account."
+  },
+  {
+    "module": 2,
+    "type": "multi",
+    "prompt": "In the case of Doces da Mana Teresa, what depends on the social media manager? Select all the correct answers.",
+    "options": [
+      "How regularly posts go out",
+      "The price of the cakes",
+      "How clear the bio and contact details are",
+      "The delivery time",
+      "The quality of the cake batter"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "The manager controls the communication. Price, quality and delivery depend on the business: the strategy says so clearly."
+  },
+  {
+    "module": 2,
+    "type": "order",
+    "prompt": "Put the stages of the customer journey for Doces da Mana Teresa in order.",
+    "options": [
+      "Visibility: a mother sees a video of a birthday cake",
+      "Interest: she opens the profile and sees the cakes and prices",
+      "Trust: she reads real reviews from other customers",
+      "Contact: she sends a WhatsApp message",
+      "Sale: she orders the cake for Saturday",
+      "Loyalty: she comes back for the next birthday and recommends the bakery to a friend"
+    ],
+    "correct": null,
+    "explanation": "See, get interested, trust, get in touch, buy and come back: each stage needs different content and actions."
+  },
+  {
+    "module": 2,
+    "type": "order",
+    "prompt": "Put the steps for building the Sabores do Kwanza strategy in order.",
+    "options": [
+      "Listen to the owner's wish: “I want more customers”",
+      "Set the sales goal: 20 more lunches a day on weekdays",
+      "Link a communication goal to it: messages and bookings per week",
+      "Choose the audience and write the promise",
+      "Define the content pillars"
+    ],
+    "correct": null,
+    "explanation": "From the wish to the sales goal, from the goal to the audience and the promise, and only then the content."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Frio Certo services air conditioning for offices, shops and clinics. Apart from WhatsApp Business, which network makes most sense to work on first?",
+    "options": [
+      "TikTok, to follow every trend",
+      "None: businesses don't use social media",
+      "All of them at once, to be everywhere",
+      "LinkedIn, where company managers and decision-makers are"
+    ],
+    "correct": 3,
+    "explanation": "You choose channels by audience. For business-to-business services, LinkedIn reaches the people who decide."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Mana Teresa's customers are mostly mothers who order through WhatsApp. She only has 3 hours a week for social media. Which choice of channels is most realistic?",
+    "options": [
+      "WhatsApp Business and one network where her customers already are",
+      "Facebook, Instagram, TikTok and LinkedIn, every day",
+      "LinkedIn only",
+      "No networks, just posters"
+    ],
+    "correct": 0,
+    "explanation": "A few channels done well are worth more than many abandoned ones. You choose by audience and resources."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Which bio sells best for Sabores do Kwanza?",
+    "options": [
+      "“We love food ❤️❤️❤️”",
+      "“Welcome!”",
+      "“Home-style Angolan food in Talatona 🍲 Dish of the day at lunchtime · Grills at the weekend · Bookings and takeaway orders on WhatsApp”",
+      "“We follow everyone back”"
+    ],
+    "correct": 2,
+    "explanation": "A bio that sells says what, when and how to order."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "What is the best welcome message on the Doces da Mana Teresa WhatsApp Business account?",
+    "options": [
+      "“Hi! Thanks for getting in touch 😊 Have a look at our catalogue with cakes and prices. To order, tell us the cake, the day and the delivery area.”",
+      "“Hi.”",
+      "“We're busy, come back later.”",
+      "“Buy now! Special offer! Last cakes!”"
+    ],
+    "correct": 0,
+    "explanation": "The welcome message greets people, shows the way (the catalogue) and says what information to send to order."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "What are quick replies in WhatsApp Business for?",
+    "options": [
+      "Replying without reading the customer's message",
+      "Sending promotions to all contacts",
+      "Replacing the owner in every conversation",
+      "Answering frequent questions quickly and consistently, adjusting for each case"
+    ],
+    "correct": 3,
+    "explanation": "Price, delivery, location: quick replies save time. You always read the question and personalise."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Mana Teresa uses the labels “New contact”, “Order confirmed”, “Paid” and “Delivered”. What are they for?",
+    "options": [
+      "Decorating the chat",
+      "Seeing at a glance where each order stands",
+      "Letting customers know what she thinks of them",
+      "Blocking customers"
+    ],
+    "correct": 1,
+    "explanation": "Labels organise the follow-up: you know who still has to pay or receive their order without rereading everything."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Which item in the Pano e Estilo catalogue is the most complete?",
+    "options": [
+      "A photo of a dress, nothing else",
+      "“Dress” and the price",
+      "A real photo of the dress, name, price, sizes available and delivery time",
+      "A photo of an international model taken from the internet"
+    ],
+    "correct": 2,
+    "explanation": "A good item answers questions before they are asked. The photo must be of the real product."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Mr Adão, owner of Frio Certo, says: “Here, this is the page password, it's easier this way.” What do you do?",
+    "options": [
+      "You thank him and explain that it's safer for him to add you as a collaborator, with your own access",
+      "You accept and save the password in a note on your phone",
+      "You accept and change the password to one only you know",
+      "You accept and share the password with your colleague"
+    ],
+    "correct": 0,
+    "explanation": "When the platform lets you give someone collaborator access, you never ask for or keep the client's password."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Salão Bela Trança gets a message: “Your page will be deactivated in 24 h. Confirm your details at this link.” The link is not from an official address. What do you do?",
+    "options": [
+      "You click to see what it's about",
+      "You reply with the email and password to sort it out quickly",
+      "You forward it to customers as a warning",
+      "You don't click, you check directly in the official app for any alert, and you report the message"
+    ],
+    "correct": 3,
+    "explanation": "It's a typical phishing case: urgency and a strange link. You never enter details from a link you received."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "Why turn on two-step verification on all of a client's accounts?",
+    "options": [
+      "To post faster",
+      "So that someone who finds out the password can't get in without the second code",
+      "To get more reach",
+      "So you don't need a password"
+    ],
+    "correct": 1,
+    "explanation": "The second step protects the account even when the password has been stolen or guessed."
+  },
+  {
+    "module": 3,
+    "type": "single",
+    "prompt": "The contract with Pano e Estilo has ended. What is the professional thing to do?",
+    "options": [
+      "Keep the access, in case she needs you again",
+      "Delete the posts you made",
+      "Hand over the files, check the owner can log in on her own as admin and remove your access",
+      "Change the password so she has to pay you to get it back"
+    ],
+    "correct": 2,
+    "explanation": "At the end of the contract, everything goes back to the client: the files, control of the accounts, and your access is removed."
+  },
+  {
+    "module": 3,
+    "type": "multi",
+    "prompt": "Which measures belong on a client's security checklist? Select all the correct answers.",
+    "options": [
+      "Turn on two-step verification on all accounts",
+      "Use your personal account as the page's only admin",
+      "Keep the business owner as the main admin",
+      "Record who has access and in what role",
+      "Share the password in the team group chat"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "The owner stays in control, each person has their own access and everything is recorded. Shared passwords and a personal account as the only way in are risks."
+  },
+  {
+    "module": 3,
+    "type": "multi",
+    "prompt": "Which elements make up a profile that sells? Select all the correct answers.",
+    "options": [
+      "A recognisable name and a clear photo or logo",
+      "A bio saying what you sell, where and how to get in touch",
+      "A list of 30 hashtags in the bio",
+      "A direct contact, such as the WhatsApp number",
+      "Highlights with prices, deliveries and reviews"
+    ],
+    "correct": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explanation": "Name, photo, bio, contacts and highlights answer the questions of people who arrive. A list of hashtags in the bio just gets in the way of reading."
+  },
+  {
+    "module": 3,
+    "type": "order",
+    "prompt": "Put the steps for starting to manage the Kiala Fotografia page safely in order.",
+    "options": [
+      "Confirm that Kiala is the main admin",
+      "Kiala adds you as a collaborator, with your own access",
+      "Turn on two-step verification on your account",
+      "Record the access in the client management table",
+      "Start working on the page"
+    ],
+    "correct": null,
+    "explanation": "The owner keeps control, you come in with your own protected access, everything is recorded, and only then do you start work."
+  },
+  {
+    "module": 3,
+    "type": "order",
+    "prompt": "Put the steps for handing over access at the end of the contract with Pano e Estilo in order.",
+    "options": [
+      "Agree the end date with the owner",
+      "Hand over the files, the calendar and the last report",
+      "Check the owner can log in on her own as admin",
+      "Remove your collaborator access",
+      "Confirm in writing that the handover is done"
+    ],
+    "correct": null,
+    "explanation": "You only remove your access after checking that the owner controls everything. The written confirmation closes the contract."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "The Juventude Ativa association has 2 volunteers with 2 hours a week for social media. What posting pace do you suggest?",
+    "options": [
+      "2 posts a day",
+      "3 posts a week, always on the same days",
+      "Post only when there's time",
+      "10 videos a week"
+    ],
+    "correct": 1,
+    "explanation": "The right pace is one you can keep up. Consistency is worth more than volume."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Which columns make a 30-day calendar really useful?",
+    "options": [
+      "Just the date and the text",
+      "Date, expected number of likes and colour",
+      "Date, pillar, format, text, visual and approval status",
+      "Date and hashtags"
+    ],
+    "correct": 2,
+    "explanation": "The calendar links each post to a pillar and shows where it stands: to do, to approve, approved, scheduled."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "The tone of voice of Doces da Mana Teresa is warm, friendly and simple. Which text fits this tone?",
+    "options": [
+      "“Please be advised that we have cakes available for events. Contact us.”",
+      "“CAKES!!! BUY NOW!!!”",
+      "“Pastry product available subject to advance order.”",
+      "“Saturday is party day 🎂 The chocolate cake is coming out of the oven nice and warm. Have you picked yours yet?”"
+    ],
+    "correct": 3,
+    "explanation": "Friendly and warm: it speaks directly to you, uses everyday images and asks a question that invites a reply."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "The tone of Frio Certo, which works for businesses, is professional, clear and reliable. Which message fits this tone?",
+    "options": [
+      "“Quarterly preventive maintenance for offices: fewer breakdowns in the hot season. Quote requests by message.”",
+      "“Way too hot? Call us now 🔥🔥🔥”",
+      "“We're the biggest, nobody does it better!!!”",
+      "“Air conditioning. Yes.”"
+    ],
+    "correct": 0,
+    "explanation": "For businesses, the tone shows the benefit clearly and builds trust, without exaggeration."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "Why does a manager produce content in batches, in one morning, rather than one piece a day?",
+    "options": [
+      "To post everything on the same day",
+      "So the client doesn't need to approve it",
+      "To save time, stay consistent and not depend on each day's inspiration",
+      "Because the AI only works in the morning"
+    ],
+    "correct": 2,
+    "explanation": "Batch production concentrates the effort, gives consistency and leaves time to review and approve."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "In the CRIA Moment, the AI gave 12 ideas for Mana Teresa. How do you choose the 8 to keep?",
+    "options": [
+      "The first 8 on the list",
+      "The ones the AI said were the best",
+      "The funniest ones, even if they have nothing to do with the business",
+      "The ones linked to the pillars and the goal, varied and possible to produce with her resources"
+    ],
+    "correct": 3,
+    "explanation": "The choice is yours and follows criteria: pillar, goal, variety and feasibility."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "The AI wrote for Mana Teresa: “Our cakes are 100 % organic and sugar-free.” She never said that. What do you do?",
+    "options": [
+      "You post it: it sounds good and attracts customers",
+      "You remove the sentence or check with her; nothing gets posted without checking the facts",
+      "You change it to “95 % organic”",
+      "You ask the AI if it's sure"
+    ],
+    "correct": 1,
+    "explanation": "AI makes things up easily. A false claim about a product misleads customers and can cause trouble."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "What is the best approval process with Mana Teresa?",
+    "options": [
+      "Post and show her afterwards",
+      "Send one post at a time, whenever you remember",
+      "Send the week's batch with a reply deadline and record the approval in the calendar",
+      "Ask for approval only for videos"
+    ],
+    "correct": 2,
+    "explanation": "A batch with a deadline and a clear record avoids things being forgotten and arguments: nothing goes out without approval."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "You sent the week's batch to the owner of Pano e Estilo and she hasn't replied by the deadline. What do you do?",
+    "options": [
+      "You send a reminder and don't post anything that hasn't been approved",
+      "You post everything, because the deadline has passed",
+      "You delete the batch and start another one",
+      "You post only what you think is best"
+    ],
+    "correct": 0,
+    "explanation": "Without approval, you don't post on the client's behalf. A friendly reminder almost always sorts it out."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "You have photos of a Juventude Ativa association activity with several children. Before posting:",
+    "options": [
+      "You post them: it was a public event",
+      "You add a filter to make them look nicer",
+      "You check for written permission from the parents; without it, you don't show the children in a way that identifies them",
+      "You ask the children themselves for permission"
+    ],
+    "correct": 2,
+    "explanation": "No images of minors without their parents' permission. If in doubt, choose photos with no recognisable faces."
+  },
+  {
+    "module": 4,
+    "type": "single",
+    "prompt": "What is the point of creating the week's visuals from the same template, with the brand's colours and font?",
+    "options": [
+      "So the client doesn't notice they're new",
+      "So customers recognise the brand, and so you produce faster",
+      "So you don't need any text",
+      "So all the posts are the same"
+    ],
+    "correct": 1,
+    "explanation": "A template brings recognition and speed: the content changes, the identity stays."
+  },
+  {
+    "module": 4,
+    "type": "multi",
+    "prompt": "What should go into a client's tone of voice guide? Select all the correct answers.",
+    "options": [
+      "Words and expressions to use and to avoid",
+      "How to address the customer: informally or more formally",
+      "Example sentences in the right tone",
+      "The account passwords",
+      "Permitted use of emojis"
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "The tone guide lets anyone write like the brand. Passwords never go into working documents."
+  },
+  {
+    "module": 4,
+    "type": "multi",
+    "prompt": "Before sending the batch for approval, what do you check? Select all the correct answers.",
+    "options": [
+      "Spelling and typing mistakes",
+      "Prices, dates and facts confirmed with the client",
+      "Permission from the people who appear in the images",
+      "The exact number of likes each post will get",
+      "The link between each post and a pillar"
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "You check what you control: text, facts, rights and strategy. Likes can't be predicted."
+  },
+  {
+    "module": 4,
+    "type": "order",
+    "prompt": "Put the week's batch production for Doces da Mana Teresa in order.",
+    "options": [
+      "Review the pillars and the month's goal",
+      "Generate ideas with the AI",
+      "Choose the best ideas",
+      "Write the texts and create the visuals from templates",
+      "Check for mistakes and facts",
+      "Send to Mana Teresa for approval",
+      "Schedule the approved posts"
+    ],
+    "correct": null,
+    "explanation": "From strategy to ideas, from ideas to production, and from review to approval. You only schedule what has been approved."
+  },
+  {
+    "module": 4,
+    "type": "order",
+    "prompt": "Put the approval process for the Juventude Ativa association in order.",
+    "options": [
+      "Prepare the week's batch",
+      "Send it to the coordinator with a reply deadline",
+      "Record approvals and change requests",
+      "Fix what was requested",
+      "Schedule the approved posts",
+      "Check on the day itself that they went out properly"
+    ],
+    "correct": null,
+    "explanation": "Prepare, send, record, fix, schedule and check: the process protects both the client and the manager."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "A short video for Pano e Estilo. What is the best opening for the first 3 seconds?",
+    "options": [
+      "“Hi everyone, welcome to our page, today we're going to talk about…”",
+      "The shop's logo for 3 seconds",
+      "“One dress, 3 ways to wear it. Wait for the third.”",
+      "Music with no picture"
+    ],
+    "correct": 2,
+    "explanation": "The first 3 seconds decide whether someone stays. Open with what interests the customer, not with introductions."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "In the 4-part script for a Salão Bela Trança video, which of these moments is the “proof”?",
+    "options": [
+      "“Tired of braids that only last a week?”",
+      "The before and after of a customer who agreed to be filmed",
+      "“Book on WhatsApp.”",
+      "The salon's name at the end"
+    ],
+    "correct": 1,
+    "explanation": "Hook, problem, proof, call to action. The proof shows the real result, with permission from whoever appears."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "What is the best call to action at the end of a Salão Bela Trança video?",
+    "options": [
+      "“Did you like it?”",
+      "“The end.”",
+      "“Follow for more.”",
+      "“To book, send the word BRAIDS to our WhatsApp.”"
+    ],
+    "correct": 3,
+    "explanation": "A good call to action says exactly what to do next, linked to the goal: bookings."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "You're going to film Mana Teresa decorating a cake with your phone. Where do you put her?",
+    "options": [
+      "Facing a window, with natural light on her face and the cake",
+      "With her back to the window and the sky behind her",
+      "Under a dim yellow bulb",
+      "In a dark corner, for a bit of mystery"
+    ],
+    "correct": 0,
+    "explanation": "Natural light from the front lights up the face and the product. With the window behind, the person looks dark."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "In the Sabores do Kwanza kitchen the radio is loud and the extractor fan is on. You're going to film the cook explaining a dish. What do you do first?",
+    "options": [
+      "You film as it is and put music over it",
+      "You film and hope the subtitles sort it out",
+      "You ask them to turn off the radio and, if possible, the extractor fan, and you move the phone closer to the person speaking",
+      "You shout the questions"
+    ],
+    "correct": 2,
+    "explanation": "Clean sound is recorded at the source: less noise, and the microphone close to the person speaking."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Why do you add subtitles to short videos?",
+    "options": [
+      "To make the video longer",
+      "Because many people watch with the sound off, and subtitles make the video accessible",
+      "To replace the voice",
+      "To hide the picture"
+    ],
+    "correct": 1,
+    "explanation": "With subtitles, the video works without sound and also reaches people who are hard of hearing."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "In which format do you export a video for Reels, TikTok or Stories?",
+    "options": [
+      "Landscape, 16:9",
+      "Square, 1:1",
+      "Portrait, 9:16",
+      "Any format, the network crops it automatically"
+    ],
+    "correct": 2,
+    "explanation": "These formats fill the phone screen vertically. Exporting in 9:16 avoids cropping and black bars."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "Mr Bento, from Sabores do Kwanza, wants to use a famous song, downloaded from the internet, in a promotional video for the restaurant. What do you tell him?",
+    "options": [
+      "That he can, if the song is Angolan",
+      "That he can, if the video is under 30 seconds",
+      "That he can, if he writes the singer's name",
+      "That he should use music the platform allows for this use, or licensed music"
+    ],
+    "correct": 3,
+    "explanation": "Music has rights. You use music allowed by the platform or licensed music, never a track downloaded without permission."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "At the Juventude Ativa association's end-of-year party, you want to film the children dancing for a video. What is compulsory?",
+    "options": [
+      "Written permission from the parents of every child who can be identified",
+      "Verbal permission from the children",
+      "Using cheerful music",
+      "Filming only 10 seconds"
+    ],
+    "correct": 0,
+    "explanation": "Minors never appear without their parents' permission. Without it, you film with no recognisable faces."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "There's a video trend with a popular sound and a transition. How do you use it for Pano e Estilo?",
+    "options": [
+      "You copy another shop's video exactly",
+      "You adapt the format to the shop's items and the brand's tone",
+      "You ignore all trends",
+      "You use the trend even if it has nothing to do with the shop"
+    ],
+    "correct": 1,
+    "explanation": "Adapt, don't copy: you make use of the format and keep the brand and the message."
+  },
+  {
+    "module": 5,
+    "type": "single",
+    "prompt": "The stats for one of Mana Teresa's 20-second videos show that most people leave at the 2nd second. What do you improve?",
+    "options": [
+      "The final call to action",
+      "The hashtags",
+      "The caption",
+      "The hook: the first seconds don't grab people"
+    ],
+    "correct": 3,
+    "explanation": "If people leave straight away, the problem is the start. Hardly anyone saw the final call to action."
+  },
+  {
+    "module": 5,
+    "type": "multi",
+    "prompt": "Which elements should the caption of a Doces da Mana Teresa video include to help it be found and to sell? Select all the correct answers.",
+    "options": [
+      "Product keywords, such as “birthday cake”",
+      "The delivery area, such as “Viana”",
+      "How to order",
+      "A list of 40 hashtags unrelated to cakes"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Real keywords and how to order help search and sales. Unrelated hashtags just confuse."
+  },
+  {
+    "module": 5,
+    "type": "multi",
+    "prompt": "In a video for Pano e Estilo, what needs permission? Select all the correct answers.",
+    "options": [
+      "The customer shown trying on clothes",
+      "A commercial song downloaded from the internet",
+      "A child, a customer's son, who appears in the fitting room",
+      "The shop's own items"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "People being filmed, other people's music and, above all, minors need permission. The shop's products belong to the client."
+  },
+  {
+    "module": 5,
+    "type": "order",
+    "prompt": "Put the parts of the script for a Pano e Estilo video in order.",
+    "options": [
+      "Hook: “Nothing to wear on Saturday?”",
+      "Problem: a full wardrobe and nothing that goes together",
+      "Proof: a customer tries on 3 outfits with the same skirt",
+      "Call to action: “Reserve your size on WhatsApp.”"
+    ],
+    "correct": null,
+    "explanation": "Hook, problem, proof and call to action: grab attention, name the problem, show, and say what to do."
+  },
+  {
+    "module": 5,
+    "type": "order",
+    "prompt": "Put the production steps for a short video for Salão Bela Trança in order.",
+    "options": [
+      "Write the 4-part script",
+      "Set up the light and sound",
+      "Film several short shots",
+      "Edit and cut out the dead time",
+      "Add subtitles and fix mistakes",
+      "Export in portrait",
+      "Send to the owner for approval"
+    ],
+    "correct": null,
+    "explanation": "First the script, then filming, editing and subtitles. Nothing goes out without approval."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "A customer writes to Mana Teresa with just: “Price?” What is the best reply?",
+    "options": [
+      "“It depends.”",
+      "“Check the catalogue.”",
+      "“Hi! The 1 kg chocolate cake costs 12 000 Kz and serves 10 people. Which day and which area do you need it for?”",
+      "“Really cheap, buy now!”"
+    ],
+    "correct": 2,
+    "explanation": "It answers the question, gives useful information and keeps the conversation going with a question that leads to an order."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Sabores do Kwanza gets lots of messages at lunchtime, when everyone is busy serving. What do you suggest?",
+    "options": [
+      "Not replying until the end of the day, with no notice",
+      "An automatic message saying when they'll get a reply, and replying within an agreed time",
+      "Switching off the phone at lunchtime",
+      "Only replying to people who write twice"
+    ],
+    "correct": 1,
+    "explanation": "Response time matters: people who wait too long buy elsewhere. An automatic message manages the wait."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "A Pano e Estilo customer says: “It's expensive.” What is the most honest and effective reply?",
+    "options": [
+      "“It's not expensive at all.”",
+      "“If you can't afford it, try another shop.”",
+      "“Today only, I'll do it for half price!” (without the owner's permission)",
+      "“I understand. This dress is cotton and lasts through lots of washes. If you prefer, we have a similar style for 7 000 Kz.”"
+    ],
+    "correct": 3,
+    "explanation": "You answer an objection with information and alternatives, without pressure or promises the client hasn't authorised."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "A Kiala Fotografia customer says: “I'll think about it.” What do you do?",
+    "options": [
+      "You respect that, leave a clear offer and agree to get back in touch once in a few days",
+      "You send messages every day until he decides",
+      "You cut the price in half straight away",
+      "You don't reply"
+    ],
+    "correct": 0,
+    "explanation": "Following up means getting back in touch once, respectfully. Pressure drives the customer away."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Which columns should the Doces da Mana Teresa contact tracking table have?",
+    "options": [
+      "Name and favourite emoji",
+      "Just the phone number",
+      "Name, contact date, request, status, next action and date of next action",
+      "Name and the manager's opinion of the customer"
+    ],
+    "correct": 2,
+    "explanation": "The table shows who it is, what they want, where things stand and what to do next."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "On the 3-level crisis scale, a customer comments politely that the cake arrived 30 minutes late. Which level is it, and what do you do?",
+    "options": [
+      "Level 3: you call the owner immediately and stop all posts",
+      "Level 1: you reply calmly, apologise and continue the conversation privately to sort it out",
+      "You delete the comment",
+      "You ignore it, so as not to give it importance"
+    ],
+    "correct": 1,
+    "explanation": "A single, polite complaint is level 1: the manager replies with the agreed template and sorts it out privately."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "A post accuses Sabores do Kwanza of causing food poisoning, with photos, and it's being shared widely. What do you do?",
+    "options": [
+      "You delete the post and block the person",
+      "You reply straight away that it's a lie",
+      "You post a promotion to change the subject",
+      "You treat it as level 3: you warn the owner immediately, you don't delete anything and together you prepare a calm, factual reply"
+    ],
+    "correct": 3,
+    "explanation": "Health, serious accusations and wide spread mean level 3: the owner decides, based on facts, never in the heat of the moment."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Mr Bento, from Sabores do Kwanza, asks you to write 10 positive reviews with fake profiles. What do you do?",
+    "options": [
+      "You refuse and suggest asking satisfied customers for real reviews",
+      "You write only 5, so it looks natural",
+      "You ask the AI to write them",
+      "You agree, because the client is the boss"
+    ],
+    "correct": 0,
+    "explanation": "Fake reviews mislead customers and destroy trust when they're found out. You ask for real reviews."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "Two comments appear on the Salão Bela Trança page: one with racist insults, and another saying politely that the service was slow. What do you do?",
+    "options": [
+      "You delete both",
+      "You reply to both in the same tone",
+      "You hide or remove the insult according to the moderation rules and reply to the polite comment",
+      "You ignore both"
+    ],
+    "correct": 2,
+    "explanation": "Moderating means removing what is offensive, not deleting criticism. Polite criticism deserves a reply."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "An office asks Frio Certo for a quote by message. What is the best next step?",
+    "options": [
+      "You send a random price to reply quickly",
+      "You ask for the number and type of units and the location, offer a visit and agree to get back in touch in 2 days",
+      "You say you only give quotes by phone",
+      "You wait for them to write again"
+    ],
+    "correct": 1,
+    "explanation": "For a business service, you collect the information needed and set the next step, with a follow-up."
+  },
+  {
+    "module": 6,
+    "type": "single",
+    "prompt": "A customer sent Mana Teresa her address and phone number for the delivery. Mana Teresa wants to post the conversation as a “testimonial”. What do you tell her?",
+    "options": [
+      "Post it as it is",
+      "Post it, but only as a WhatsApp status",
+      "Ask her for permission first and hide the address, phone number and name if she prefers",
+      "Post it, because the customer liked the cake"
+    ],
+    "correct": 2,
+    "explanation": "Buyers' personal data is protected. A testimonial needs permission and doesn't show private details."
+  },
+  {
+    "module": 6,
+    "type": "multi",
+    "prompt": "What makes a good template reply? Select all the correct answers.",
+    "options": [
+      "It's personalised with the customer's name and their request",
+      "It gives the requested information clearly",
+      "It states the next step",
+      "It's copied without reading the customer's question",
+      "It fits the brand's tone of voice"
+    ],
+    "correct": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation": "A template reply saves time, but you always read the message and adapt it to the case."
+  },
+  {
+    "module": 6,
+    "type": "multi",
+    "prompt": "In which situations should the manager warn the owner before replying? Select all the correct answers.",
+    "options": [
+      "Several complaints about the same problem on the same day",
+      "An accusation related to customers' health",
+      "A journalist asks for a statement",
+      "Someone asks about opening hours"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "From level 2 upwards, the owner is informed or decides. A simple question gets answered straight away."
+  },
+  {
+    "module": 6,
+    "type": "order",
+    "prompt": "Put the steps from message to sale at Doces da Mana Teresa in order.",
+    "options": [
+      "Reply quickly to the customer's question",
+      "Ask a question to understand the need",
+      "Suggest the right cake with price and timing",
+      "Answer objections honestly",
+      "Confirm the order and add the label",
+      "Get in touch after delivery to check it went well"
+    ],
+    "correct": null,
+    "explanation": "Reply, understand, suggest, clarify, confirm and follow up: that's how a question becomes an order, and a customer becomes a loyal one."
+  },
+  {
+    "module": 6,
+    "type": "order",
+    "prompt": "Put the protocol for a level 3 crisis at Sabores do Kwanza in order.",
+    "options": [
+      "Look at the situation and keep screenshots",
+      "Warn the owner immediately",
+      "Agree the official reply with the owner",
+      "Post the agreed reply",
+      "Monitor the reactions and record the case in the protocol"
+    ],
+    "correct": null,
+    "explanation": "Keep the facts, warn, decide with the owner, reply and monitor. Never in the heat of the moment, never alone."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Mana Teresa's goal: 10 orders a week through WhatsApp. This month, likes went up by 40 %, but orders didn't. Which indicators should you look at first?",
+    "options": [
+      "The number of likes on each photo",
+      "The number of new followers",
+      "The messages received and the sales reported by Mana Teresa",
+      "The number of hashtags used"
+    ],
+    "correct": 2,
+    "explanation": "You choose indicators according to the goal. If the goal is orders, you look at messages and sales."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "A Pano e Estilo post reached 2 500 people and got 125 interactions. What is the interaction rate on reach?",
+    "options": [
+      "2 %",
+      "5 %",
+      "20 %",
+      "50 %"
+    ],
+    "correct": 1,
+    "explanation": "125 ÷ 2 500 = 0.05, which is 5 %. You always divide the part by the total."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "In April, Mana Teresa received 60 messages and reported 15 orders that came from social media. What percentage of messages turned into orders?",
+    "options": [
+      "4 %",
+      "15 %",
+      "40 %",
+      "25 %"
+    ],
+    "correct": 3,
+    "explanation": "15 ÷ 60 = 0.25, which is 25 %. One in four messages turned into an order."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "March: 80 messages and 12 reported sales. April: 50 messages and 15 reported sales. Which reading is correct?",
+    "options": [
+      "April was worse, because there were fewer messages",
+      "In April there were fewer messages, but a bigger share turned into sales: 30 % compared with 15 % in March",
+      "Both months were the same",
+      "In March the conversion rate was 12 %"
+    ],
+    "correct": 1,
+    "explanation": "12 ÷ 80 = 15 % and 15 ÷ 50 = 30 %. Fewer messages can bring more sales: it's worth understanding why."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "You want to know if putting the price in the very first second of Mana Teresa's videos brings more messages. How do you test it?",
+    "options": [
+      "You change the price, the music, the cake and the time all at once",
+      "You post a video with the price and compare it with an old video from another month",
+      "You ask the AI which works better",
+      "You make two identical videos, with only that difference, and post them under similar conditions"
+    ],
+    "correct": 3,
+    "explanation": "You test one variable at a time. If you change everything, you don't know what caused the difference."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Salão Bela Trança test: version A brought 3 messages, version B brought 4. What do you conclude?",
+    "options": [
+      "The difference is too small to draw a conclusion: repeat the test or collect more data",
+      "B is much better and becomes the rule",
+      "A is better, because it came first",
+      "The test proves that neither works"
+    ],
+    "correct": 0,
+    "explanation": "With numbers this small, a difference of one message could be chance. You don't jump to conclusions."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Simulated campaign for Sabores do Kwanza: 2 000 Kz a day for 7 days. What is the total budget?",
+    "options": [
+      "2 000 Kz",
+      "9 000 Kz",
+      "14 000 Kz",
+      "20 000 Kz"
+    ],
+    "correct": 2,
+    "explanation": "2 000 × 7 = 14 000 Kz. The total budget is the daily budget times the number of days."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "In the data provided for a Doces da Mana Teresa campaign, 14 000 Kz generated 28 messages. What was the cost per message?",
+    "options": [
+      "500 Kz",
+      "200 Kz",
+      "2 000 Kz",
+      "28 Kz"
+    ],
+    "correct": 0,
+    "explanation": "14 000 ÷ 28 = 500 Kz per message. With this figure you compare the cost with the profit from one order."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "In the track, how far do you go in preparing Mana Teresa's paid campaign?",
+    "options": [
+      "Up to paying a small budget, to learn",
+      "Up to the step before payment, or you work with data provided",
+      "Up to launching the campaign with a friend's card",
+      "You don't prepare any campaign"
+    ],
+    "correct": 1,
+    "explanation": "No young person spends money in the track. The campaign is prepared up to the step before payment."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "Which monthly report sentence is most useful for Mana Teresa?",
+    "options": [
+      "“The month went well, people liked it.”",
+      "“We had loads of views!”",
+      "“We posted a lot.”",
+      "“In April we received 50 messages, 30 fewer than in March, but reported sales went up from 12 to 15. The videos with the price brought more orders.”"
+    ],
+    "correct": 3,
+    "explanation": "A good report gives numbers, compares with the previous month and explains what seems to have worked."
+  },
+  {
+    "module": 7,
+    "type": "single",
+    "prompt": "What are “reported sales” in a report?",
+    "options": [
+      "Sales the manager works out from the number of likes",
+      "Sales the AI estimates",
+      "Sales the client says they made through social media, because the manager can't see the till",
+      "Sales promised at the start of the contract"
+    ],
+    "correct": 2,
+    "explanation": "The manager doesn't control or see every sale. They ask the client for them, for example once a week."
+  },
+  {
+    "module": 7,
+    "type": "multi",
+    "prompt": "One month of data for Pano e Estilo: 4 short videos, average reach of 3 000 people, 20 messages in total; 8 photos, average reach of 800 people, 10 messages in total. What conclusions do the numbers allow? Select all the correct answers.",
+    "options": [
+      "The videos had a higher average reach than the photos",
+      "The videos generated more messages in total, with half as many posts",
+      "Photos should be dropped for good",
+      "Each video generated 5 messages on average"
+    ],
+    "correct": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "20 ÷ 4 = 5 messages per video. The numbers show a trend, but one month isn't enough to drop a format."
+  },
+  {
+    "module": 7,
+    "type": "multi",
+    "prompt": "Which of these are among the 4 indicators tracked every month? Select all the correct answers.",
+    "options": [
+      "Reach",
+      "Number of hashtags",
+      "Messages received",
+      "Reported sales",
+      "Number of emojis per post"
+    ],
+    "correct": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "The 4 indicators are reach, interactions, messages and reported sales. They link visibility to sales."
+  },
+  {
+    "module": 7,
+    "type": "order",
+    "prompt": "Put the steps of a test for Doces da Mana Teresa in order.",
+    "options": [
+      "Form a hypothesis: the price at the start brings more messages",
+      "Choose a single variable to change",
+      "Post both versions under similar conditions",
+      "Wait the same length of time and collect the numbers",
+      "Compare and decide",
+      "Record the result in the report"
+    ],
+    "correct": null,
+    "explanation": "Hypothesis, variable, posting, collecting, deciding and recording: that way every test teaches you something."
+  },
+  {
+    "module": 7,
+    "type": "order",
+    "prompt": "Put the preparation of Mana Teresa's monthly report in order.",
+    "options": [
+      "Collect the month's numbers and the reported sales",
+      "Compare with the previous month and with the goal",
+      "Identify what worked and what didn't",
+      "Suggest tests for the following month",
+      "Send the report to Mana Teresa"
+    ],
+    "correct": null,
+    "explanation": "First the data, then the comparison, the interpretation and the suggestions. The report always ends with what to do next."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "You estimate 16 hours a month for a client, at 2 500 Kz an hour, with 8 000 Kz of costs and a 20 % margin on the price. What is the monthly price? Formula: price = (hours × hourly rate + costs) ÷ (1 − margin).",
+    "options": [
+      "48 000 Kz",
+      "50 000 Kz",
+      "57 600 Kz",
+      "60 000 Kz"
+    ],
+    "correct": 3,
+    "explanation": "16 × 2 500 = 40 000; + 8 000 = 48 000; 48 000 ÷ 0.8 = 60 000 Kz. 57 600 would mean adding 20 % to the cost, which is not a margin on the price."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "For Sabores do Kwanza: 12 hours a month at 3 000 Kz an hour, 9 000 Kz of costs, a 25 % margin on the price. What is the price?",
+    "options": [
+      "45 000 Kz",
+      "60 000 Kz",
+      "56 250 Kz",
+      "48 000 Kz"
+    ],
+    "correct": 1,
+    "explanation": "12 × 3 000 = 36 000; + 9 000 = 45 000; 45 000 ÷ 0.75 = 60 000 Kz."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "You charge a client 80 000 Kz a month and the total cost (your time plus costs) is 64 000 Kz. What is your margin on the price?",
+    "options": [
+      "25 %",
+      "16 %",
+      "20 %",
+      "80 %"
+    ],
+    "correct": 2,
+    "explanation": "Margin = (80 000 − 64 000) ÷ 80 000 = 16 000 ÷ 80 000 = 20 %. The 25 % would be calculated on the cost, not on the price."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "What is the best first prospecting message for Sabores do Kwanza?",
+    "options": [
+      "“Hi, I do social media management. Low price. Interested?”",
+      "“Hi! I noticed your dishes of the day get lots of questions in the comments that go unanswered. I have a simple idea for turning those questions into bookings. Could I show you in 10 minutes this week?”",
+      "The same message sent to 200 businesses at once",
+      "“Your social media is really bad.”"
+    ],
+    "correct": 1,
+    "explanation": "A good prospecting message shows you've looked at the business, offers a benefit and asks for a small step."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "The proposal for Frio Certo has: a short diagnosis, the offer and what it includes, the price. What is missing?",
+    "options": [
+      "A list of promised followers",
+      "Your date of birth",
+      "The passwords you'll need",
+      "The duration, the payment method and the next steps"
+    ],
+    "correct": 3,
+    "explanation": "The proposal also says how long it lasts, how payment works and what happens next."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "A colleague wrote in a proposal: “I guarantee 50 new customers a month.” What do you tell him?",
+    "options": [
+      "It's great, clients like guarantees",
+      "To change it to 30, to be more realistic",
+      "To remove it: he doesn't control sales; he should promise what he controls, such as posts, deadlines and the report",
+      "To add “or your money back”"
+    ],
+    "correct": 2,
+    "explanation": "You never promise results that don't depend on you alone. You promise the work, the method and the deadlines."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "What should go into the summary of the service agreement with Doces da Mana Teresa?",
+    "options": [
+      "Service included, price, duration and payment method",
+      "Just the price",
+      "The account passwords",
+      "The guaranteed number of sales"
+    ],
+    "correct": 0,
+    "explanation": "The simple summary of the agreement says what's included, how much it costs, how long it lasts and how payment works."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "The owner of Pano e Estilo, on the Presence offer, asks for 4 extra videos this month. What do you do?",
+    "options": [
+      "You do them for free, so you don't lose her",
+      "You refuse without explaining",
+      "You remind her what the agreement includes and suggest a price for the extra videos, or moving to the Growth offer",
+      "You do them and charge double without telling her"
+    ],
+    "correct": 2,
+    "explanation": "The agreement protects both sides. An extra request has a price agreed before the work is done."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "You already have 4 clients. What helps you most to avoid missing deadlines?",
+    "options": [
+      "Remembering everything in your head",
+      "A client management table with access, deadlines, approvals and payments, and a folder per client",
+      "Replying first to whoever shouts loudest",
+      "Doing everything on the last day"
+    ],
+    "correct": 1,
+    "explanation": "With several clients, organisation is part of the job: table, folders, standard week and batch production."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "You don't have any clients yet. How do you build your portfolio?",
+    "options": [
+      "You invent clients using the names of real businesses",
+      "You use other managers' work",
+      "You wait for your first client before starting",
+      "You show your work from the track with fictional cases, labelled as exercises, and your own projects"
+    ],
+    "correct": 3,
+    "explanation": "An honest portfolio shows your method. Fictional cases labelled as such are fine; made-up clients are not."
+  },
+  {
+    "module": 8,
+    "type": "single",
+    "prompt": "A friend posts: “Do the track and you'll earn 300 000 Kz a month with 3 clients!” Why is this wrong?",
+    "options": [
+      "Because it should say 400 000 Kz",
+      "Because the calculator gives a rough simulation, without taxes or charges, which doesn't guarantee clients or income",
+      "Because 3 clients is too few",
+      "It isn't wrong"
+    ],
+    "correct": 1,
+    "explanation": "The calculator helps you think about price. It's not a promise of income."
+  },
+  {
+    "module": 8,
+    "type": "multi",
+    "prompt": "Which amounts go into the “costs per client” in the price formula? Select all the correct answers.",
+    "options": [
+      "Mobile data used for that client",
+      "Transport to go and film at the client's business",
+      "The margin you want to earn",
+      "Your working hours"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Costs are real expenses. Hours go into hours × hourly rate, and the margin goes into the division by (1 − margin)."
+  },
+  {
+    "module": 8,
+    "type": "multi",
+    "prompt": "Which signs make a business a good prospect for you? Select all the correct answers.",
+    "options": [
+      "It already sells through WhatsApp, but its page has been inactive for months",
+      "It gets questions in the comments that go unanswered",
+      "It's in an area where you can go to meet and film",
+      "It's a multinational that has worked with an agency for years"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Look for businesses with real demand, problems you know how to solve and easy access."
+  },
+  {
+    "module": 8,
+    "type": "order",
+    "prompt": "Put the steps for winning your first client in order.",
+    "options": [
+      "Choose a sector and list 10 prospects",
+      "Look at each prospect's page",
+      "Send a personalised first message",
+      "Do the brief with those who replied",
+      "Send the proposal",
+      "Confirm the agreement summary in writing",
+      "Start the work"
+    ],
+    "correct": null,
+    "explanation": "Choose, observe, get in touch, listen, propose and agree in writing: only then do you start."
+  },
+  {
+    "module": 8,
+    "type": "order",
+    "prompt": "Put the calculation of a client's monthly price in order.",
+    "options": [
+      "Estimate the hours per month for that client",
+      "Multiply the hours by the hourly rate",
+      "Add the costs per client",
+      "Divide the total by (1 − margin)",
+      "Compare the price with the offer and adjust what's included, if needed"
+    ],
+    "correct": null,
+    "explanation": "Time, the value of time, costs, margin and, finally, the check. If the price is high, you cut the offer, not the margin."
+  }
+]

@@ -1,0 +1,306 @@
+[
+  {
+    "slug": "a-profissao-e-o-diagnostico",
+    "title": "The job and the diagnosis",
+    "hook": "Mana Teresa posts every day and nobody orders. The problem isn't how much she posts. Today you'll learn to look at a page the way a customer sees it for the first time, and to find out what's really going wrong.",
+    "competency": "Diagnose a business's online presence and its competition",
+    "objectives": [
+      "Describe the work of a social media manager and what a small business wants from them: to be seen, to get enquiries and to sell",
+      "Run a brief with the business owner before posting anything",
+      "Audit an online presence with the 10-point grid and give a score you can justify",
+      "Compare the business with 3 competitors using only public information",
+      "Turn the diagnosis into 3 priority recommendations"
+    ],
+    "process": "Brief → 30-second test → 10-point grid → 3 competitors → Priorities → Audit report",
+    "deliverable": "Audit report",
+    "sequences": [
+      {
+        "title": "1.1 The social media manager, a sales partner",
+        "description": "Elísio visits Doces da Mana Teresa: lots of posts, few orders. He shows that a social media manager isn't the person who posts the most, but the one who helps the business be seen, get messages and sell, and he explains what a client expects from them.",
+        "durationSec": 150
+      },
+      {
+        "title": "1.2 The brief: ask before you post",
+        "description": "The key questions to ask the owner: what they sell, to whom, at what price, how they deliver, what they've already tried and what they want to achieve. Elísio runs the brief with Mana Teresa and shows how to record the answers.",
+        "durationSec": 180
+      },
+      {
+        "title": "1.3 The 10-point audit grid",
+        "description": "The 30-second test on the phone screen, followed by the 10-point grid. CRIA Moment: Elísio gives the AI a description of 9 posts and the page bio, asks for the 3 most likely weak points and checks the answer against the grid.",
+        "durationSec": 240
+      },
+      {
+        "title": "1.4 Analysing the competition",
+        "description": "Choose 3 competitors, compare what they show, how they reply and what customers praise, without copying. Extra case: the clothes shop Pano e Estilo. Mission: your audit report.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### What a social media manager does\nA small business doesn't hire you to “post stuff”. It hires you so that more people know about it, message it and buy. A social media manager is a sales partner: they analyse, plan, produce, post, reply, measure and report back. Before touching any page, they do two things: ask (brief) and observe (audit).\n\n### The brief: ask before you post\nA 20 to 30-minute conversation with the owner, in person or by voice message. Record the answers in the “Client brief” template in your Kit.\n- **The business**: what it sells, the 3 best-selling products or services, prices, opening hours, delivery area.\n- **The customers**: who buys today, where they live, how they found the business, why they come back.\n- **The current presence**: which accounts exist, who has the logins, who replies to messages.\n- **The goal**: what the owner wants in 3 months' time, in their own words.\n- **The limits**: budget, time available to approve posts, what they don't want to see posted.\n\n> Always ask: “Who has the account passwords today?” The answer tells you a lot about the risks.\n\n### The 30-second test\nOpen the page like a customer who has never heard of the business. In 30 seconds, can you answer these three questions?\n1. What does this business sell?\n2. Where is it and which areas does it deliver to?\n3. How do I order or book?\n\nIf one answer is missing, you already have your first priority.\n\n### The 10-point audit grid\nGive each point 0 (missing), 1 (weak) or 2 (good). Final score out of 20.\n\n| No. | Point | What to look at |\n|---|---|---|\n| 1 | Name and photo | Recognisable, the same on every network, readable when small |\n| 2 | Bio | Says what, for whom and where, in one sentence |\n| 3 | Contact | WhatsApp, location and opening hours visible without searching |\n| 4 | Products | Catalogue or highlights with products, prices or clear information |\n| 5 | Regularity | Posts in the last 2 weeks, steady rhythm |\n| 6 | Visual quality | Light, framing, text readable on a small screen |\n| 7 | Variety | Product, behind the scenes, proof, tips: not just product photos |\n| 8 | Call to action | Every post says what to do next |\n| 9 | Trust | Real reviews, customer photos used with permission, visible replies |\n| 10 | Response | Comments and messages answered, politely and on time |\n\nFor every score of 0 or 1, write one sentence of evidence: what you saw, in which post, on what date.\n\n### Analysing the competition\nChoose 3 competitors: one very close (same neighbourhood, same product), one bigger than your client, and one from another sector that communicates well. Compare 5 things: what they show, how often, how they reply, which call to action they use and what customers praise or criticise in the comments.\n\nThe aim isn't to copy. It's to find what your client does better but doesn't show yet, and what customers are looking for that nobody offers.\n\n### From diagnosis to priorities\nA good audit report fits on one page: grid score, 3 strengths, 3 weaknesses with evidence, 3 recommendations in order of priority. Always start with what brings in enquiries fastest (visible contact, call to action, replying to messages) before what looks nice.\n\n### CRIA Moment\nDescribe 9 posts to the AI (type, text, date) and paste the page bio. Ask for the 3 most likely weak points. Then check the answer against your grid: the AI hasn't seen the page, only your description. What did it get right? What did it make up? The CRIA method is in module 2 of AI in Everyday Life.\n\n### Ethics of the diagnosis\n- You only analyse what is public. No fake accounts, no misleading messages to competitors.\n- You don't publish or share another business's audit.\n- You don't take screenshots showing customers' names and photos; if you need an example, describe it.\n\n### Step by step on your phone\n**Seeing a page like a customer**\n1. Open the page from the app's search, as a stranger would, not from a saved link.\n2. Count 30 seconds and note down the three answers to the test.\n3. Tap the bio and the contact buttons: check that the WhatsApp or message button opens the right conversation.\n4. Scroll down to the last 9 posts and note the date of each one (tap the post to see the date).\n5. Open the highlights or the catalogue, if there are any, and check that the prices and products are up to date.\n\n**Saving data**\n- Turn off video autoplay in the app's data settings.\n- Take notes as text, in a document or in your phone's notes, instead of saving dozens of screenshots.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nSituations and figures are fictional and for illustration only."
+  },
+  {
+    "slug": "estrategia-e-crescimento-digital",
+    "title": "Strategy and online growth",
+    "hook": "“I want more followers” doesn't pay the rent. “I want 10 orders a week through WhatsApp” is a goal. Today you'll learn to link every post to a possible sale.",
+    "competency": "Build an online strategy linked to sales",
+    "objectives": [
+      "Turn a vague wish into a measurable business goal, with a number, a deadline and a channel",
+      "Define the audience, the one-sentence promise and 3 to 4 content pillars",
+      "Explain how a social network decides what to show: retention, watch time, shares, saves, keywords and regularity",
+      "Map the customer's sales journey, from visibility to loyalty",
+      "Separate honestly what depends on the manager and what depends on the business"
+    ],
+    "process": "Wish → Business goal → Audience → Promise → Pillars → Sales journey → Indicators",
+    "deliverable": "Online strategy",
+    "sequences": [
+      {
+        "title": "2.1 From wish to goal",
+        "description": "Mana Teresa wants “more followers”. Elísio turns that wish into a business goal with a number, a deadline and a channel, and shows the difference between a communication goal and a business goal.",
+        "durationSec": 150
+      },
+      {
+        "title": "2.2 Your client's customer and the one-sentence message",
+        "description": "Who buys, why, where and when. The one-sentence promise and the content pillars. CRIA Moment: Elísio gives the AI notes from conversations with customers, generates 3 personas and chooses one, explaining why.",
+        "durationSec": 240
+      },
+      {
+        "title": "2.3 How networks decide what to show",
+        "description": "The best-known signals: retention, watch time, shares, saves, keywords and regularity. Extra case: the restaurant Sabores do Kwanza and local visibility.",
+        "durationSec": 180
+      },
+      {
+        "title": "2.4 The sales journey",
+        "description": "The 6 stages, from visibility to loyalty, applied to Salão Bela Trança and its bookings. What depends on the manager and what depends on the business. Mission: your online strategy.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### From wish to goal\nBusiness owners talk in wishes: “I want to be seen more”, “I want more followers”, “I want to sell more”. Your job is to turn them into a business goal with three parts: **a number, a deadline and a channel**.\n\n| Wish | Business goal |\n|---|---|\n| I want more followers | 10 orders a week through WhatsApp by the end of the month |\n| I want to be seen more | 40 messages a month from new customers via Instagram |\n| I want more clients at the salon | 15 bookings a week, 5 of them from new clients |\n\nUnder the business goal come the communication goals (reach, interactions, messages), which are means, not ends. Figures are fictional.\n\n### Your client's customer\nYou don't write for “everyone”. You write for one specific person: your client's customer.\n- Who are they (rough age, occupation, neighbourhood)?\n- What problem or wish do they have when they buy?\n- Where do they spend time on social media, and at what times?\n- What makes them hesitate (price, trust, delivery)?\n\nA **persona** is a portrait of that person on a short sheet. Build it from real conversations, never just from your imagination or the AI. Check it with at least one conversation with a real customer.\n\n### The one-sentence promise\nFor [audience] who [need], [business] offers [what], [difference].\nFictional example: “For families in Viana who want to celebrate without stress, Doces da Mana Teresa makes cakes to order, delivered on the day, with a home-made taste.”\n\n### Content pillars\n3 or 4 fixed themes that come back every week. Example for a cake shop:\n1. **Product**: cakes, prices, new items (40 %).\n2. **Behind the scenes**: the kitchen, the ingredients, the team (25 %).\n3. **Proof**: happy customers, with their permission, and party moments (20 %).\n4. **Tips**: how to keep a cake fresh, how to choose one for a party (15 %).\n\nThe percentages are a starting point, not a rule.\n\n### How networks decide what to show\nPlatforms don't publish the full recipe and they change it often. These are the best-known signals:\n- **Retention**: do people stay to the end of the video or leave straight away?\n- **Watch time**: how long they spend on the content.\n- **Shares**: do they send it to a friend or to a group?\n- **Saves**: do they save it to watch later? That's a sign it's useful.\n- **Keywords**: the text, description and captions say what it's about.\n- **Regularity**: an active account with a steady rhythm is easier to recommend.\n\n> Nobody can guarantee going viral. Anyone who promises you “the secret of the algorithm” is trying to sell you something.\n\n### The sales journey\n1. **Visibility**: the customer discovers the business.\n2. **Interest**: they see content and products.\n3. **Trust**: they find reviews and proof.\n4. **Contact**: they write on WhatsApp.\n5. **Sale**: they order or book.\n6. **Loyalty**: they come back and recommend it.\n\nFor each stage, write which content or action serves it and which indicator measures it. A strategy that only works on visibility fills the page with likes and leaves the inbox empty.\n\n### What depends on you and what depends on the client\nThe manager doesn't control the price, quality, stock, customer service or delivery. If the cake arrives late, no post can save it. Write both columns honestly in the strategy: what depends on you (content, rhythm, replies) and what depends on the business (product, price, delivery). Agree with the owner how each of you will do your part.\n\n### CRIA Moment\nGive the AI your notes from 3 to 5 conversations with customers (no names or numbers) and ask for 3 different personas. Choose one and justify it with facts from the conversations. If the AI adds details that nobody said, take them out.\n\n### Step by step on your phone\n**Finding the words customers use**\n1. Open the search in TikTok or Instagram and type the start of a word linked to the business (for example “bolo de aniversário”, birthday cake).\n2. Note the suggestions that appear as you type: these are searches made by other people.\n3. Repeat with the name of the neighbourhood or city.\n4. Keep the 10 most useful words in your strategy sheet.\n\n**Checking a persona with a real conversation**\n1. On WhatsApp, send one of the business's customers (with the owner's permission) a short message: “Could I ask you 3 quick questions about how you found the shop?”\n2. Ask the questions one at a time.\n3. Thank them and record the answers without the person's name.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nSituations and figures are fictional and for illustration only."
+  },
+  {
+    "slug": "plataformas-e-gestao-profissional",
+    "title": "Platforms and professional management",
+    "hook": "The previous manager left with the page password. The business lost two years of work. Today you'll learn to set up professional accounts and protect your client's access, and your own.",
+    "competency": "Set up, manage and protect a client's accounts",
+    "objectives": [
+      "Choose channels based on the business's audience and resources",
+      "Optimise a professional profile: name, photo, bio, contact details and highlights",
+      "Set up WhatsApp Business: catalogue, greeting message, quick replies and labels",
+      "Protect the accounts: delegated access, two-step verification, spotting phishing",
+      "Hand over access at the end of a contract without leaving the client dependent on you"
+    ],
+    "process": "Audience and resources → Choice of channels → Optimised profile → WhatsApp Business → Collaborator access → Security checklist",
+    "deliverable": "Set-up file",
+    "sequences": [
+      {
+        "title": "3.1 Each network and what it's for",
+        "description": "WhatsApp Business, Facebook, Instagram, TikTok and LinkedIn: which audience and which goal each one serves. Why it's better to do 2 networks well than 5 badly. Extra case: the company Frio Certo.",
+        "durationSec": 150
+      },
+      {
+        "title": "3.2 The profile that sells",
+        "description": "Name, photo, bio, contact details and highlights. Elísio rewrites the profile of Kiala Fotografia, a freelance photographer, and shows the before and after.",
+        "durationSec": 150
+      },
+      {
+        "title": "3.3 WhatsApp Business: catalogue, greeting, quick replies, labels",
+        "description": "On a generic phone screen: setting up the catalogue and quick replies for Doces da Mana Teresa. CRIA Moment: rewriting a bio and 5 quick replies in the brand's tone.",
+        "durationSec": 240
+      },
+      {
+        "title": "3.4 Security and access",
+        "description": "Adding a collaborator to a page, turning on two-step verification, spotting a phishing message, keeping personal and business accounts apart, handing over access at the end of the contract. Mission: your set-up file.",
+        "durationSec": 180
+      }
+    ],
+    "summary": "### Choosing channels\nYou don't need to be on every network. Choose 1 to 3 channels based on where the business's audience is and how much time you and the owner have to keep them going.\n\n| Channel | What for | Example business |\n|---|---|---|\n| WhatsApp Business | Taking orders, replying, following up with customers | Almost all: it's where the sale happens |\n| Facebook | Local community, groups, events, older audience | Restaurant, association |\n| Instagram | Visual shop window, Reels, Stories, collaborations | Clothes shop, salon, cake shop |\n| TikTok | Short videos, discovery by new audiences | Salon, clothes shop, restaurant |\n| LinkedIn | Services for companies and institutions, personal brand | Air-conditioning maintenance, photographer |\n\nAlways justify the choice with the audience and resources, never with “everyone's on there”.\n\n### The profile that sells\n- **Name**: the name of the business and, if it fits, what it does (“Frio Certo | Air conditioning”).\n- **Photo**: the logo or main product, readable in a small circle.\n- **Bio**: what, for whom, where, and the call to action (“Order on WhatsApp”).\n- **Contact details**: WhatsApp or message button, location, opening hours.\n- **Highlights**: products and prices, how to order, reviews, delivery area.\n\nKeep the same name and photo on every network: the customer has to recognise the business.\n\n### WhatsApp Business\nIt's a separate app from personal WhatsApp, free, designed for businesses.\n- **Business profile**: description, address, opening hours, category.\n- **Catalogue**: each product with a light photo, name, price and short description.\n- **Greeting message**: sent to people writing for the first time.\n- **Away message**: outside opening hours, it says when you'll reply.\n- **Quick replies**: saved texts for frequently asked questions (price, delivery, payment).\n- **Labels**: “New customer”, “Order”, “Paid”, “Delivered” to keep track of each conversation.\n\n### Security: the golden rule\n> Never ask for or keep a client's password when the platform lets you give access to a collaborator.\n\n- **Delegated access**: the owner stays the owner of the page and adds you as a collaborator, with the permissions you need. At the end of the contract, they remove you with one tap.\n- **Two-step verification**: turn it on for every account, yours and the client's. The code goes to the owner's phone, not yours.\n- **Phishing**: be suspicious of messages that say “your page will be deleted”, ask for the password or a code, or contain strange links. Platforms don't ask for codes by message.\n- **Personal and business accounts**: don't post for the client from your personal account by mistake. Always check which account you're in before posting.\n- **Handing over access**: at the end of the contract, give the client the list of all the accounts, confirm they are the main admin and remove your access.\n\nRecord everything in the “Client management” template in your Kit: accounts, who the admin is, start date and end date.\n\n### CRIA Moment\nGive the AI the business brief and the current bio. Ask for 3 versions of the bio under 150 characters and 5 quick replies in the brand's tone. Choose, correct and show the owner before posting.\n\n### Step by step on your phone\n**Setting up the catalogue in WhatsApp Business**\n1. Open WhatsApp Business and go to settings (the three dots or the settings tab).\n2. Find the business tools section and tap “Catalogue”.\n3. Add a product: light photo, name, price and short description. Save.\n4. Repeat for the 5 best-selling products before adding the rest.\n\n**Creating quick replies**\n1. In business tools, tap “Quick replies” and then add.\n2. Write the message and a short shortcut, for example “/price”.\n3. In a chat, type “/” and choose the reply: check it before sending.\n\n**Using labels**\n1. Press and hold a chat and choose the label icon.\n2. Choose or create the label (“Order”, “Paid”).\n\n**Turning on two-step verification in WhatsApp**\n1. Settings → Account → Two-step verification → Turn on.\n2. Choose a 6-digit PIN that the owner keeps; add a recovery email address.\n\n**Adding a collaborator to a Facebook page**\n1. The owner opens the page or Meta Business Suite and goes to the page settings.\n2. They find the access section or the list of people with access to the page.\n3. They add the manager by name or email, with the permissions needed, and confirm.\n\n**Turning on two-factor authentication on Facebook and Instagram**\n1. Open settings and find Accounts Centre.\n2. Go to password and security and choose two-factor authentication.\n3. Choose to receive the code by SMS or in an authentication app on the owner's phone.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nSituations are fictional and for illustration only."
+  },
+  {
+    "slug": "planeamento-e-producao-com-ia",
+    "title": "Planning and production with AI",
+    "hook": "Posting when you have time means hardly ever posting. A professional prepares the week in one morning. Today you'll build a 30-day calendar and produce in batches, with help from AI.",
+    "competency": "Plan and produce 30 days of content in batches",
+    "objectives": [
+      "Set a realistic posting rhythm and build a 30-day calendar",
+      "Write the brand's tone of voice on a short sheet",
+      "Batch-produce texts, carousels and visuals from templates, with help from AI",
+      "Get the client to approve content before posting",
+      "Schedule posts and keep a record of what was approved and posted"
+    ],
+    "process": "Pillars → Realistic rhythm → 30-day calendar → Tone of voice → Batch production → Review → Approval → Scheduling",
+    "deliverable": "30-day calendar",
+    "sequences": [
+      {
+        "title": "4.1 A realistic rhythm and the 30-day calendar",
+        "description": "How many posts a week can the business keep up for 3 months? Elísio and Mana Teresa put together a 30-day calendar based on the pillars.",
+        "durationSec": 150
+      },
+      {
+        "title": "4.2 Tone of voice",
+        "description": "Three adjectives, words to use and avoid, how to address the customer. Extra case: Associação Juventude Ativa and community communication.",
+        "durationSec": 150
+      },
+      {
+        "title": "4.3 Batch production",
+        "description": "One morning to prepare the week: texts, carousels and visuals from templates. On screen: creating a visual from a template. CRIA Moment: 12 ideas from the pillars, choose 8, write the text and ask the AI to critique its own proposal.",
+        "durationSec": 270
+      },
+      {
+        "title": "4.4 The approval process and scheduling",
+        "description": "Draft, review, written approval, scheduling, record. On screen: scheduling a post. Mission: your 30-day calendar.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### A realistic rhythm\n3 posts a week for 6 months beats one a day for 2 weeks. Choose the rhythm based on three questions:\n- How much time a week do you have for this client?\n- How often can the owner send photos and information, and approve content?\n- What does the business have to show every week?\n\nA starting point for a small business: 3 feed posts, a few Stories or statuses a week and replies to messages every day. Adjust later using the numbers from module 7.\n\n### The 30-day calendar\nA table with one row per post. Use the “Content calendar” template in your Kit.\n\n| Date | Network | Pillar | Format | Topic | Text | Visual | Call to action | Status |\n|---|---|---|---|---|---|---|---|---|\n| Mon 4 | Instagram | Product | Carousel | This week's 3 cakes | Draft | Template 2 | “Order on WhatsApp” | Approved |\n\n“Status” column: idea → draft → for approval → approved → scheduled → posted. Add the month's key dates (public holidays, celebrations, neighbourhood events) before filling in the rest.\n\n### Tone of voice\nTone of voice is the way the brand speaks, always the same, whoever is writing. On a short sheet:\n- **3 adjectives**: for example warm, simple, cheerful.\n- **Form of address**: informal or formal (“Hi!” or “Good morning, madam”)? Agree on it with the owner.\n- **Words to use**: “order”, “home-made”, “for your party”.\n- **Words to avoid**: exaggerated promises (“the best in Angola”), slang the owner wouldn't use.\n- **Emojis**: how many and which ones, or none.\n\nTest it: read a text out loud. Does it sound like the owner talking?\n\n### Batch production\nBatch production means doing the same task several times in a row: write all the week's texts, then create all the visuals, then review everything. You save time and stay consistent.\n1. **Ideas**: a list of ideas for the month, based on the pillars.\n2. **Texts**: with the AI as an assistant, a first draft that you correct.\n3. **Visuals**: from 3 or 4 fixed templates (product, customer quote, tip, announcement), changing only the text and photo.\n4. **Review**: spelling, prices, dates, tone, image rights.\n\n> The AI writes drafts. You check prices, dates, names and promises. Nothing goes out without a human check and the client's approval.\n\n### Carousels\nA carousel is a series of 3 to 7 images. The first must make people want to swipe; the last carries the call to action. One idea per image, big text, readable on a phone.\n\n### The approval process\n1. You send the owner the week's content in a single document or a single message, with the date and network.\n2. The owner replies “approved” or asks for changes, in writing.\n3. You make the corrections and ask for approval again if the change is important.\n4. You schedule and record: approval date, who approved, posting date.\n\nAgree on a fixed deadline: for example, next week's content is sent on Thursday and approved by Saturday.\n\n### CRIA Moment\nGive the AI the pillars, the promise and the tone of voice. Ask for 12 post ideas for the month. Choose 8 and explain why. Ask for the text of each one, then ask the AI to critique its own proposal: “What's weak in these texts? What wouldn't a customer understand?” Correct them using your own judgement.\n\n### Saving data\nPrepare the texts on your phone offline, in a document. Use light templates and photos you've already saved. Send the client low-resolution images for approval; only the final version goes out in good quality.\n\n### Step by step on your phone\n**Creating a visual from a template in Canva**\n1. Open Canva and look for a template in the right format (for example a square post or a Story).\n2. Choose a simple template with little text.\n3. Replace the text and photo; apply the business's colours.\n4. Check that it's readable with the phone at arm's length.\n5. Download as PNG or JPG and save it in the client's folder.\n6. Duplicate the design to create next week's version, instead of starting again.\n\n**Scheduling a post in Meta Business Suite**\n1. Open Meta Business Suite with the account that has access to the page.\n2. Tap create post.\n3. Choose the page and, if it's linked, the Instagram account.\n4. Paste the approved text and add the visual.\n5. Instead of posting now, choose the schedule option, the date and the time.\n6. Confirm and record it in the calendar: status “scheduled”.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nSituations are fictional and for illustration only."
+  },
+  {
+    "slug": "video-storytelling-e-criatividade",
+    "title": "Video, storytelling and creativity",
+    "hook": "Two videos of the same cake. One gets stuck at 200 views, the other gets shared. The difference is in the first 3 seconds. Today you'll learn to write, film and edit a short video with nothing but your phone.",
+    "competency": "Write, film and edit short videos",
+    "objectives": [
+      "Write a short script in 4 parts: hook, problem, proof, call to action",
+      "Film with your phone using natural light and clean sound",
+      "Edit, caption and export a vertical video in a free app",
+      "Use a trend without losing the brand's identity",
+      "Respect rights: licensed music, consent from people who appear, never minors without their parents' permission"
+    ],
+    "process": "Idea → 10 hooks → 4-part script → Shot list → Filming → Editing → Captions → Export → Approval",
+    "deliverable": "Content portfolio",
+    "sequences": [
+      {
+        "title": "5.1 The 4-part script",
+        "description": "Hook, problem, proof, call to action. Elísio compares the two videos of Mana Teresa's cake. CRIA Moment: 10 hooks for the same product, choose 3, write the script and the description with keywords.",
+        "durationSec": 240
+      },
+      {
+        "title": "5.2 Filming with natural light and clean sound",
+        "description": "Where to put the phone, where the light comes from, how to cut down noise, which shots to film. Extra case: the shop Pano e Estilo presents a piece of clothing.",
+        "durationSec": 150
+      },
+      {
+        "title": "5.3 Edit, caption, export",
+        "description": "On screen: editing a 30-second video and captioning it in a free app, then exporting it in vertical format.",
+        "durationSec": 210
+      },
+      {
+        "title": "5.4 Formats and trends: adapt, don't copy",
+        "description": "Using a trend without losing the brand, with Salão Bela Trança. Music rights and image rights. Mission: your content portfolio.",
+        "durationSec": 120
+      }
+    ],
+    "summary": "### The 4-part script\nYou can't improvise a short video (15 to 45 seconds). Write it before you film.\n\n| Part | Length | What it does | Fictional example (cake shop) |\n|---|---|---|---|\n| 1. Hook | 0–3 s | Grabs attention | “This cake sold out in 2 hours on Saturday.” |\n| 2. Problem | 3–10 s | Shows the need | “Party tomorrow and still no cake?” |\n| 3. Proof | 10–25 s | Shows the product, the process, a happy customer | Hands decorating, slice being cut, customer smiling (with permission) |\n| 4. Call to action | 25–30 s | Says what to do | “Order on WhatsApp by 6 pm.” |\n\n### Good hooks\n- A number: “3 mistakes when choosing a party cake”.\n- A question: “Do you know why your cake turns out dry?”\n- A before and after: the braid at the start and at the end.\n- A strong image in the first seconds, with no logo or slow intro.\n\nAlways put the hook on screen as text too: lots of people watch without sound.\n\n### Filming with your phone\n- **Vertical**, always, unless you're asked otherwise.\n- **Natural light**: facing a window, never with your back to it. Avoid direct midday sun.\n- **Clean sound**: film away from the road and from fans; bring the phone close to whoever is speaking.\n- **Stability**: rest the phone on books, a glass, a wall.\n- **Clean the lens** before filming.\n- **Varied shots**: a wide shot, a medium shot, a close-up. Film each shot 2 or 3 times, with 2 seconds before and after.\n\n### Edit, caption, export\n1. Import the shots in the order of the script.\n2. Cut everything you don't need: the final video is always shorter than you think.\n3. Add the hook text in the first seconds.\n4. Add captions: type them or use the automatic feature and correct every word.\n5. Choose music from the licensed library of the app or of the network where you'll post.\n6. Export in vertical format (9:16), in good quality for posting and in a light version to send to the client.\n\n### Description and keywords\nThe video description tells people and the platform what it's about. Use 2 or 3 keywords that customers search for (module 2), the neighbourhood or city and the call to action. A few well-chosen hashtags are worth more than thirty random ones.\n\n### Trends: adapt, don't copy\nA trend is a format, a sound or a joke that lots of people are using. Before joining one, ask yourself: does it fit the brand's tone? Can I show the product? Would the owner be comfortable with it? Adapt the idea to the business; don't copy someone else's video.\n\n### Rights and protection\n- **Music**: only the library licensed by the platform. A famous song taken from the internet can get the video removed.\n- **People**: ask permission from anyone who appears, preferably in writing (a message is enough), and explain where the video will be posted.\n- **Minors**: never film or post children or teenagers without written permission from their parents or guardians. If in doubt, don't show their face.\n- **Customers**: don't show addresses, number plates, screens with phone numbers, or receipts.\n\n### CRIA Moment\nGive the AI the product, the audience and the tone of voice. Ask for 10 different hooks. Choose 3 and explain why. Ask for the 4-part script for the best one and the description with keywords. Cut anything that sounds like an over-the-top advert or promises what the business can't deliver.\n\n### Step by step on your phone\n**Editing and captioning a 30-second video in CapCut (or VN)**\n1. Open the app and create a new project.\n2. Select the shots in the order of the script and import them.\n3. Check that the project format is vertical 9:16 in the aspect ratio option.\n4. Tap a shot and use the split feature to cut the useless start and end; delete what's left over.\n5. Add text at the start with the hook.\n6. For captions, look for the auto-captions feature in the text menu; correct every word.\n7. Add music from the app's library and turn the volume down if someone is speaking.\n8. Export: choose the resolution (for example 1080p for posting, 720p for sending to the client).\n9. Check whether the app has added a watermark at the end and whether the client is OK with it.\n\n**Filming with your phone**\n1. Clean the lens.\n2. Turn on the camera grid in settings, if there is one, to keep the horizon straight.\n3. Tap the screen on the product to focus before filming.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nSituations are fictional and for illustration only."
+  },
+  {
+    "slug": "comunidade-vendas-e-reputacao",
+    "title": "Community, sales and reputation",
+    "hook": "“Price?” Three customers ask. One gets a reply two days later. The others have already bought somewhere else. Today you'll learn to turn messages into orders, and to protect your client's reputation.",
+    "competency": "Turn conversations into sales and handle crises",
+    "objectives": [
+      "Reply to comments and messages in the right tone and on time",
+      "Take a conversation from the first question to the order, with a clear call to action",
+      "Answer objections honestly and without pressure",
+      "Organise and follow up contacts with labels and a follow-up table",
+      "Handle a crisis with the 3-level scale and know when to call the client"
+    ],
+    "process": "Message received → Quick, personal reply → Offer → Objection → Order → Label → Follow-up → Loyalty",
+    "deliverable": "Contact management system",
+    "sequences": [
+      {
+        "title": "6.1 Replying: tone, timing, template replies",
+        "description": "Mana Teresa's three “Price?” messages. Elísio sets a response time, a tone and the first template replies. Extra case: the restaurant Sabores do Kwanza.",
+        "durationSec": 150
+      },
+      {
+        "title": "6.2 From message to sale",
+        "description": "Call to action, offer, objections, follow-up. CRIA Moment: give the AI 5 real objections (“it's expensive”, “I'll think about it”) and build honest replies, without pressure.",
+        "durationSec": 240
+      },
+      {
+        "title": "6.3 Organising contacts",
+        "description": "On screen: using labels in WhatsApp Business to follow an order. The follow-up table, without exposing buyers' data. Extra case: the company Frio Certo and quote requests.",
+        "durationSec": 180
+      },
+      {
+        "title": "6.4 Reputation and crisis",
+        "description": "A negative comment, a public accusation, a fake account: the 3-level scale, when to call the client, how to moderate. Mission: your contact management system.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### Replying: tone and timing\nOn social media, sales are lost more often through silence than through price.\n- **Timing**: agree a response time with the owner (for example, under 2 hours during opening hours). Outside opening hours, the away message says when you'll reply.\n- **Tone**: the one on the tone of voice sheet. Say hello, use the name the person gave, answer the question before anything else.\n- **Template replies**: ready-made texts for frequently asked questions (price, delivery, payment, lead times, opening hours). Always personalise the first line.\n\n> “Price?” deserves a price, not “DM me”. If the price depends on the order, give a range and ask a question.\n\n### From message to sale\nA conversation that sells has 5 steps:\n1. **Answer** the question, with the price or the information asked for.\n2. **Ask** what you still need to know to help: date, quantity, area.\n3. **Suggest** one concrete option (or two, not ten).\n4. **Make it easy**: how to pay, how to receive it, the deadline to order.\n5. **Follow up**: if the person doesn't reply, one single friendly follow-up message, a day or two later.\n\n### Objections\nAn objection is a doubt, not a “no”. Answer honestly:\n- **“It's expensive”**: explain what's included, suggest a smaller size or option. Never invent a discount the owner hasn't authorised.\n- **“I'll think about it”**: “Of course. Would you like me to send you the photos to show at home? Orders for Saturday close on Thursday.” And then you wait.\n- **“I don't know the shop”**: show real proof (reviews, customer photos used with permission), the address, the payment method.\n- **“Do you deliver to my area?”**: tell the truth, even if it's no, and suggest an alternative if there is one.\n\nNo pressure (“today only!” when it isn't true), no promises the business can't keep.\n\n### Organising contacts\n- **Labels in WhatsApp Business**: “New”, “Quote sent”, “Order”, “Paid”, “Delivered”, “Contact again”.\n- **Follow-up table** (Google Sheets or a notebook): date, first name or customer number, channel, request, status, next action, date of next action.\n- **Personal data**: only what's needed to deliver. The table stays in a folder shared only with the owner. Never share buyers' addresses or phone numbers outside the business, or use them for anything else.\n\n### Reputation and crisis: the 3-level scale\n\n| Level | Example | What to do | Who decides |\n|---|---|---|---|\n| 1. Annoyance | One-off negative comment, irritated question | Reply calmly in public, offer to continue in private | The manager, with approved template replies |\n| 2. Problem | Customer has a point (delay, mistake), several identical complaints | Tell the owner the same day, agree on the reply and the solution | The owner, with the manager |\n| 3. Crisis | Serious accusation, health, exposed data, hacked account | Stop scheduled posts, tell the owner immediately, delete nothing, reply only with the approved message | The owner |\n\nRules: never argue in public, never delete legitimate criticism, never reply in the heat of the moment. Deleting or hiding is only for insults, spam, scams and exposed personal data.\n\n### Moderation\nAgree the page rules with the owner: what gets hidden (insults, spam, suspicious links, personal data), what gets a reply, what gets escalated. Check the comments every day.\n\n### Ethics\n- No fake reviews: you don't write reviews in customers' names or ask friends to do it.\n- No promises the business can't keep (lead times, results, stock).\n- Buyers' data is protected and used only for the order.\n\n### CRIA Moment\nGive the AI the business context and 5 real objections heard in the shop or in messages. Ask for honest, short replies without pressure. Check every fact (price, lead time, delivery area) with the owner before saving it as a template reply.\n\n### Step by step on your phone\n**Following an order with labels in WhatsApp Business**\n1. When a new message arrives, press and hold the chat and apply the “New” label.\n2. When you send the quote, change it to “Quote sent”.\n3. When the customer confirms, apply “Order”; then “Paid” and “Delivered”.\n4. To see all chats with the same label, use the label filter in the chat list or in business tools.\n5. Every morning, open the “Contact again” label and do the follow-up you agreed.\n\n**Using a quick reply**\n1. In the chat, type “/” and choose the reply.\n2. Personalise the first line before sending.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nSituations are fictional and for illustration only."
+  },
+  {
+    "slug": "analise-publicidade-e-otimizacao",
+    "title": "Analytics, advertising and optimisation",
+    "hook": "The likes went up, the sales didn't. What are the numbers really saying? Today you'll learn to read the stats, test one thing at a time and prepare a paid campaign, without spending a single kwanza.",
+    "competency": "Measure, test and simulate a paid campaign",
+    "objectives": [
+      "Choose 4 indicators linked to the business goal",
+      "Read the stats for a post and a page and draw conclusions",
+      "Test one variable at a time and compare honestly",
+      "Prepare a simulated paid campaign: objective, audience, budget, duration",
+      "Write a one-page monthly report with recommendations"
+    ],
+    "process": "Goal → 4 indicators → Collecting the numbers → Hypotheses → Checking → Test → Simulated campaign → Monthly report",
+    "deliverable": "Monthly report",
+    "sequences": [
+      {
+        "title": "7.1 The metrics that matter",
+        "description": "Reach, interactions, messages, reported sales. Elísio shows why Mana Teresa's likes went up without orders following.",
+        "durationSec": 150
+      },
+      {
+        "title": "7.2 Reading the stats and drawing conclusions",
+        "description": "On screen: where to find the stats for a post and a page. CRIA Moment: give the AI the cake shop's fictional stats table, ask for 3 hypotheses and check each one against the numbers.",
+        "durationSec": 240
+      },
+      {
+        "title": "7.3 Testing and optimising",
+        "description": "One variable at a time: the hook, the time, the format, the call to action. How to compare two pieces of content without jumping to conclusions.",
+        "durationSec": 150
+      },
+      {
+        "title": "7.4 Paid advertising as a simulation",
+        "description": "Objective, audience, budget, duration: preparing a campaign up to the step before payment, or with data provided. No young person spends any money. Mission: your monthly report.",
+        "durationSec": 180
+      }
+    ],
+    "summary": "### The metrics that matter\nSocial media numbers fall into two groups: the ones that are good for your ego and the ones that help you decide. For a small business, choose 4 indicators linked to the goal:\n\n| Indicator | What it measures | Stage of the sales journey |\n|---|---|---|\n| Reach | How many different accounts saw the content | Visibility |\n| Interactions | Likes, comments, shares, saves | Interest and trust |\n| Messages | Conversations started by potential customers | Contact |\n| Reported sales | Orders the owner says came from social media | Sale |\n\n**Reported sales** are the ones the owner records when the customer says “I saw it on Instagram” or when the order comes through a message sent from a post. Agree with the owner how to record them from day one: without that record, you can't prove your work.\n\n### Simple rates\n- **Interaction rate** = interactions ÷ reach × 100.\n- **Message conversion rate** = orders ÷ messages × 100.\n\nExample with fictional figures: a reach of 4,000 and 200 interactions give a 5 % interaction rate; 50 messages and 10 orders give 20 % conversion. A rate on its own tells you nothing: compare it with the same business's previous month, not with other accounts.\n\n### Reading the stats and drawing conclusions\n1. Collect the month's numbers in a table (Google Sheets or paper).\n2. Compare with the previous month: what went up, what went down?\n3. Find the 3 best and 3 worst posts by the indicator that matters (messages, not likes).\n4. Write **hypotheses**: “Posts with a price bring in more messages than posts without one.”\n5. **Check** each hypothesis against the numbers. If the numbers don't confirm it, drop it.\n\n> Correlation isn't causation. If sales went up in the month of Christmas, it may not have been your Reel.\n\n### Testing and optimising\nChange **only one variable at a time**: the hook, the time, the format, the call to action or the cover photo. Keep everything else the same. Test for at least 2 weeks and compare carefully: with small numbers, a small difference may be chance. Record each test: hypothesis, what you changed, result, decision.\n\n### Paid advertising as a simulation\n> Track rule: no young person spends any money. The campaign is prepared up to the step before payment, or done with the data provided.\n\nA campaign comes down to 4 decisions:\n- **Objective**: messages, profile visits, local reach? Choose what serves the business goal.\n- **Audience**: geographical area, rough age, interests linked to the product. Not too broad, not too narrow.\n- **Budget**: a total amount the owner can afford to lose without difficulty if it doesn't work.\n- **Duration**: long enough to get data, short enough to correct course.\n\nAlso write down what you'll measure and when you'll decide to stop or continue. In real life, the client pays for the campaign, with the client's own card or account, after approving the budget and the ad in writing. You never pay anything up front.\n\n### The one-page monthly report\n1. **The month's goal** and result (achieved, partly achieved, not achieved).\n2. **The 4 indicators**: this month, previous month, change.\n3. **What worked** and **what didn't**, with 1 example each.\n4. **What we learned** (hypotheses checked).\n5. **What we propose for next month**: 3 actions and 1 test.\n\nWrite for the owner, not for another manager: short sentences, no acronyms, rounded numbers. Use the “Monthly report” template in your Kit.\n\n### CRIA Moment\nGive the AI the fictional stats table for Doces da Mana Teresa (case sheet). Ask for 3 hypotheses explaining why the likes went up and the orders didn't. For each one, check the numbers yourself to see if it holds. The AI often gets calculations wrong: redo the maths.\n\n### Step by step on your phone\n**Stats for an Instagram post**\n1. The account must be a professional account (module 3).\n2. Open the post and tap the option to view insights below the image.\n3. Note the reach, interactions, shares, saves and, if shown, profile visits.\n\n**Stats for the account or page**\n1. On Instagram, open the professional dashboard from the profile.\n2. In Meta Business Suite, open the insights section and choose the period (last 28 or 30 days).\n3. On TikTok, the stats are in the creator or business tools, from the profile.\n4. Copy the numbers into your table on the same day each month.\n\n**Preparing a campaign without paying**\n1. Use the simulated campaign template in your Kit, on paper or in Google Sheets.\n2. If the client asks you to prepare the ad on the platform, stop at the payment screen and send them a screenshot for approval. They are the one who confirms and pays.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nSituations and figures are fictional and for illustration only."
+  },
+  {
+    "slug": "cria-e-vende-o-teu-servico",
+    "title": "Create and sell your service",
+    "hook": "Your first client won't just turn up; you go out and find them, with a clear offer and a price you can explain. Today you'll build your offers, work out your price and prepare your first proposal.",
+    "competency": "Build offers, prospect, agree contracts and manage several clients",
+    "objectives": [
+      "Build 3 clear offers showing what's included and what isn't",
+      "Work out the monthly price with the ABT calculator (margin on price)",
+      "Prospect with a personal first-contact message and present a one-page proposal",
+      "Put the service in writing in a simple agreement: service included, price, duration, payment",
+      "Organise your work for 3 to 10 clients with a typical week and one folder per client"
+    ],
+    "process": "3 offers → Price calculation → Prospect list → First contact → Proposal → Agreement → Portfolio → Client management",
+    "deliverable": "Sales file",
+    "sequences": [
+      {
+        "title": "8.1 The 3 offers",
+        "description": "Presence, Growth, Performance: what each offer includes and which business it suits. Elísio prepares his own offers.",
+        "durationSec": 150
+      },
+      {
+        "title": "8.2 Working out the price with the calculator",
+        "description": "Hours, hourly rate, costs, margin on price: the same formula as in module 7 of AI in Everyday Life, applied to a social media client.",
+        "durationSec": 180
+      },
+      {
+        "title": "8.3 Prospecting and presenting the proposal",
+        "description": "Finding prospects, writing the first message, presenting a one-page proposal. CRIA Moment: personalising a proposal and a first-contact message for 2 different businesses.",
+        "durationSec": 240
+      },
+      {
+        "title": "8.4 The agreement, the portfolio and managing 3 to 10 clients",
+        "description": "The simple service agreement, the professional portfolio and the typical week of a manager with several clients. Mission: your sales file.",
+        "durationSec": 150
+      }
+    ],
+    "summary": "### The 3 offers\nA client buys more easily when they can choose between a few clear options. Teaching examples, without market prices:\n\n| Offer | For whom | What it includes |\n|---|---|---|\n| Presence | Business just starting out | 1 network, 8 posts a month, calendar, optimised profile |\n| Growth | Business that already sells and wants more enquiries | 2 networks, 12 posts, 4 videos, message management, monthly report |\n| Performance | Business with an advertising budget | 3 networks, 20 posts, 8 videos, campaigns, analytics |\n\nFor each offer, also write down **what isn't included** (professional photography, advertising budget, customer service outside working hours…). It avoids misunderstandings.\n\n### Working out the price\nUse the ABT price calculator on the portal. The formula is margin on price, the same as in module 7 of AI in Everyday Life:\n\n**Price = (hours × hourly rate + costs) ÷ (1 − margin)**\n\n| Assumption (fictional figures) | Value |\n|---|---|\n| Hours per client per month | 20 h |\n| Hourly rate | 3,000 Kz |\n| Costs per client (data, transport) | 15,000 Kz |\n| Margin on price | 25 % |\n| Calculated monthly price | (20 × 3,000 + 15,000) ÷ 0.75 = 100,000 Kz |\n| With 3 clients | 300,000 Kz for 60 h of work |\n\nAn indicative simulation, excluding taxes and charges, which doesn't guarantee clients or income. The figures are fictional and aren't market prices.\n\nCount the hours honestly: meetings, production, replies, report, travel. If the client thinks it's expensive, reduce what's included, not your hourly rate.\n\n### Prospecting\n1. **List of 10 prospects**: businesses in your neighbourhood or network with a weak presence but a good product. Use the grid from module 1 to choose.\n2. **First contact**: a short, personal message, with a specific observation about the business and a simple request (a 15-minute chat). No messages copied and sent to 50 people.\n3. **Sample**: you can offer a free one-page mini-audit. Don't offer a month of free work.\n4. **Follow-up**: one follow-up message a week later, and stop there.\n\nExample of a first contact: “Good afternoon, Mr Kiala. I saw your wedding photos on Instagram, the light is beautiful. I noticed the bio doesn't say how to book a session. I manage social media for small businesses. Could I send you 3 free suggestions on one page?”\n\n### The one-page proposal\nBusiness context (what you saw) · proposed goal · recommended offer and what it includes · price, duration and payment method · next steps · how long the proposal is valid. No promises of followers, sales or going viral.\n\n### The service agreement\nA simple summary, signed or accepted in writing (a message is enough to start):\n- Service included and not included.\n- Price and payment method (for example, half at the start of the month).\n- Duration and notice to end it.\n- Access: as a collaborator, never the password; access handed back at the end.\n- Approval: nothing is posted without the client's approval.\n\n### The professional portfolio\nA presentation page: who you are, what you do, your 3 offers, 2 or 3 cases (final project, fictional cases clearly labelled as such, real clients with their permission), how to contact you. Never show a client's numbers or content without their permission.\n\n### Managing 3 to 10 clients\n- **One folder per client** (Google Drive): brief, strategy, calendar, visuals, approvals, reports.\n- **Batch production**: one day a week to produce for everyone.\n- **Approval process** with a fixed deadline.\n- **Quick replies** and template replies for each client.\n- **Keeping an eye on competitors**: 15 minutes a month per client.\n- **Reusable reports**: same template, new numbers.\n- **Typical week**: Monday plan, Tuesday and Wednesday produce, Thursday send for approval, Friday reports and prospecting; messages every day.\n\n### CRIA Moment\nGive the AI your standard proposal and your notes on 2 different businesses (for example a salon and a services company). Ask for a personalised version of the proposal and the first-contact message for each one. Check that nothing has been made up about the businesses.\n\n### Step by step on your phone\n**Making your calculator in Google Sheets**\n1. Create a new sheet. In column A, write: Hours, Hourly rate, Costs, Margin, Price.\n2. In column B, enter the values: 20, 3000, 15000 and 25%.\n3. In cell B5, write the formula =(B1*B2+B3)/(1-B4).\n4. Check the result with the portal's calculator and change one assumption at a time.\n\n**Organising one folder per client in Google Drive**\n1. Create a folder with the client's name and subfolders: 01 Brief, 02 Strategy, 03 Content, 04 Approvals, 05 Reports.\n2. Share the folder with the client, choosing whether they can view, comment or edit.\n3. Don't keep passwords or buyers' data in this folder.\n\n> Steps written in December 2026. Apps change: if a button isn't in the same place, look for the feature under another name.\n\nSituations and figures are fictional and for illustration only. No income is promised."
+  }
+]
