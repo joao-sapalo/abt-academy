@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Bandeau, TrackIcon, Progress } from './ui';
-import { tr } from '@/lib/content';
+import { tr, hours } from '@/lib/content';
 import type { T } from '@/lib/i18n';
 import type { Track } from '@prisma/client';
 
@@ -19,7 +19,7 @@ export function TrackCard({ track, locale, t, moduleCount, percent }: { track: T
       <p className="mt-1 flex-1 text-sm muted">{tr(track.tagline, locale)}</p>
       {!soon && (
         <p className="mt-4 text-xs font-bold uppercase tracking-[0.12em] text-ardosia">
-          {t('track.modules', { n: moduleCount })}{track.hoursEssential ? ` · ${track.hoursEssential}` : ''}
+          {t('track.modules', { n: moduleCount })}{track.hoursEssential ? ` · ${hours(track.hoursEssential, locale)}` : ''}
         </p>
       )}
       {percent != null && percent > 0 && <div className="mt-3"><Progress value={percent} /></div>}

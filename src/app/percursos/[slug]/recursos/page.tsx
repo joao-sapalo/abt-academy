@@ -2,11 +2,11 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { db } from '@/lib/db';
 import { requireUser } from '@/lib/auth';
-import { getT, getLocale } from '@/lib/i18n';
+import { getT, getLocale, pageMetadata } from '@/lib/i18n';
 import { tr } from '@/lib/content';
 import { Icon, Bandeau } from '@/components/ui';
 
-export const metadata = { title: 'Recursos do percurso' };
+export const generateMetadata = pageMetadata('meta.resources');
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   await requireUser();

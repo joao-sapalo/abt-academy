@@ -2,12 +2,12 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { db } from '@/lib/db';
 import { requireUser } from '@/lib/auth';
-import { getT, getLocale } from '@/lib/i18n';
+import { getT, getLocale, pageMetadata } from '@/lib/i18n';
 import { tr } from '@/lib/content';
 import { Icon, RichText } from '@/components/ui';
 import { PrintButton } from '@/components/client/print';
 
-export const metadata = { title: 'Recurso' };
+export const generateMetadata = pageMetadata('meta.resource');
 export default async function Page({ params }: { params: Promise<{ slug: string; r: string }> }) {
   const { slug, r } = await params;
   await requireUser();

@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import { db } from '@/lib/db';
 import { requireUser } from '@/lib/auth';
-import { getT, getLocale } from '@/lib/i18n';
+import { getT, getLocale, pageMetadata } from '@/lib/i18n';
 import { tr } from '@/lib/content';
 import { Bandeau, Icon, Progress } from '@/components/ui';
 import { kitName } from '@/lib/tracks';
 
-export const metadata = { title: 'Starter Kit' };
+export const generateMetadata = pageMetadata('meta.kit');
 export default async function Page() {
   const u = await requireUser();
   const [t, locale] = await Promise.all([getT(), getLocale()]);

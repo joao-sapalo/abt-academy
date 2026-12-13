@@ -1,12 +1,12 @@
 import { db } from '@/lib/db';
 import { requireUser } from '@/lib/auth';
-import { getT } from '@/lib/i18n';
+import { getT, pageMetadata } from '@/lib/i18n';
 import { saveProfile, changePassword, deleteAccount } from '@/app/actions/profile';
 import { logout, regenerateRecoveryCode } from '@/app/actions/auth';
 import { ActionForm, Submit } from '@/components/client/form';
 import { PageTitle } from '@/components/ui';
 
-export const metadata = { title: 'Perfil' };
+export const generateMetadata = pageMetadata('meta.profile');
 export default async function Page() {
   const u = await requireUser();
   const t = await getT();

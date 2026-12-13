@@ -2,7 +2,7 @@ import { RULES } from '@/lib/rules';
 import Link from 'next/link';
 import { db } from '@/lib/db';
 import { requireUser } from '@/lib/auth';
-import { getT, getLocale } from '@/lib/i18n';
+import { getT, getLocale, pageMetadata } from '@/lib/i18n';
 import { tr } from '@/lib/content';
 import { trackProgress } from '@/lib/rules';
 import { Bandeau, Icon, Progress, DiamondBadge, TrackIcon, ButtonLink } from '@/components/ui';
@@ -12,7 +12,7 @@ import { Subida } from '@/components/subida';
 import { Personagem } from '@/components/personagem';
 import { streak, GOAL_MODULE } from '@/lib/engagement';
 
-export const metadata = { title: 'Painel' };
+export const generateMetadata = pageMetadata('meta.dashboard');
 export default async function Page({ searchParams }: { searchParams: Promise<{ bemvindo?: string }> }) {
   const u = await requireUser();
   if (u.role === 'LEARNER' && !u.onboardedAt) redirect('/boas-vindas');

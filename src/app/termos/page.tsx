@@ -1,5 +1,6 @@
 import { LegalPage } from '@/components/legal';
-export const metadata = { title: 'Termos de Utilização' };
+import { pageMetadata } from '@/lib/i18n';
+export const generateMetadata = pageMetadata('meta.terms');
 const TEXT = `Versão 2027-01.
 
 ### O serviço

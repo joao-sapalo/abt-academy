@@ -1,7 +1,7 @@
 import { redirect } from 'next/navigation';
 import { db } from '@/lib/db';
 import { requireUser } from '@/lib/auth';
-import { getT, getLocale } from '@/lib/i18n';
+import { getT, getLocale, pageMetadata } from '@/lib/i18n';
 import { tr } from '@/lib/content';
 import { RULES } from '@/lib/rules';
 import { quizLabels } from '@/lib/labels';
@@ -10,7 +10,7 @@ import { savePlacementAnswer, finishPlacement, startPlacementForm } from '@/app/
 import { PageTitle } from '@/components/ui';
 import type { ViewQ } from '@/components/client/questions';
 
-export const metadata = { title: 'Teste de posicionamento' };
+export const generateMetadata = pageMetadata('meta.placement');
 export default async function Page({ searchParams }: { searchParams: Promise<{ a?: string }> }) {
   if (!RULES.placementEnabled) redirect('/painel');
   const u = await requireUser();

@@ -1,10 +1,10 @@
 import Link from 'next/link';
 import { requireUser } from '@/lib/auth';
-import { getT } from '@/lib/i18n';
+import { getT, pageMetadata } from '@/lib/i18n';
 import { CriaBuilder } from '@/components/client/cria';
 import { Icon } from '@/components/ui';
 
-export const metadata = { title: 'Construtor CRIA' };
+export const generateMetadata = pageMetadata('meta.cria');
 const KEYS = ['C', 'Cq', 'R', 'Rq', 'I', 'Iq', 'A', 'Aq', 'opts', 'optAsk', 'optDoubt', 'optTable', 'optLang', 'preview', 'copy', 'save', 'saved', 'empty', 'titleField'];
 export default async function Page() {
   await requireUser();

@@ -1,11 +1,11 @@
 import { db } from '@/lib/db';
-import { getT, getLocale } from '@/lib/i18n';
+import { getT, getLocale, pageMetadata } from '@/lib/i18n';
 import { currentUser } from '@/lib/auth';
 import { trackProgress } from '@/lib/rules';
 import { TrackCard } from '@/components/track-card';
 import { PageTitle } from '@/components/ui';
 
-export const metadata = { title: 'Percursos' };
+export const generateMetadata = pageMetadata('meta.tracks');
 export default async function Page() {
   const [t, locale, u] = await Promise.all([getT(), getLocale(), currentUser()]);
   const tracks = await db.track.findMany({ where: { status: { not: 'HIDDEN' } }, orderBy: { order: 'asc' }, include: { _count: { select: { modules: true } } } });

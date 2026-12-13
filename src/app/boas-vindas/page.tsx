@@ -1,9 +1,9 @@
 import { RULES } from '@/lib/rules';
 import { requireUser } from '@/lib/auth';
-import { getT } from '@/lib/i18n';
+import { getT, pageMetadata } from '@/lib/i18n';
 import { Onboarding } from '@/components/client/onboarding';
 
-export const metadata = { title: 'Bem-vindo' };
+export const generateMetadata = pageMetadata('meta.welcome');
 const KEYS = ['step', 'welcomeTitle', 'welcomeLead', 'goalTitle', 'goalLead', 'ESTUDAR', 'ESTUDAR_d', 'EMPREGO', 'EMPREGO_d', 'NEGOCIO', 'NEGOCIO_d', 'EXPLORAR', 'EXPLORAR_d', 'howTitle', 'how1', 'how2', 'how3', 'how4', 'start', 'placement', 'next', 'back'];
 export default async function Page() {
   const u = await requireUser();

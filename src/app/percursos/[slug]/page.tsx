@@ -4,13 +4,13 @@ import { getT, getLocale } from '@/lib/i18n';
 import { currentUser } from '@/lib/auth';
 import { getTrack } from '@/lib/queries';
 import { trackProgress, coreSatisfied, RULES } from '@/lib/rules';
-import { tr } from '@/lib/content';
+import { tr, hours } from '@/lib/content';
 import { Subida } from '@/components/subida';
 import { Bandeau, TrackIcon, Icon, Progress, DiamondBadge, ButtonLink, RichText } from '@/components/ui';
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
-  const tk = await getTrack((await params).slug);
-  return { title: tk ? tr(tk.title, 'pt') : 'Percurso' };
+  const [tk, locale, t] = await Promise.all([getTrack((await params).slug), getLocale(), getT()]);
+  return { title: tk ? tr(tk.title, locale) : t('meta.track') };
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
@@ -43,7 +43,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               ) : (
                 <ButtonLink href="/registo">{t('home.ctaStart')} <Icon name="arrow" /></ButtonLink>
               )}
-              <p className="text-sm text-areia/80">{t('track.modules', { n: track.modules.length })}{track.hoursEssential && ` · ${t('track.essential')} ${track.hoursEssential}`}{track.hoursComplete && ` · ${t('track.complete')} ${track.hoursComplete}`}</p>
+              <p className="text-sm text-areia/80">{t('track.modules', { n: track.modules.length })}{track.hoursEssential && ` · ${t('track.essential')} ${hours(track.hoursEssential, locale)}`}{track.hoursComplete && ` · ${t('track.complete')} ${hours(track.hoursComplete, locale)}`}</p>
             </div>
           )}
         </div>

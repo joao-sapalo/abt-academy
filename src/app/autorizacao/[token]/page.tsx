@@ -1,10 +1,10 @@
 import { db } from '@/lib/db';
 import { sha256 } from '@/lib/crypto';
-import { getT } from '@/lib/i18n';
+import { getT, pageMetadata } from '@/lib/i18n';
 import { grantConsent, withdrawConsent } from '@/app/actions/auth';
 import { ActionForm, Submit } from '@/components/client/form';
 
-export const metadata = { title: 'Autorização parental', robots: { index: false } };
+export const generateMetadata = pageMetadata('meta.consent', { robots: { index: false } });
 export default async function Page({ params }: { params: Promise<{ token: string }> }) {
   const { token } = await params;
   const t = await getT();

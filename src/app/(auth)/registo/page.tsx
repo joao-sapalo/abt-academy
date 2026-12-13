@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { getT } from '@/lib/i18n';
+import { getT, pageMetadata } from '@/lib/i18n';
 import { currentUser } from '@/lib/auth';
 import { register } from '@/app/actions/auth';
 import { ActionForm, Submit } from '@/components/client/form';
@@ -8,7 +8,7 @@ import { Bandeau } from '@/components/ui';
 
 const PROVINCES = ['Bengo','Benguela','Bié','Cabinda','Cuando','Cubango','Cuanza Norte','Cuanza Sul','Cunene','Huambo','Huíla','Icolo e Bengo','Luanda','Lunda Norte','Lunda Sul','Malanje','Moxico','Moxico Leste','Namibe','Uíge','Zaire','Outro país'];
 
-export const metadata = { title: 'Criar conta' };
+export const generateMetadata = pageMetadata('meta.register');
 export default async function Page() {
   if (await currentUser()) redirect('/painel');
   const t = await getT();

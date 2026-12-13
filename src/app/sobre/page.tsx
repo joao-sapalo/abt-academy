@@ -1,6 +1,6 @@
-import { getT } from '@/lib/i18n';
+import { getT, pageMetadata } from '@/lib/i18n';
 import { FoundationLogo, Bandeau, ButtonLink } from '@/components/ui';
-export const metadata = { title: 'Sobre' };
+export const generateMetadata = pageMetadata('meta.about');
 export default async function Page() {
   const t = await getT();
   return (

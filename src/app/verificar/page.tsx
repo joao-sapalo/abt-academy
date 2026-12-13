@@ -1,5 +1,5 @@
 import { redirect } from 'next/navigation';
-import { getT } from '@/lib/i18n';
+import { getT, pageMetadata } from '@/lib/i18n';
 import { PageTitle } from '@/components/ui';
 
 async function go(fd: FormData) {
@@ -7,7 +7,7 @@ async function go(fd: FormData) {
   const c = String(fd.get('code') || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
   redirect(`/v/${c.length === 10 ? `${c.slice(0, 5)}-${c.slice(5)}` : c}`);
 }
-export const metadata = { title: 'Verificar certificado' };
+export const generateMetadata = pageMetadata('meta.verify');
 export default async function Page() {
   const t = await getT();
   return (

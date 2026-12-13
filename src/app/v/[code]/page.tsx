@@ -1,9 +1,9 @@
 import { db } from '@/lib/db';
-import { getT, getLocale } from '@/lib/i18n';
+import { getT, getLocale, pageMetadata } from '@/lib/i18n';
 import { tr } from '@/lib/content';
 import { DiamondBadge, LevelBandeau } from '@/components/ui';
 
-export const metadata = { title: 'Verificação de certificado', robots: { index: false } };
+export const generateMetadata = pageMetadata('meta.certCheck', { robots: { index: false } });
 // Página pública de verificação: mostra o mínimo (nome no certificado, percurso, nível, data).
 export default async function Page({ params }: { params: Promise<{ code: string }> }) {
   const { code } = await params;

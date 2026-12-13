@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { db } from '@/lib/db';
 import { requireUser } from '@/lib/auth';
-import { getT, getLocale } from '@/lib/i18n';
+import { getT, getLocale, pageMetadata } from '@/lib/i18n';
 import { tr } from '@/lib/content';
 import { appUrl } from '@/lib/validate';
 import { DiamondBadge, LevelBandeau, Icon, PageTitle } from '@/components/ui';
@@ -9,7 +9,7 @@ import { CopyButton } from '@/components/client/kit';
 import { Personagem } from '@/components/personagem';
 import { NewCertCelebration } from '@/components/client/newcert';
 
-export const metadata = { title: 'Certificados' };
+export const generateMetadata = pageMetadata('meta.certificates');
 export default async function Page() {
   const u = await requireUser();
   const [t, locale] = await Promise.all([getT(), getLocale()]);

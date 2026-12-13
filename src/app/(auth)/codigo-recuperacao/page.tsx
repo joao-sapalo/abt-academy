@@ -1,10 +1,10 @@
 import { redirect } from 'next/navigation';
-import { getT } from '@/lib/i18n';
+import { getT, pageMetadata } from '@/lib/i18n';
 import { pendingRecoveryCode, ackRecoveryCode } from '@/app/actions/auth';
 import { ActionForm, Submit } from '@/components/client/form';
 import { CopyButton } from '@/components/client/copy';
 
-export const metadata = { title: 'Código de recuperação' };
+export const generateMetadata = pageMetadata('meta.recoveryCode');
 
 // Mostrado uma única vez, logo depois do registo, de uma recuperação ou de um pedido no perfil.
 export default async function Page() {

@@ -1,11 +1,11 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { getT } from '@/lib/i18n';
+import { getT, pageMetadata } from '@/lib/i18n';
 import { currentUser } from '@/lib/auth';
 import { login } from '@/app/actions/auth';
 import { ActionForm, Submit } from '@/components/client/form';
 
-export const metadata = { title: 'Entrar' };
+export const generateMetadata = pageMetadata('meta.login');
 export default async function Page() {
   if (await currentUser()) redirect('/painel');
   const t = await getT();

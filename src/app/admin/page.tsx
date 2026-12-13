@@ -1,9 +1,9 @@
 import { db } from '@/lib/db';
-import { getT, getLocale } from '@/lib/i18n';
+import { getT, getLocale, pageMetadata } from '@/lib/i18n';
 import { tr } from '@/lib/content';
 import { DiamondBadge } from '@/components/ui';
 
-export const metadata = { title: 'Administração' };
+export const generateMetadata = pageMetadata('meta.admin');
 function Stat({ label, value, sub }: { label: string; value: number | string; sub?: string }) {
   return <div className="card p-5"><p className="text-sm font-bold text-ardosia">{label}</p><p className="mt-1 text-3xl font-extrabold">{value}</p>{sub && <p className="text-xs muted">{sub}</p>}</div>;
 }

@@ -1,8 +1,8 @@
-import { getT } from '@/lib/i18n';
+import { getT, pageMetadata } from '@/lib/i18n';
 import { OfflineList, InstallPrompt } from '@/components/client/pwa';
 import { PageTitle } from '@/components/ui';
 
-export const metadata = { title: 'Offline' };
+export const generateMetadata = pageMetadata('meta.offline');
 export default async function Page() {
   const t = await getT();
   return (

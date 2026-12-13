@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { db } from '@/lib/db';
 import { requireUser } from '@/lib/auth';
-import { getT, getLocale } from '@/lib/i18n';
+import { getT, getLocale, pageMetadata } from '@/lib/i18n';
 import { tr } from '@/lib/content';
 import { trackProgress } from '@/lib/rules';
 import { NEXT_STEPS, projectSpec } from '@/lib/project';
@@ -10,7 +10,7 @@ import { saveProject, saveOrientation } from '@/app/actions/project';
 import { ActionForm, Submit } from '@/components/client/form';
 import { RichText, Bandeau, Icon } from '@/components/ui';
 
-export const metadata = { title: 'Projeto final' };
+export const generateMetadata = pageMetadata('meta.project');
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const u = await requireUser();

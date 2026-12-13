@@ -1,6 +1,7 @@
 import { PageTitle } from '@/components/ui';
 import { supportWhatsapp } from '@/lib/validate';
-export const metadata = { title: 'Perguntas frequentes' };
+import { pageMetadata } from '@/lib/i18n';
+export const generateMetadata = pageMetadata('meta.faq');
 // O número de WhatsApp vem de SUPPORT_WHATSAPP, lido no servidor em cada pedido (não no build)
 export const dynamic = 'force-dynamic';
 const QA = [

@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import { db } from '@/lib/db';
 import { requireRole } from '@/lib/auth';
-import { getT, getLocale } from '@/lib/i18n';
+import { getT, getLocale, pageMetadata } from '@/lib/i18n';
 import { tr } from '@/lib/content';
 import { reviewSample, resolveAppeal } from '@/app/actions/trainer';
 import { PageTitle, Bandeau } from '@/components/ui';
 
-export const metadata = { title: 'Espaço formador' };
+export const generateMetadata = pageMetadata('meta.trainer');
 export default async function Page({ searchParams }: { searchParams: Promise<{ tab?: string }> }) {
   await requireRole('TRAINER', 'ADMIN');
   const [t, locale, sp] = await Promise.all([getT(), getLocale(), searchParams]);

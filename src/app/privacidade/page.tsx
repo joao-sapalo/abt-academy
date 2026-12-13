@@ -1,5 +1,6 @@
 import { LegalPage } from '@/components/legal';
-export const metadata = { title: 'Política de Privacidade' };
+import { pageMetadata } from '@/lib/i18n';
+export const generateMetadata = pageMetadata('meta.privacy');
 const TEXT = `Versão 2027-01. Esta política explica que dados a ABT Academy recolhe, para quê, e quais são os teus direitos. Aplica-se a Lei n.º 22/11, de 17 de junho, sobre a Proteção de Dados Pessoais.
 
 ### Quem é responsável

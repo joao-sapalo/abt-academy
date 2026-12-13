@@ -1,10 +1,10 @@
 import Link from 'next/link';
 import { requireUser } from '@/lib/auth';
-import { getT } from '@/lib/i18n';
+import { getT, pageMetadata } from '@/lib/i18n';
 import { Icon } from '@/components/ui';
 import { Calculadora } from '@/components/client/calculadora';
 
-export const metadata = { title: 'Calculadora de preços' };
+export const generateMetadata = pageMetadata('meta.calculator');
 const KEYS = ['clients', 'hours', 'rate', 'costs', 'margin', 'price', 'revenue', 'marginTotal', 'work', 'workload', 'formula', 'warning', 'example'] as const;
 export default async function Page() {
   await requireUser();

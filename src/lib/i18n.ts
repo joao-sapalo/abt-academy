@@ -1,5 +1,6 @@
 import 'server-only';
 import { cookies } from 'next/headers';
+import type { Metadata } from 'next';
 import pt from '../../messages/pt.json';
 import fr from '../../messages/fr.json';
 import en from '../../messages/en.json';
@@ -45,6 +46,11 @@ export async function getT(locale?: Locale) {
   };
 }
 export type T = Awaited<ReturnType<typeof getT>>;
+
+/** Título da página (separador do navegador) na língua escolhida: export const generateMetadata = pageMetadata('meta.x'). */
+export function pageMetadata(key: string, extra: Metadata = {}) {
+  return async (): Promise<Metadata> => ({ ...extra, title: (await getT())(key) });
+}
 
 export function allKeys(d: Dict = pt, prefix = ''): string[] {
   return Object.entries(d).flatMap(([k, v]) =>
