@@ -1,20 +1,17 @@
 import 'server-only';
 import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
-import bcrypt from 'bcryptjs';
 import type { Role, User } from '@prisma/client';
 import { db } from './db';
 import { sha256, token } from './crypto';
+import { hashPassword, checkPassword } from './passwords';
+import { audit } from './audit';
+
+export { hashPassword, checkPassword, audit };
 
 const COOKIE = 'abt_session';
 const DAYS = 30;
 
-export async function hashPassword(p: string) {
-  return bcrypt.hash(p, 11);
-}
-export async function checkPassword(p: string, h: string) {
-  return bcrypt.compare(p, h);
-}
 
 export async function createSession(userId: string) {
   const t = token();
@@ -61,8 +58,4 @@ export async function requireRole(...roles: Role[]): Promise<User> {
   const u = await requireUser();
   if (!roles.includes(u.role)) redirect('/painel');
   return u;
-}
-
-export async function audit(actorId: string | null, action: string, target?: string, meta?: object) {
-  await db.auditLog.create({ data: { actorId, action, target, meta: meta as never } });
 }

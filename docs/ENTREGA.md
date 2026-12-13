@@ -42,7 +42,7 @@ Para: João (desenvolvimento) · De: equipa ABT Academy · Estado: V1 pronta a p
 - [ ] Teste das ferramentas de IA gratuitas em Luanda e ajuste dos exemplos.
 - [ ] Turma piloto e correções.
 - [ ] Percursos Gestor de Redes Sociais e Design e Conteúdo: conteúdos carregados e percursos «Disponível» (ver atualizações de 11/12/2026). Antes da abertura (27/03/2027, um módulo por semana), desmarcar «Publicado» nos módulos ainda não abertos e confirmar no telemóvel `docs/percursos/gestor-de-redes-sociais-passos-a-verificar.md`.
-- [ ] Testes automatizados: regras de certificação, quiz e validação já cobertos (`npm test`); falta o fluxo de inscrição (precisa de uma base de dados de teste).
+- [x] Testes automatizados: unitários (`npm test`) e de integração com base de dados (`npm run test:db`: inscrição, recuperação, certificados).
 
 ## 4. Contactos e validação
 

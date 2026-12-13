@@ -18,7 +18,10 @@ npm run dev                   # http://localhost:3000
 
 Ou com Docker: `docker compose up -d && docker compose exec app npm run db:seed`.
 
-Verificações: `npm test` (regras de certificação, quiz, validação; sem base de dados), `npm run lint`, `npm run typecheck`.
+Verificações:
+- `npm test`: testes unitários, sem base de dados (regras de certificação, quiz, validação, código de recuperação).
+- `npm run test:db`: testes de integração contra uma base PostgreSQL de teste (inscrição, recuperação da palavra-passe, emissão de certificados). Usa `TEST_DATABASE_URL` ou, por defeito, a `DATABASE_URL` do `.env` com `_test` no nome da base; cria-a se não existir e aplica as migrações. As tabelas dessa base são esvaziadas em cada teste, por isso o nome tem de terminar em `_test` (o script recusa outro).
+- `npm run lint`, `npm run typecheck`.
 
 O portal não precisa de prestador de SMS nem de e-mail: a conta fica ativa logo na inscrição e a palavra-passe recupera-se com um código de recuperação (ver «Conta e recuperação»).
 
@@ -51,6 +54,8 @@ prisma/schema.prisma modelo de dados
 prisma/seed.ts       carga inicial; conteúdos em prisma/modules-ia.ts e prisma/seed-data/*.json
 src/lib/rules-core.ts REGRAS DE NEGÓCIO (limiares, módulo realizado, Conclusão, Competência), testadas em rules-core.test.ts
 src/lib/rules.ts     ligação à base (progresso, emissão de certificados, dispensa)
+src/lib/accounts.ts  inscrição, código de recuperação e reposição da palavra-passe (sem dependências do Next)
+tests/db/            testes de integração com base de dados (npm run test:db)
 src/lib/auth.ts      sessões, papéis
 src/app/actions/     ações do servidor (auth, aprendizagem, kit, projeto, formador, administração)
 src/app/             páginas (ver mapa abaixo)

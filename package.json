@@ -12,7 +12,8 @@
     "db:seed": "tsx --env-file-if-exists=.env prisma/seed.ts",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test \"src/**/*.test.ts\""
+    "test": "tsx --test \"src/**/*.test.ts\"",
+    "test:db": "node scripts/test-db.mjs"
   },
   "dependencies": {
     "@pdf-lib/fontkit": "^1.1.1",
