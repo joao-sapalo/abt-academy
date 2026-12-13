@@ -28,7 +28,7 @@ Para: João (desenvolvimento) · De: equipa ABT Academy · Estado: V1 pronta a p
 2. `npm install`, `.env` a partir de `.env.example`, `npx prisma migrate deploy`, `npm run db:seed`, `npm run dev`.
 3. Entrar com as contas de demonstração (README) e percorrer: jovem → formador → administração.
 4. Escolher o alojamento e o domínio; pôr em linha com HTTPS (`Dockerfile` e `docker-compose.yml` incluídos).
-5. Pôr o número do WhatsApp da ABT Academy em `SUPPORT_WHATSAPP` (canal de ajuda para palavra-passe perdida; reposição em Administração → Utilizadores → «Repor palavra-passe»).
+5. Confirmar `SUPPORT_WHATSAPP` (+244 950 927 501, canal de ajuda para palavra-passe perdida; reposição em Administração → Utilizadores → «Repor palavra-passe»).
 6. Carregar os vídeos à medida que chegam (Administração → Conteúdos).
 7. Apagar as contas de demonstração; criar as contas reais de administração e de formadores.
 
@@ -37,11 +37,11 @@ Para: João (desenvolvimento) · De: equipa ABT Academy · Estado: V1 pronta a p
 - [ ] Alojamento, domínio, HTTPS, `APP_URL`, `APP_SECRET`, cópias de segurança diárias.
 - [ ] Pessoa que atende os pedidos de ajuda no WhatsApp da ABT Academy (+244 950 927 501, `SUPPORT_WHATSAPP`).
 - [ ] Vídeos (guiões prontos em `producao-video/`).
-- [ ] Validação jurídica (privacidade, termos, localização dos dados, menores) e preenchimento dos campos «[a definir]» em `src/app/privacidade` e `src/app/termos`.
+- [ ] Validação jurídica (privacidade, termos, localização dos dados, menores, inscrição sem verificação do contacto) e preenchimento dos campos «[a definir]» em `src/app/privacidade` e `src/app/termos`.
 - [ ] Releitura dos textos portugueses por um locutor angolano; decisão sobre a ortografia (acordo de 1990 ou norma anterior).
 - [ ] Teste das ferramentas de IA gratuitas em Luanda e ajuste dos exemplos.
 - [ ] Turma piloto e correções.
-- [ ] Percursos Gestor de Redes Sociais e Design e Conteúdo: arquitetura pedagógica e conteúdos a produzir (o portal já os mostra como «Brevemente»).
+- [ ] Percursos Gestor de Redes Sociais e Design e Conteúdo: conteúdos carregados e percursos «Disponível» (ver atualizações de 11/12/2026). Antes da abertura (27/03/2027, um módulo por semana), desmarcar «Publicado» nos módulos ainda não abertos e confirmar no telemóvel `docs/percursos/gestor-de-redes-sociais-passos-a-verificar.md`.
 - [ ] Testes automatizados: regras de certificação, quiz e validação já cobertos (`npm test`); falta o fluxo de inscrição (precisa de uma base de dados de teste).
 
 ## 4. Contactos e validação
