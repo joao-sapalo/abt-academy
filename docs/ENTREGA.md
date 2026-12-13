@@ -82,3 +82,13 @@ Nada é publicado sem a validação de Leslie DIBY, Diretora-Geral da ABT Founda
 - Variáveis `SMS_*` e `EMAIL_*` opcionais (só para avisos futuros).
 - Canal de ajuda: WhatsApp da ABT Academy, número em `SUPPORT_WHATSAPP` (botão com mensagem já escrita em `/recuperar` e na FAQ).
 - Testado de ponta a ponta: inscrição → código → boas-vindas; recuperação com código errado (recusado) e certo (aceite, novo código); perfil; reposição pela administração.
+
+## Atualização de 13/12/2026 — alojamento em VPS com cPanel
+
+- Decisão: o portal fica num VPS com cPanel. Guia completo em `docs/PUBLICAR-CPANEL.md`.
+- `app.js`: ficheiro de arranque para o Passenger («Setup Node.js App»); serve a versão compilada.
+- `scripts/deploy-cpanel.sh`: atualização no servidor (git pull, dependências, migrações, compilação, reinício).
+- `scripts/backup.sh`: cópia diária da base (`pg_dump`) e dos uploads, com limpeza após 14 dias; a pôr num cron do cPanel.
+- `npm run admin:create`: cria a conta de administração (ou de formador) com palavra-passe temporária mostrada uma vez.
+- `SEED_DEMO=false npm run db:seed`: carrega os conteúdos sem criar as contas de demonstração.
+- Testado localmente: arranque pelo `app.js` após `npm run build`, seed sem contas de demonstração, criação de administrador, cópia de segurança lida por `pg_restore`.

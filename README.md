@@ -116,11 +116,15 @@ Para uma eventual parceria de dados gratuitos com um operador, servir os vídeos
 
 ## Pôr em linha
 
+Alojamento previsto: VPS com cPanel. Guia completo, passo a passo: **`docs/PUBLICAR-CPANEL.md`** (aplicação Node com `app.js`, PostgreSQL do cPanel, `scripts/deploy-cpanel.sh` para atualizar, `scripts/backup.sh` para as cópias, `npm run admin:create` para a primeira conta de administração).
+
+Em resumo:
+
 1. Base PostgreSQL gerida ou no mesmo servidor; um servidor Node (2 vCPU / 4 GB chega para começar), ou a imagem Docker fornecida.
 2. Variáveis: ver `.env.example` (`APP_URL` = endereço público, usado nos QR codes; `APP_SECRET` longo e aleatório).
-3. `npx prisma migrate deploy` (a imagem Docker fá-lo em cada arranque) e `npm run db:seed` (uma vez), HTTPS obrigatório.
+3. `npx prisma migrate deploy` (a imagem Docker e `scripts/deploy-cpanel.sh` fazem-no sozinhos), `SEED_DEMO=false npm run db:seed` (uma vez, sem contas de demonstração) e `npm run admin:create -- --nome "..." --email ...`. HTTPS obrigatório.
 4. WhatsApp da ABT Academy: definir `SUPPORT_WHATSAPP` (botão na página de recuperação e na FAQ) e quem, na equipa, atende os pedidos de quem perdeu a palavra-passe e o código de recuperação (Administração → Utilizadores → «Repor palavra-passe», depois de confirmar a identidade).
-5. Cópias de segurança diárias da base e da pasta de uploads.
+5. Cópias de segurança diárias da base e da pasta de uploads (`scripts/backup.sh` num cron, mais uma cópia fora do servidor).
 
 ## Conta e recuperação (sem SMS)
 
@@ -159,7 +163,7 @@ Para confirmar que não há diferenças: `npx prisma migrate diff --from-url "$D
 ## O que falta antes do lançamento
 
 - [ ] Vídeos: gravar, montar, exportar em 240p/360p, carregar no painel.
-- [ ] Domínio, alojamento, HTTPS, `APP_URL`, `APP_SECRET`, cópias de segurança.
+- [ ] VPS cPanel: domínio, HTTPS, `APP_URL`, `APP_SECRET`, cópias de segurança (seguir `docs/PUBLICAR-CPANEL.md`).
 - [ ] Pessoa da equipa que atende os pedidos de ajuda no WhatsApp da ABT Academy (+244 950 927 501, `SUPPORT_WHATSAPP`).
 - [ ] Contas de demonstração apagadas; contas reais de administração e formadores criadas.
 - [ ] Textos portugueses relidos por um locutor angolano (rótulos, conteúdos, perguntas).
@@ -172,6 +176,7 @@ Para confirmar que não há diferenças: `npx prisma migrate diff --from-url "$D
 
 - `docs/ESPECIFICACOES.md`: papéis, histórias de utilizador, regras, modelo de dados, arquitetura.
 - `docs/ENTREGA.md`: o que está feito, o que falta, ordem de arranque.
+- `docs/PUBLICAR-CPANEL.md`: publicação no VPS com cPanel, atualizações, cópias de segurança.
 - `docs/charte/charte-abt.pdf`: charte gráfica oficial.
 - `producao-video/`: pacote de produção dos vídeos.
 

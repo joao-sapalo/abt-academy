@@ -16,6 +16,11 @@ const config = [
     files: ['prisma/**'],
     rules: { '@typescript-eslint/no-explicit-any': 'off' },
   },
+  {
+    // Arranque do Passenger (cPanel): CommonJS
+    files: ['app.js'],
+    rules: { '@typescript-eslint/no-require-imports': 'off' },
+  },
 ];
 
 export default config;

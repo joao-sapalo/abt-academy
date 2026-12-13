@@ -75,12 +75,14 @@ async function main() {
   await db.starterPrompt.deleteMany({ where: { track: 'ia-no-dia-a-dia' } });
   await db.starterPrompt.createMany({ data: prompts.map((p) => ({ title: pt(p.title), category: p.category, module: p.module, text: pt(p.text) })) });
 
-  // Contas de demonstração (personagens fictícias). Mudar as palavras-passe antes da produção.
-  const pw = await bcrypt.hash(process.env.SEED_PASSWORD || 'Academy2027!', 11);
-  const base = { passwordHash: pw, termsVersion: '2027-01', privacyVersion: '2027-01', status: 'ACTIVE' as const, onboardedAt: new Date(), goal: 'EMPREGO' };
-  await db.user.upsert({ where: { email: 'admin@abt.academy.local' }, create: { ...base, email: 'admin@abt.academy.local', displayName: 'Administração ABT', birthDate: new Date('1990-01-01'), role: 'ADMIN' }, update: {} });
-  await db.user.upsert({ where: { email: 'formador@abt.academy.local' }, create: { ...base, email: 'formador@abt.academy.local', displayName: 'Formador ABT', birthDate: new Date('1988-01-01'), role: 'TRAINER' }, update: {} });
-  await db.user.upsert({ where: { phone: '+244900000001' }, create: { ...base, phone: '+244900000001', displayName: 'Djamila', birthDate: new Date('2004-05-12'), province: 'Luanda' }, update: {} });
+  // Contas de demonstração (personagens fictícias). Em produção: SEED_DEMO=false, nenhuma conta é criada.
+  if (process.env.SEED_DEMO !== 'false') {
+    const pw = await bcrypt.hash(process.env.SEED_PASSWORD || 'Academy2027!', 11);
+    const base = { passwordHash: pw, termsVersion: '2027-01', privacyVersion: '2027-01', status: 'ACTIVE' as const, onboardedAt: new Date(), goal: 'EMPREGO' };
+    await db.user.upsert({ where: { email: 'admin@abt.academy.local' }, create: { ...base, email: 'admin@abt.academy.local', displayName: 'Administração ABT', birthDate: new Date('1990-01-01'), role: 'ADMIN' }, update: {} });
+    await db.user.upsert({ where: { email: 'formador@abt.academy.local' }, create: { ...base, email: 'formador@abt.academy.local', displayName: 'Formador ABT', birthDate: new Date('1988-01-01'), role: 'TRAINER' }, update: {} });
+    await db.user.upsert({ where: { phone: '+244900000001' }, create: { ...base, phone: '+244900000001', displayName: 'Djamila', birthDate: new Date('2004-05-12'), province: 'Luanda' }, update: {} });
+  }
   console.log('Gestor de Redes Sociais:', await seedRedes(db));
   console.log('Design e Conteúdo:', await seedDesign(db));
   console.log('Seed concluído:', { modules: IA_MODULES.length, questions: questions.length, exercises: exercises.length, challenges: challenges.length, prompts: prompts.length });
