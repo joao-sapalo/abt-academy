@@ -1,0 +1,25 @@
+:root{
+  /* Africa Builds Tech — source unique des valeurs (décembre 2026) */
+  --abt-commun-bleu-nuit:#111B2E;
+  --abt-commun-sable:#F2E6D3;
+  --abt-commun-orange:#E8642C;
+  --abt-commun-orange-texte:#A8441A;
+  --abt-commun-papier:#FBF7F0;
+  --abt-commun-ardoise:#3A4250;
+  --abt-commun-brume:#9AA3B2;
+  --abt-commun-filet:#E1D9CA;
+  --abt-studio-encre:#0D0F14;
+  --abt-studio-sable:#F2E6D3;
+  --abt-studio-graphite:#23262E;
+  --abt-studio-pierre:#8A8F99;
+  --abt-studio-orange-boutons:#E8642C;
+  --abt-foundation-malachite:#1F7A5C;
+  --abt-foundation-sable:#F2E6D3;
+  --abt-foundation-bleu-nuit:#111B2E;
+  --abt-foundation-papier:#FBF7F0;
+  --abt-academy-niveaux-conclusao:#111B2E;
+  --abt-academy-niveaux-competencia:#1F7A5C;
+  --abt-academy-niveaux-excelencia:#E8642C;
+  --abt-font:'Montserrat','Helvetica Neue',Arial,sans-serif;
+}
+/* Montserrat : https://fonts.google.com/specimen/Montserrat — 400, 500, 700, 800 */

@@ -1,0 +1,200 @@
+[
+  {
+    "title": "Preparar um briefing de cliente",
+    "category": "Diagnóstico",
+    "module": 1,
+    "text": "Contexto: sou gestor de redes sociais e vou falar pela primeira vez com o dono de [tipo de negócio] em [bairro/cidade]. Sei apenas isto: [o que já sabes].\nResultado: uma lista de 12 a 15 perguntas de briefing, agrupadas em: o negócio, os clientes, a presença atual, o objetivo, os limites.\nInstruções: perguntas curtas, sem jargão, que um dono de pequeno negócio perceba. Inclui uma pergunta sobre quem tem hoje os acessos às contas. Não proponhas ainda nenhuma estratégia.\nAvaliar: no fim, assinala as 5 perguntas indispensáveis se a conversa só puder durar 10 minutos.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Pontos fracos prováveis de uma página (Momento CRIA)",
+    "category": "Diagnóstico",
+    "module": 1,
+    "text": "Contexto: analiso a página de [negócio], que vende [produtos]. Bio atual: [cola a bio]. As 9 últimas publicações são: [para cada uma: tipo, texto resumido, data].\nResultado: os 3 pontos fracos mais prováveis, por ordem de impacto nas mensagens e nas encomendas.\nInstruções: baseia-te só no que te descrevi. Para cada ponto fraco, diz que informação da minha descrição o justifica. Se te faltar informação para avaliar algo (por exemplo, o tempo de resposta), diz que não sabes.\nAvaliar: depois vou confrontar a tua resposta com a minha grelha de 10 pontos: indica o que eu devo verificar diretamente na página.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Comparar com 3 concorrentes",
+    "category": "Diagnóstico",
+    "module": 1,
+    "text": "Contexto: estou a comparar [negócio] com 3 concorrentes. As minhas notas de observação (informação pública) são: [notas sobre cada concorrente: o que mostram, regularidade, respostas, chamada à ação, comentários].\nResultado: uma tabela comparativa com 5 colunas (o que mostram, regularidade, resposta, chamada à ação, o que os clientes elogiam) e 3 oportunidades para o meu cliente.\nInstruções: não inventes dados que não estão nas minhas notas. As oportunidades devem ser adaptações, não cópias.\nAvaliar: diz-me que oportunidade traria contactos mais depressa e porquê.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Escrever o relatório de auditoria",
+    "category": "Diagnóstico",
+    "module": 1,
+    "text": "Contexto: fiz a auditoria de [negócio]. Grelha de 10 pontos com notas e provas: [cola]. Análise da concorrência: [cola].\nResultado: um relatório de auditoria de uma página para o dono: nota global, 3 pontos fortes, 3 pontos fracos com provas, 3 recomendações por ordem de prioridade com o primeiro passo.\nInstruções: frases curtas, sem siglas, tom respeitoso. Não critiques o dono, critica a página. Não prometas resultados.\nAvaliar: relê e assinala qualquer frase que o dono possa achar ofensiva ou incompreensível.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Do desejo ao objetivo de negócio",
+    "category": "Estratégia",
+    "module": 2,
+    "text": "Contexto: o dono de [negócio] diz: «[desejo, ex.: quero mais seguidores]». Hoje recebe cerca de [n.º] mensagens e [n.º] encomendas por [semana/mês] (os números dele).\nResultado: 3 propostas de objetivo de negócio, cada uma com um número, um prazo e um canal, e os objetivos de comunicação que as servem.\nInstruções: os objetivos têm de ser realistas a partir dos números atuais; não inventes números de mercado. Explica cada proposta numa frase que o dono perceba.\nAvaliar: indica qual recomendas para começar e o que eu preciso de confirmar com o dono.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Gerar 3 personas a partir de conversas (Momento CRIA)",
+    "category": "Estratégia",
+    "module": 2,
+    "text": "Contexto: falei com clientes de [negócio]. As minhas notas (sem nomes): [cola as notas de 3 a 5 conversas].\nResultado: 3 personas diferentes, cada uma com: perfil, necessidade, onde passa tempo nas redes, o que a faz hesitar, a mensagem que a convence.\nInstruções: usa apenas o que está nas notas; marca com [a confirmar] tudo o que deduzires. Não acrescentes pormenores pessoais inventados.\nAvaliar: no fim, diz que persona as notas apoiam melhor e que pergunta devo fazer a um cliente real para a validar.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Promessa numa frase e pilares",
+    "category": "Estratégia",
+    "module": 2,
+    "text": "Contexto: negócio: [descrição]. Público: [persona escolhida]. Diferença em relação aos concorrentes: [o que o distingue].\nResultado: 5 versões da promessa no formato «Para [público] que [necessidade], [negócio] oferece [o quê], [diferença]» e uma proposta de 3 a 4 pilares de conteúdo com percentagem e 2 exemplos cada.\nInstruções: evita superlativos que não se podem provar («o melhor», «o único»). Pilares que o negócio consiga alimentar todas as semanas.\nAvaliar: escolhe a promessa mais clara para um cliente que nunca ouviu falar do negócio e explica porquê.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Desenhar o percurso comercial",
+    "category": "Estratégia",
+    "module": 2,
+    "text": "Contexto: estratégia de [negócio]: objetivo [objetivo], público [público], pilares [pilares], canais [canais].\nResultado: uma tabela com as 6 etapas do percurso comercial (visibilidade, interesse, confiança, contacto, venda, fidelização), com o conteúdo ou ação e o indicador de cada etapa.\nInstruções: acrescenta duas colunas: «depende do gestor» e «depende do negócio». Sê honesto sobre o que o gestor não controla (preço, qualidade, stock, entrega).\nAvaliar: assinala a etapa mais fraca hoje e o que fazer primeiro.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Escolher os canais",
+    "category": "Plataformas",
+    "module": 3,
+    "text": "Contexto: negócio: [descrição]. Público: [persona]. O dono tem [tempo disponível] por semana e eu tenho [tempo]. Canais atuais: [lista].\nResultado: uma recomendação de 1 a 3 canais entre WhatsApp Business, Facebook, Instagram, TikTok e LinkedIn, com a justificação e os canais a deixar de lado.\nInstruções: justifica com o público e os meios, não com a popularidade das redes. Não cites estatísticas de utilização.\nAvaliar: diz o que aconteceria se escolhêssemos um canal a mais.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Reescrever uma bio (Momento CRIA)",
+    "category": "Plataformas",
+    "module": 3,
+    "text": "Contexto: negócio: [descrição], em [zona]. Tom de voz: [3 adjetivos]. Bio atual: [cola]. Forma de contacto: [WhatsApp, mensagem…].\nResultado: 3 versões de bio com menos de 150 caracteres, cada uma com o quê, para quem, onde e a chamada à ação.\nInstruções: sem promessas impossíveis de provar, poucos emojis. Indica o número de caracteres de cada versão.\nAvaliar: diz qual passa melhor o teste dos 30 segundos e porquê.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Respostas rápidas para o WhatsApp Business",
+    "category": "Plataformas",
+    "module": 3,
+    "text": "Contexto: negócio: [descrição]. Perguntas mais frequentes dos clientes: [lista]. Informações confirmadas pelo dono: preços [..], entrega [..], pagamento [..], horário [..].\nResultado: 5 a 8 respostas rápidas, cada uma com um atalho curto (ex.: /preco), uma mensagem de boas-vindas e uma mensagem de ausência.\nInstruções: responde à pergunta na primeira linha, no tom da marca. Usa [campos] onde a informação muda. Não inventes preços nem condições.\nAvaliar: relê e assinala qualquer informação que eu deva confirmar com o dono antes de guardar.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Lista de segurança das contas",
+    "category": "Plataformas",
+    "module": 3,
+    "text": "Contexto: vou gerir as contas de [negócio]: [lista de contas]. Hoje: [quem tem os acessos, se há verificação em dois passos, quem recebe os e-mails].\nResultado: uma lista de verificação de segurança: proprietário de cada conta, acessos de colaborador, verificação em dois passos, e-mail e telefone de recuperação, sinais de phishing, procedimento de entrega dos acessos no fim do contrato.\nInstruções: parte da regra: nunca pedir nem guardar a palavra-passe do cliente quando a plataforma permite acesso de colaborador. Não me peças palavras-passe nem códigos. Se não tiveres a certeza do nome exato de um menu, diz «a verificar na aplicação».\nAvaliar: ordena as ações da mais urgente à menos urgente.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Definir o tom de voz",
+    "category": "Conteúdos",
+    "module": 4,
+    "text": "Contexto: negócio: [descrição]. Público: [persona]. Exemplos de mensagens que o dono escreve aos clientes: [cola 2 ou 3].\nResultado: uma ficha de tom de voz: 3 adjetivos, tratamento (tu ou o senhor/a senhora), 5 palavras a usar, 5 a evitar, regra para os emojis, e uma publicação de exemplo.\nInstruções: baseia-te na forma como o dono já fala, não num tom de agência. Português de Angola, sem calão que o dono não usaria.\nAvaliar: reescreve a publicação de exemplo em dois tons errados para eu perceber a diferença.\nEscreve em português de Angola."
+  },
+  {
+    "title": "12 ideias a partir dos pilares (Momento CRIA)",
+    "category": "Conteúdos",
+    "module": 4,
+    "text": "Contexto: negócio: [descrição]. Promessa: [promessa]. Pilares: [pilares]. Datas importantes do mês: [datas]. Ritmo: [n.º] publicações por semana.\nResultado: 12 ideias de publicação, cada uma com pilar, formato (foto, carrossel, vídeo curto, Story, estado), tema e chamada à ação.\nInstruções: ideias que o negócio consiga produzir com um telemóvel e sem orçamento. Varia os formatos.\nAvaliar: depois de eu escolher 8, critica a tua própria proposta: o que está fraco, repetitivo ou difícil de produzir?\nEscreve em português de Angola."
+  },
+  {
+    "title": "Escrever publicações em lote",
+    "category": "Conteúdos",
+    "module": 4,
+    "text": "Contexto: negócio: [descrição]. Tom de voz: [ficha]. Ideias escolhidas: [lista de 4 a 8 ideias com rede e formato].\nResultado: o texto completo de cada publicação, adaptado à rede, com chamada à ação e uma sugestão de visual.\nInstruções: textos curtos, a primeira linha tem de prender. Usa [preço], [data] e [nome] como campos: eu completo com a informação confirmada. Nada de promessas de resultados.\nAvaliar: assinala em cada texto o que tenho de verificar antes de enviar ao cliente para aprovação.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Montar o calendário de 30 dias",
+    "category": "Conteúdos",
+    "module": 4,
+    "text": "Contexto: ideias aprovadas: [lista]. Redes: [redes]. Ritmo: [ritmo]. Datas do mês: [datas]. Começa a [data].\nResultado: uma tabela com uma linha por publicação: data, rede, pilar, formato, tema, chamada à ação, estado («ideia»).\nInstruções: distribui os pilares de forma equilibrada; nada de publicações em dias em que o negócio está fechado, se for o caso. Formato pronto a copiar para o Google Sheets.\nAvaliar: verifica se algum pilar ficou esquecido durante mais de uma semana.\nEscreve em português de Angola."
+  },
+  {
+    "title": "10 ganchos para o mesmo produto (Momento CRIA)",
+    "category": "Vídeo",
+    "module": 5,
+    "text": "Contexto: produto: [descrição]. Público: [persona]. Tom: [tom de voz]. Plataforma: [TikTok, Reels, estado].\nResultado: 10 ganchos diferentes para os 3 primeiros segundos de um vídeo curto, cada um com o texto a dizer, o texto no ecrã e a imagem de abertura.\nInstruções: varia os tipos: número, pergunta, antes e depois, imagem forte, erro comum. Nada de exagero que o negócio não possa cumprir.\nAvaliar: indica os 3 que funcionariam melhor sem som e porquê.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Guião em 4 partes",
+    "category": "Vídeo",
+    "module": 5,
+    "text": "Contexto: gancho escolhido: [gancho]. Produto: [descrição]. Duração: [15 a 45] segundos. Recursos: só um telemóvel, [local de gravação].\nResultado: um guião em 4 partes (gancho, problema, prova, chamada à ação) com duração de cada parte, o que se vê, o que se diz e o texto no ecrã, e a lista de planos a gravar.\nInstruções: planos simples de gravar com luz natural. Se aparecerem pessoas, assinala onde é preciso autorização.\nAvaliar: diz o que cortarias se o vídeo tivesse de durar menos 10 segundos.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Descrição com palavras-chave",
+    "category": "Vídeo",
+    "module": 5,
+    "text": "Contexto: vídeo sobre [tema] para [negócio] em [zona]. Palavras que os clientes usam: [lista]. Chamada à ação: [ação].\nResultado: 3 versões de descrição curta com 2 ou 3 palavras-chave, a zona e a chamada à ação, mais 3 a 5 hashtags pertinentes.\nInstruções: nada de listas de 30 hashtags. Linguagem natural, sem repetir a mesma palavra-chave em cada frase.\nAvaliar: escolhe a versão mais clara para quem descobre o negócio pela primeira vez.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Adaptar uma tendência sem perder a marca",
+    "category": "Vídeo",
+    "module": 5,
+    "text": "Contexto: tendência que vi: [descreve o formato ou o som, sem copiar o vídeo de ninguém]. Negócio: [descrição]. Tom de voz: [ficha].\nResultado: 2 adaptações da tendência ao negócio, com guião curto, e uma avaliação: combina com a marca? O dono ficaria à vontade?\nInstruções: a música tem de vir da biblioteca autorizada da plataforma. Não proponhas copiar o vídeo de outra pessoa nem usar a imagem de alguém sem autorização.\nAvaliar: diz se recomendas ou não entrar nesta tendência e porquê.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Respostas-modelo às perguntas frequentes",
+    "category": "Comunidade",
+    "module": 6,
+    "text": "Contexto: negócio: [descrição]. Tom: [ficha de tom de voz]. Perguntas frequentes: [lista]. Informações confirmadas: [preços, horário, zona, pagamento, prazos].\nResultado: 10 respostas-modelo curtas, cada uma com atalho de resposta rápida, que respondem à pergunta na primeira linha.\nInstruções: usa [campos] para o que muda. Inclui uma resposta para «Preço?» que dá um preço ou um intervalo, nunca «chama no privado».\nAvaliar: assinala as respostas que precisam de confirmação do dono.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Responder a objeções sem pressão (Momento CRIA)",
+    "category": "Comunidade",
+    "module": 6,
+    "text": "Contexto: negócio: [descrição]. Objeções ouvidas: [cola 5 objeções reais, ex.: «está caro», «vou pensar»]. O que o dono autoriza: [descontos, opções mais pequenas, prazos].\nResultado: para cada objeção, uma resposta honesta, curta e respeitosa, e o passo seguinte proposto.\nInstruções: sem urgência falsa, sem descontos que o dono não autorizou, sem promessas que o negócio não pode cumprir.\nAvaliar: classifica cada resposta: respeitosa, demasiado insistente ou demasiado fraca, e melhora as que precisam.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Protocolo de crise em 3 níveis",
+    "category": "Comunidade",
+    "module": 6,
+    "text": "Contexto: negócio: [descrição]. Situações que podem acontecer: [lista, ex.: comentário negativo, várias queixas de atraso, conta pirateada].\nResultado: um protocolo de crise com 3 níveis (incómodo, problema, crise): exemplos, o que fazer, quem decide, prazo de resposta e uma mensagem-modelo para cada nível.\nInstruções: regras: nunca discutir em público, nunca apagar uma crítica legítima, avisar o dono em caso de problema ou crise, ocultar só insultos, spam e dados pessoais.\nAvaliar: indica o que deve ser combinado com o dono antes de começar a gerir as contas.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Tabela de seguimento de contactos",
+    "category": "Comunidade",
+    "module": 6,
+    "text": "Contexto: negócio: [descrição]. Etapas de uma encomenda: [etapas]. Ferramentas: WhatsApp Business e [Google Sheets/caderno].\nResultado: as colunas de uma tabela de seguimento, as etiquetas correspondentes no WhatsApp Business e uma regra de seguimento (quando e quantas vezes).\nInstruções: recolhe só os dados necessários para a encomenda. Exemplos com dados fictícios («Cliente 1»). Não incluas colunas para dados sensíveis.\nAvaliar: diz-me quem deve ter acesso à tabela e onde a guardar.\nEscreve em português de Angola."
+  },
+  {
+    "title": "3 hipóteses a partir das estatísticas (Momento CRIA)",
+    "category": "Análise",
+    "module": 7,
+    "text": "Contexto: dados de [negócio] para o mês (valores fictícios ou fornecidos): [cola o quadro: publicações, alcance, interações, mensagens, encomendas, por formato e mês anterior].\nResultado: 3 hipóteses que expliquem os resultados, cada uma com os números que a apoiam e os números que a contrariam.\nInstruções: mostra todas as contas passo a passo para eu as poder refazer. Distingue o que os dados provam do que apenas sugerem. Não uses médias de mercado.\nAvaliar: diz que dado em falta permitiria confirmar a hipótese mais incerta.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Plano de teste de uma variável",
+    "category": "Análise",
+    "module": 7,
+    "text": "Contexto: hipótese a testar: [hipótese]. Ritmo atual: [ritmo]. Indicador principal: [indicador].\nResultado: um plano de teste: a variável (uma só), o que fica igual, a duração, o indicador, a regra de decisão e uma tabela de registo.\nInstruções: avisa-me se o volume de dados for pequeno demais para tirar conclusões.\nAvaliar: propõe o teste seguinte para depois deste.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Campanha paga simulada",
+    "category": "Análise",
+    "module": 7,
+    "text": "Contexto: negócio: [descrição]. Objetivo de negócio: [objetivo]. Público: [persona e zona]. Orçamento fictício: [valor] Kz. Esta campanha é uma simulação: não vai ser paga.\nResultado: um plano de campanha: objetivo da campanha, público, orçamento, duração, texto do anúncio, sugestão de visual, indicadores e regra para parar ou continuar.\nInstruções: não inventes custos por clique nem resultados esperados. Lembra que, na vida real, é o cliente que aprova por escrito e paga.\nAvaliar: aponta os 2 maiores riscos de desperdiçar orçamento com este plano.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Relatório mensal para o dono",
+    "category": "Análise",
+    "module": 7,
+    "text": "Contexto: dados do mês e do mês anterior: [cola]. Objetivo do mês: [objetivo]. Hipóteses verificadas: [cola].\nResultado: um relatório de uma página: objetivo e resultado, os 4 indicadores com variação, o que funcionou, o que não funcionou, o que aprendemos, 3 ações para o mês seguinte.\nInstruções: escreve para o dono: frases curtas, sem siglas, números arredondados. Mostra as contas das variações à parte, para eu verificar.\nAvaliar: relê e retira qualquer frase que prometa resultados para o mês seguinte.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Construir as 3 ofertas",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Contexto: sou gestor de redes sociais em [cidade]. Sei fazer: [competências]. Tenho [horas] disponíveis por semana. Público de clientes que quero: [tipos de negócio].\nResultado: 3 ofertas (por exemplo Presença, Crescimento, Performance) com: para quem, o que inclui, o que não inclui, horas estimadas por mês.\nInstruções: nada de preços de mercado: eu calculo o preço com a minha calculadora. Ofertas que eu consiga cumprir sozinho com um telemóvel.\nAvaliar: verifica se as horas estimadas são realistas para o que está incluído.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Verificar o cálculo do preço",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Contexto: as minhas hipóteses (fictícias): [horas] h por mês, [valor] Kz por hora, [custos] Kz de custos, margem de [margem] % sobre o preço.\nResultado: o preço mensal calculado com a fórmula: preço = (horas × valor por hora + custos) ÷ (1 − margem), com as contas passo a passo, e o preço para 3 clientes.\nInstruções: não acrescentes impostos nem preços de mercado. Mostra cada etapa para eu a refazer à mão.\nAvaliar: se uma hipótese parecer incoerente (por exemplo, poucas horas para muitas publicações), diz-mo.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Personalizar uma proposta e uma primeira mensagem (Momento CRIA)",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Contexto: a minha proposta-tipo: [cola]. Notas sobre 2 negócios: negócio A [notas da observação], negócio B [notas].\nResultado: para cada negócio, uma proposta de uma página personalizada e uma mensagem de primeiro contacto com menos de 60 palavras.\nInstruções: a mensagem começa por uma observação concreta e honesta sobre o negócio e termina com um pedido simples. Não inventes factos sobre os negócios. Sem promessas de seguidores, vendas ou viralidade.\nAvaliar: assinala qualquer frase que possa soar a mensagem copiada para 50 pessoas.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Acordo de serviço simples",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Contexto: serviço: [oferta]. Preço: [preço]. Duração: [duração]. Pagamento: [condições]. Cliente: [tipo de negócio].\nResultado: um resumo de acordo de uma página: serviço incluído e não incluído, preço, pagamento, duração e aviso, acessos, aprovação, entrega dos acessos no fim.\nInstruções: linguagem simples, sem termos jurídicos complicados. Inclui: acesso de colaborador, nunca a palavra-passe; nada é publicado sem aprovação do cliente.\nAvaliar: diz-me que pontos devo explicar oralmente ao cliente antes de ele aceitar.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Organizar a semana com vários clientes",
+    "category": "Comercial",
+    "module": 8,
+    "text": "Contexto: tenho [n.º] clientes: [lista com a oferta de cada um]. Tenho [horas] por semana. Tarefas: produção, aprovações, mensagens, relatórios, prospeção.\nResultado: uma semana-tipo dia a dia, com blocos de produção em lote, prazos de aprovação, momentos para mensagens e um bloco de prospeção.\nInstruções: respeita as horas que tenho; se não couber, diz-me o que tenho de reduzir ou recusar.\nAvaliar: calcula as horas totais e compara com as horas vendidas nas ofertas.\nEscreve em português de Angola."
+  }
+]

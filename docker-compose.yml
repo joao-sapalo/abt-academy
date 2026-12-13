@@ -1,0 +1,14 @@
+# Arranque local completo: docker compose up -d && docker compose exec app npm run db:seed
+services:
+  db:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: abt, POSTGRES_PASSWORD: abt, POSTGRES_DB: abt_academy }
+    volumes: [pgdata:/var/lib/postgresql/data]
+  app:
+    build: .
+    depends_on: [db]
+    ports: ["3000:3000"]
+    env_file: .env
+    environment: { DATABASE_URL: "postgresql://abt:abt@db:5432/abt_academy" }
+    volumes: [uploads:/data/uploads]
+volumes: { pgdata: {}, uploads: {} }

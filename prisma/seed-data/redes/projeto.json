@@ -1,0 +1,418 @@
+{
+  "slug": "o-meu-primeiro-cliente",
+  "title": "O Meu Primeiro Cliente",
+  "descricao": "Uma missão profissional completa, real ou simulada: estratégia e calendário para 30 dias, 2 semanas de execução, relatório e proposta comercial para o mês seguinte. Corrigida por um formador, sobre 100 pontos.",
+  "principio": "Nenhum jovem é penalizado por não ter cliente, seguidores ou orçamento: a nota avalia o método, a qualidade e a análise, nunca o número de seguidores. A orientação E pode ter nota máxima.",
+  "regras": [
+    "Nada é publicado em nome de um cliente sem verificação humana e aprovação do cliente.",
+    "Nunca pedir nem guardar a palavra-passe de um cliente: acesso de colaborador.",
+    "Nenhum jovem gasta dinheiro: a publicidade paga é apenas simulada.",
+    "Nenhuma opinião falsa, nenhuma promessa de resultados ou de rendimentos.",
+    "Imagens de pessoas só com autorização; nunca menores sem autorização dos pais.",
+    "Os dados dos compradores são protegidos e não aparecem no projeto entregue.",
+    "Prefere texto e ligações a ficheiros pesados: o projeto pode ser entregue só com o telemóvel."
+  ],
+  "etapas": [
+    {
+      "ordem": 1,
+      "titulo": "Identificar um negócio ou escolher o caso fictício",
+      "descricao": "Escolhe a tua orientação (A a E). Para um negócio real, obtém o acordo escrito do dono antes de começar.",
+      "modulos": [
+        1,
+        8
+      ]
+    },
+    {
+      "ordem": 2,
+      "titulo": "Fazer o briefing e a auditoria",
+      "descricao": "Briefing com o dono (ou a partir da ficha do caso), grelha de 10 pontos e análise de 3 concorrentes.",
+      "modulos": [
+        1
+      ]
+    },
+    {
+      "ordem": 3,
+      "titulo": "Construir a estratégia e o calendário de 30 dias",
+      "descricao": "Objetivo de negócio, público, promessa, pilares, percurso comercial, canais, calendário de 30 dias e tom de voz.",
+      "modulos": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "ordem": 4,
+      "titulo": "Produzir 10 conteúdos, dos quais pelo menos 2 vídeos curtos",
+      "descricao": "Textos, visuais a partir de modelos e vídeos verticais legendados, com as autorizações necessárias.",
+      "modulos": [
+        4,
+        5
+      ]
+    },
+    {
+      "ordem": 5,
+      "titulo": "Executar ou simular 2 semanas de gestão",
+      "descricao": "Publicar com aprovação do cliente (orientações A a D) ou simular a programação e a gestão (orientação E, nada é publicado).",
+      "modulos": [
+        3,
+        4
+      ]
+    },
+    {
+      "ordem": 6,
+      "titulo": "Organizar as mensagens e o seguimento dos contactos",
+      "descricao": "Respostas-modelo, respostas a objeções, etiquetas, tabela de seguimento e protocolo de crise.",
+      "modulos": [
+        6
+      ]
+    },
+    {
+      "ordem": 7,
+      "titulo": "Analisar os resultados reais ou os dados fornecidos",
+      "descricao": "Os 4 indicadores, hipóteses verificadas com os números, o que funcionou e o que não funcionou. Na orientação E, usa as 2 semanas de dados da ficha do caso.",
+      "modulos": [
+        7
+      ]
+    },
+    {
+      "ordem": 8,
+      "titulo": "Apresentar o relatório e uma proposta comercial para o mês seguinte",
+      "descricao": "Relatório de uma página e proposta com oferta, preço calculado com a calculadora ABT, condições e próximos passos.",
+      "modulos": [
+        7,
+        8
+      ]
+    }
+  ],
+  "orientacoes": [
+    {
+      "letra": "A",
+      "titulo": "Negócio real",
+      "paraQuem": "Negócio da família ou do bairro",
+      "atencao": "Acordo escrito do dono; acessos de colaborador, nunca a palavra-passe."
+    },
+    {
+      "letra": "B",
+      "titulo": "Associação",
+      "paraQuem": "Igreja, escola, clube, ONG",
+      "atencao": "Nenhuma imagem de menores sem autorização dos pais."
+    },
+    {
+      "letra": "C",
+      "titulo": "O meu negócio",
+      "paraQuem": "Quem já vende alguma coisa",
+      "atencao": null
+    },
+    {
+      "letra": "D",
+      "titulo": "A minha marca profissional",
+      "paraQuem": "Quem quer mostrar o seu trabalho",
+      "atencao": "Só conteúdos próprios."
+    },
+    {
+      "letra": "E",
+      "titulo": "Caso fictício",
+      "paraQuem": "Quem não tem cliente",
+      "atencao": "Um dos 7 negócios, com 2 semanas de dados fornecidos; nada é publicado.",
+      "casos": [
+        "doces-da-mana-teresa",
+        "salao-bela-tranca",
+        "sabores-do-kwanza",
+        "frio-certo",
+        "pano-e-estilo",
+        "associacao-juventude-ativa",
+        "kiala-fotografia"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "key": "orientacao",
+      "label": "0. A minha orientação e o meu cliente",
+      "help": "A orientação escolhida (A a E), o negócio em 3 linhas e, para um negócio real, como obtiveste o acordo escrito do dono (sem dados pessoais).",
+      "min": 80
+    },
+    {
+      "key": "auditoria",
+      "label": "1. Briefing e auditoria",
+      "help": "O resumo do briefing, a grelha de 10 pontos com as provas, os 3 concorrentes e as 3 prioridades.",
+      "min": 300
+    },
+    {
+      "key": "estrategia",
+      "label": "2. A estratégia digital",
+      "help": "Objetivo de negócio, público e persona, promessa, pilares, canais e percurso comercial, com o que depende de ti e do cliente.",
+      "min": 300
+    },
+    {
+      "key": "conteudos",
+      "label": "3. Calendário e 10 conteúdos",
+      "help": "O calendário de 30 dias e os 10 conteúdos (textos completos, visuais descritos ou com ligação), com o registo de aprovação.",
+      "min": 400
+    },
+    {
+      "key": "videos",
+      "label": "4. Os 2 vídeos curtos",
+      "help": "Os guiões em 4 partes e as ligações ou descrições plano a plano dos 2 vídeos montados e legendados, com as autorizações e a música usada.",
+      "min": 200
+    },
+    {
+      "key": "gestao",
+      "label": "5. As 2 semanas de gestão",
+      "help": "O que foi publicado ou simulado, quando, com que aprovação; a organização (pasta, calendário, acessos de colaborador, verificação em dois passos).",
+      "min": 200
+    },
+    {
+      "key": "comunidade",
+      "label": "6. Mensagens e seguimento",
+      "help": "Respostas-modelo, respostas a objeções, tabela de seguimento (dados fictícios ou anonimizados) e protocolo de crise.",
+      "min": 200
+    },
+    {
+      "key": "analise",
+      "label": "7. Análise dos resultados",
+      "help": "Os 4 indicadores, as hipóteses verificadas com os números, o que funcionou e o que não funcionou, o que mudarias.",
+      "min": 250
+    },
+    {
+      "key": "proposta",
+      "label": "8. Relatório e proposta para o mês seguinte",
+      "help": "O relatório de uma página e a proposta comercial com oferta, preço calculado (mostra a conta), condições e próximos passos.",
+      "min": 250
+    },
+    {
+      "key": "etica",
+      "label": "9. Ética, segurança e uso da IA",
+      "help": "Os prompts principais e o que corrigiste nas respostas da IA; as autorizações obtidas; como protegeste os acessos e os dados.",
+      "min": 150
+    },
+    {
+      "key": "apresentacao",
+      "label": "10. A apresentação (2 minutos)",
+      "help": "Texto, ou ligação para um áudio ou vídeo curto. Escolhe segundo os teus dados móveis.",
+      "min": 100
+    }
+  ],
+  "rubric": [
+    {
+      "key": "auditoria",
+      "max": 10,
+      "label": "Auditoria e compreensão do cliente",
+      "check": "Briefing completo, grelha com provas, concorrentes analisados, prioridades justificadas",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–4",
+          "descricao": "Sem briefing ou grelha sem provas; prioridades ausentes ou genéricas."
+        },
+        "suficiente": {
+          "pontos": "5–6",
+          "descricao": "Briefing e grelha presentes, mas algumas notas sem prova; concorrência superficial."
+        },
+        "bom": {
+          "pontos": "7–8",
+          "descricao": "Briefing e grelha completos com provas; 3 concorrentes comparados; prioridades coerentes."
+        },
+        "excelente": {
+          "pontos": "9–10",
+          "descricao": "Diagnóstico preciso e comprovado; oportunidades claras tiradas da concorrência; prioridades ordenadas pelo impacto nos contactos."
+        }
+      }
+    },
+    {
+      "key": "estrategia",
+      "max": 15,
+      "label": "Estratégia digital",
+      "check": "Objetivo de negócio medível, público validado, promessa, pilares e percurso comercial coerentes",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–6",
+          "descricao": "Objetivo vago (seguidores) ou ausente; público genérico."
+        },
+        "suficiente": {
+          "pontos": "7–9",
+          "descricao": "Objetivo com número e prazo; público e pilares definidos, mas pouco ligados entre si."
+        },
+        "bom": {
+          "pontos": "10–12",
+          "descricao": "Objetivo, persona, promessa e pilares coerentes; percurso comercial completo com indicadores."
+        },
+        "excelente": {
+          "pontos": "13–15",
+          "descricao": "Estratégia clara e realista, persona validada por uma conversa real, responsabilidades do gestor e do negócio assumidas com honestidade."
+        }
+      }
+    },
+    {
+      "key": "conteudos",
+      "max": 20,
+      "label": "Qualidade dos conteúdos",
+      "check": "10 conteúdos alinhados com os pilares e o tom, corretos, legíveis no telemóvel, com chamada à ação",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–9",
+          "descricao": "Menos de 10 conteúdos ou conteúdos com erros, sem chamada à ação nem ligação à estratégia."
+        },
+        "suficiente": {
+          "pontos": "10–13",
+          "descricao": "10 conteúdos corretos, mas repetitivos ou com tom irregular; algumas chamadas à ação em falta."
+        },
+        "bom": {
+          "pontos": "14–17",
+          "descricao": "Conteúdos variados, alinhados com os pilares e o tom, com chamada à ação e visuais legíveis."
+        },
+        "excelente": {
+          "pontos": "18–20",
+          "descricao": "Conteúdos profissionais, prontos a publicar, adaptados a cada rede, verificados e aprovados; calendário de 30 dias realista."
+        }
+      }
+    },
+    {
+      "key": "video",
+      "max": 10,
+      "label": "Produção de vídeo",
+      "check": "2 vídeos curtos com guião em 4 partes, gancho forte, som e luz cuidados, legendas corrigidas, direitos respeitados",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–4",
+          "descricao": "Menos de 2 vídeos ou vídeos sem guião, inaudíveis ou com direitos não respeitados."
+        },
+        "suficiente": {
+          "pontos": "5–6",
+          "descricao": "2 vídeos com guião, mas gancho fraco ou legendas com erros."
+        },
+        "bom": {
+          "pontos": "7–8",
+          "descricao": "2 vídeos verticais com gancho claro, legendas corrigidas, música autorizada e autorizações obtidas."
+        },
+        "excelente": {
+          "pontos": "9–10",
+          "descricao": "Vídeos que prendem nos primeiros segundos, bem montados, com descrição e palavras-chave pertinentes."
+        }
+      }
+    },
+    {
+      "key": "gestao",
+      "max": 10,
+      "label": "Gestão e organização",
+      "check": "2 semanas executadas ou simuladas com calendário, circuito de aprovação, pasta organizada e acessos seguros",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–4",
+          "descricao": "Nenhuma execução ou simulação descrita; sem aprovação nem organização."
+        },
+        "suficiente": {
+          "pontos": "5–6",
+          "descricao": "Execução ou simulação descrita, mas aprovações ou organização incompletas."
+        },
+        "bom": {
+          "pontos": "7–8",
+          "descricao": "2 semanas geridas com calendário, aprovações registadas e acessos de colaborador."
+        },
+        "excelente": {
+          "pontos": "9–10",
+          "descricao": "Gestão profissional e reproduzível: registo de aprovação completo, pasta do cliente organizada, segurança das contas verificada."
+        }
+      }
+    },
+    {
+      "key": "comunidade",
+      "max": 10,
+      "label": "Comunidade e conversão",
+      "check": "Respostas-modelo, objeções, seguimento dos contactos e protocolo de crise",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–4",
+          "descricao": "Sem respostas-modelo nem seguimento; respostas com pressão ou promessas falsas."
+        },
+        "suficiente": {
+          "pontos": "5–6",
+          "descricao": "Algumas respostas-modelo e um seguimento básico; protocolo de crise incompleto."
+        },
+        "bom": {
+          "pontos": "7–8",
+          "descricao": "Respostas-modelo e objeções honestas, tabela de seguimento e protocolo de crise em 3 níveis."
+        },
+        "excelente": {
+          "pontos": "9–10",
+          "descricao": "Sistema completo que leva da mensagem à encomenda, com seguimento regular, dados protegidos e crise bem preparada."
+        }
+      }
+    },
+    {
+      "key": "analise",
+      "max": 10,
+      "label": "Análise dos resultados",
+      "check": "4 indicadores ligados ao objetivo, contas corretas, hipóteses verificadas, conclusões honestas",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–4",
+          "descricao": "Só números de vaidade (gostos, seguidores) ou contas erradas; sem conclusões."
+        },
+        "suficiente": {
+          "pontos": "5–6",
+          "descricao": "Indicadores corretos, mas análise descritiva, sem hipóteses verificadas."
+        },
+        "bom": {
+          "pontos": "7–8",
+          "descricao": "Indicadores ligados ao objetivo, contas corretas, hipóteses verificadas com os números."
+        },
+        "excelente": {
+          "pontos": "9–10",
+          "descricao": "Análise rigorosa e honesta, que distingue o que os números provam do que sugerem e tira decisões claras para o mês seguinte."
+        }
+      }
+    },
+    {
+      "key": "proposta",
+      "max": 10,
+      "label": "Proposta comercial",
+      "check": "Relatório e proposta claros, oferta adequada, preço calculado e explicado, sem promessas de resultados",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–4",
+          "descricao": "Sem proposta ou proposta com promessas de resultados; preço sem cálculo."
+        },
+        "suficiente": {
+          "pontos": "5–6",
+          "descricao": "Proposta presente, preço calculado, mas pouco ligada ao relatório."
+        },
+        "bom": {
+          "pontos": "7–8",
+          "descricao": "Proposta clara ligada aos resultados, oferta adequada, preço calculado com a fórmula da margem e condições."
+        },
+        "excelente": {
+          "pontos": "9–10",
+          "descricao": "Proposta profissional, convincente e honesta, pronta a enviar, com próximos passos concretos."
+        }
+      }
+    },
+    {
+      "key": "etica",
+      "max": 5,
+      "label": "Ética, segurança e uso da IA",
+      "check": "Acessos de colaborador, autorizações de imagem, dados protegidos, IA usada com o método CRIA e verificada",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–1",
+          "descricao": "Palavras-passe pedidas ou expostas, imagens sem autorização, dados pessoais visíveis ou IA usada sem verificação."
+        },
+        "suficiente": {
+          "pontos": "2–3",
+          "descricao": "Regras respeitadas, mas uso da IA pouco documentado."
+        },
+        "bom": {
+          "pontos": "4",
+          "descricao": "Regras respeitadas e uso da IA documentado com correções."
+        },
+        "excelente": {
+          "pontos": "5",
+          "descricao": "Ética e segurança exemplares; uso da IA crítico, com prompts CRIA, erros detetados e decisões assumidas pelo jovem."
+        }
+      }
+    }
+  ],
+  "certificacao": {
+    "competencia": "Projeto final com 70/100 ou mais (e as restantes condições do certificado de Competência)",
+    "excelencia": "Projeto final com 90/100 ou mais e seleção por um júri"
+  }
+}

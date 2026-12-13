@@ -1,0 +1,519 @@
+[
+  {
+    "module": 1,
+    "title": "O meu relatório de auditoria",
+    "instructions": "Escolhe um negócio real que conheças (com o acordo do dono) ou um dos 7 casos fictícios do percurso, e faz o diagnóstico da sua presença digital. Analisa apenas o que é público: nada de contas falsas nem de mensagens aos concorrentes. Não copies nomes, fotos nem números de telefone de clientes. Toma notas em texto em vez de guardar dezenas de capturas de ecrã: gasta menos dados.",
+    "essential": {
+      "minutes": 25,
+      "fields": [
+        {
+          "key": "briefing",
+          "label": "O briefing do cliente",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Negócio, produtos principais, clientes, canais atuais, quem tem os acessos, objetivo do dono em 3 meses e limites. Se usas um caso fictício, parte da ficha do caso."
+        },
+        {
+          "key": "grelha",
+          "label": "A grelha de auditoria em 10 pontos",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Para cada ponto: nota (0, 1 ou 2) e uma frase de prova (o que viste, em que publicação). No fim, a nota sobre 20 e o resultado do teste dos 30 segundos."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 50,
+      "fields": [
+        {
+          "key": "concorrentes",
+          "label": "Análise de 3 concorrentes",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Um concorrente próximo, um maior e um de outro setor que comunica bem. Para cada um: o que mostra, regularidade, como responde, chamada à ação, o que os clientes elogiam ou criticam."
+        },
+        {
+          "key": "recomendacoes",
+          "label": "As 3 recomendações prioritárias",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Por ordem de prioridade, com a razão (que ponto fraco resolve) e o primeiro passo concreto. Começa pelo que traz contactos mais depressa."
+        },
+        {
+          "key": "confronto_ia",
+          "label": "Momento CRIA: a IA contra a grelha",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "O pedido que fizeste à IA (9 publicações descritas e a bio), os 3 pontos fracos que ela propôs e o que confirmaste ou corrigiste com a tua grelha."
+        }
+      ]
+    },
+    "checklist": [
+      "Fiz o briefing antes de dar qualquer opinião sobre a página",
+      "Cada nota de 0 ou 1 tem uma prova concreta",
+      "Analisei apenas informação pública dos concorrentes, sem os copiar",
+      "As minhas recomendações começam pelo que traz contactos",
+      "Não incluí nomes, fotos nem telefones de clientes"
+    ],
+    "reference": "Exemplo do Nelson (auditoria da Doces da Mana Teresa, caso fictício)\n\nO briefing do cliente:\nPastelaria caseira em Viana. Produtos principais: bolos de aniversário (3 tamanhos), salgados para festas, bolos de casamento simples. Encomendas com 48 horas de antecedência, entrega ao fim de semana. Clientes: famílias do bairro e pequenas empresas, sobretudo por recomendação. Canais: Facebook, Instagram pessoal, WhatsApp pessoal. Os acessos estão no telemóvel da Mana Teresa; a sobrinha também sabe a palavra-passe. Objetivo da dona: «mais encomendas, sem ter de estar sempre a publicar». Limites: não quer mostrar a cozinha desarrumada nem gastar dinheiro em publicidade agora.\n\nA grelha (nota 9/20):\n1. Nome e foto: 2. Nome igual nas duas redes, foto de bolo legível.\n2. Bio: 1. Diz «bolos caseiros», não diz onde nem para quem.\n3. Contacto: 0. Nenhum botão de WhatsApp; o número só aparece numa publicação antiga.\n4. Produtos: 0. Nenhum destaque nem catálogo; nenhum preço.\n5. Regularidade: 2. Uma publicação por dia nas últimas 4 semanas.\n6. Qualidade visual: 1. Boa luz de dia; fotos da noite escuras.\n7. Variedade: 1. Quase só fotos do bolo acabado.\n8. Chamada à ação: 0. Nas 9 últimas publicações, nenhuma diz como encomendar.\n9. Confiança: 1. Alguns comentários simpáticos, nenhuma opinião destacada.\n10. Resposta: 1. Responde aos comentários, mas as mensagens esperam cerca de 9 horas (valores fictícios do caso).\nTeste dos 30 segundos: percebi o que vende, não percebi onde entrega nem como encomendar.\n\nAnálise de 3 concorrentes (fictícios):\n- Pastelaria do mesmo bairro: preços em todas as publicações, botão de WhatsApp, mas fotos fracas.\n- Pastelaria maior no centro: catálogo organizado, Reels semanais, respostas rápidas.\n- Loja de flores (outro setor): publica as opiniões dos clientes com autorização e diz sempre o prazo de encomenda.\nO que a Mana Teresa faz melhor e não mostra: o sabor «de casa» e a entrega no dia da festa.\n\nAs 3 recomendações:\n1. Pôr o contacto à vista: bio com zona de entrega e prazo, botão de WhatsApp. Primeiro passo: reescrever a bio esta semana.\n2. Chamada à ação e preço em cada publicação de produto. Primeiro passo: um carrossel com os 3 bolos e os preços.\n3. Responder às mensagens em menos de 2 horas com respostas rápidas. Primeiro passo: instalar o WhatsApp Business.\n\nMomento CRIA: descrevi 9 publicações e colei a bio. A IA propôs «falta de preço», «falta de chamada à ação» e «fotos de má qualidade». As duas primeiras confirmam a grelha. A terceira é exagerada: só as fotos da noite são escuras. A IA não sabia do tempo de resposta, porque não estava na minha descrição.",
+    "kitItem": {
+      "type": "redes-auditoria",
+      "title": "Relatório de auditoria"
+    }
+  },
+  {
+    "module": 2,
+    "title": "A minha estratégia digital",
+    "instructions": "Constrói a estratégia digital do negócio que auditaste no módulo 1 (real, com o acordo do dono, ou fictício). Liga cada escolha a um objetivo de negócio, não a um número de seguidores. Nas notas de conversas, troca os nomes por «Cliente 1, Cliente 2». Escreve em texto: a estratégia cabe numa página.",
+    "essential": {
+      "minutes": 25,
+      "fields": [
+        {
+          "key": "objetivo",
+          "label": "O objetivo de negócio",
+          "type": "text",
+          "minLength": 40,
+          "help": "Um número, um prazo e um canal. Ex.: «10 encomendas por semana pelo WhatsApp até ao fim do mês»."
+        },
+        {
+          "key": "publico_promessa",
+          "label": "Público e promessa",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Quem é o cliente do cliente (em 3 a 5 linhas) e a promessa numa frase: Para [público] que [necessidade], [negócio] oferece [o quê], [diferença]."
+        },
+        {
+          "key": "pilares",
+          "label": "Os pilares de conteúdo",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "3 ou 4 pilares, com uma percentagem indicativa e 2 exemplos de publicação para cada um."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 55,
+      "fields": [
+        {
+          "key": "percurso_comercial",
+          "label": "O percurso comercial do cliente",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "As 6 etapas (visibilidade, interesse, confiança, contacto, venda, fidelização): para cada uma, o conteúdo ou a ação e o indicador. Acrescenta o que depende de ti e o que depende do negócio."
+        },
+        {
+          "key": "persona_validada",
+          "label": "A persona validada por uma conversa real",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "A persona escolhida entre as 3 propostas pela IA, a justificação, e o que mudaste depois de falar com um cliente real (sem o nome). Se o negócio é fictício, conversa com alguém que se pareça com o público."
+        },
+        {
+          "key": "palavras_chave",
+          "label": "As palavras que os clientes usam",
+          "type": "textarea",
+          "minLength": 60,
+          "help": "5 a 10 palavras-chave encontradas na pesquisa das redes ou ouvidas nas conversas."
+        }
+      ]
+    },
+    "checklist": [
+      "O meu objetivo tem um número, um prazo e um canal",
+      "A promessa cabe numa frase e fala do cliente do cliente",
+      "Cada pilar tem exemplos concretos de publicações",
+      "Escrevi com honestidade o que não depende de mim",
+      "A persona foi confrontada com pelo menos uma conversa real"
+    ],
+    "reference": "Exemplo da Josefa (estratégia do Salão Bela Trança, caso fictício)\n\nObjetivo de negócio: 15 marcações confirmadas por semana pelo WhatsApp até ao fim do próximo mês, das quais 5 de clientes novas, e menos de 1 falta sem aviso por semana (valores fictícios).\n\nPúblico e promessa:\nMulheres de 18 a 35 anos do Cazenga e bairros vizinhos, estudantes e trabalhadoras, que querem tranças bonitas e duradouras para o regresso às aulas, festas e casamentos. Hesitam por causa do preço e do tempo que demora.\nPromessa: «Para as mulheres do Cazenga que querem tranças que duram, o Salão Bela Trança faz cada estilo por marcação, com hora certa e preço dito antes.»\n\nPilares:\n1. Resultado (40 %): antes e depois de um estilo; vídeo de 15 segundos de uma trança acabada.\n2. Informação prática (25 %): preço e duração de cada estilo; como marcar e o que trazer.\n3. Prova (20 %): opinião de uma cliente com autorização; «a trança 4 semanas depois».\n4. Cuidados (15 %): como dormir com tranças; como lavar sem estragar.\n\nPercurso comercial:\n1. Visibilidade: vídeos curtos no TikTok e Reels com o bairro na descrição. Indicador: alcance.\n2. Interesse: carrossel de estilos com preço e duração. Indicador: guardados.\n3. Confiança: opiniões em destaque no Instagram. Indicador: visitas ao perfil.\n4. Contacto: botão de WhatsApp e resposta em menos de 2 horas. Indicador: mensagens.\n5. Venda: confirmação da marcação com hora e preço por escrito. Indicador: marcações.\n6. Fidelização: lembrete na véspera e mensagem 3 semanas depois. Indicador: clientes que voltam.\nDepende de mim: conteúdos, respostas, lembretes. Depende do salão: cumprir a hora, a qualidade, o preço anunciado.\n\nPersona validada:\nA IA propôs 3 personas a partir das minhas notas; escolhi «a estudante que prepara o regresso às aulas», porque 4 das 6 conversas falavam disso. Falei com uma cliente do salão: o que mais a irrita não é o preço, é esperar 2 horas para além da hora marcada. Acrescentei «hora certa» à promessa.\n\nPalavras-chave: tranças Cazenga, box braids, tranças nagô, tranças para o regresso às aulas, preço de tranças, tranças de noiva.",
+    "kitItem": {
+      "type": "redes-estrategia",
+      "title": "Estratégia digital"
+    }
+  },
+  {
+    "module": 3,
+    "title": "O meu dossiê de configuração",
+    "instructions": "Configura (ou prepara a configuração de) as contas do teu negócio real ou fictício. Nunca peças nem anotes a palavra-passe de ninguém: se for um negócio real, o dono adiciona-te como colaborador. Neste desafio não escrevas palavras-passe, códigos de verificação, PIN nem números de telefone completos. Descreve o antes e o depois em texto, em vez de enviar capturas de ecrã pesadas.",
+    "essential": {
+      "minutes": 25,
+      "fields": [
+        {
+          "key": "canais",
+          "label": "A escolha dos canais, justificada",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Que 1 a 3 canais escolhes, para que público e com que objetivo, e que canais deixas de lado e porquê."
+        },
+        {
+          "key": "perfil_antes_depois",
+          "label": "O perfil otimizado: antes e depois",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Para o canal principal: nome, foto, bio, contactos e destaques, antes e depois da tua otimização."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 50,
+      "fields": [
+        {
+          "key": "whatsapp_business",
+          "label": "O WhatsApp Business configurado",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Descrição do perfil comercial, 5 produtos do catálogo (nome, preço, descrição), mensagem de boas-vindas, mensagem de ausência, 5 respostas rápidas com atalho e as etiquetas."
+        },
+        {
+          "key": "lista_seguranca",
+          "label": "A lista de segurança preenchida",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Para cada conta: quem é o proprietário, que acessos de colaborador existem, se a verificação em dois passos está ativa, o e-mail de recuperação pertence a quem, e como serão entregues os acessos no fim. Sem palavras-passe."
+        },
+        {
+          "key": "cria_respostas",
+          "label": "Momento CRIA: bio e respostas rápidas",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "O pedido que fizeste à IA, a versão que escolheste e o que corrigiste para ficar no tom da marca."
+        }
+      ]
+    },
+    "checklist": [
+      "Justifiquei os canais com o público e os meios do negócio",
+      "A bio diz o quê, para quem, onde e como contactar",
+      "Não escrevi nenhuma palavra-passe, código ou PIN",
+      "A verificação em dois passos está ativa ou planeada no telemóvel do dono",
+      "Sei como retirar os meus acessos no fim do contrato"
+    ],
+    "reference": "Exemplo do Mauro (dossiê de configuração da Frio Certo, caso fictício)\n\nEscolha dos canais:\n1. WhatsApp Business: onde chegam os pedidos de orçamento; vai substituir o WhatsApp pessoal do Sr. Adão.\n2. LinkedIn (página da empresa e perfil do Sr. Adão): é onde estão os gestores de escritórios e clínicas que queremos alcançar.\n3. Facebook: mantido, com 1 publicação por semana, para os particulares e para as provas de trabalhos feitos.\nDeixo de lado o TikTok e o Instagram: o Sr. Adão não tem tempo para vídeos semanais e o público-alvo (empresas) está pouco lá.\n\nPerfil do Facebook, antes e depois:\n- Nome: «Frio Certo» → «Frio Certo | Manutenção de ar condicionado».\n- Foto: aparelho tirado da internet → logótipo simples com o nome legível.\n- Bio: «Melhores preços!!! ❄️❄️» → «Instalação e manutenção de ar condicionado para escritórios, lojas e clínicas em Luanda. Contratos trimestrais. Pedidos de orçamento pelo WhatsApp.»\n- Contactos: nenhum → botão de WhatsApp, zona de atendimento, horário (seg. a sáb., 8h–17h).\n- Destaques/fixado: publicação fixada «Como pedir um orçamento: n.º de aparelhos, marca, morada, foto do aparelho».\n\nWhatsApp Business:\nPerfil comercial: categoria serviços, descrição igual à bio, horário.\nCatálogo: limpeza de 1 aparelho; instalação; contrato trimestral até 5 aparelhos; contrato trimestral 6 a 15 aparelhos; diagnóstico de avaria. Preços: definidos pelo Sr. Adão (não os invento).\nBoas-vindas: «Olá! Obrigado por contactar a Frio Certo. Para um orçamento rápido, diga-nos: quantos aparelhos, que marca e em que zona.»\nAusência: «Estamos fora do horário. Respondemos amanhã a partir das 8h.»\nRespostas rápidas: /orcamento, /zona, /contrato, /pagamento, /prazo.\nEtiquetas: Novo, Orçamento enviado, Visita marcada, Cliente contrato, Pago.\n\nLista de segurança:\n- Página do Facebook: proprietário Sr. Adão; eu como colaborador com acesso a conteúdos e mensagens. Autenticação de dois fatores ativa, código por SMS no telemóvel dele.\n- WhatsApp Business: no telemóvel da empresa; verificação em dois passos ativa, PIN guardado pelo Sr. Adão; e-mail de recuperação dele.\n- LinkedIn: perfil pessoal do Sr. Adão (só ele entra); eu sou administrador da página da empresa, ele é superadministrador.\n- Fim do contrato: ele retira-me como colaborador e administrador; eu confirmo por mensagem que não guardo nenhum acesso.\n\nMomento CRIA: pedi 3 bios com menos de 150 caracteres. Escolhi a segunda, retirei «o melhor serviço de Luanda» (promessa que não posso provar) e acrescentei «contratos trimestrais».",
+    "kitItem": {
+      "type": "redes-configuracao",
+      "title": "Dossiê de configuração"
+    }
+  },
+  {
+    "module": 4,
+    "title": "O meu calendário de 30 dias",
+    "instructions": "Planeia 30 dias de conteúdos para o teu negócio real ou fictício e produz as primeiras publicações em lote, com a ajuda da IA. Verifica tu mesmo preços, datas e nomes. Se aparecerem pessoas nos visuais, confirma a autorização; nunca crianças sem autorização dos pais. Descreve os visuais em texto ou junta uma ligação para uma pasta, em vez de carregar imagens pesadas.",
+    "essential": {
+      "minutes": 30,
+      "fields": [
+        {
+          "key": "tom_voz",
+          "label": "O tom de voz",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "3 adjetivos, tratamento (tu ou o senhor/a senhora), 5 palavras a usar, 5 a evitar, regra para os emojis."
+        },
+        {
+          "key": "calendario",
+          "label": "O calendário de 30 dias",
+          "type": "textarea",
+          "minLength": 250,
+          "help": "Uma linha por publicação: data, rede, pilar, formato, tema, chamada à ação. Indica o ritmo escolhido e as datas importantes do mês."
+        },
+        {
+          "key": "publicacoes_4",
+          "label": "4 publicações prontas",
+          "type": "textarea",
+          "minLength": 300,
+          "help": "Texto completo de 4 publicações do calendário, com a chamada à ação e uma descrição do visual."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 60,
+      "fields": [
+        {
+          "key": "publicacoes_8",
+          "label": "Mais 4 publicações, com os visuais",
+          "type": "textarea",
+          "minLength": 300,
+          "help": "Texto de mais 4 publicações e, para as 8, a descrição ou a ligação dos visuais criados a partir de modelos."
+        },
+        {
+          "key": "cria_critica",
+          "label": "Momento CRIA: 12 ideias, 8 escolhidas, a crítica da IA",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "O pedido, as 12 ideias, as 8 escolhidas e porquê, o que a IA criticou na própria proposta e o que mudaste."
+        },
+        {
+          "key": "registo_aprovacao",
+          "label": "O registo de aprovação",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Para cada publicação: data de envio ao cliente, resposta (aprovado ou alterações), data de programação. Se o cliente é fictício, pede a um colega ou formador que faça o papel do dono."
+        }
+      ]
+    },
+    "checklist": [
+      "O ritmo escolhido é realista para 3 meses",
+      "Cada publicação tem pilar, formato e chamada à ação",
+      "Verifiquei preços, datas e nomes em todos os textos",
+      "Nenhuma publicação sai sem aprovação escrita do cliente",
+      "Os visuais respeitam o direito à imagem das pessoas que aparecem"
+    ],
+    "reference": "Exemplo da Domingas (calendário da Associação Juventude Ativa, caso fictício)\n\nTom de voz: próximo, positivo, claro. Tratamento por «tu» para os jovens, «vocês» para as famílias. Palavras a usar: juntos, bairro, voluntário, inscreve-te, obrigado. A evitar: «grátis para sempre», «o maior evento», calão, siglas, «urgente». Emojis: no máximo 2 por publicação.\n\nCalendário (ritmo: 2 publicações por semana no Facebook + 1 mensagem por semana no grupo de WhatsApp):\n- Sem. 1: seg. Apresentação da associação (Bastidores, carrossel, «Segue a página»); qui. Explicações de sábado: como funcionam (Atividade, visual, «Inscreve-te por mensagem»).\n- Sem. 2: seg. Um voluntário conta porque ajuda (Pessoas, texto + foto autorizada, «Queres ajudar?»); qui. Lista do material escolar em falta (Apelo, visual, «Fala connosco»).\n- Sem. 3: seg. Torneio de futebol: data e regras (Atividade, carrossel, «Inscreve a tua equipa até dia 20»); qui. Agradecimento aos comerciantes que apoiam (Comunidade, visual, «Obrigado»).\n- Sem. 4: seg. Contagem decrescente do torneio (Atividade, visual); sáb. Resumo do torneio, sem rostos de menores não autorizados (Resultado, carrossel, «Próxima atividade»).\nDatas: regresso às aulas (sem. 2), torneio (sem. 4).\n\n4 publicações prontas:\n1. «Somos a Associação Juventude Ativa: jovens do bairro que dão explicações, limpam ruas e organizam o torneio do ano. Tudo feito por voluntários. Segue a página para saberes das próximas atividades.» Visual: modelo 1, cor verde, logótipo, 3 ícones.\n2. «Explicações gratuitas todos os sábados, das 9h às 11h, na escola do bairro. Matemática e Português, do 7.º ao 9.º ano. Inscreve-te por mensagem: nome e ano.» Visual: modelo 2 com horário em letra grande.\n3. «Faltam cadernos e lápis para 30 alunos. Se tens uma loja ou queres ajudar, fala connosco por mensagem. Cada caderno conta.» Visual: modelo 3, lista simples.\n4. «Torneio de futebol do bairro: dia 27, no campo da escola. Equipas de 7 jogadores, maiores de 16 anos. Inscreve a tua equipa até dia 20, por mensagem.» Visual: modelo 4, data em destaque.\n\nRegisto de aprovação (um colega fez o papel da Nádia, a coordenadora): enviados na quinta; publicação 3 alterada («30 alunos» confirmado com a lista real); restantes aprovadas por mensagem no sábado; programadas no domingo.",
+    "kitItem": {
+      "type": "redes-calendario",
+      "title": "Calendário de 30 dias"
+    }
+  },
+  {
+    "module": 5,
+    "title": "O meu portefólio de conteúdos",
+    "instructions": "Escreve, grava e monta vídeos curtos para o teu negócio real ou fictício, só com o telemóvel e aplicações gratuitas. Usa apenas música autorizada pela plataforma. Pede autorização a quem aparece; nunca filmes menores sem autorização escrita dos pais. Para entregar, junta uma ligação (Google Drive ou vídeo não listado) ou descreve o vídeo plano a plano: não carregues ficheiros pesados se tens poucos dados.",
+    "essential": {
+      "minutes": 30,
+      "fields": [
+        {
+          "key": "guioes_3",
+          "label": "3 guiões em 4 partes",
+          "type": "textarea",
+          "minLength": 300,
+          "help": "Para cada guião: gancho (0–3 s), problema, prova, chamada à ação, texto no ecrã e descrição com palavras-chave."
+        },
+        {
+          "key": "video_gravado",
+          "label": "1 vídeo gravado",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Ligação para o vídeo ou descrição plano a plano: onde gravaste, de onde vinha a luz, como trataste o som, que planos fizeste."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 75,
+      "fields": [
+        {
+          "key": "videos_montados",
+          "label": "2 vídeos montados e legendados",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Ligações ou descrições: duração, cortes, legendas corrigidas, música usada (de onde vem), formato de exportação."
+        },
+        {
+          "key": "visuais_3",
+          "label": "3 visuais",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Descrição ou ligação de 3 visuais (carrossel, capa de vídeo, publicação) coerentes com os vídeos."
+        },
+        {
+          "key": "direitos",
+          "label": "Direitos e autorizações",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "Que música usaste e onde a encontraste, quem aparece e como obtiveste a autorização, o que retiraste por precaução."
+        },
+        {
+          "key": "cria_ganchos",
+          "label": "Momento CRIA: 10 ganchos",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "O pedido, os 10 ganchos, os 3 escolhidos e porquê."
+        }
+      ]
+    },
+    "checklist": [
+      "Cada guião tem gancho, problema, prova e chamada à ação",
+      "O gancho aparece em texto nos primeiros segundos",
+      "As legendas foram corrigidas palavra a palavra",
+      "A música vem da biblioteca autorizada da plataforma ou da aplicação",
+      "Tenho a autorização de todas as pessoas que aparecem; nenhum menor sem autorização dos pais"
+    ],
+    "reference": "Exemplo da Celma (portefólio da Pano e Estilo, caso fictício)\n\nGuião 1, «A camisa que serve para tudo» (30 s):\n- Gancho (0–3 s): a mesma camisa em 3 looks, cortes rápidos. Texto: «1 camisa, 3 ocasiões».\n- Problema (3–10 s): «Tens um casamento, uma reunião e um jantar este mês?»\n- Prova (10–25 s): a Lurdes veste a camisa com calça de tecido, com saia, com calças de ganga; pormenor do tecido.\n- Chamada à ação (25–30 s): «Tamanhos S a XL. Preço e encomenda pelo WhatsApp.»\n- Descrição: «Camisa em tecido africano para casamento, trabalho e festa. Loja na Maianga, envio para as províncias. #modaangolana #tecidoafricano»\n\nGuião 2, «Como escolher o teu tamanho» (25 s):\n- Gancho: «Antes de encomendares, mede isto.» Problema: peças que não servem. Prova: fita métrica no peito, na cintura, na anca; tabela no ecrã. Chamada à ação: «Envia as tuas medidas por mensagem.»\n\nGuião 3, «Do tecido à peça» (30 s):\n- Gancho: o tecido dobrado transforma-se no vestido (corte). Problema: «Queres uma peça só tua?» Prova: costura, prova, cliente satisfeita (autorização escrita). Chamada à ação: «Peças por medida em 10 dias. Marca pelo WhatsApp.»\n\nVídeo gravado (guião 1): gravado na loja de manhã, de frente para a porta aberta (luz natural), ventoinha desligada, telemóvel apoiado numa prateleira. Planos: geral (corpo inteiro), médio, pormenor do tecido, cada um 3 vezes.\n\n2 vídeos montados (CapCut): guião 1 em 28 s e guião 2 em 24 s. Cortes no início e no fim de cada plano, texto do gancho nos primeiros 2 segundos, legendas automáticas corrigidas (a aplicação escreveu «pano e estilo» com minúsculas e «XL» como «x éle»). Música da biblioteca da aplicação, volume baixo. Exportados em 1080p para publicar e em 720p para enviar à Lurdes.\n\n3 visuais: carrossel «3 looks» (4 imagens, preço na última), capa do vídeo 2 com a tabela de medidas, publicação «Envio para as províncias» com as etapas.\n\nDireitos: só aparece a Lurdes, que autorizou por mensagem; a cliente do guião 3 assinou uma autorização simples. Retirei um plano onde se via um recibo com um número de telefone.\n\nMomento CRIA: dos 10 ganchos, escolhi «1 camisa, 3 ocasiões» (mostra o produto logo), «Antes de encomendares, mede isto» (responde à pergunta mais frequente) e o corte do tecido (imagem forte, sem som).",
+    "kitItem": {
+      "type": "redes-portefolio-conteudos",
+      "title": "Portefólio de conteúdos"
+    }
+  },
+  {
+    "module": 6,
+    "title": "O meu sistema de gestão de contactos",
+    "instructions": "Constrói o sistema que transforma mensagens em encomendas para o teu negócio real ou fictício. Respostas honestas, sem pressão e sem promessas que o negócio não pode cumprir. Nada de opiniões falsas. Na tabela de seguimento, usa primeiros nomes inventados ou «Cliente 1, Cliente 2»: nunca moradas nem telefones reais. Escreve tudo em texto.",
+    "essential": {
+      "minutes": 30,
+      "fields": [
+        {
+          "key": "respostas_modelo",
+          "label": "10 respostas-modelo",
+          "type": "textarea",
+          "minLength": 400,
+          "help": "Para as perguntas mais frequentes (preço, entrega, pagamento, prazo, horário, zona…): o texto pronto e o atalho de resposta rápida."
+        },
+        {
+          "key": "objecoes",
+          "label": "5 respostas a objeções",
+          "type": "textarea",
+          "minLength": 250,
+          "help": "Para cada objeção ouvida («está caro», «vou pensar»…): a resposta honesta, sem pressão, e o que verificaste com o dono."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 55,
+      "fields": [
+        {
+          "key": "tabela_seguimento",
+          "label": "A tabela de seguimento",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Colunas, etiquetas usadas, regra de seguimento (quando e quantas vezes) e 5 linhas de exemplo com dados fictícios."
+        },
+        {
+          "key": "protocolo_crise",
+          "label": "O protocolo de crise",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "A escala em 3 níveis aplicada ao negócio: exemplos, o que fazer, quem decide, mensagem-modelo para cada nível, regras de moderação."
+        },
+        {
+          "key": "protecao_dados",
+          "label": "Proteção dos dados dos compradores",
+          "type": "textarea",
+          "minLength": 60,
+          "help": "Que dados guardas, onde, quem tem acesso e o que nunca fazes com eles."
+        }
+      ]
+    },
+    "checklist": [
+      "Cada resposta-modelo responde à pergunta na primeira linha",
+      "As respostas a objeções não usam pressão nem urgência falsa",
+      "Verifiquei preços, prazos e zonas com o dono",
+      "O protocolo de crise diz quando chamar o dono",
+      "A tabela não expõe dados reais de compradores"
+    ],
+    "reference": "Exemplo do Wilson (sistema de contactos da Sabores do Kwanza, caso fictício)\n\n10 respostas-modelo:\n1. /preco «Boa tarde! O prato do dia custa [preço] e muda todos os dias. Hoje temos [prato]. Quer reservar ou levar?»\n2. /horario «Estamos abertos de segunda a sábado, das 11h30 às 22h. Ao domingo, só almoço.»\n3. /morada «Estamos em Talatona, [rua e ponto de referência]. Envio-lhe a localização?»\n4. /takeaway «Sim, fazemos takeaway. Diga-nos o prato e a hora a que passa, e fica pronto.»\n5. /grupo «Para grupos a partir de 8 pessoas, pedimos reserva com 1 dia de antecedência. Para que dia e quantas pessoas?»\n6. /pagamento «Aceitamos [formas de pagamento confirmadas pelo Sr. Bento].»\n7. /quarta «Às quartas-feiras: prato do dia + sumo por [preço]. Reserve até às 11h.»\n8. /entrega «Ainda não fazemos entregas ao domicílio; pode levantar no restaurante.»\n9. /obrigado «Obrigado pela visita! Se gostou, conte aos colegas. Até breve.»\n10. /ausencia «Estamos fechados neste momento. Respondemos amanhã a partir das 10h.»\n\n5 objeções:\n- «Está caro»: «Compreendo. O prato inclui acompanhamento e sumo natural. Se preferir, temos a meia dose por [preço].» (meia dose confirmada pelo Sr. Bento)\n- «Vou pensar»: «Claro! Deixo-lhe o menu de hoje. A reserva para grupos fecha às 18h.»\n- «Da última vez demorou muito»: «Peço desculpa. Para takeaway, diga-nos a hora e preparamos antes de chegar.»\n- «Não sei onde fica»: «Envio-lhe já a localização e uma foto da entrada.»\n- «Têm opções sem carne?»: «Hoje temos [prato]. Se nos avisar na véspera, a cozinha prepara outra opção.»\n\nTabela de seguimento (Google Sheets): Data | Cliente (1.º nome inventado) | Canal | Pedido | Estado | Próxima ação | Data.\nEtiquetas: Novo, Reserva, Takeaway, Grupo, Voltar a contactar. Regra: 1 seguimento no máximo, no dia seguinte.\nEx.: 03/02 | Cliente 1 | WhatsApp | grupo de 10, sexta | Reserva confirmada | lembrete quinta | 06/02.\n\nProtocolo de crise:\n- Nível 1 (comentário «a comida estava fria»): responder em público em 2 horas — «Lamentamos, obrigado por nos dizer. Pode enviar-nos mensagem para percebermos o que aconteceu?» Decido eu.\n- Nível 2 (3 queixas sobre demora na mesma semana): aviso o Sr. Bento e a Dona Rosa no mesmo dia; combinamos a resposta e uma solução (takeaway com hora marcada).\n- Nível 3 (acusação de intoxicação, conta pirateada): paro as publicações programadas, ligo à Dona Rosa de imediato, não apago nada, só publicamos a mensagem que ela aprovar.\nModeração: oculto insultos, spam e números de telefone expostos; nunca apago uma crítica legítima.\n\nDados: só primeiro nome e pedido; telefones ficam no WhatsApp do restaurante; a tabela é partilhada só com a Dona Rosa; nunca envio promoções a quem não pediu.",
+    "kitItem": {
+      "type": "redes-contactos",
+      "title": "Sistema de gestão de contactos"
+    }
+  },
+  {
+    "module": 7,
+    "title": "O meu relatório mensal",
+    "instructions": "Escreve o relatório mensal da Doces da Mana Teresa a partir dos dados fictícios da ficha de caso (ou do teu negócio real, com o acordo do dono). Refaz tu mesmo todas as contas, mesmo as que a IA fizer. Neste percurso nenhum jovem gasta dinheiro: a campanha é só simulada, até ao passo antes do pagamento. Cola números e texto, não capturas de ecrã.",
+    "essential": {
+      "minutes": 30,
+      "fields": [
+        {
+          "key": "relatorio",
+          "label": "O relatório de uma página",
+          "type": "textarea",
+          "minLength": 300,
+          "help": "Objetivo do mês e resultado, os 4 indicadores (este mês, mês anterior, variação), o que funcionou, o que não funcionou, o que aprendemos, 3 ações para o mês seguinte. Escrito para o dono, sem siglas."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 60,
+      "fields": [
+        {
+          "key": "hipoteses",
+          "label": "Momento CRIA: 3 hipóteses verificadas",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "O pedido feito à IA, as 3 hipóteses e, para cada uma, os números que a confirmam ou a contrariam. Indica um erro de cálculo ou de interpretação da IA, se o encontraste."
+        },
+        {
+          "key": "plano_teste",
+          "label": "O plano de teste",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "A variável que vais testar (só uma), o que fica igual, durante quanto tempo, o indicador e a regra de decisão."
+        },
+        {
+          "key": "campanha_simulada",
+          "label": "A campanha simulada para o mês seguinte",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Objetivo, público, orçamento total (fictício), duração, anúncio (texto e visual descritos), o que medes e quando paras. Indica quem aprovaria e quem pagaria na vida real."
+        }
+      ]
+    },
+    "checklist": [
+      "Os 4 indicadores estão ligados ao objetivo de negócio",
+      "Refiz à mão todas as contas e percentagens",
+      "Cada conclusão está apoiada num número",
+      "O plano de teste muda uma só variável",
+      "A campanha é simulada: não gastei dinheiro nem usei um cartão"
+    ],
+    "reference": "Exemplo da Isabel (relatório da Doces da Mana Teresa, valores fictícios da ficha de caso)\n\nRelatório do mês (4 semanas)\nObjetivo: aumentar as encomendas vindas das redes. Resultado: não atingido — 11 encomendas, igual ao mês anterior.\n\n| Indicador | Este mês | Mês anterior | Variação |\n| Alcance (soma das publicações) | 6 000 | 4 600 | +30 % |\n| Interações | 910 | 590 | +54 % |\n| Mensagens | 48 | 45 | +7 % |\n| Encomendas declaradas | 11 | 11 | 0 % |\n\nO que funcionou: os 4 carrosséis com preço e «encomenda pelo WhatsApp» trouxeram 21 das 48 mensagens, com só 900 de alcance.\nO que não funcionou: as 16 fotos sem preço tiveram 500 interações (sobretudo gostos) mas só 9 mensagens.\nO que aprendemos: publicar mais aumentou os gostos, não as encomendas. As mensagens esperam cerca de 9 horas e 7 ficaram sem resposta.\nPara o mês seguinte: 1) preço e chamada à ação em todas as publicações de produto; 2) passar de 7 para 4 publicações por semana, com mais carrosséis e Reels; 3) responder em menos de 2 horas com o WhatsApp Business.\n\nHipóteses (Momento CRIA):\n1. «As publicações com preço trazem mais mensagens.» Confirmada: carrosséis 21 mensagens por 900 de alcance (2,3 por cada 100 pessoas alcançadas), fotos sem preço 9 por 2 500 (0,4 por 100).\n2. «A demora nas respostas faz perder encomendas.» Plausível mas não provada: a conversão desceu de 24,4 % (11/45) para 22,9 % (11/48) e há 7 mensagens sem resposta. Vou medir o tempo de resposta no próximo mês.\n3. «Os Reels trazem mais alcance.» Confirmada: 525 de alcance por Reel (2 100/4) contra 156 por foto (2 500/16).\nErro da IA: calculou a variação das interações como +35 %; refiz: (910 − 590) ÷ 590 = +54 %.\n\nPlano de teste: durante 2 semanas, metade das publicações de produto com preço no visual e metade com preço só no texto. Fica igual: hora (12h), formato (foto), chamada à ação. Indicador: mensagens por publicação. Decisão: fica a versão com mais mensagens, se a diferença se repetir nas 2 semanas.\n\nCampanha simulada: objetivo mensagens no WhatsApp; público: Viana e arredores, 22 a 45 anos, interesse em festas e família; orçamento total fictício de 10 000 Kz em 7 dias, antes de um fim de semana de festas; anúncio: carrossel dos 3 bolos com preços e «Encomenda até quinta para sábado». Medir: mensagens e encomendas declaradas. Parar ao 3.º dia se não houver nenhuma mensagem. Na vida real, a Mana Teresa aprovaria por escrito e pagaria com o seu meio de pagamento; eu pararia no ecrã de pagamento.",
+    "kitItem": {
+      "type": "redes-relatorio",
+      "title": "Relatório mensal"
+    }
+  },
+  {
+    "module": 8,
+    "title": "O meu dossiê comercial",
+    "instructions": "Prepara-te para vender o teu serviço de gestão de redes sociais. Usa a calculadora de preços ABT e confere as contas. Os valores são as tuas hipóteses: não são preços de mercado e não garantem rendimentos. Na lista de prospetos, não publiques os contactos de ninguém: indica o tipo de negócio e o bairro. Nunca prometas seguidores, vendas ou viralidade.",
+    "essential": {
+      "minutes": 30,
+      "fields": [
+        {
+          "key": "tres_ofertas",
+          "label": "As 3 ofertas",
+          "type": "textarea",
+          "minLength": 250,
+          "help": "Nome, para quem, o que inclui e o que não inclui, para cada oferta (Presença, Crescimento, Performance ou os teus nomes)."
+        },
+        {
+          "key": "calculo_preco",
+          "label": "O cálculo do preço",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Para cada oferta: horas por mês, valor por hora, custos, margem e preço, com as contas: (horas × valor/hora + custos) ÷ (1 − margem)."
+        },
+        {
+          "key": "proposta",
+          "label": "Uma proposta comercial de uma página",
+          "type": "textarea",
+          "minLength": 250,
+          "help": "Para um negócio (real ou fictício): contexto, objetivo, oferta recomendada, preço, duração, pagamento, próximos passos, validade."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 70,
+      "fields": [
+        {
+          "key": "acordo",
+          "label": "O acordo de serviço",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Serviço incluído e não incluído, preço, pagamento, duração e aviso, acessos (colaborador, nunca a palavra-passe), regra de aprovação, entrega dos acessos no fim."
+        },
+        {
+          "key": "portefolio",
+          "label": "O portefólio profissional",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "O texto da tua página de apresentação: quem és, o que fazes, as 3 ofertas, 2 ou 3 casos (os fictícios identificados como tal), contacto."
+        },
+        {
+          "key": "prospetos",
+          "label": "A lista de 10 prospetos e a primeira mensagem",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "10 negócios (tipo e bairro, sem contactos), a razão de cada escolha, e a mensagem de primeiro contacto personalizada para 2 deles (Momento CRIA)."
+        }
+      ]
+    },
+    "checklist": [
+      "Cada oferta diz o que inclui e o que não inclui",
+      "Conferi à mão o cálculo do preço com a fórmula da margem sobre o preço",
+      "A proposta não promete seguidores, vendas nem resultados",
+      "O acordo prevê acesso de colaborador e a entrega dos acessos no fim",
+      "O portefólio só mostra trabalhos de clientes com autorização"
+    ],
+    "reference": "Exemplo do Hélder (dossiê comercial, valores fictícios)\n\nAs 3 ofertas:\n- Presença: para quem está a começar. 1 rede + WhatsApp Business, 8 publicações/mês, calendário, perfil otimizado. Não inclui: vídeos, gestão de mensagens, publicidade.\n- Crescimento: para quem já vende. 2 redes, 12 publicações, 4 vídeos curtos, gestão de mensagens no horário combinado, relatório mensal. Não inclui: fotografia profissional, orçamento de publicidade.\n- Performance: para quem tem orçamento de publicidade. 3 redes, 20 publicações, 8 vídeos, preparação e acompanhamento de campanhas pagas pelo cliente, análise mensal. Não inclui: o orçamento dos anúncios, atendimento ao fim de semana.\n\nCálculo do preço (valor por hora 2 500 Kz, margem 20 %):\n- Presença: (12 h × 2 500 + 8 000) ÷ 0,80 = 38 000 ÷ 0,80 = 47 500 Kz/mês.\n- Crescimento: (22 h × 2 500 + 12 000) ÷ 0,80 = 67 000 ÷ 0,80 = 83 750 Kz, arredondado a 84 000 Kz/mês.\n- Performance: (35 h × 2 500 + 18 000) ÷ 0,80 = 105 500 ÷ 0,80 = 131 875 Kz, arredondado a 132 000 Kz/mês.\nSimulação indicativa, sem impostos nem encargos. Confirmei os três resultados na calculadora do portal.\n\nProposta para o Salão Bela Trança (caso fictício):\nContexto: os vídeos de tranças têm visualizações, mas as perguntas repetem-se e há faltas às marcações. Objetivo: 15 marcações confirmadas por semana e menos faltas, em 3 meses. Oferta recomendada: Crescimento (Instagram + TikTok, WhatsApp Business com catálogo e lembretes). Preço: 84 000 Kz/mês, pagamento de metade no dia 1 e metade no dia 15. Duração: 3 meses, renovável, aviso de 15 dias. Próximos passos: reunião de 30 minutos, briefing, acesso de colaborador. Validade: 15 dias. Não prometo seguidores nem vendas: comprometo-me com o trabalho descrito e um relatório mensal honesto.\n\nAcordo de serviço: serviço Crescimento (lista acima) e o que não inclui; 84 000 Kz/mês; 3 meses; aviso de 15 dias; acesso de colaborador dado pela Dona Esperança, nunca a palavra-passe; nada é publicado sem aprovação escrita até sábado; no fim, ela retira os meus acessos e recebe a pasta com todos os ficheiros. Aceite por mensagem pelas duas partes.\n\nPortefólio: «Sou o Hélder, gestor de redes sociais para pequenos negócios de Luanda. Ajudo-os a ser vistos, a receber mensagens e a organizar as encomendas. 3 ofertas: Presença, Crescimento, Performance. Casos: projeto final ABT Academy (caso fictício Doces da Mana Teresa: auditoria, calendário, relatório); a página da associação do meu bairro (com autorização). Contacto: mensagem pelo WhatsApp.»\n\n10 prospetos: 2 salões, 1 barbearia, 2 restaurantes, 1 loja de telemóveis, 1 oficina, 1 explicador, 1 loja de roupa, 1 padaria — todos com bom produto e página sem contacto visível ou sem publicações recentes.\nPrimeira mensagem (barbearia): «Boa tarde! Passei pela barbearia na semana passada e gostei do corte. Vi que a página não tem o horário nem o WhatsApp. Faço gestão de redes para pequenos negócios do bairro. Posso enviar-lhe 3 sugestões gratuitas numa página?»\nPrimeira mensagem (explicador): «Olá, professor. Vi o seu anúncio de explicações no grupo do bairro. Os pais perguntam sempre horários e preços: posso mostrar-lhe como organizar isso numa página simples? A primeira análise é gratuita.»",
+    "kitItem": {
+      "type": "redes-comercial",
+      "title": "Dossiê comercial"
+    }
+  }
+]

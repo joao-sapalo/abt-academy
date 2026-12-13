@@ -1,0 +1,461 @@
+// ABT Academy — modelo de dados (V1)
+// Conteúdos multilingues: campos Json no formato { "pt": "...", "fr": "...", "en": "..." }
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  LEARNER
+  TRAINER
+  ADMIN
+}
+
+enum AccountStatus {
+  PENDING_CONSENT // menor: à espera do consentimento parental
+  ACTIVE
+  SUSPENDED
+}
+
+model User {
+  id             String        @id @default(cuid())
+  displayName    String // nome mostrado e impresso no certificado
+  phone          String?       @unique
+  email          String?       @unique
+  passwordHash   String
+  recoveryHash   String? // HMAC do código de recuperação (mostrado uma única vez ao jovem; substitui o código por SMS)
+  birthDate      DateTime      @db.Date
+  role           Role          @default(LEARNER)
+  status         AccountStatus @default(ACTIVE)
+  locale         String        @default("pt")
+  province       String? // opcional, para estatísticas
+  dataSaver      Boolean       @default(true)
+  goal           String? // ESTUDAR | EMPREGO | NEGOCIO | EXPLORAR (escolhido na boas-vindas)
+  onboardedAt    DateTime?
+  termsVersion   String
+  privacyVersion String
+  createdAt      DateTime      @default(now())
+  lastSeenAt     DateTime?
+  deletedAt      DateTime?
+
+  sessions        Session[]
+  consents        ParentalConsent[]
+  sequenceViews   SequenceView[]
+  exerciseResults ExerciseResult[]
+  quizAttempts    QuizAttempt[]
+  placement       PlacementAttempt[]
+  challenges      ChallengeSubmission[] @relation("author")
+  sampledReviews  ChallengeSubmission[] @relation("reviewer")
+  finalProjects   FinalProject[]        @relation("fpAuthor")
+  gradedProjects  FinalProject[]        @relation("fpGrader")
+  certificates    Certificate[]
+  kitItems        KitItem[]
+  prompts         PromptItem[]
+  orientation     Orientation[]
+  appeals         Appeal[]
+  enrollments     Enrollment[]
+  auditLogs       AuditLog[]
+}
+
+model Session {
+  id        String   @id // hash do token
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+}
+
+model ParentalConsent {
+  id            String    @id @default(cuid())
+  userId        String
+  user          User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  parentName    String
+  parentContact String // telefone ou e-mail do representante legal
+  relationship  String // mãe, pai, tutor…
+  tokenHash     String    @unique
+  textVersion   String
+  mediaConsent  Boolean   @default(false) // autorização distinta para imagens/vídeos
+  grantedAt     DateTime?
+  grantedIpHash String?
+  withdrawnAt   DateTime?
+  expiresAt     DateTime
+  createdAt     DateTime  @default(now())
+}
+
+// ---------- Conteúdos ----------
+
+enum TrackStatus {
+  AVAILABLE
+  COMING_SOON
+  HIDDEN
+}
+
+model Track {
+  id              String          @id @default(cuid())
+  slug            String          @unique
+  title           Json
+  tagline         Json
+  description     Json
+  icon            String // nome do pictograma
+  status          TrackStatus     @default(COMING_SOON)
+  isCore          Boolean         @default(false) // tronco comum
+  order           Int
+  hoursEssential  String?
+  hoursComplete   String?
+  modules         Module[]
+  enrollments     Enrollment[]
+  certificates    Certificate[]
+  finalProjects   FinalProject[]
+  competencies    Json? // lista de competências impressas no certificado
+  trailerUrl      String? // vídeo de apresentação do percurso (MP4 360p)
+  projectVideoUrl String? // vídeo do projeto final (MP4 360p)
+  resources       TrackResource[]
+}
+
+model Enrollment {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  trackId   String
+  track     Track    @relation(fields: [trackId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([userId, trackId])
+}
+
+model Module {
+  id          String     @id @default(cuid())
+  trackId     String
+  track       Track      @relation(fields: [trackId], references: [id], onDelete: Cascade)
+  order       Int
+  slug        String
+  title       Json
+  hook        Json // gancho / promessa
+  competency  Json // competência central
+  objectives  Json // { pt: string[] }
+  process     Json // processo ensinado
+  deliverable Json // entregável do Starter Kit
+  summary     Json? // ficha-resumo (markdown)
+  published   Boolean    @default(true)
+  sequences   Sequence[]
+  exercises   Exercise[]
+  questions   Question[]
+  challenge   Challenge?
+
+  @@unique([trackId, slug])
+  @@unique([trackId, order])
+}
+
+model Sequence {
+  id          String         @id @default(cuid())
+  moduleId    String
+  module      Module         @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  order       Int
+  title       Json
+  durationSec Int            @default(0)
+  // Vídeo: HLS/MP4 em streaming e ficheiros leves para descarregar
+  streamUrl   String?
+  mp4Url240   String?
+  mp4Url360   String?
+  sizeMb240   Float?
+  sizeMb360   Float?
+  posterUrl   String?
+  transcript  Json?
+  views       SequenceView[]
+
+  @@unique([moduleId, order])
+}
+
+model SequenceView {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  sequenceId String
+  sequence   Sequence @relation(fields: [sequenceId], references: [id], onDelete: Cascade)
+  completed  Boolean  @default(false)
+  updatedAt  DateTime @updatedAt
+
+  @@unique([userId, sequenceId])
+}
+
+enum QuestionType {
+  SINGLE
+  MULTI
+  ORDER
+}
+
+// Banco de perguntas: quizzes dos módulos (moduleId) e teste de posicionamento (placement=true)
+model Question {
+  id          String       @id @default(cuid())
+  moduleId    String?
+  module      Module?      @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  placement   Boolean      @default(false)
+  type        QuestionType
+  prompt      Json
+  options     Json // { pt: string[] } — para ORDER, na ordem correta
+  correct     Json // number | number[] | null
+  explanation Json
+  active      Boolean      @default(true)
+}
+
+model Exercise {
+  id           String           @id @default(cuid())
+  moduleId     String
+  module       Module           @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  order        Int
+  kind         String
+  title        Json
+  instructions Json
+  questions    Json // [{ type, prompt, options, correct, explanation }] multilingue
+  results      ExerciseResult[]
+
+  @@unique([moduleId, order])
+}
+
+model ExerciseResult {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  exerciseId String
+  exercise   Exercise @relation(fields: [exerciseId], references: [id], onDelete: Cascade)
+  score      Int // percentagem
+  answers    Json
+  createdAt  DateTime @default(now())
+
+  @@index([userId, exerciseId])
+}
+
+model QuizAttempt {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  moduleId    String
+  questionIds Json // perguntas sorteadas
+  answers     Json? // respostas guardadas progressivamente
+  score       Int? // percentagem, null enquanto em curso
+  startedAt   DateTime  @default(now())
+  finishedAt  DateTime?
+
+  @@index([userId, moduleId])
+}
+
+model PlacementAttempt {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  questionIds Json
+  answers     Json?
+  score       Int?
+  passed      Boolean   @default(false)
+  startedAt   DateTime  @default(now())
+  finishedAt  DateTime?
+}
+
+model Challenge {
+  id           String                @id @default(cuid())
+  moduleId     String                @unique
+  module       Module                @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  title        Json
+  instructions Json
+  essential    Json // { minutes, fields: [{ key, label{pt}, type, minLength, help{pt} }] }
+  complete     Json
+  checklist    Json // { pt: string[] }
+  reference    Json // exemplo de boa resposta
+  kitType      String
+  kitTitle     Json
+  submissions  ChallengeSubmission[]
+}
+
+enum SubmissionLevel {
+  ESSENTIAL
+  COMPLETE
+}
+
+model ChallengeSubmission {
+  id          String          @id @default(cuid())
+  userId      String
+  user        User            @relation("author", fields: [userId], references: [id], onDelete: Cascade)
+  challengeId String
+  challenge   Challenge       @relation(fields: [challengeId], references: [id], onDelete: Cascade)
+  level       SubmissionLevel
+  data        Json
+  checklist   Json // respostas da autoavaliação
+  complete    Boolean         @default(false) // verificação técnica
+  flagged     String? // EMPTY | DUPLICATE
+  sampled     Boolean         @default(false) // amostra para controlo humano
+  reviewerId  String?
+  reviewer    User?           @relation("reviewer", fields: [reviewerId], references: [id])
+  reviewNote  String?
+  reviewedAt  DateTime?
+  contentHash String
+  createdAt   DateTime        @default(now())
+
+  @@index([userId, challengeId])
+  @@index([sampled, reviewedAt])
+  @@index([contentHash])
+}
+
+enum ProjectStatus {
+  DRAFT
+  SUBMITTED
+  GRADED
+  RETURNED // devolvido para melhorar
+}
+
+model FinalProject {
+  id          String        @id @default(cuid())
+  userId      String
+  user        User          @relation("fpAuthor", fields: [userId], references: [id], onDelete: Cascade)
+  trackId     String
+  track       Track         @relation(fields: [trackId], references: [id], onDelete: Cascade)
+  orientation String // EDUCACAO | EMPREGO | PRODUTIVIDADE | EMPREENDEDORISMO | IMPACTO_SOCIAL
+  data        Json
+  status      ProjectStatus @default(DRAFT)
+  scores      Json? // { criterio: pontos }
+  total       Int?
+  feedback    String?
+  nominated   Boolean       @default(false) // proposto ao júri de Excelência
+  graderId    String?
+  grader      User?         @relation("fpGrader", fields: [graderId], references: [id])
+  submittedAt DateTime?
+  gradedAt    DateTime?
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+
+  @@unique([userId, trackId])
+}
+
+enum CertLevel {
+  CONCLUSAO
+  COMPETENCIA
+  EXCELENCIA
+}
+
+model Certificate {
+  id           String    @id @default(cuid())
+  code         String    @unique // código público do QR
+  userId       String
+  user         User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  trackId      String
+  track        Track     @relation(fields: [trackId], references: [id])
+  level        CertLevel
+  holderName   String // nome no momento da emissão
+  competencies Json
+  signerName   String
+  signerTitle  String
+  issuedAt     DateTime  @default(now())
+  revokedAt    DateTime?
+  revokeReason String?
+
+  @@unique([userId, trackId, level])
+}
+
+model KitItem {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type        String
+  title       String
+  content     String   @db.Text
+  moduleOrder Int?
+  sourceId    String? // submissão de origem
+  updatedAt   DateTime @updatedAt
+  createdAt   DateTime @default(now())
+
+  @@unique([userId, type])
+}
+
+model PromptItem {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title     String
+  category  String
+  text      String   @db.Text
+  favorite  Boolean  @default(false)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model StarterPrompt {
+  id       String @id @default(cuid())
+  track    String @default("ia-no-dia-a-dia") // slug do percurso
+  title    Json
+  category String
+  module   Int
+  text     Json
+}
+
+model Orientation {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  choices   Json // ["EMPREGO", "STUDIO", ...]
+  note      String?
+  createdAt DateTime @default(now())
+}
+
+model Appeal {
+  id         String    @id @default(cuid())
+  userId     String
+  user       User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  targetType String // QUIZ | PROJECT | CHALLENGE | PLACEMENT
+  targetId   String
+  message    String
+  response   String?
+  resolvedAt DateTime?
+  createdAt  DateTime  @default(now())
+}
+
+// Rótulos editáveis no painel (sobrepõem-se aos ficheiros messages/*.json)
+model LabelOverride {
+  key    String
+  locale String
+  value  String
+
+  @@id([key, locale])
+}
+
+model Setting {
+  key   String @id
+  value Json
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  actorId   String?
+  actor     User?    @relation(fields: [actorId], references: [id], onDelete: SetNull)
+  action    String
+  target    String?
+  meta      Json?
+  createdAt DateTime @default(now())
+}
+
+model RateLimit {
+  key     String   @id
+  count   Int
+  resetAt DateTime
+}
+
+/// Recursos de um percurso: modelos do Kit (kind = TEMPLATE) e fichas de casos fictícios (kind = CASE).
+model TrackResource {
+  id          String @id @default(cuid())
+  trackId     String
+  track       Track  @relation(fields: [trackId], references: [id], onDelete: Cascade)
+  kind        String // TEMPLATE | CASE
+  order       Int
+  slug        String
+  module      Int?
+  title       Json
+  description Json
+  body        Json // markdown { pt }
+
+  @@unique([trackId, slug])
+}

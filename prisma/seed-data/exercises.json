@@ -1,0 +1,1349 @@
+[
+  {
+    "module": 1,
+    "order": 1,
+    "title": "Que capacidade para cada tarefa?",
+    "kind": "associar",
+    "instructions": "Lê cada situação e escolhe a capacidade da IA que resolve melhor a tarefa. Pensa primeiro no que a tarefa exige, só depois na ferramenta.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "O Osvaldo recebeu um PDF de 30 páginas com as novas regras de transporte da empresa e quer saber o que muda para o seu trabalho.",
+        "options": [
+          "Criação de imagens",
+          "Análise de documentos",
+          "Conversa por voz",
+          "Programação assistida"
+        ],
+        "correct": 1,
+        "explanation": "Enviar o PDF e fazer perguntas sobre ele é análise de documentos."
+      },
+      {
+        "type": "single",
+        "prompt": "A Edvânia quer ensaiar uma conversa difícil: pedir aumento ao futuro chefe, com a IA a fazer de chefe.",
+        "options": [
+          "Análise de dados",
+          "Pesquisa na internet com fontes",
+          "Tabelas",
+          "Simulação"
+        ],
+        "correct": 3,
+        "explanation": "Pôr a IA a representar um papel para treinar uma conversa é simulação."
+      },
+      {
+        "type": "single",
+        "prompt": "A Dona Teresa quer comparar as vendas de janeiro e fevereiro, que já tem numa folha de cálculo.",
+        "options": [
+          "Análise de dados",
+          "Criação de imagens",
+          "Raciocínio passo a passo sem dados",
+          "Conversa escrita sobre o negócio"
+        ],
+        "correct": 0,
+        "explanation": "Com os números numa folha, a IA pode calcular e comparar: é análise de dados."
+      },
+      {
+        "type": "single",
+        "prompt": "O Kiluanje quer resolver um problema de Física e perceber cada passo do cálculo.",
+        "options": [
+          "Pesquisa na internet com fontes",
+          "Criação de imagens",
+          "Raciocínio passo a passo",
+          "Simulação"
+        ],
+        "correct": 2,
+        "explanation": "Pedir a resolução passo a passo permite seguir e verificar cada etapa."
+      },
+      {
+        "type": "single",
+        "prompt": "O Mauro quer uma pequena calculadora em folha de cálculo que dê o preço final de cada reparação.",
+        "options": [
+          "Análise de imagens",
+          "Conversa por voz",
+          "Pesquisa na internet com fontes",
+          "Programação assistida"
+        ],
+        "correct": 3,
+        "explanation": "A IA pode escrever fórmulas e pequenos programas: é programação assistida."
+      }
+    ]
+  },
+  {
+    "module": 1,
+    "order": 2,
+    "title": "Encontra o dado inventado",
+    "kind": "identificar o erro",
+    "instructions": "Cada pergunta mostra uma resposta da IA. Encontra a parte que pode ser inventada ou desatualizada e que tem de ser verificada antes de usar.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Resposta da IA ao Kiluanje: “A fotossíntese ocorre nos cloroplastos. Segundo o estudo de 2021 da Universidade de Huambo, publicado na revista Ciência Viva n.º 47, 63% dos estudantes confundem-na com a respiração.” Que parte deve verificar?",
+        "options": [
+          "O estudo, a revista e a percentagem",
+          "Que a fotossíntese ocorre nos cloroplastos",
+          "Que existe respiração nas plantas",
+          "Nada, a resposta é toda científica"
+        ],
+        "correct": 0,
+        "explanation": "Estudos com nome, número e percentagem exata são típicos de alucinação. Têm de ser encontrados numa fonte real."
+      },
+      {
+        "type": "single",
+        "prompt": "Resposta da IA à Djamila: “Para vender comida em casa, precisas da licença comercial. O pedido faz-se na administração municipal e custa exatamente 7 500 Kz desde 2019.” Que parte é mais arriscada?",
+        "options": [
+          "Que é preciso uma licença",
+          "Que o pedido envolve a administração",
+          "O valor exato e a data",
+          "A palavra “comida”"
+        ],
+        "correct": 2,
+        "explanation": "Valores e datas de taxas mudam e a IA pode inventá-los. Confirma-se na administração municipal."
+      },
+      {
+        "type": "single",
+        "prompt": "Resposta da IA ao Mauro: “Para trocar o ecrã, desliga o telemóvel, aquece a moldura para soltar a cola e usa uma ventosa. O modelo X20 tem garantia de fábrica de 5 anos em Angola.” O que deve verificar?",
+        "options": [
+          "Que se deve desligar o telemóvel",
+          "A garantia de 5 anos em Angola",
+          "Que o calor solta a cola",
+          "Que se usa uma ventosa"
+        ],
+        "correct": 1,
+        "explanation": "Os passos técnicos são conhecidos. Uma garantia específica para um país é o tipo de dado que a IA inventa."
+      },
+      {
+        "type": "multi",
+        "prompt": "Resposta da IA à Edvânia: “A empresa Logística Kwanza tem 250 trabalhadores, abriu vagas a 3 de março e o salário de entrada é 420 000 Kz. Uma boa carta deve ser curta e mostrar resultados.” O que deve verificar? Seleciona todas as respostas corretas.",
+        "options": [
+          "A data de abertura das vagas",
+          "O salário de entrada",
+          "Que uma boa carta deve ser curta",
+          "O número de trabalhadores"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "Factos sobre uma empresa concreta precisam de fonte. O conselho geral sobre cartas não precisa."
+      }
+    ]
+  },
+  {
+    "module": 1,
+    "order": 3,
+    "title": "Da tarefa à verificação",
+    "kind": "ordenar",
+    "instructions": "Põe as etapas pela ordem certa. Lembra-te: a ferramenta escolhe-se depois da capacidade, e a verificação nunca fica de fora.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Ordena as etapas para a Dona Teresa saber se o preço do óleo subiu este mês.",
+        "options": [
+          "Definir a tarefa: comparar o preço do óleo com o mês passado",
+          "Escolher a capacidade: pesquisa na internet com fontes",
+          "Escolher uma ferramenta que pesquise na internet",
+          "Fazer o pedido, indicando a cidade e a marca",
+          "Abrir as fontes indicadas e confirmar os preços"
+        ],
+        "correct": null,
+        "explanation": "Tarefa, capacidade, ferramenta, usar e verificar nas fontes."
+      },
+      {
+        "type": "order",
+        "prompt": "Ordena as etapas para o Osvaldo usar a IA com um documento interno.",
+        "options": [
+          "Confirmar que a empresa autoriza o uso de IA",
+          "Retirar nomes, números e dados da empresa",
+          "Enviar o documento e fazer o pedido",
+          "Verificar a resposta com o documento original"
+        ],
+        "correct": null,
+        "explanation": "A proteção dos dados vem antes do envio; a verificação vem depois da resposta."
+      },
+      {
+        "type": "single",
+        "prompt": "O Kiluanje saltou a etapa de verificação e copiou uma data errada para o trabalho. Em que momento devia ter verificado?",
+        "options": [
+          "Antes de escolher a ferramenta",
+          "Só se o professor reclamar",
+          "Depois de receber a resposta e antes de a usar",
+          "Antes de escrever o pedido"
+        ],
+        "correct": 2,
+        "explanation": "Verifica-se sempre entre receber a resposta e usá-la."
+      }
+    ]
+  },
+  {
+    "module": 2,
+    "order": 1,
+    "title": "Que elemento do CRIA falta?",
+    "kind": "completar",
+    "instructions": "Lê cada prompt e identifica o elemento do método CRIA que mais falta: Contexto, Resultado, Instruções ou Avaliar/Ajustar.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "“Escreve uma mensagem de WhatsApp com 4 linhas, tom simpático, com o preço em Kz e uma pergunta no fim. Escreve em português de Angola.”",
+        "options": [
+          "Contexto",
+          "Resultado",
+          "Instruções",
+          "Avaliar/Ajustar"
+        ],
+        "correct": 0,
+        "explanation": "A IA não sabe quem escreve, a quem, nem sobre que produto. Falta o Contexto."
+      },
+      {
+        "type": "single",
+        "prompt": "“Sou técnico de telemóveis no Cazenga e muitos clientes perguntam se vale a pena trocar a bateria. Usa linguagem simples e exemplos em Kz.”",
+        "options": [
+          "Contexto",
+          "Resultado",
+          "Instruções",
+          "Avaliar/Ajustar"
+        ],
+        "correct": 1,
+        "explanation": "Não diz o que quer receber: uma mensagem, um post, uma tabela? Falta o Resultado."
+      },
+      {
+        "type": "single",
+        "prompt": "“Sou estudante e preparo o exame de acesso. Quero um plano de estudo de 4 semanas em tabela, 2 horas por dia.” A resposta veio boa, e o Kiluanje copiou-a sem ler. O que faltou?",
+        "options": [
+          "Contexto",
+          "Resultado",
+          "Instruções",
+          "Avaliar/Ajustar"
+        ],
+        "correct": 3,
+        "explanation": "O prompt estava bem, mas faltou ler, comparar com o objetivo e ajustar."
+      },
+      {
+        "type": "single",
+        "prompt": "“Tenho uma cantina no Rangel. Quero um cartaz para anunciar que agora vendemos gás.”",
+        "options": [
+          "Contexto",
+          "Resultado",
+          "Instruções",
+          "Avaliar/Ajustar"
+        ],
+        "correct": 2,
+        "explanation": "Há contexto e resultado, mas faltam instruções: que texto, preço, horário, estilo."
+      }
+    ]
+  },
+  {
+    "module": 2,
+    "order": 2,
+    "title": "Qual é a melhor reescrita?",
+    "kind": "corrigir",
+    "instructions": "Cada pergunta mostra um prompt fraco. Escolhe a reescrita que melhor aplica o método CRIA e as técnicas que aprendeste.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Prompt fraco da Djamila: “Faz uma promoção para o Dia da Mãe.”",
+        "options": [
+          "“Vendo bolos em Viana pelo WhatsApp. Quero uma mensagem de promoção para o Dia da Mãe: bolo de 1 kg a 10 000 Kz, encomendas até dia 3. Máximo 5 linhas. Dá 2 versões. Escreve em português de Angola.”",
+          "“Faz uma promoção muito criativa e original para o Dia da Mãe, com emojis.”",
+          "“És uma especialista em marketing. Faz uma promoção para o Dia da Mãe.”",
+          "“Faz 10 promoções diferentes para o Dia da Mãe e eu escolho.”"
+        ],
+        "correct": 0,
+        "explanation": "Junta contexto, dados concretos, formato e alternativas. As outras continuam a deixar a IA adivinhar."
+      },
+      {
+        "type": "single",
+        "prompt": "Prompt fraco da Edvânia: “Ajuda-me com a entrevista.”",
+        "options": [
+          "“Ajuda-me muito bem com a entrevista de amanhã.”",
+          "“Dá-me dicas para entrevistas.”",
+          "“Escreve as respostas perfeitas para uma entrevista.”",
+          "“Tenho entrevista para assistente de gestão. Antes de tudo, faz-me 3 perguntas sobre a vaga e o meu percurso. Depois faz de entrevistador.”"
+        ],
+        "correct": 3,
+        "explanation": "Dá contexto e põe a IA a perguntar primeiro: a ajuda fica à medida da vaga dela."
+      },
+      {
+        "type": "single",
+        "prompt": "Prompt fraco do Osvaldo: “Explica-me Excel.”",
+        "options": [
+          "“Explica-me Excel com muitos detalhes.”",
+          "“Sou assistente administrativo. Quero somar entregas por cliente. Explica em 4 passos, com um exemplo de 5 linhas, e no fim faz-me uma pergunta para ver se percebi.”",
+          "“Explica-me tudo o que o Excel faz, do básico ao avançado.”",
+          "“És um formador. Explica-me Excel.”"
+        ],
+        "correct": 1,
+        "explanation": "Liga o pedido a uma tarefa real, divide em etapas e inclui verificação."
+      },
+      {
+        "type": "single",
+        "prompt": "Prompt fraco do Mauro: “Escreve preços.”",
+        "options": [
+          "“Escreve os preços que achas que devo cobrar.”",
+          "“Faz uma tabela com 3 colunas: serviço, preço em Kz e prazo, para os meus 6 serviços: [lista]. Indica as dúvidas que tiveres.”",
+          "“Escreve preços baratos para atrair clientes.”",
+          "“Faz uma lista de preços bonita e profissional.”"
+        ],
+        "correct": 1,
+        "explanation": "Impõe formato, dá os dados e pede à IA que indique dúvidas."
+      }
+    ]
+  },
+  {
+    "module": 2,
+    "order": 3,
+    "title": "Ordena a conversa de iteração",
+    "kind": "ordenar",
+    "instructions": "Uma boa resposta raramente sai à primeira. Põe por ordem as mensagens de uma conversa em que o pedido melhora a cada volta.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Ordena as mensagens da Djamila à IA.",
+        "options": [
+          "“Vendo bolos em Viana. Escreve um post de 5 linhas para bolos de casamento. Escreve em português de Angola.”",
+          "“Está bom, mas não tem o preço. Acrescenta: a partir de 45 000 Kz.”",
+          "“Agora encurta para 3 linhas e termina com uma pergunta.”",
+          "“Critica esta versão: é clara para uma noiva com pressa? Reescreve se não for.”",
+          "“Transforma este pedido num modelo com [produto], [preço] e [público].”"
+        ],
+        "correct": null,
+        "explanation": "Primeiro pedido, ajustes precisos, autocrítica e, no fim, um modelo reutilizável."
+      },
+      {
+        "type": "order",
+        "prompt": "Ordena a conversa do Osvaldo para obter um email difícil.",
+        "options": [
+          "“Antes de escreveres, faz-me as perguntas de que precisas sobre o atraso.”",
+          "Responde às perguntas da IA",
+          "“Escreve o email com 120 palavras, tom formal e cordial.”",
+          "“Dá-me 2 alternativas para a frase de abertura.”",
+          "“Junta a segunda abertura ao resto e revê a ortografia.”"
+        ],
+        "correct": null,
+        "explanation": "A IA pergunta, ele responde, recebe o rascunho, pede alternativas e fecha a versão final."
+      },
+      {
+        "type": "single",
+        "prompt": "Depois de 3 voltas, o post da Djamila está bom. Que mensagem final lhe poupa mais tempo no futuro?",
+        "options": [
+          "“Obrigada, está perfeito.”",
+          "“Escreve agora mais 30 posts iguais.”",
+          "“Apaga esta conversa.”",
+          "“Transforma o meu pedido num modelo com [produto], [preço] e [público].”"
+        ],
+        "correct": 3,
+        "explanation": "Guardar o que funcionou como modelo com [campos] permite repetir o resultado sem recomeçar."
+      }
+    ]
+  },
+  {
+    "module": 3,
+    "order": 1,
+    "title": "Tutor ou fábrica de respostas?",
+    "kind": "comparar",
+    "instructions": "Compara os dois pedidos ou resultados e escolhe o que ajuda mais a aprender de verdade.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Pedido A: “Resolve-me este exercício de percentagens.” Pedido B: “Vou tentar resolver este exercício. Se eu errar, mostra-me só onde errei e dá-me uma pista.” Qual ajuda mais o Kiluanje a preparar o exame?",
+        "options": [
+          "B, porque é ele que resolve e corrige",
+          "A, porque mostra logo a solução",
+          "Os dois são iguais",
+          "Nenhum, deve estudar sem IA"
+        ],
+        "correct": 0,
+        "explanation": "No exame não há IA. O pedido B treina-o a resolver sozinho."
+      },
+      {
+        "type": "single",
+        "prompt": "Resultado A: um resumo de 3 páginas sobre a Revolução Industrial. Resultado B: um resumo de 1 página e 5 perguntas para o Kiluanje responder sem consultar. Qual é melhor para estudar?",
+        "options": [
+          "A, porque tem mais informação",
+          "A, porque se pode imprimir",
+          "B, porque obriga a recordar o que leu",
+          "São iguais se ele ler com atenção"
+        ],
+        "correct": 2,
+        "explanation": "Responder a perguntas sem consultar fixa a matéria muito melhor do que reler."
+      },
+      {
+        "type": "single",
+        "prompt": "Para treinar inglês por voz, a Edvânia hesita entre A: “Fala comigo em inglês sobre qualquer coisa.” e B: “Simula uma entrevista em inglês para assistente de gestão, nível básico, e corrige-me no fim de cada resposta.” Qual escolhe?",
+        "options": [
+          "A, porque é mais natural",
+          "A, porque não a deixa nervosa",
+          "Nenhum, deve ler um livro",
+          "B, porque tem objetivo, nível e correção"
+        ],
+        "correct": 3,
+        "explanation": "Um objetivo real, o nível certo e correções fazem a prática render."
+      },
+      {
+        "type": "single",
+        "prompt": "Pedido A: “Faz-me um plano de estudo.” Pedido B: “Faço 5 perguntas de diagnóstico de Matemática primeiro; depois faz o plano com base nos meus erros.” Qual dá um plano mais útil?",
+        "options": [
+          "B, porque parte do que ele não sabe",
+          "A, porque é mais rápido",
+          "A, porque a IA já sabe o que sai no exame",
+          "São iguais"
+        ],
+        "correct": 0,
+        "explanation": "Um diagnóstico concentra o tempo nos pontos fracos."
+      }
+    ]
+  },
+  {
+    "module": 3,
+    "order": 2,
+    "title": "Erros no material de estudo",
+    "kind": "identificar o erro",
+    "instructions": "A IA produziu material de estudo para o Kiluanje. Encontra o erro antes que ele o decore.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Flashcard gerado: “Pergunta: Quanto é 3/4 de 200? Resposta: 75.” O que está errado?",
+        "options": [
+          "A pergunta é demasiado fácil",
+          "Devia estar em percentagem",
+          "A resposta certa é 150",
+          "Nada"
+        ],
+        "correct": 2,
+        "explanation": "200 ÷ 4 × 3 = 150. A IA confundiu com 3/4 de 100."
+      },
+      {
+        "type": "single",
+        "prompt": "Resumo gerado a partir do PDF do professor: “Ponto 4 (pág. 12): os verbos irregulares não se conjugam no futuro.” O PDF só tem 10 páginas. O que deve concluir?",
+        "options": [
+          "Falta uma página no PDF",
+          "O ponto 4 foi provavelmente inventado e deve ser confirmado no texto",
+          "O professor enganou-se",
+          "A IA leu outro documento seu"
+        ],
+        "correct": 1,
+        "explanation": "Uma página que não existe é sinal de alucinação. Além disso, a afirmação é falsa: os verbos irregulares têm futuro."
+      },
+      {
+        "type": "single",
+        "prompt": "Pergunta de treino: “Qual é a capital de Angola? a) Benguela b) Luanda c) Huambo d) Lubango. Resposta correta: c).” O que está errado?",
+        "options": [
+          "A pergunta tem demasiadas opções",
+          "Benguela devia ser a resposta",
+          "A chave de correção devia ser b) Luanda",
+          "Nada"
+        ],
+        "correct": 2,
+        "explanation": "A capital é Luanda. A IA também erra nas chaves de correção: confere sempre."
+      },
+      {
+        "type": "single",
+        "prompt": "Plano de estudo: “Semana 1: 6 horas por dia de Matemática.” O Kiluanje disse que só tem 2 horas por dia. O que deve fazer?",
+        "options": [
+          "Pedir à IA que refaça o plano com 2 horas por dia",
+          "Seguir o plano e dormir menos",
+          "Ignorar a semana 1",
+          "Estudar só Matemática"
+        ],
+        "correct": 0,
+        "explanation": "Um plano irrealista é abandonado. Ajusta-se ao tempo que existe."
+      }
+    ]
+  },
+  {
+    "module": 3,
+    "order": 3,
+    "title": "Completa o pedido de estudo",
+    "kind": "completar",
+    "instructions": "Escolhe a parte que falta para o pedido ficar completo e útil.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "“Sê o meu explicador de Química. ___ Começa por me perguntar o que já sei.” Que frase completa melhor?",
+        "options": [
+          "“Explica tudo de uma vez.”",
+          "“Dá-me as respostas dos exercícios.”",
+          "“Fala de forma muito técnica.”",
+          "“Não me dês a resposta: faz perguntas e dá pistas, uma de cada vez.”"
+        ],
+        "correct": 3,
+        "explanation": "A regra “sem respostas prontas” é o que transforma a IA num tutor."
+      },
+      {
+        "type": "single",
+        "prompt": "“Cria 15 flashcards sobre o sistema digestivo. ___” Que frase completa melhor?",
+        "options": [
+          "“Usa frases longas para ter mais informação.”",
+          "“Um conceito por cartão, pergunta e resposta curtas, em tabela de 2 colunas.”",
+          "“Mistura com outros temas para ser mais difícil.”",
+          "“Põe todas as respostas num parágrafo.”"
+        ],
+        "correct": 1,
+        "explanation": "Flashcards funcionam com um conceito e respostas curtas."
+      },
+      {
+        "type": "single",
+        "prompt": "“Explica a regra de três ___ e depois faz-me 3 perguntas para ver se percebi.” Que parte completa melhor?",
+        "options": [
+          "“da forma mais completa possível”",
+          "“com um exemplo de preços de pão em Kz”",
+          "“como num livro universitário”",
+          "“sem exemplos”"
+        ],
+        "correct": 1,
+        "explanation": "Um exemplo do dia a dia torna o conceito concreto."
+      },
+      {
+        "type": "single",
+        "prompt": "Trabalho de grupo em que o professor exige declarar o uso de IA. “Usei a IA para ___.” Qual é a declaração honesta?",
+        "options": [
+          "“nada”",
+          "“algumas coisas”",
+          "“tudo, mas mudámos as palavras”",
+          "“gerar perguntas de revisão e comentar o nosso rascunho”"
+        ],
+        "correct": 3,
+        "explanation": "Uma declaração honesta diz concretamente para que se usou a IA."
+      }
+    ]
+  },
+  {
+    "module": 4,
+    "order": 1,
+    "title": "O que tirar antes de colar",
+    "kind": "corrigir",
+    "instructions": "Antes de colar um texto de trabalho na IA, retira o que identifica pessoas, clientes ou a empresa. Escolhe o que deve sair em cada caso.",
+    "questions": [
+      {
+        "type": "multi",
+        "prompt": "Texto do Osvaldo: “O cliente Fábio Kiala (923 111 222) reclamou que a carga 4521 para o Lobito, no valor de 3 200 000 Kz, chegou com 2 dias de atraso.” O que deve retirar? Seleciona todas as respostas corretas.",
+        "options": [
+          "Valor da carga",
+          "Nome do cliente",
+          "Telefone",
+          "Que houve atraso de 2 dias"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explanation": "Nome, telefone e valor identificam o cliente e o negócio. O atraso é o que a IA precisa."
+      },
+      {
+        "type": "single",
+        "prompt": "Qual é a melhor versão anonimizada desse texto?",
+        "options": [
+          "“O cliente [A] reclamou que uma carga chegou com 2 dias de atraso.”",
+          "“O cliente F. K. (923…) reclamou da carga 4521.”",
+          "“Um cliente reclamou de algo.”",
+          "“O Fábio reclamou que a carga chegou atrasada.”"
+        ],
+        "correct": 0,
+        "explanation": "Mantém o problema e substitui o que identifica por [campos]. Iniciais e meio número ainda identificam."
+      },
+      {
+        "type": "multi",
+        "prompt": "A Dona Teresa quer ajuda para cobrar dívidas de clientes. O que não deve colar? Seleciona todas as respostas corretas.",
+        "options": [
+          "O tom que quer (firme mas simpático)",
+          "As alcunhas dos clientes",
+          "Que algumas dívidas têm mais de 2 meses",
+          "A lista com nomes e valores em dívida de cada cliente"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "explanation": "Nomes, alcunhas e valores por pessoa são dados pessoais. O tom e a antiguidade das dívidas chegam para um modelo de mensagem."
+      },
+      {
+        "type": "single",
+        "prompt": "O chefe do Osvaldo diz que a empresa ainda não tem regras sobre IA. O que deve ele fazer antes de usar IA com documentos internos?",
+        "options": [
+          "Usar à vontade, já que não há regra",
+          "Usar só no telemóvel pessoal",
+          "Perguntar ao chefe se pode e usar só dados anonimizados",
+          "Pedir a um colega que o faça por ele"
+        ],
+        "correct": 2,
+        "explanation": "Sem regra escrita, pede-se autorização e anonimiza-se sempre."
+      }
+    ]
+  },
+  {
+    "module": 4,
+    "order": 2,
+    "title": "Compara as versões",
+    "kind": "comparar",
+    "instructions": "Compara as duas versões produzidas com a IA e escolhe a que cumpre melhor o objetivo profissional.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Ata A: “Falámos sobre as entregas e sobre os camiões. Houve várias opiniões.” Ata B: “Decisão: alugar 1 camião extra. Responsável: Osvaldo. Prazo: sexta, dia 14.” Qual é a melhor?",
+        "options": [
+          "A, porque é mais neutra",
+          "A, porque não compromete ninguém",
+          "São iguais",
+          "B, porque tem decisão, responsável e prazo"
+        ],
+        "correct": 3,
+        "explanation": "Uma ata serve para agir: sem responsável e prazo, nada acontece."
+      },
+      {
+        "type": "single",
+        "prompt": "Email A: “Boa tarde. Informamos que a entrega n.º [x] chega a 18/03, por avaria do camião. Pedimos desculpa e oferecemos o transporte grátis. Ficamos ao dispor.” Email B: “Olá! A entrega vai atrasar um bocadinho, sorry, depois dizemos algo.” Qual enviar a um cliente?",
+        "options": [
+          "A, porque é claro, formal e dá solução",
+          "B, porque é mais próximo",
+          "B, porque é mais curto",
+          "Nenhum"
+        ],
+        "correct": 0,
+        "explanation": "O email A tem nova data, motivo, solução e tom adequado a um cliente."
+      },
+      {
+        "type": "single",
+        "prompt": "Procedimento A: um parágrafo de 15 linhas. Procedimento B: 7 passos numerados, cada um com responsável. Um colega novo vai usá-lo amanhã. Qual é melhor?",
+        "options": [
+          "A, porque explica mais",
+          "A, porque parece mais completo",
+          "B, porque se segue passo a passo",
+          "Tanto faz"
+        ],
+        "correct": 2,
+        "explanation": "Passos numerados com responsável seguem-se sem dúvidas."
+      },
+      {
+        "type": "single",
+        "prompt": "Relatório A começa com 3 parágrafos de introdução. Relatório B começa com: “Resumo: as entregas atrasadas desceram de 12 para 7 em março.” O diretor tem 2 minutos. Qual é melhor?",
+        "options": [
+          "A, porque é mais formal",
+          "B, porque dá a conclusão logo no início",
+          "A, porque mostra mais trabalho",
+          "São iguais"
+        ],
+        "correct": 1,
+        "explanation": "Num relatório curto, a conclusão vem primeiro."
+      }
+    ]
+  },
+  {
+    "module": 4,
+    "order": 3,
+    "title": "Urgente ou importante?",
+    "kind": "associar",
+    "instructions": "Classifica cada tarefa do Osvaldo na matriz urgente/importante. Isto ajuda a dar à IA as prioridades certas para a agenda da semana.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Enviar até às 16h a guia de transporte de uma carga que sai hoje.",
+        "options": [
+          "Urgente e importante",
+          "Importante, não urgente",
+          "Urgente, não importante",
+          "Nem urgente nem importante"
+        ],
+        "correct": 0,
+        "explanation": "Tem prazo hoje e bloqueia uma entrega: faz-se já."
+      },
+      {
+        "type": "single",
+        "prompt": "Criar com a IA um modelo de email para atrasos, que vai poupar tempo no futuro.",
+        "options": [
+          "Urgente e importante",
+          "Importante, não urgente",
+          "Urgente, não importante",
+          "Nem urgente nem importante"
+        ],
+        "correct": 1,
+        "explanation": "Tem valor, mas pode ser planeado para um momento calmo da semana."
+      },
+      {
+        "type": "single",
+        "prompt": "Um colega pede, agora mesmo, que o Osvaldo encontre um ficheiro que ele próprio pode procurar.",
+        "options": [
+          "Urgente e importante",
+          "Importante, não urgente",
+          "Urgente, não importante",
+          "Nem urgente nem importante"
+        ],
+        "correct": 2,
+        "explanation": "Parece urgente, mas não é essencial para o trabalho dele: pode delegar ou responder depois."
+      },
+      {
+        "type": "single",
+        "prompt": "Ver vídeos sobre camiões novos durante o horário de trabalho.",
+        "options": [
+          "Urgente e importante",
+          "Importante, não urgente",
+          "Urgente, não importante",
+          "Nem urgente nem importante"
+        ],
+        "correct": 3,
+        "explanation": "Não tem prazo nem impacto no trabalho desta semana."
+      }
+    ]
+  },
+  {
+    "module": 5,
+    "order": 1,
+    "title": "Oferta séria ou burla?",
+    "kind": "identificar o erro",
+    "instructions": "Lê cada mensagem de “recrutamento” recebida pela Edvânia e decide se há sinais de burla. Pensa em dinheiro, domínio do email, salário, pressa e documentos pedidos.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "“Parabéns! Foi selecionada para Assistente na Distribuidora Ngola. Salário: 1 200 000 Kz. Para garantir a vaga, transfira 20 000 Kz de taxa de processamento até hoje às 18h.” Qual é o sinal mais grave?",
+        "options": [
+          "O cargo de assistente",
+          "Dar os parabéns",
+          "Pedir dinheiro para garantir a vaga, com prazo curto",
+          "Indicar o nome da empresa"
+        ],
+        "correct": 2,
+        "explanation": "Nenhuma empresa séria cobra ao candidato. A pressa serve para impedir que pense."
+      },
+      {
+        "type": "single",
+        "prompt": "“Olá, sou da equipa de RH da Distribuidora Ngola (rh@distribuidorangola.co.ao). Recebemos o seu CV. Pode vir à entrevista na quinta às 10h, na nossa sede na Maianga?” O que concluir?",
+        "options": [
+          "Não tem sinais típicos de burla, mas confirma a morada e a empresa",
+          "É burla, porque marca uma hora",
+          "É burla, porque usa email",
+          "É burla, porque responde rápido"
+        ],
+        "correct": 0,
+        "explanation": "Domínio da empresa e entrevista presencial são normais. Mesmo assim, confirmar a empresa é boa prática."
+      },
+      {
+        "type": "multi",
+        "prompt": "“Vaga urgente! Trabalho de casa, 500 000 Kz/semana. Envie foto do BI, do cartão bancário e o código que vai receber por SMS. Contacto: vagas.angola.top@gmail.com.” Que sinais de burla há? Seleciona todas as respostas corretas.",
+        "options": [
+          "Ser trabalho de casa",
+          "Salário bom demais para trabalho em casa",
+          "Pedido de cartão bancário e código SMS",
+          "Email com domínio pessoal"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "explanation": "Trabalho em casa pode ser real, mas salário irrealista, códigos SMS e email pessoal são alertas sérios."
+      },
+      {
+        "type": "single",
+        "prompt": "A Edvânia pediu à IA: “Esta oferta é verdadeira?” e colou o anúncio. A IA disse: “Parece legítima.” O que deve fazer?",
+        "options": [
+          "Confiar e avançar",
+          "Pedir a opinião a outra IA e decidir pela maioria",
+          "Enviar os documentos e esperar",
+          "Verificar a empresa por conta própria: site oficial, morada, telefone fixo, pessoas que lá trabalham"
+        ],
+        "correct": 3,
+        "explanation": "A IA não consegue confirmar uma empresa. A verificação faz-se em fontes reais."
+      }
+    ]
+  },
+  {
+    "module": 5,
+    "order": 2,
+    "title": "Corrige o CV sem inventar",
+    "kind": "corrigir",
+    "instructions": "A IA adaptou frases do CV da Edvânia. Escolhe a versão final que é verdadeira e valoriza a experiência real (estágio de 6 meses em contabilidade numa PME, Excel básico, licenciatura em Gestão).",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Frase da IA: “Especialista sénior em contabilidade com vasta experiência.”",
+        "options": [
+          "Manter",
+          "“Estagiária de contabilidade (6 meses): lancei faturas e reconciliei contas mensais numa PME de Luanda.”",
+          "“Contabilista com experiência.”",
+          "Apagar a experiência"
+        ],
+        "correct": 1,
+        "explanation": "Diz a verdade com tarefas concretas, o que convence mais do que títulos inflacionados."
+      },
+      {
+        "type": "single",
+        "prompt": "Frase da IA: “Domínio avançado de Excel, Power BI e SAP.”",
+        "options": [
+          "Manter, porque vai aprender depois",
+          "“Excel: nível básico (tabelas, somas, filtros); a fazer formação em tabelas dinâmicas.”",
+          "“Domínio de ferramentas informáticas.”",
+          "“Excel avançado.”"
+        ],
+        "correct": 1,
+        "explanation": "Mostra o nível real e o esforço para melhorar, sem mentir."
+      },
+      {
+        "type": "single",
+        "prompt": "Frase da IA: “Aumentei os lucros da empresa em 40%.” A Edvânia não tem dados sobre isso.",
+        "options": [
+          "Manter, porque é difícil de verificar",
+          "Mudar para 30% para ser mais credível",
+          "Apagar a secção de resultados",
+          "Substituir por um resultado real: “Reduzi de 5 para 2 dias o fecho mensal das faturas.”"
+        ],
+        "correct": 3,
+        "explanation": "Só se indicam resultados que se podem explicar na entrevista."
+      },
+      {
+        "type": "single",
+        "prompt": "Qual é o melhor pedido para evitar estes problemas na próxima adaptação?",
+        "options": [
+          "“Adapta o CV à vaga usando só a informação que te dou. Não acrescentes competências, números nem cargos. Marca com [?] onde faltar informação.”",
+          "“Melhora o meu CV.”",
+          "“Torna o meu CV mais impressionante.”",
+          "“Faz o CV como se eu tivesse 5 anos de experiência.”"
+        ],
+        "correct": 0,
+        "explanation": "Proibir invenções e pedir marcas onde falta informação mantém o CV honesto."
+      }
+    ]
+  },
+  {
+    "module": 5,
+    "order": 3,
+    "title": "Prepara a entrevista por etapas",
+    "kind": "ordenar",
+    "instructions": "Põe pela ordem certa as etapas de preparação da entrevista da Edvânia com a IA.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Ordena as mensagens da Edvânia à IA.",
+        "options": [
+          "“Analisa esta vaga e lista as 5 competências mais pedidas.”",
+          "“Ajuda-me a encontrar um exemplo real do meu estágio para cada competência.”",
+          "“Faz de entrevistador e faz-me 6 perguntas por voz, uma de cada vez.”",
+          "“Avalia cada resposta em clareza, exemplos e duração.”",
+          "“Repete só as 2 perguntas em que fui pior.”"
+        ],
+        "correct": null,
+        "explanation": "Perceber a vaga, preparar exemplos, simular, receber feedback e repetir o que falhou."
+      },
+      {
+        "type": "order",
+        "prompt": "Ordena as etapas para analisar uma oferta de emprego.",
+        "options": [
+          "Confirmar que a empresa existe e a oferta é séria",
+          "Listar os requisitos da vaga",
+          "Comparar com as tuas competências reais",
+          "Identificar lacunas e um plano para as reduzir",
+          "Decidir candidatar-te e adaptar o CV"
+        ],
+        "correct": null,
+        "explanation": "Primeiro afastar burlas, depois comparar com honestidade e só então candidatar."
+      },
+      {
+        "type": "single",
+        "prompt": "Na simulação, a Edvânia respondeu a “fale-me de si” em 4 minutos. A IA disse que está longo. Qual é o melhor pedido seguinte?",
+        "options": [
+          "“Escreve-me a resposta perfeita para decorar.”",
+          "“Ignora, os entrevistadores gostam de respostas longas.”",
+          "“Ajuda-me a reduzir para 1 minuto: formação, estágio, um resultado e o que procuro.”",
+          "“Faz-me outra pergunta.”"
+        ],
+        "correct": 2,
+        "explanation": "Uma estrutura curta ajuda-a a responder com as suas palavras, sem decorar texto da IA."
+      }
+    ]
+  },
+  {
+    "module": 6,
+    "order": 1,
+    "title": "Cada plataforma, o seu formato",
+    "kind": "associar",
+    "instructions": "Associa cada objetivo da Djamila ou do Mauro ao formato de conteúdo mais adequado.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "A Djamila quer lembrar os clientes que já conhecem os bolos de que há encomendas para sábado.",
+        "options": [
+          "Vídeo de 3 minutos no YouTube",
+          "Apresentação de 10 diapositivos",
+          "Artigo longo num blogue",
+          "Estado do WhatsApp com foto e frase curta"
+        ],
+        "correct": 3,
+        "explanation": "Os contactos do WhatsApp já são clientes: um lembrete rápido chega."
+      },
+      {
+        "type": "single",
+        "prompt": "O Mauro quer chegar a jovens do Cazenga que ainda não o conhecem.",
+        "options": [
+          "Vídeo curto com gancho, mostrando uma reparação antes e depois",
+          "Mensagem privada a cada contacto antigo",
+          "PDF com a lista de preços",
+          "Email formal"
+        ],
+        "correct": 0,
+        "explanation": "Vídeo curto é o formato que mais chega a jovens que ainda não seguem a loja."
+      },
+      {
+        "type": "single",
+        "prompt": "A Dona Teresa quer explicar às vizinhas os novos horários e produtos da cantina, com detalhes.",
+        "options": [
+          "Vídeo de 7 segundos sem texto",
+          "Só um emoji no Estado",
+          "Post no Facebook com foto, horários e lista de produtos",
+          "Guião de podcast"
+        ],
+        "correct": 2,
+        "explanation": "Informação detalhada precisa de texto que se possa reler, com foto."
+      },
+      {
+        "type": "single",
+        "prompt": "O Mauro vai apresentar-se a donos de lojas numa reunião da associação do bairro.",
+        "options": [
+          "Vídeo de dança",
+          "Apresentação curta de 5 diapositivos",
+          "Post só com hashtags",
+          "Imagem gerada por IA sem texto"
+        ],
+        "correct": 1,
+        "explanation": "Numa reunião presencial, poucos diapositivos claros apoiam a fala."
+      }
+    ]
+  },
+  {
+    "module": 6,
+    "order": 2,
+    "title": "Encontra o problema na criação",
+    "kind": "identificar o erro",
+    "instructions": "Cada situação tem um problema técnico ou ético numa criação com IA. Encontra-o.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Cartaz gerado para a cantina: bonito, com a frase “PÃO FRESCOO TODO DIAS” e um logótipo de uma marca de cerveja famosa.",
+        "options": [
+          "As cores",
+          "O tamanho do cartaz",
+          "O texto com erros e a marca de terceiros",
+          "Ter uma imagem de pão"
+        ],
+        "correct": 2,
+        "explanation": "Geradores de imagem erram no texto e não se devem usar marcas sem autorização."
+      },
+      {
+        "type": "single",
+        "prompt": "Post da Djamila: “Vejam o que diz a nossa cliente!” com uma foto de uma mulher gerada por IA e um elogio inventado.",
+        "options": [
+          "Testemunho falso com pessoa inventada",
+          "Usar ponto de exclamação",
+          "Falar de clientes",
+          "Ser um post curto"
+        ],
+        "correct": 0,
+        "explanation": "Testemunhos inventados enganam os clientes. Só se usam elogios reais, com autorização."
+      },
+      {
+        "type": "single",
+        "prompt": "Vídeo do Mauro: a IA sugeriu usar a imagem de um apresentador de televisão conhecido a dizer “Eu confio no Mauro”.",
+        "options": [
+          "O vídeo ser curto",
+          "Falar de confiança",
+          "Mostrar o nome da loja",
+          "Usar a imagem de uma pessoa real sem consentimento"
+        ],
+        "correct": 3,
+        "explanation": "Pôr uma pessoa real a dizer o que nunca disse é um deepfake. Nunca sem consentimento."
+      },
+      {
+        "type": "single",
+        "prompt": "Calendário gerado pela IA: 30 posts, todos com “Compra já! Promoção!”.",
+        "options": [
+          "Ter 30 posts",
+          "Falta de variedade: só vende, não informa nem cria relação",
+          "Usar a palavra promoção",
+          "Estar em tabela"
+        ],
+        "correct": 1,
+        "explanation": "Um bom calendário mistura temas: mostrar o processo, responder a dúvidas, testemunhos reais e vendas."
+      }
+    ]
+  },
+  {
+    "module": 6,
+    "order": 3,
+    "title": "Qual post funciona melhor?",
+    "kind": "comparar",
+    "instructions": "Compara as duas versões e escolhe a que tem mensagem clara, público certo e chamada à ação.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "A: “Bolos!!! Os melhores!!! Encomendem!!!” B: “Bolo de chocolate de 1 kg, 12 000 Kz, entregue em Viana no sábado. Encomenda até quinta por mensagem.” Qual escolher?",
+        "options": [
+          "A, porque tem energia",
+          "B, porque tem produto, preço, prazo e ação",
+          "A, porque é mais curto",
+          "Os dois são iguais"
+        ],
+        "correct": 1,
+        "explanation": "O cliente precisa de saber o quê, quanto, quando e como encomendar."
+      },
+      {
+        "type": "single",
+        "prompt": "Guião A começa: “Olá, o meu nome é Mauro, tenho uma loja desde 2018…” Guião B começa: “Ecrã partido? Em 2 horas fica como novo.” Qual prende mais num vídeo curto?",
+        "options": [
+          "A, porque é mais pessoal",
+          "A, porque conta a história",
+          "Nenhum",
+          "B, porque abre com o problema do cliente"
+        ],
+        "correct": 3,
+        "explanation": "Nos primeiros segundos, fala do problema do cliente; a história pode vir depois."
+      },
+      {
+        "type": "single",
+        "prompt": "A: imagem gerada por IA de um bolo perfeito, sem aviso. B: foto real do bolo, com boa luz, e a frase “Feito esta manhã”. Para vender, qual é melhor?",
+        "options": [
+          "B, porque mostra o produto real",
+          "A, porque é mais bonita",
+          "A, porque ninguém nota",
+          "São iguais"
+        ],
+        "correct": 0,
+        "explanation": "Fotos reais geram confiança e evitam reclamações quando o bolo chega."
+      },
+      {
+        "type": "single",
+        "prompt": "A: “Escreve-me um post.” B: “Escreve um post para mães de Viana, objetivo 5 encomendas para o Dia da Criança, mensagem: bolo temático a 15 000 Kz. Escreve em português de Angola.” Qual pedido dá melhor resultado?",
+        "options": [
+          "A, porque deixa a IA ser criativa",
+          "A, porque é mais rápido",
+          "B, porque define objetivo, público e mensagem",
+          "São iguais"
+        ],
+        "correct": 2,
+        "explanation": "O brief no pedido orienta a IA para o que interessa ao negócio."
+      }
+    ]
+  },
+  {
+    "module": 7,
+    "order": 1,
+    "title": "Completa o cálculo do preço",
+    "kind": "completar",
+    "instructions": "Ajuda a Djamila a calcular o preço de um bolo de 1 kg. Faz as contas e confere sempre os números que a IA te der.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Ingredientes 3 000 Kz, embalagem 500 Kz, gás 300 Kz. Qual é o custo variável por bolo?",
+        "options": [
+          "3 500 Kz",
+          "3 300 Kz",
+          "4 300 Kz",
+          "3 800 Kz"
+        ],
+        "correct": 3,
+        "explanation": "3 000 + 500 + 300 = 3 800 Kz."
+      },
+      {
+        "type": "single",
+        "prompt": "A Djamila decidiu pagar o seu tempo a 750 Kz por hora. Cada bolo leva 2 horas. Quanto soma ao custo?",
+        "options": [
+          "1 500 Kz",
+          "750 Kz",
+          "2 250 Kz",
+          "375 Kz"
+        ],
+        "correct": 0,
+        "explanation": "2 × 750 = 1 500 Kz por bolo."
+      },
+      {
+        "type": "single",
+        "prompt": "Os custos fixos do mês (telefone, dados móveis, forno a prestações) são 20 000 Kz e ela vende 40 bolos por mês. Quanto deve cada bolo pagar dos custos fixos?",
+        "options": [
+          "200 Kz",
+          "800 Kz",
+          "500 Kz",
+          "2 000 Kz"
+        ],
+        "correct": 2,
+        "explanation": "20 000 ÷ 40 = 500 Kz por bolo."
+      },
+      {
+        "type": "single",
+        "prompt": "Custo total: 3 800 + 1 500 + 500 = 5 800 Kz. Com 30% de margem sobre o custo, qual é o preço?",
+        "options": [
+          "6 100 Kz",
+          "7 540 Kz",
+          "8 700 Kz",
+          "5 830 Kz"
+        ],
+        "correct": 1,
+        "explanation": "5 800 × 1,30 = 7 540 Kz. Pode arredondar para 7 500 ou 8 000 Kz, comparando com o mercado."
+      }
+    ]
+  },
+  {
+    "module": 7,
+    "order": 2,
+    "title": "Erros na análise financeira",
+    "kind": "identificar o erro",
+    "instructions": "A IA analisou o registo de vendas e despesas da Dona Teresa. Encontra o erro em cada resposta.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "IA: “Em março vendeu 920 000 Kz e gastou 700 000 Kz. O lucro foi 1 620 000 Kz.”",
+        "options": [
+          "As vendas estão erradas",
+          "As despesas deviam ser multiplicadas",
+          "O lucro é 220 000 Kz: vendas menos despesas",
+          "Não há erro"
+        ],
+        "correct": 2,
+        "explanation": "Lucro = vendas − despesas. A IA somou em vez de subtrair."
+      },
+      {
+        "type": "single",
+        "prompt": "IA: “O produto que mais vende é o arroz (120 sacos). Por isso é o que dá mais lucro.” O arroz tem margem de 50 Kz por saco; o gás tem margem de 1 500 Kz e vendeu 30 botijas.",
+        "options": [
+          "A conclusão confunde quantidade vendida com lucro",
+          "O arroz vende menos do que diz",
+          "O gás vende mais",
+          "Não há erro"
+        ],
+        "correct": 0,
+        "explanation": "Arroz: 120 × 50 = 6 000 Kz. Gás: 30 × 1 500 = 45 000 Kz. O gás dá muito mais lucro."
+      },
+      {
+        "type": "single",
+        "prompt": "IA: “As despesas subiram 50%: de 600 000 para 750 000 Kz.”",
+        "options": [
+          "A subida foi de 150 000%",
+          "As despesas desceram",
+          "Não há erro",
+          "A subida foi de 25%"
+        ],
+        "correct": 3,
+        "explanation": "150 000 ÷ 600 000 = 25%. Percentagens erradas levam a más decisões."
+      },
+      {
+        "type": "single",
+        "prompt": "IA: “Segundo os dados nacionais, as cantinas de Luanda têm margem média de 35%.” Não indica fonte.",
+        "options": [
+          "A margem é demasiado alta",
+          "O número não tem fonte e pode ser inventado",
+          "Devia falar de Viana",
+          "Não há erro"
+        ],
+        "correct": 1,
+        "explanation": "Médias de mercado sem fonte não se usam para decidir."
+      }
+    ]
+  },
+  {
+    "module": 7,
+    "order": 3,
+    "title": "Das competências ao primeiro cliente",
+    "kind": "ordenar",
+    "instructions": "Ordena as etapas da sequência “Transforma as tuas competências em rendimento” e escolhe as boas práticas. Lembra-te: nunca se promete rendimento.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Ordena as etapas para o Kiluanje oferecer explicações de Matemática a alunos do 9.º ano.",
+        "options": [
+          "Identificar o serviço: explicações de Matemática do 9.º ano",
+          "Definir o cliente: pais de alunos do bairro",
+          "Escrever a oferta: 2 aulas por semana, em casa do aluno",
+          "Calcular o preço: tempo, transporte e margem",
+          "Dar uma aula experimental gratuita",
+          "Enviar a proposta aos pais interessados"
+        ],
+        "correct": null,
+        "explanation": "Começa pelo que sabe fazer, define quem paga, mostra valor e só depois propõe."
+      },
+      {
+        "type": "single",
+        "prompt": "Na proposta, qual frase o Kiluanje deve evitar?",
+        "options": [
+          "“Aulas às terças e quintas, das 16h às 17h30.”",
+          "“O seu filho vai passar de certeza com 18 valores.”",
+          "“Preço: 15 000 Kz por mês, 8 aulas.”",
+          "“A primeira aula é gratuita.”"
+        ],
+        "correct": 1,
+        "explanation": "Resultados garantidos não se prometem. Promete-se o que se controla: horário, preço e método."
+      },
+      {
+        "type": "single",
+        "prompt": "Que amostra gratuita é mais adequada para o serviço da Edvânia de organizar faturas?",
+        "options": [
+          "Trabalhar 3 meses de graça",
+          "Dar o Excel completo a toda a gente",
+          "Não oferecer nada para não parecer fraca",
+          "Organizar uma semana de faturas de um cliente"
+        ],
+        "correct": 3,
+        "explanation": "Uma amostra pequena mostra valor sem dar o serviço inteiro de graça."
+      }
+    ]
+  },
+  {
+    "module": 8,
+    "order": 1,
+    "title": "Raízes, tronco e folhas",
+    "kind": "associar",
+    "instructions": "O Mauro construiu uma árvore de problemas. O problema central (tronco) é: “As reparações demoram mais do que o prometido.” Classifica cada elemento.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "“As peças de ecrã chegam do fornecedor sem data certa.”",
+        "options": [
+          "Causa (raiz)",
+          "Problema central (tronco)",
+          "Consequência (folha)",
+          "Solução"
+        ],
+        "correct": 0,
+        "explanation": "É uma razão pela qual as reparações demoram: é causa."
+      },
+      {
+        "type": "single",
+        "prompt": "“Os clientes deixam de recomendar a loja.”",
+        "options": [
+          "Causa (raiz)",
+          "Problema central (tronco)",
+          "Consequência (folha)",
+          "Solução"
+        ],
+        "correct": 2,
+        "explanation": "Acontece por causa dos atrasos: é consequência."
+      },
+      {
+        "type": "single",
+        "prompt": "“Não há registo das reparações em curso.”",
+        "options": [
+          "Causa (raiz)",
+          "Problema central (tronco)",
+          "Consequência (folha)",
+          "Solução"
+        ],
+        "correct": 0,
+        "explanation": "Sem registo, perdem-se prazos: é uma causa."
+      },
+      {
+        "type": "single",
+        "prompt": "“Criar uma tabela de reparações com data prometida e estado.”",
+        "options": [
+          "Causa (raiz)",
+          "Problema central (tronco)",
+          "Consequência (folha)",
+          "Solução"
+        ],
+        "correct": 3,
+        "explanation": "Responde a uma causa: é uma solução, que vem depois da árvore."
+      }
+    ]
+  },
+  {
+    "module": 8,
+    "order": 2,
+    "title": "Corrige a automação",
+    "kind": "corrigir",
+    "instructions": "Cada automação sugerida pela IA tem um problema. Escolhe a correção certa.",
+    "questions": [
+      {
+        "type": "single",
+        "prompt": "Fórmula sugerida para somar as vendas de B2 a B31: =SOMA(B2:B30).",
+        "options": [
+          "=SOMA(B2:B31)",
+          "=MÉDIA(B2:B31)",
+          "=SOMA(A2:A31)",
+          "=CONTAR(B2:B31)"
+        ],
+        "correct": 0,
+        "explanation": "O intervalo tem de incluir a última linha, B31."
+      },
+      {
+        "type": "single",
+        "prompt": "Resposta rápida criada para o WhatsApp da Djamila: “Entregamos em toda Angola em 1 hora.” Ela só entrega em Viana, ao fim de semana.",
+        "options": [
+          "Manter, porque atrai clientes",
+          "Apagar as respostas rápidas",
+          "“Entregamos em Viana aos sábados e domingos. Diz-me o bairro para confirmar.”",
+          "“Entregamos em todo o lado.”"
+        ],
+        "correct": 2,
+        "explanation": "Uma automação repete a mesma mensagem a todos: tem de ser verdadeira."
+      },
+      {
+        "type": "single",
+        "prompt": "Formulário de encomendas da cantina, criado com a IA, pede: nome, BI, NIF, data de nascimento e produto.",
+        "options": [
+          "Manter tudo por segurança",
+          "Pedir também a morada completa",
+          "Retirar o produto",
+          "Pedir só nome, contacto, produto, quantidade e hora de recolha"
+        ],
+        "correct": 3,
+        "explanation": "Pede-se só o necessário para a encomenda."
+      },
+      {
+        "type": "single",
+        "prompt": "O Osvaldo aplicou uma fórmula nova a 3 000 linhas e só depois viu que os totais estavam errados. O que devia ter feito?",
+        "options": [
+          "Testar numa cópia com 5 linhas de resultado conhecido",
+          "Aplicar a 6 000 linhas para ver melhor",
+          "Pedir outra fórmula sem testar",
+          "Apagar a folha"
+        ],
+        "correct": 0,
+        "explanation": "Testar em pequeno, numa cópia, evita estragar os dados reais."
+      }
+    ]
+  },
+  {
+    "module": 8,
+    "order": 3,
+    "title": "Documenta o processo",
+    "kind": "ordenar",
+    "instructions": "Um processo só é útil se outra pessoa o conseguir repetir. Ordena as etapas e escolhe o que deve constar da documentação.",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Ordena as etapas do processo semanal da Dona Teresa para analisar vendas.",
+        "options": [
+          "Fotografar as páginas do caderno de vendas",
+          "Pedir à IA para passar as fotos para uma tabela",
+          "Confirmar 5 linhas da tabela com o caderno",
+          "Pedir os totais por produto e por dia",
+          "Anotar as decisões da semana"
+        ],
+        "correct": null,
+        "explanation": "Recolher, transformar, verificar, analisar e decidir."
+      },
+      {
+        "type": "multi",
+        "prompt": "O que deve constar da documentação para o ajudante da Dona Teresa repetir o processo? Seleciona todas as respostas corretas.",
+        "options": [
+          "Os prompts exatos, com [campos]",
+          "Como verificar se o resultado está certo",
+          "A conversa completa com a IA, sem cortes",
+          "Os passos numerados"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "Passos, prompts e verificação chegam. A conversa completa é longa e confusa."
+      },
+      {
+        "type": "single",
+        "prompt": "O processo funcionou com o Mauro. Qual é o melhor teste antes de o dar por terminado?",
+        "options": [
+          "Pedir à IA que confirme que está perfeito",
+          "Ler o documento outra vez",
+          "Pedir ao ajudante que o siga sozinho, sem ajuda, e anotar onde hesita",
+          "Publicá-lo nas redes sociais"
+        ],
+        "correct": 2,
+        "explanation": "Só uma pessoa real a seguir os passos mostra o que está confuso."
+      }
+    ]
+  }
+]

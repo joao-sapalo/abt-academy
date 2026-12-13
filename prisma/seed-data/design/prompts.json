@@ -1,0 +1,212 @@
+[
+  {
+    "title": "Analisar uma peça com as 5 regras",
+    "category": "Direção artística",
+    "module": 1,
+    "text": "Contexto: estou a aprender design e analiso uma peça de [marca ou negócio] que vende [produto] a [público]. A peça é [cartaz, publicação, embalagem] e mostra: [descreve a imagem, os textos, as cores, a ordem dos elementos].\nResultado: uma análise em 4 partes: descrição sem julgar, as 5 regras (hierarquia, contraste, alinhamento, proximidade, espaço negativo), ligação ao objetivo, uma melhoria concreta.\nInstruções: baseia-te só na minha descrição. Para cada regra, diz se funciona ou não e porquê, numa frase. Vocabulário simples, sem jargão.\nAvaliar e ajustar: no fim, indica as 2 coisas que eu devo verificar diretamente na peça, porque não as podes ver. Se a minha descrição não chegar para avaliar uma regra, diz que não sabes.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Três direções de universo visual (Momento CRIA)",
+    "category": "Direção artística",
+    "module": 1,
+    "text": "Contexto: briefing de [marca]: vende [produto] a [público] em [bairro/cidade]; objetivo: [objetivo]; personalidade desejada: [3 palavras]; proibido: [o que o cliente não quer].\nResultado: 3 direções de universo visual diferentes, cada uma com um nome, 5 palavras, 3 cores com o código hexadecimal, um tipo de fotografia (luz, fundo, ângulo) e um tipo de letra (com ou sem serifa).\nInstruções: as direções têm de ser realizáveis com um telemóvel e luz natural. Não cites marcas existentes nem artistas vivos. Não proponhas cenários que o cliente não tem.\nAvaliar e ajustar: para cada direção, diz o principal risco em relação ao briefing. Depois eu escolho uma e justifico com as 5 regras; não escolhas por mim.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Preparar as perguntas do briefing criativo",
+    "category": "Direção artística",
+    "module": 1,
+    "text": "Contexto: vou encontrar [dono ou responsável] de [tipo de negócio] que me pediu [peça: logótipo, cartaz, fotografias, vídeo]. Já sei: [o que sabes].\nResultado: uma lista de 12 a 15 perguntas de briefing criativo, agrupadas em: marca, público, objetivo, peça e formato, destino (ecrã ou impressão), obrigatório e proibido, prazo e orçamento.\nInstruções: perguntas curtas, sem jargão, que um dono de pequeno negócio perceba. Inclui uma pergunta sobre as imagens e fotografias que o cliente já tem e sobre quem aparece nelas.\nAvaliar e ajustar: assinala as 6 perguntas indispensáveis se a conversa só puder durar 10 minutos.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Descrever um moodboard",
+    "category": "Direção artística",
+    "module": 1,
+    "text": "Contexto: montei um moodboard de 9 referências para [marca], com a personalidade [3 palavras]. As referências são: [descreve cada uma em uma linha].\nResultado: um texto de 5 a 7 linhas para apresentar o moodboard ao cliente, e uma lista das referências que parecem fora do universo.\nInstruções: explica o universo com palavras simples (luz, cores, ambiente, letra). Não inventes referências que eu não descrevi.\nAvaliar e ajustar: diz-me se alguma referência pode ser confundida com o estilo reconhecível de outra marca, para eu a retirar.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Posicionamento e personalidade de uma marca",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Contexto: [marca] vende [produto ou serviço] a [público] em [lugar]. O que a distingue segundo o dono: [diferença]. O que os clientes dizem: [frases ouvidas].\nResultado: 3 propostas de frase de posicionamento no modelo «Para [público], [marca] é [o quê] que [diferença]» e 3 conjuntos de 3 palavras de personalidade.\nInstruções: frases curtas e concretas, sem superlativos que ninguém pode provar («o melhor», «o único»). Para cada conjunto de palavras, diz o que pedem em cores e letras.\nAvaliar e ajustar: indica que frase é mais fácil de confirmar com os clientes reais e porquê.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Gerar paletas e verificar o contraste (Momento CRIA)",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Contexto: marca [nome], personalidade [3 palavras], moodboard com [descrição curta: luz, materiais, cores dominantes].\nResultado: 3 paletas de 5 cores (principal, secundária, destaque, clara neutra, escura neutra), cada cor com o código hexadecimal.\nInstruções: para cada paleta, propõe os pares texto/fundo a usar. Não uses cores muito parecidas entre si.\nAvaliar e ajustar: dá uma estimativa da razão de contraste de cada par, mas lembra-me que eu tenho de a verificar num verificador gratuito, porque as tuas estimativas podem estar erradas.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Associar duas fontes de licença livre",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Contexto: marca [nome], personalidade [3 palavras], público [público]. A peça principal será [publicações, cartazes, embalagens].\nResultado: 3 pares de fontes (uma para títulos, uma para texto), escolhidas entre fontes de licença livre que permitem uso comercial.\nInstruções: para cada par, diz a família (com serifa, sem serifa, manuscrita) e porque combina com a personalidade. Prefere fontes legíveis num ecrã pequeno.\nAvaliar e ajustar: lembra-me de confirmar a licença na biblioteca onde vou buscar a fonte; se não tens a certeza de que uma fonte é livre, diz-mo.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Ideias de logótipo simples",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Contexto: marca [nome], que vende [produto], personalidade [3 palavras], paleta [códigos].\nResultado: 6 ideias de logótipo simples descritas por palavras (não desenhes): nome com uma fonte escolhida, eventual símbolo, disposição.\nInstruções: cada ideia tem de se ler do tamanho de uma unha e funcionar a uma só cor. Não te inspires no logótipo de nenhuma marca existente e não uses símbolos religiosos ou nacionais protegidos.\nAvaliar e ajustar: para cada ideia, indica a versão compacta (perfil) e o risco de parecer com algo que já existe.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Rever um mini guia de marca",
+    "category": "Identidade",
+    "module": 2,
+    "text": "Contexto: escrevi o mini guia de marca de [marca]: [cola o texto: posicionamento, paleta, fontes, regras de uso].\nResultado: uma lista de pontos em falta ou pouco claros, e 3 regras «a fazer» e 3 «a não fazer» que eu possa acrescentar.\nInstruções: imagina que outra pessoa vai criar uma publicação só com este guia. O que ela não saberia fazer?\nAvaliar e ajustar: não reescrevas o guia todo: aponta só o que falta, por ordem de importância.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Títulos e chamadas à ação curtos (Momento CRIA)",
+    "category": "Design gráfico",
+    "module": 3,
+    "text": "Contexto: peça: [cartaz, menu, publicação] para [marca], que vende [produto] a [público]. Informação obrigatória: [preço, data, lugar]. Tom: [personalidade].\nResultado: 5 títulos de 5 palavras no máximo e 3 chamadas à ação de 4 palavras no máximo.\nInstruções: nada de promessas que não se podem provar, nada de pontos de exclamação em excesso. Palavras do dia a dia em Angola.\nAvaliar e ajustar: diz-me qual combinação testar primeiro na peça e lembra-me de a ver no tamanho real do ecrã do telemóvel.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Organizar o conteúdo de um menu",
+    "category": "Design gráfico",
+    "module": 3,
+    "text": "Contexto: restaurante ou café [nome], com estes produtos e preços (valores fictícios): [lista].\nResultado: a estrutura de um menu de 1 página: categorias, ordem dos produtos e descrições de 6 palavras no máximo.\nInstruções: não mudes os preços nem acrescentes produtos. Agrupa por categoria lógica para o cliente.\nAvaliar e ajustar: indica que categorias ficam longas demais para uma página e o que propões cortar ou juntar.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Verificar a composição de uma peça",
+    "category": "Design gráfico",
+    "module": 3,
+    "text": "Contexto: fiz uma peça [tipo e dimensões] para [marca]. Descrição: [posição do título, da imagem, do preço, do logótipo; cores; tamanho das letras].\nResultado: uma verificação com a lista: margens, grelha, hierarquia, contraste, espaço negativo, legibilidade no telemóvel.\nInstruções: baseia-te só na minha descrição e diz, para cada ponto, «parece bem», «a verificar» ou «a corrigir», com a razão.\nAvaliar e ajustar: propõe no máximo 3 correções, por ordem de impacto.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Escolher os formatos de ficheiro",
+    "category": "Design gráfico",
+    "module": 3,
+    "text": "Contexto: o cliente [nome] vai usar o seu logótipo e as peças em: [redes sociais, lona, menu impresso, fachada, WhatsApp].\nResultado: uma tabela: para cada uso, o formato de ficheiro aconselhado (JPG, PNG, PDF, SVG), as dimensões ou a resolução, e se precisa de transparência ou de sangria.\nInstruções: explica cada termo técnico numa frase simples. Lembra que nem todas as versões gratuitas exportam em SVG e diz o que entregar nesse caso.\nAvaliar e ajustar: indica o erro mais comum para cada uso (por exemplo, enviar uma captura de ecrã para imprimir).\nEscreve em português de Angola."
+  },
+  {
+    "title": "Plano de sessão fotográfica (Momento CRIA)",
+    "category": "Fotografia",
+    "module": 4,
+    "text": "Contexto: vou fotografar [produtos ou pratos] para [marca], com o estilo [descrição do moodboard]. Material disponível: um telemóvel, [janela orientada a..., fundos, cartões]. Espaço: [descrição].\nResultado: um plano de sessão com 8 planos (ângulo, enquadramento, acessórios), a melhor hora do dia para a luz e a lista do material.\nInstruções: só luz natural e material barato ou que eu já tenho. Indica onde colocar o rebatedor. Nenhuma pessoa nos planos, salvo se eu disser que tenho autorização.\nAvaliar e ajustar: assinala o que pode correr mal (sol direto, reflexos, sombras duras) e a solução para cada caso.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Dirigir um retrato com respeito",
+    "category": "Fotografia",
+    "module": 4,
+    "text": "Contexto: vou fazer um retrato profissional de [profissão] para [uso]. A pessoa está pouco à vontade com a câmara. Tenho uma janela e um fundo liso.\nResultado: 10 indicações simples e gentis que posso dizer à pessoa durante a sessão, e 5 frases para a pôr à vontade.\nInstruções: nunca propor tocar na pessoa sem lhe pedir. Indicações sobre ombros, olhar, mãos, respiração. Nada sobre mudar o corpo.\nAvaliar e ajustar: lembra-me de pedir a autorização escrita antes de começar e de mostrar as fotografias à pessoa.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Diagnosticar uma fotografia falhada",
+    "category": "Fotografia",
+    "module": 4,
+    "text": "Contexto: tirei uma fotografia de [produto] e o resultado é: [escura, amarelada, desfocada, com sombras duras, reflexos]. Condições: [luz, hora, posição do telemóvel].\nResultado: as 3 causas mais prováveis e o que mudar na próxima fotografia.\nInstruções: explica exposição, foco e balanço de brancos com palavras simples. Prefere corrigir na fotografia do que na edição.\nAvaliar e ajustar: diz-me o que a edição pode corrigir e o que não pode, sem mudar o produto real.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Plano de edição sóbria",
+    "category": "Fotografia",
+    "module": 4,
+    "text": "Contexto: tenho uma série de 6 fotografias de [produto] com [problemas: brancos azulados, ligeira inclinação, migalhas]. Uso um editor de fotos gratuito.\nResultado: uma ordem de edição em 5 passos, igual para as 6 fotografias, e a lista do que é permitido retocar.\nInstruções: retoque seletivo só de defeitos acidentais. Nunca mudar a cor, o tamanho ou a quantidade do produto; num retrato, nunca a forma do corpo nem a cor da pele.\nAvaliar e ajustar: dá-me um teste simples para verificar, no fim, que a fotografia continua fiel ao produto real.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Do conceito ao storyboard de 6 planos (Momento CRIA)",
+    "category": "Audiovisual",
+    "module": 5,
+    "text": "Contexto: vídeo promocional para [marca], que vende [produto] a [público]. Conceito: [ideia numa frase]. Lugar disponível: [descrição]. Pessoas que aceitaram aparecer: [funções, sem nomes].\nResultado: um storyboard de 6 planos para [30 a 60] segundos: tipo de plano, duração, ação e texto no ecrã ou voz.\nInstruções: varia os planos (geral, médio, grande plano, detalhe, zenital, por cima do ombro). Tudo tem de poder ser filmado com um telemóvel, sem drone nem material caro.\nAvaliar e ajustar: verifica que a soma das durações está certa e indica o plano mais difícil de filmar e uma alternativa mais simples.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Guião de voz e textos no ecrã",
+    "category": "Audiovisual",
+    "module": 5,
+    "text": "Contexto: storyboard do vídeo de [marca]: [cola os planos].\nResultado: o texto da voz (se houver) e os textos no ecrã, plano a plano, para [duração] segundos.\nInstruções: frases curtas, faladas, ao ritmo de cerca de 2 palavras por segundo. Nada de promessas que não se podem provar. Termina com uma chamada à ação clara.\nAvaliar e ajustar: conta as palavras por plano e diz-me onde o texto é longo demais para a duração.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Lista de planos e preparação da filmagem",
+    "category": "Audiovisual",
+    "module": 5,
+    "text": "Contexto: vou filmar o vídeo de [marca] em [lugar] no dia [data]. Storyboard: [resumo].\nResultado: uma lista de verificação da filmagem: material, bateria e espaço no telemóvel, autorizações, luz, som, planos a gravar e planos extra.\nInstruções: inclui como filmar estável sem tripé e como gravar som limpo. Lembra a autorização escrita de quem aparece e a dos pais para menores.\nAvaliar e ajustar: assinala as 3 coisas mais esquecidas numa primeira filmagem.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Ideias de animação simples para um logótipo",
+    "category": "Audiovisual",
+    "module": 5,
+    "text": "Contexto: logótipo de [marca]: [descrição]. Personalidade: [3 palavras]. Editor de vídeo gratuito no telemóvel, com pontos-chave.\nResultado: 3 ideias de animação de 1 a 2 segundos, descritas com os pontos-chave (posição, tamanho, transparência no início e no fim).\nInstruções: animações discretas, que respeitam o logótipo: nada de deformar, rodar várias vezes ou mudar as cores.\nAvaliar e ajustar: indica a ideia mais fácil para um principiante e o erro a evitar.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Cenário para compor com uma foto real",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Contexto: marca [nome], que vende [produto], personalidade [3 palavras], paleta [códigos hexadecimais]. Vou colocar por cima a fotografia real do produto, recortada.\nResultado: um cenário [vertical 9:16 / quadrado / horizontal 16:9] para fundo, sem o produto, sem pessoas e sem texto.\nInstruções: descreve a superfície, o ambiente, a luz (direção e hora), as cores e deixa um espaço vazio [posição] para o produto. Não incluas logótipos nem marcas existentes.\nAvaliar e ajustar: depois de gerares, diz-me o que devo verificar (letras inventadas, objetos deformados, luz incoerente com a minha fotografia) e espera a minha correção.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Ilustração com estilo coerente",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Contexto: marca [nome], público [público]. Quero uma série de ilustrações para [estados, cartaz, catálogo]. Descrição fixa do estilo: [estilo, traço, cores, ambiente].\nResultado: uma ilustração [formato] que mostra [cena], no estilo descrito.\nInstruções: repete exatamente a descrição fixa do estilo. Personagens estilizadas, sem o rosto de nenhuma pessoa real. Não imites o estilo reconhecível de um artista vivo.\nAvaliar e ajustar: verifica mãos, dedos e proporções. Se houver um defeito, eu peço uma correção precisa e só mudamos uma coisa de cada vez.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Melhorar o meu pedido de imagem (Momento CRIA)",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Contexto: escrevi este pedido de imagem: [cola o pedido]. O resultado teve estes problemas: [descreve].\nResultado: o meu pedido reescrito com as 4 partes do CRIA — Criação Visual: Contexto, Resultado, Instruções, Avaliar e Ajustar.\nInstruções: acrescenta o que faltava (composição, luz, ângulo, cores, o que deve ser preservado, o que não quero). Não mudes a intenção do pedido.\nAvaliar e ajustar: explica em 3 linhas o que mudaste e porquê, para eu aprender a escrever melhor.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Retocar sem enganar",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Contexto: tenho uma fotografia real de [produto] para [marca]. Quero [apagar um elemento, mudar o fundo, alargar o cenário].\nResultado: as instruções para a ferramenta de edição de imagem com IA e a lista do que deve ficar exatamente igual.\nInstruções: o produto não pode mudar: cor, forma, tamanho, quantidade, rótulo. Só o fundo ou os elementos acidentais podem ser alterados.\nAvaliar e ajustar: no fim, diz-me como comparar o antes e o depois e quando devo indicar «imagem editada com IA».\nEscreve em português de Angola."
+  },
+  {
+    "title": "Declaração de uso da IA",
+    "category": "IA criativa",
+    "module": 6,
+    "text": "Contexto: criei [número] visuais com [tipo de ferramenta] para [marca]: [descrição de cada um e onde vão aparecer].\nResultado: uma declaração de uso curta, para entregar ao cliente, e a menção a pôr junto das imagens que podem enganar.\nInstruções: linguagem simples: que ferramenta, quando, para quê, o que é real e o que é gerado. Lembra que as condições de uso comercial devem ser verificadas na própria ferramenta.\nAvaliar e ajustar: assinala se algum dos meus visuais pode ser confundido com uma fotografia real de um produto ou de uma pessoa.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Cinco conceitos de campanha (Momento CRIA)",
+    "category": "Campanhas",
+    "module": 7,
+    "text": "Contexto: briefing: [marca ou associação], público [público], objetivo [objetivo concreto], mensagem [mensagem], duração [período], formatos previstos [lista].\nResultado: 5 conceitos diferentes, cada um com uma frase de conceito, um slogan de 5 palavras no máximo e 3 ideias de imagem.\nInstruções: os conceitos têm de responder ao briefing e ser realizáveis com um telemóvel. Nada de promessas exageradas. Se o tema envolve crianças, propõe imagens sem crianças reconhecíveis.\nAvaliar e ajustar: para cada conceito, diz o ponto forte e o risco. Eu escolho com o briefing, depois peço as declinações.\nEscreve em português de Angola."
+  },
+  {
+    "title": "A história em 5 imagens",
+    "category": "Campanhas",
+    "module": 7,
+    "text": "Contexto: campanha de [marca], conceito [frase], slogan [slogan].\nResultado: uma história em 5 imagens: situação, problema, mudança, resultado, convite. Para cada imagem: o que se vê, o texto na imagem e o texto da legenda.\nInstruções: textos curtos e legíveis no telemóvel. A última imagem tem uma chamada à ação concreta (quando, onde, como).\nAvaliar e ajustar: verifica que as 5 imagens contam uma só história e diz qual é a mais fraca.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Declinar uma peça em vários formatos",
+    "category": "Campanhas",
+    "module": 7,
+    "text": "Contexto: peça-mãe da campanha [nome]: [descrição da composição, cores, título, imagem-chave, logótipo].\nResultado: as instruções de declinação para [publicação 1080 × 1350, estado 9:16, cartaz A4, faixa horizontal].\nInstruções: para cada formato, diz o que fica igual e o que muda (posição do título, recorte da imagem, quantidade de texto). Não estiques a peça: recompõe.\nAvaliar e ajustar: indica, para cada formato, a zona onde o texto corre o risco de ficar tapado ou cortado.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Textos alternativos para as peças",
+    "category": "Campanhas",
+    "module": 7,
+    "text": "Contexto: campanha de [marca]. As peças são: [descreve cada uma: imagem e texto visível].\nResultado: um texto alternativo de 1 ou 2 frases para cada peça.\nInstruções: descreve o que a imagem mostra e porque está ali, sem começar por «imagem de». Inclui o texto escrito na imagem. Linguagem simples.\nAvaliar e ajustar: diz-me se alguma peça depende só da cor para passar uma informação, para eu a corrigir.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Apresentação do portefólio e propostas personalizadas (Momento CRIA)",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Contexto: sou criador iniciante em [cidade]. Os meus trabalhos: [lista curta, indicando quais são exercícios de formação]. Dois clientes possíveis: [cliente 1: tipo de negócio e o que observei]; [cliente 2: idem]. A minha proposta-tipo: [cola].\nResultado: uma apresentação do portefólio em 5 linhas e uma versão personalizada da proposta para cada cliente.\nInstruções: não inventes números, seguidores, resultados nem trabalhos que eu não fiz. Nada de promessas de vendas. Tom profissional e próximo, frases curtas.\nAvaliar e ajustar: assinala tudo o que eu devo confirmar com o cliente antes de enviar.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Lista do que entregar numa prestação",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Contexto: vou propor [prestação: identidade simples, menu, sessão de fotografias, vídeo promocional, convite digital] a [tipo de cliente].\nResultado: a lista precisa do que está incluído, do que não está incluído e dos ficheiros entregues, com o formato de cada um.\nInstruções: linguagem que um dono de pequeno negócio percebe. Inclui o número de rondas de revisão e o prazo como espaços a preencher.\nAvaliar e ajustar: indica as 2 coisas que costumam gerar conflitos com os clientes se não estiverem escritas.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Detalhar as horas antes de calcular o preço",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Contexto: vou calcular o preço de [prestação] com a calculadora de preços do portal: preço = (horas × valor por hora + custos) ÷ (1 − margem).\nResultado: a lista das tarefas da prestação com uma estimativa de horas para um iniciante, e a lista dos custos a não esquecer.\nInstruções: inclui reuniões, deslocações, revisões e preparação dos ficheiros. Não proponhas um preço de mercado: os valores são meus.\nAvaliar e ajustar: diz-me que tarefas os iniciantes costumam esquecer e lembra-me de verificar a conta na calculadora.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Explicar os direitos de uso ao cliente",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Contexto: vou entregar a [cliente] [lista dos ficheiros]. Usei [fontes de licença livre, música da biblioteca de uma aplicação, imagens geradas por IA, fotografias minhas].\nResultado: um parágrafo simples que explica ao cliente o que pode fazer com os ficheiros, onde, durante quanto tempo, e o que não pode fazer.\nInstruções: menciona que as fontes, as músicas e as imagens de terceiros seguem as suas licenças e que as imagens de IA dependem das condições da ferramenta. Pede autorização para mostrar o trabalho no meu portefólio.\nAvaliar e ajustar: lembra-me que isto não substitui um conselho jurídico e assinala o que devo confirmar.\nEscreve em português de Angola."
+  },
+  {
+    "title": "Responder a um pedido de revisão",
+    "category": "Negócio criativo",
+    "module": 8,
+    "text": "Contexto: o cliente [tipo] aprovou o briefing e pediu agora: [cola as correções]. O acordo inclui [número] rondas de revisão; esta é a ronda [número].\nResultado: uma resposta educada que separa as correções incluídas das mudanças de direção a orçamentar à parte.\nInstruções: tom calmo e profissional. Agradece, confirma o que vais fazer e o prazo, e explica a mudança de direção sem culpar o cliente.\nAvaliar e ajustar: verifica que a resposta não promete nada que não está no acordo.\nEscreve em português de Angola."
+  }
+]

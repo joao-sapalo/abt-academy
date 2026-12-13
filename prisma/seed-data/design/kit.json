@@ -1,0 +1,217 @@
+[
+  {
+    "numero": 1,
+    "slug": "design-kit-briefing-criativo",
+    "title": "Briefing criativo",
+    "format": "Formulário",
+    "module": 1,
+    "modules": [
+      1
+    ],
+    "description": "As perguntas a fazer ao cliente antes de criar: marca, público, objetivo, peça, formato, destino, obrigatório e proibido.",
+    "challengeKitType": "design-direcao-artistica",
+    "template": "# Briefing criativo\n\n**Marca / cliente:** ______________________  **Data:** ___/___/______\n**Pessoa contactada (função):** ______________________  **Criador:** ______________________\n\n## 1. A marca\n- O que vende? ______________________\n- Os 3 produtos ou serviços principais: 1. ________ 2. ________ 3. ________\n- Personalidade em 3 palavras: ________ · ________ · ________\n- Já existe logótipo, cores, fontes? (ligação) ______________________\n\n## 2. O público\n- Quem compra (idade aproximada, ocupação, bairro)? ______________________\n- O que procura? O que o faz hesitar? ______________________\n\n## 3. O pedido\n- Objetivo (o que deve acontecer depois de verem a peça): ______________________\n- Peça pedida (logótipo, cartaz, menu, fotografias, vídeo, campanha): ______________________\n- Mensagem principal, numa frase: ______________________\n\n## 4. Formato e destino\n| Peça | Formato / dimensões | Destino (ecrã ou impressão) | Quantidade |\n|---|---|---|---|\n| | | | |\n| | | | |\n\n## 5. Obrigatório e proibido\n- Obrigatório (logótipo, contacto, preço, produtos reais): ______________________\n- Proibido (cores, imagens, palavras, lugares): ______________________\n- Imagens disponíveis e quem aparece nelas (autorizações?): ______________________\n\n## 6. Prazo e orçamento\n- Data de entrega: ___/___/______  Rondas de revisão previstas: ____\n- Orçamento indicado pelo cliente: ______________________\n\n**Briefing aprovado pelo cliente em:** ___/___/______\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 2,
+    "slug": "design-kit-grelha-analise-visual",
+    "title": "Grelha de análise visual",
+    "format": "Grelha de 5 regras em 4 passos",
+    "module": 1,
+    "modules": [
+      1,
+      3,
+      7
+    ],
+    "description": "Analisar qualquer peça com as 5 regras de base e propor uma melhoria concreta.",
+    "challengeKitType": "design-direcao-artistica",
+    "template": "# Grelha de análise visual\n\n**Peça analisada:** ______________________  **Marca:** ______________________\n**Tipo e formato:** ______________________  **Ligação ou descrição:** ______________________\n\n## Passo 1 — Descrever sem julgar\n- O que vejo em primeiro: ______________________\n- Em segundo: ______________________\n- Em terceiro: ______________________\n\n## Passo 2 — As 5 regras\n| Regra | Funciona? (sim / em parte / não) | Porquê, numa frase |\n|---|---|---|\n| Hierarquia: o mais importante vê-se primeiro | | |\n| Contraste: o texto lê-se num ecrã pequeno, ao sol | | |\n| Alinhamento: os elementos seguem linhas invisíveis | | |\n| Proximidade: o que vai junto está junto | | |\n| Espaço negativo: a peça respira | | |\n\n## Passo 3 — Ligar ao objetivo\n- O que a marca quer vender, e a quem: ______________________\n- A peça serve esse objetivo? Porquê? ______________________\n\n## Passo 4 — Uma melhoria concreta\n- O que mudo primeiro: ______________________\n- Porque é a mudança com mais impacto: ______________________\n\n> Lembrete: «não gosto» não é uma crítica. Cada opinião apoia-se numa das 5 regras.\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 3,
+    "slug": "design-kit-moodboard",
+    "title": "Modelo de moodboard",
+    "format": "Grelha de 9 referências",
+    "module": 1,
+    "modules": [
+      1,
+      2
+    ],
+    "description": "Juntar 9 referências, as cores e as fontes de um universo visual, com a origem de cada imagem.",
+    "challengeKitType": "design-direcao-artistica",
+    "template": "# Modelo de moodboard\n\n**Marca:** ______________________  **Personalidade (3 palavras):** ________ · ________ · ________\n**Universo em 3 palavras:** ________ · ________ · ________\n\n## As 9 referências\n| N.º | O que mostra (luz, cor, ambiente, letra, textura) | Origem (minha fotografia / banco com licença / ligação) | Licença ou autorização |\n|---|---|---|---|\n| 1 | | | |\n| 2 | | | |\n| 3 | | | |\n| 4 | | | |\n| 5 | | | |\n| 6 | | | |\n| 7 | | | |\n| 8 | | | |\n| 9 | | | |\n\n## Cores previstas\n| Cor | Código hexadecimal | Papel |\n|---|---|---|\n| | # | |\n| | # | |\n| | # | |\n\n## Fontes previstas\n- Títulos: ______________________  Texto: ______________________\n\n## Justificação\n- Porque este universo serve o briefing: ______________________\n- Referências que retirei, e porquê: ______________________\n\n**Ligação para o moodboard montado (pasta partilhada):** ______________________\n\n> O moodboard é um documento de trabalho: inspira-te, não copies, e não o publiques como teu.\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 4,
+    "slug": "design-kit-guia-de-marca",
+    "title": "Guia de marca",
+    "format": "Guia de 1 a 2 páginas (paleta e tipografia incluídas)",
+    "module": 2,
+    "modules": [
+      2,
+      3,
+      7
+    ],
+    "description": "Posicionamento, personalidade, paleta com códigos, duas fontes, logótipo em 3 versões e regras de uso.",
+    "challengeKitType": "design-guia-marca",
+    "template": "# Guia de marca\n\n**Marca:** ______________________  **Versão:** ____  **Data:** ___/___/______\n\n## 1. Posicionamento e personalidade\n- Para ______________________, [marca] é ______________________ que ______________________.\n- Personalidade: ________ · ________ · ________\n\n## 2. Paleta\n| Papel | Nome | Código hexadecimal | Uso |\n|---|---|---|---|\n| Principal | | # | |\n| Secundária | | # | |\n| Destaque | | # | Só para preço, botão, chamada à ação |\n| Neutra clara | | # | Fundos |\n| Neutra escura | | # | Textos |\n\n**Contrastes verificados**\n| Texto | Fundo | Razão | Aprovado para |\n|---|---|---|---|\n| | | : 1 | Texto pequeno (≥ 4,5 : 1) / Títulos (≥ 3 : 1) |\n| | | : 1 | |\n\n## 3. Tipografia\n| Uso | Fonte | Família | Licença (ligação) |\n|---|---|---|---|\n| Títulos | | | |\n| Texto | | | |\n\n## 4. Logótipo\n| Versão | Ficheiro | Quando usar |\n|---|---|---|\n| Principal | | |\n| Compacta | | Foto de perfil, ícone |\n| Monocromática | | Fundos escuros, carimbo, impressão a uma cor |\n- Espaço livre à volta do logótipo: ______________________\n- Tamanho mínimo: ______________________\n\n## 5. A fazer / a não fazer\n| A fazer | A não fazer |\n|---|---|\n| | Esticar ou deformar o logótipo |\n| | Usar mais de duas fontes |\n| | |\n\n## 6. Exemplos de uso\n- Exemplo 1 (ligação): ______________________\n- Exemplo 2 (ligação): ______________________\n\n> O logótipo, os ícones e as fontes são originais ou têm licença livre que permite uso comercial.\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 5,
+    "slug": "design-kit-formatos-ficheiros",
+    "title": "Formatos, dimensões e ficheiros",
+    "format": "Tabela de referência",
+    "module": 3,
+    "modules": [
+      3,
+      5,
+      8
+    ],
+    "description": "Que formato, que dimensões e que resolução para cada destino, ecrã ou impressão.",
+    "challengeKitType": "design-colecao-grafica",
+    "template": "# Formatos, dimensões e ficheiros\n\n## Os formatos de ficheiro\n| Formato | Para quê | Transparência | Atenção |\n|---|---|---|---|\n| JPG | Fotografias, publicações | Não | Perde qualidade se for guardado muitas vezes |\n| PNG | Logótipos, peças para ecrã | Sim | Ficheiro mais pesado |\n| PDF | Impressão, menus, documentos | Possível | Escolher a opção de impressão |\n| SVG | Logótipos que vão ser ampliados | Sim | Vetorial; nem todas as versões gratuitas o exportam |\n| MP4 | Vídeo | — | 1080p, 30 imagens por segundo chega para quase tudo |\n\n## Dimensões habituais\n| Destino | Dimensões | Notas |\n|---|---|---|\n| Publicação quadrada | 1080 × 1080 px | |\n| Publicação vertical | 1080 × 1350 px | |\n| Story ou estado | 1080 × 1920 px | Texto longe do topo e do fundo |\n| Vídeo horizontal | 1920 × 1080 px | |\n| Folha A4 | 210 × 297 mm (cerca de 2480 × 3508 px a 300 ppp) | + 3 mm de sangria se tiver fundo a cor |\n| Folha A3 | 297 × 420 mm | Confirmar com a gráfica |\n\n## Palavras a conhecer\n- **Resolução**: quantidade de pontos (pixels). Ecrã: 1080 px de largura chegam. Impressão: 300 pontos por polegada (ppp).\n- **Sangria**: faixa a mais (normalmente 3 mm) à volta de uma peça impressa, cortada pela gráfica.\n- **Margem de segurança**: faixa interior sem texto, para nada importante ser cortado.\n- **Transparência**: fundo invisível, para pôr um logótipo sobre uma fotografia.\n\n## O meu pedido\n| Peça | Destino | Formato | Dimensões / resolução | Sangria? | Nome do ficheiro |\n|---|---|---|---|---|---|\n| | | | | | |\n| | | | | | |\n\n> Nunca enviar uma captura de ecrã para imprimir. Confirmar sempre as dimensões pedidas pela gráfica ou pela plataforma.\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 6,
+    "slug": "design-kit-verificacao-composicao",
+    "title": "Lista de verificação de composição",
+    "format": "Lista de verificação",
+    "module": 3,
+    "modules": [
+      3,
+      7
+    ],
+    "description": "Os pontos a verificar antes de entregar uma peça gráfica.",
+    "challengeKitType": "design-colecao-grafica",
+    "template": "# Lista de verificação de composição\n\n**Peça:** ______________________  **Formato:** ______________________  **Data:** ___/___/______\n\n## Composição\n- [ ] Margens iguais e respeitadas em todos os lados\n- [ ] Os elementos alinham-se numa grelha simples (2 ou 3 colunas)\n- [ ] O elemento principal está num ponto forte (regra dos terços) ou ao centro, de propósito\n- [ ] Há espaço negativo à volta do título e do produto\n\n## Hierarquia e texto\n- [ ] Ordem de leitura clara: título → imagem → informação → chamada à ação\n- [ ] O essencial lê-se em 3 segundos no ecrã do telemóvel\n- [ ] No máximo duas fontes, as do guia de marca\n- [ ] Ortografia verificada, preços e datas confirmados com o cliente\n\n## Cor e contraste\n- [ ] Cores do guia de marca, com os códigos certos\n- [ ] Contraste do texto verificado\n- [ ] Nenhuma informação dada só pela cor\n\n## Imagens\n- [ ] Imagens próprias ou com licença; origem anotada\n- [ ] Produtos iguais aos reais (cor, forma, tamanho)\n- [ ] Autorização escrita de quem aparece\n\n## Exportação\n- [ ] Formato e dimensões certos para o destino\n- [ ] Para impressão: PDF com sangria e textos dentro da margem de segurança\n- [ ] Nome do ficheiro claro\n\n**Verificado por:** ______________________\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 7,
+    "slug": "design-kit-sessao-fotografica",
+    "title": "Plano de sessão fotográfica e guia de luz",
+    "format": "Plano de sessão com guia de luz",
+    "module": 4,
+    "modules": [
+      4
+    ],
+    "description": "Preparar uma sessão: lugar, hora, luz, fundo, rebatedor, acessórios, lista de planos e autorizações.",
+    "challengeKitType": "design-serie-fotografica",
+    "template": "# Plano de sessão fotográfica e guia de luz\n\n**Cliente:** ______________________  **Data e hora:** ______________________\n**Lugar:** ______________________  **Sujeito (produto, prato, retrato):** ______________________\n\n## Guia de luz\n| Situação | O que fazer |\n|---|---|\n| Sol direto na janela | Cortina fina ou papel vegetal; ou mudar de hora |\n| Sombras duras de um lado | Cartão branco (rebatedor) do lado oposto à janela |\n| Cores amareladas ou azuladas | Apagar as lâmpadas: uma só fonte de luz |\n| Fotografia escura | Aproximar da janela; ajustar a exposição no ecrã |\n| Brancos «queimados» | Reduzir a exposição; afastar da luz |\n| Flash | Desligado |\n\n## Material\n- [ ] Telemóvel carregado, lente limpa, espaço livre\n- [ ] Fundo liso: ______________________\n- [ ] Rebatedor (cartão branco): ______________________\n- [ ] Apoio para o telemóvel: ______________________\n- [ ] Acessórios (no máximo 2 ou 3): ______________________\n\n## Lista de planos\n| N.º | Sujeito | Ângulo (frente / 45° / de cima / detalhe) | Acessórios | Feito |\n|---|---|---|---|---|\n| 1 | | | | |\n| 2 | | | | |\n| 3 | | | | |\n| 4 | | | | |\n| 5 | | | | |\n| 6 | | | | |\n| 7 | | | | |\n| 8 | | | | |\n\n## Pessoas\n- Pessoas reconhecíveis previstas (funções, sem contactos): ______________________\n- [ ] Autorizações escritas assinadas antes da sessão\n- [ ] Nenhum menor sem a autorização escrita dos pais\n\n## Edição prevista\n- Ajustes comuns a toda a série: ______________________\n- [ ] O produto continua igual ao real\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 8,
+    "slug": "design-kit-autorizacao-imagem",
+    "title": "Autorização de imagem",
+    "format": "Modelo de autorização a assinar",
+    "module": 4,
+    "modules": [
+      4,
+      5,
+      7
+    ],
+    "description": "Autorização escrita de quem aparece numa fotografia ou num vídeo, com uma secção para os pais de um menor.",
+    "challengeKitType": "design-serie-fotografica",
+    "template": "# Autorização de imagem\n\nEu, ______________________ (nome completo), autorizo ______________________ (nome do criador) e ______________________ (marca ou cliente) a usar a minha imagem (fotografias e/ou vídeos) tirada no dia ___/___/______ em ______________________ (lugar).\n\n## Para que usos\n- [ ] Publicações nas redes sociais da marca\n- [ ] Peças impressas (cartazes, menus, catálogos)\n- [ ] Site ou loja online da marca\n- [ ] Portefólio do criador\n- [ ] Outro: ______________________\n\n## Durante quanto tempo\n- [ ] Até ___/___/______  [ ] Sem limite de tempo, até eu retirar a autorização por escrito\n\n## Condições\n- A minha imagem não será alterada de forma a mudar o meu corpo, o meu rosto ou a cor da minha pele.\n- Uso com inteligência artificial: [ ] não autorizo  [ ] autorizo, só para o uso descrito acima, com a indicação «criado com IA». Nunca para me atribuir palavras ou recomendações que eu não aprovei.\n- Posso pedir a retirada das imagens para usos futuros a qualquer momento.\n- Esta autorização é gratuita / remunerada em: ______________________\n\n**Assinatura:** ______________________  **Data:** ___/___/______\n\n## Se a pessoa for menor de idade\nEu, ______________________, pai / mãe / responsável legal de ______________________, autorizo o uso da sua imagem nas condições acima.\n\n**Assinatura do responsável:** ______________________  **Data:** ___/___/______\n\n> Guarda o original assinado (papel ou fotografia da folha) num lugar seguro, fora do portal e fora das pastas partilhadas com terceiros.\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 9,
+    "slug": "design-kit-storyboard-guiao",
+    "title": "Storyboard e guião audiovisual",
+    "format": "Tabela plano a plano",
+    "module": 5,
+    "modules": [
+      5,
+      7
+    ],
+    "description": "Conceito, guião e storyboard de um vídeo curto, plano a plano, com duração, ação, texto e som.",
+    "challengeKitType": "design-video-promocional",
+    "template": "# Storyboard e guião audiovisual\n\n**Cliente:** ______________________  **Duração prevista:** ____ s  **Formato:** [ ] 9:16 vertical [ ] 16:9 horizontal\n**Conceito (numa frase):** ______________________\n**Público e objetivo:** ______________________\n**Chamada à ação final:** ______________________\n\n## Storyboard\n| N.º | Tipo de plano (geral, médio, grande plano, detalhe, zenital, por cima do ombro) | Duração | Ação / o que se vê | Voz | Texto no ecrã | Esboço ou referência |\n|---|---|---|---|---|---|---|\n| 1 | | s | | | | |\n| 2 | | s | | | | |\n| 3 | | s | | | | |\n| 4 | | s | | | | |\n| 5 | | s | | | | |\n| 6 | | s | | | | |\n| **Total** | | **s** | | | | |\n\n## Som\n- Voz (quem fala, onde se grava): ______________________\n- Música (nome, biblioteca, licença de uso comercial): ______________________\n\n## Pré-produção\n- Lugar e hora: ______________________\n- Pessoas e autorizações escritas: ______________________\n- Material: ______________________\n\n> Cerca de 2 palavras por segundo na voz. Planos de 2 a 6 segundos num vídeo promocional.\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 10,
+    "slug": "design-kit-montagem-exportacao",
+    "title": "Lista de verificação de montagem e exportação",
+    "format": "Lista de verificação",
+    "module": 5,
+    "modules": [
+      5
+    ],
+    "description": "Os pontos a verificar na montagem, na pós-produção e na exportação de um vídeo.",
+    "challengeKitType": "design-video-promocional",
+    "template": "# Lista de verificação de montagem e exportação\n\n**Vídeo:** ______________________  **Versão:** ____  **Data:** ___/___/______\n\n## Montagem\n- [ ] Os planos seguem o storyboard (ou a mudança tem uma razão)\n- [ ] Ritmo: nenhum plano fica mais tempo do que o necessário\n- [ ] Pelo menos 4 tipos de planos diferentes\n- [ ] Os primeiros segundos mostram logo o essencial\n\n## Cor e som\n- [ ] As cores dos planos parecem do mesmo dia\n- [ ] A voz ouve-se bem; a música fica por baixo\n- [ ] Música com licença que permite uso comercial (nome: ____________)\n- [ ] Nenhum ruído forte (vento, ventoinha, rua)\n\n## Texto e motion\n- [ ] Legendas corrigidas linha a linha (nomes, palavras angolanas)\n- [ ] Textos dentro da zona segura, longe dos botões da aplicação\n- [ ] Fontes e cores do guia de marca\n- [ ] Logótipo animado discreto, sem deformação\n\n## Direitos\n- [ ] Autorização escrita de quem aparece; nenhum menor sem autorização dos pais\n- [ ] Imagens e efeitos com licença\n- [ ] Marca de água da aplicação retirada apenas se as condições o permitirem\n\n## Exportação\n| Versão | Formato | Resolução | Imagens por segundo | Peso | Nome do ficheiro |\n|---|---|---|---|---|---|\n| Vertical | MP4 | 1080 × 1920 | 30 | | |\n| Horizontal | MP4 | 1920 × 1080 | 30 | | |\n\n- [ ] Vídeo revisto inteiro no telemóvel, com e sem som, antes da entrega\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 11,
+    "slug": "design-kit-biblioteca-cria",
+    "title": "Biblioteca de prompts visuais CRIA",
+    "format": "Prompts por tarefa",
+    "module": 6,
+    "modules": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "description": "Modelos de pedidos à IA no formato CRIA — Criação Visual, para cada etapa do trabalho criativo.",
+    "challengeKitType": "design-criacoes-ia",
+    "template": "# Biblioteca de prompts visuais CRIA\n\n## O método CRIA — Criação Visual\n| Letra | O que dizer à IA |\n|---|---|\n| C — Contexto | Marca, produto, público, objetivo comercial, referências |\n| R — Resultado | Cartaz, fotografia, publicidade, ilustração; formato e destino |\n| I — Instruções | Sujeito, composição, luz, cores, ângulo, ambiente, texturas, o que deve ser preservado |\n| A — Avaliar e Ajustar | Fidelidade ao produto real, defeitos, correções, nova versão |\n\n## Modelo base\nContexto: [marca], que vende [produto] a [público]; objetivo: [objetivo]; referências: [moodboard].\nResultado: [tipo de imagem], formato [quadrado / 9:16 / 16:9], para [destino].\nInstruções: sujeito [..]; composição [..]; luz [direção, hora]; cores [códigos]; ângulo [..]; ambiente [..]; texturas [..]; preservar [..]; não quero [pessoas reais, texto, logótipos].\nAvaliar e ajustar: [o que verificar]; correção: «mantém tudo, mas [uma só mudança]».\n\n## Os meus prompts\n| Data | Tarefa | Ferramenta | Prompt (resumo) | Defeitos encontrados | Correção | Ficheiro |\n|---|---|---|---|---|---|---|\n| | | | | | | |\n| | | | | | | |\n\n## As regras\n- Nunca apresentar uma imagem gerada como fotografia real de um produto.\n- Rosto ou voz de uma pessoa real: só com a sua autorização escrita, para um uso combinado, nunca de menores, sempre «criado com IA».\n- «Criada com IA» quando a imagem pode enganar.\n- Nem o logótipo de outra marca, nem o estilo reconhecível de um artista vivo.\n- Condições de uso comercial da ferramenta verificadas em: ___/___/______\n\n> A biblioteca completa de prompts visuais do percurso está no portal, organizada por módulo.\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 12,
+    "slug": "design-kit-campanha",
+    "title": "Modelo de campanha",
+    "format": "Plano de campanha de 1 página",
+    "module": 7,
+    "modules": [
+      7
+    ],
+    "description": "Do briefing ao conceito, a história em 5 imagens, as declinações, a acessibilidade e o calendário.",
+    "challengeKitType": "design-campanha",
+    "template": "# Modelo de campanha\n\n**Cliente:** ______________________  **Período:** de ___/___/______ a ___/___/______\n\n## Briefing resumido\n- Público: ______________________\n- Objetivo concreto: ______________________\n- Mensagem: ______________________\n\n## Conceito\n- Tema: ______________________\n- Conceito (numa frase): ______________________\n- Slogan: ______________________\n- Porque responde ao briefing: ______________________\n\n## A história em 5 imagens\n| N.º | Papel | O que se vê | Texto na imagem | Texto alternativo |\n|---|---|---|---|---|\n| 1 | Situação | | | |\n| 2 | Problema | | | |\n| 3 | Mudança | | | |\n| 4 | Resultado | | | |\n| 5 | Convite | | | |\n\n## Declinações\n| Peça | Publicação | Estado 9:16 | Cartaz A4 | Faixa horizontal | Vídeo |\n|---|---|---|---|---|---|\n| | | | | | |\n\n- Fica sempre igual: conceito, slogan, paleta, fontes, imagem-chave, logótipo.\n- Muda: ______________________\n\n## Acessibilidade\n- [ ] Contraste verificado  [ ] Texto ≥ 28 px numa peça de 1080 px  [ ] Nada dito só pela cor\n- [ ] Texto alternativo em cada imagem  [ ] Legendas nos vídeos  [ ] Linguagem simples\n\n## Calendário e aprovação\n| Data | Peça | Canal | Aprovada pelo cliente em |\n|---|---|---|---|\n| | | | |\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 13,
+    "slug": "design-kit-portefolio",
+    "title": "Portefólio profissional",
+    "format": "Página de apresentação e fichas de caso",
+    "module": 8,
+    "modules": [
+      8
+    ],
+    "description": "Apresentar 6 a 10 trabalhos como casos, com autorizações e sem resultados inventados.",
+    "challengeKitType": "design-comercial",
+    "template": "# Portefólio profissional\n\n## Apresentação (5 linhas)\n- Nome: ______________________  Cidade: ______________________\n- O que faço (prestações): ______________________\n- Para quem: ______________________\n- Como trabalho (briefing, prazos, revisões): ______________________\n- Contacto profissional: ______________________\n\n## Ficha de caso (repetir para cada trabalho)\n| | |\n|---|---|\n| Título | |\n| Cliente | Nome do cliente / «Exercício de formação, caso fictício» |\n| Pedido | |\n| O que fiz e porquê | |\n| Ferramentas | |\n| Imagem final (ligação) | |\n| Antes/depois (ligação, se fizer sentido) | |\n| Autorização para mostrar | [ ] Sim, por escrito em ___/___/______ [ ] Caso fictício |\n| Uso de IA | [ ] Não [ ] Sim: ______________________ |\n\n## Os meus trabalhos\n| N.º | Título | Tipo (identidade, cartaz, foto, vídeo...) | Real ou exercício | Ligação |\n|---|---|---|---|---|\n| 1 | | | | |\n| 2 | | | | |\n| 3 | | | | |\n| 4 | | | | |\n| 5 | | | | |\n| 6 | | | | |\n\n> Nenhum resultado inventado («as vendas duplicaram»). Um PDF leve ou uma pasta partilhada que se abre no telemóvel.\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 14,
+    "slug": "design-kit-proposta-acordo",
+    "title": "Proposta comercial e resumo do acordo",
+    "format": "Modelo de 1 página e resumo do acordo",
+    "module": 8,
+    "modules": [
+      8
+    ],
+    "description": "A proposta com o preço calculado e o resumo simples do acordo: serviço, prazo, preço, pagamento, revisões e direitos de uso.",
+    "challengeKitType": "design-comercial",
+    "template": "# Proposta comercial e resumo do acordo\n\n## Proposta\n**Para:** ______________________  **De:** ______________________  **Data:** ___/___/______\n\n- O que nos pediu: ______________________\n- O que entrego (lista): ______________________\n- O que não está incluído: ______________________\n- Prazo: ____ dias depois da aprovação do briefing\n\n### O preço (calculadora de preços do portal)\n**Preço = (horas × valor por hora + custos) ÷ (1 − margem)**\n\n| Hipótese | Valor |\n|---|---|\n| Horas (A) | |\n| Valor por hora (B) | |\n| Custos (C) | |\n| Margem sobre o preço (D) | % |\n| Preço = (A × B + C) ÷ (1 − D) | |\n\nExemplo (valores fictícios, não são preços de mercado): (12 × 2 500 + 6 000) ÷ (1 − 0,25) = 36 000 ÷ 0,75 = 48 000 Kz.\n\n- Pagamento: ____ % na aprovação, ____ % na entrega\n- Validade da proposta: até ___/___/______\n\n## Resumo do acordo\n| | |\n|---|---|\n| Serviço incluído | |\n| Prazo de entrega | |\n| Preço e pagamento | |\n| Rondas de revisão incluídas | ____ (correções enviadas numa só mensagem por ronda) |\n| Mudança de direção depois do briefing aprovado | Orçamentada à parte |\n| Direitos de uso (onde, durante quanto tempo) | |\n| O que o cliente não pode fazer | |\n| Licenças de terceiros (fontes, música, imagens, IA) | |\n| Mostrar o trabalho no portefólio | [ ] Autorizado [ ] Não autorizado |\n\n**Acordo do cliente (mensagem ou assinatura) em:** ___/___/______\n\n> Simulação indicativa, sem impostos nem encargos. Não garante clientes nem rendimentos. Este resumo não substitui um contrato nem um conselho jurídico.\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  },
+  {
+    "numero": 15,
+    "slug": "design-kit-lista-entrega",
+    "title": "Lista de entrega ao cliente",
+    "format": "Lista de verificação e pasta de entrega",
+    "module": 8,
+    "modules": [
+      3,
+      5,
+      8
+    ],
+    "description": "Os ficheiros a entregar, os nomes, a organização da pasta e os direitos de uso explicados.",
+    "challengeKitType": "design-comercial",
+    "template": "# Lista de entrega ao cliente\n\n**Cliente:** ______________________  **Projeto:** ______________________  **Data de entrega:** ___/___/______\n\n## A pasta de entrega\n- 01 Logotipo\n- 02 Pecas graficas\n- 03 Fotografias\n- 04 Video\n- 05 Guia e licencas\n\nRegra dos nomes: Marca_peca_formato_destino.extensão (exemplo: «Marca_logotipo_principal_transparente.png»).\n\n## Os ficheiros\n| Ficheiro | Formato | Dimensões / resolução | Para que serve | Entregue |\n|---|---|---|---|---|\n| Logótipo principal | PNG transparente, JPG, PDF (SVG se possível) | | Ecrã e impressão | [ ] |\n| Logótipo compacto | PNG | | Foto de perfil | [ ] |\n| Logótipo monocromático | PNG, PDF | | Fundos escuros, carimbo | [ ] |\n| Peças gráficas | PNG / JPG e PDF de impressão | | | [ ] |\n| Fotografias | JPG alta resolução | | | [ ] |\n| Vídeo | MP4 1080p | | | [ ] |\n| Guia de marca | PDF | | | [ ] |\n| Lista das fontes e licenças | Texto | | | [ ] |\n\n## Antes de enviar\n- [ ] Abri cada ficheiro no telemóvel para verificar\n- [ ] Pasta partilhada em modo de leitura\n- [ ] Nenhum ficheiro de trabalho com dados pessoais de terceiros\n- [ ] Autorizações de imagem guardadas por mim, fora da pasta\n\n## Direitos de uso explicados ao cliente\n- Pode: ______________________\n- Não pode: ______________________\n- Fontes, músicas e imagens de terceiros: seguem as suas licenças (lista na pasta 05).\n- Imagens geradas por IA: ______________________\n- Posso mostrar o trabalho no meu portefólio: [ ] Sim [ ] Não\n\n**Receção confirmada pelo cliente em:** ___/___/______\n\n> Modelo do Creative Kit da ABT Academy. Não escrevas aqui palavras-passe nem dados pessoais desnecessários; as autorizações assinadas guardam-se fora do portal."
+  }
+]

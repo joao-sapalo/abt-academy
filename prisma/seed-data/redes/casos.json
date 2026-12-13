@@ -1,0 +1,668 @@
+[
+  {
+    "slug": "doces-da-mana-teresa",
+    "nome": "Doces da Mana Teresa",
+    "setor": "Pastelaria caseira",
+    "competencia": "Venda de produtos e encomendas pelo WhatsApp",
+    "modulos": [
+      "todos"
+    ],
+    "responsavel": "Mana Teresa, dona e pasteleira, trabalha em casa com a sobrinha",
+    "localizacao": "Viana, Luanda (bairro fictício)",
+    "oferta": "Bolos de aniversário por encomenda (3 tamanhos), bolos de casamento simples, salgados e doces para festas. Entrega em Viana e arredores ao fim de semana; levantamento em casa durante a semana. Encomendas com 48 horas de antecedência.",
+    "clientes": "Mães e pais de família que organizam aniversários, pequenas empresas do bairro para festas de fim de ano, vizinhos que encomendam salgados ao fim de semana. A maioria conheceu a Mana Teresa por recomendação.",
+    "canais": "Página do Facebook, conta do Instagram (pessoal, não profissional), WhatsApp pessoal para as encomendas.",
+    "problema": "Publica uma foto de bolo todos os dias, quase sempre sem preço nem indicação de como encomendar. Os gostos subiram, mas as encomendas ficaram iguais. Responde às mensagens à noite, quando acaba de cozinhar: muitos clientes já encomendaram noutro lado. A bio não diz onde entrega nem o prazo de encomenda.",
+    "dadosMes": {
+      "periodo": "Um mês fictício de 4 semanas (28 dias)",
+      "publicacoes": 28,
+      "alcance": 6000,
+      "interacoes": 910,
+      "mensagens": 48,
+      "encomendas": 11,
+      "encomendasSignificam": "Encomendas declaradas pela Mana Teresa como vindas das redes ou do WhatsApp depois de uma publicação",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 7,
+          "alcance": 1350,
+          "interacoes": 190,
+          "mensagens": 13,
+          "encomendas": 3
+        },
+        {
+          "semana": 2,
+          "publicacoes": 7,
+          "alcance": 1500,
+          "interacoes": 220,
+          "mensagens": 11,
+          "encomendas": 2
+        },
+        {
+          "semana": 3,
+          "publicacoes": 7,
+          "alcance": 1450,
+          "interacoes": 230,
+          "mensagens": 12,
+          "encomendas": 3
+        },
+        {
+          "semana": 4,
+          "publicacoes": 7,
+          "alcance": 1700,
+          "interacoes": 270,
+          "mensagens": 12,
+          "encomendas": 3
+        }
+      ],
+      "mesAnterior": {
+        "publicacoes": 20,
+        "alcance": 4600,
+        "interacoes": 590,
+        "mensagens": 45,
+        "encomendas": 11
+      },
+      "detalheInteracoes": {
+        "gostos": 765,
+        "comentarios": 70,
+        "partilhas": 35,
+        "guardados": 40
+      },
+      "porFormato": [
+        {
+          "formato": "Foto do bolo sem preço",
+          "publicacoes": 16,
+          "alcance": 2500,
+          "interacoes": 500,
+          "mensagens": 9
+        },
+        {
+          "formato": "Reel curto (decoração ou corte do bolo)",
+          "publicacoes": 4,
+          "alcance": 2100,
+          "interacoes": 260,
+          "mensagens": 12
+        },
+        {
+          "formato": "Carrossel com preços e «encomenda pelo WhatsApp»",
+          "publicacoes": 4,
+          "alcance": 900,
+          "interacoes": 90,
+          "mensagens": 21
+        },
+        {
+          "formato": "Bastidores (cozinha, ingredientes)",
+          "publicacoes": 4,
+          "alcance": 500,
+          "interacoes": 60,
+          "mensagens": 6
+        }
+      ],
+      "notaAlcance": "O alcance por formato é a soma do alcance de cada publicação; uma mesma pessoa pode ter visto várias publicações.",
+      "tempoMedioResposta": "cerca de 9 horas",
+      "mensagensSemResposta": 7
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Dados fornecidos para a orientação E do projeto final: as 2 semanas seguintes, depois de uma gestão simulada. Servem para a análise; nada é publicado.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 4,
+          "alcance": 1500,
+          "interacoes": 200,
+          "mensagens": 19,
+          "encomendas": 5
+        },
+        {
+          "semana": 2,
+          "publicacoes": 4,
+          "alcance": 1750,
+          "interacoes": 240,
+          "mensagens": 22,
+          "encomendas": 6
+        }
+      ],
+      "total": {
+        "publicacoes": 8,
+        "alcance": 3250,
+        "interacoes": 440,
+        "mensagens": 41,
+        "encomendas": 11
+      }
+    },
+    "aviso": "Negócio, pessoas e valores fictícios, criados para fins pedagógicos. Qualquer semelhança com um negócio real é involuntária."
+  },
+  {
+    "slug": "salao-bela-tranca",
+    "nome": "Salão Bela Trança",
+    "setor": "Salão de beleza",
+    "competencia": "Marcações e fidelização",
+    "modulos": [
+      2,
+      5
+    ],
+    "responsavel": "Dona Esperança, dona do salão, e duas trancistas",
+    "localizacao": "Cazenga, Luanda (rua fictícia)",
+    "oferta": "Tranças (vários estilos), tratamento capilar, manicure. Atendimento por marcação, de terça a sábado. Pacote «noiva» por encomenda.",
+    "clientes": "Mulheres jovens e adultas do bairro e de bairros vizinhos, estudantes antes de festas e regressos às aulas, noivas e madrinhas.",
+    "canais": "Instagram profissional, TikTok criado há pouco, WhatsApp Business sem catálogo.",
+    "problema": "Os vídeos de tranças têm visualizações, mas as clientes perguntam sempre o mesmo (preço, duração, disponibilidade) e muitas não aparecem à marcação. Quase nenhuma cliente nova volta uma segunda vez: não há lembrete nem seguimento depois do serviço.",
+    "dadosMes": {
+      "periodo": "Um mês fictício de 4 semanas (28 dias)",
+      "publicacoes": 12,
+      "alcance": 3800,
+      "interacoes": 420,
+      "mensagens": 36,
+      "encomendas": 14,
+      "encomendasSignificam": "Marcações confirmadas vindas das redes (4 delas de clientes novas); 3 clientes faltaram sem avisar",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 3,
+          "alcance": 800,
+          "interacoes": 90,
+          "mensagens": 8,
+          "encomendas": 3
+        },
+        {
+          "semana": 2,
+          "publicacoes": 3,
+          "alcance": 1100,
+          "interacoes": 120,
+          "mensagens": 10,
+          "encomendas": 4
+        },
+        {
+          "semana": 3,
+          "publicacoes": 3,
+          "alcance": 900,
+          "interacoes": 100,
+          "mensagens": 9,
+          "encomendas": 3
+        },
+        {
+          "semana": 4,
+          "publicacoes": 3,
+          "alcance": 1000,
+          "interacoes": 110,
+          "mensagens": 9,
+          "encomendas": 4
+        }
+      ],
+      "faltasSemAviso": 3,
+      "clientesNovas": 4
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Dados fornecidos para a orientação E do projeto final: as 2 semanas seguintes, depois de uma gestão simulada. Servem para a análise; nada é publicado.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 3,
+          "alcance": 1000,
+          "interacoes": 115,
+          "mensagens": 11,
+          "encomendas": 5
+        },
+        {
+          "semana": 2,
+          "publicacoes": 3,
+          "alcance": 1150,
+          "interacoes": 130,
+          "mensagens": 12,
+          "encomendas": 5
+        }
+      ],
+      "total": {
+        "publicacoes": 6,
+        "alcance": 2150,
+        "interacoes": 245,
+        "mensagens": 23,
+        "encomendas": 10
+      }
+    },
+    "aviso": "Negócio, pessoas e valores fictícios, criados para fins pedagógicos. Qualquer semelhança com um negócio real é involuntária."
+  },
+  {
+    "slug": "sabores-do-kwanza",
+    "nome": "Sabores do Kwanza",
+    "setor": "Restaurante",
+    "competencia": "Visibilidade local e promoções",
+    "modulos": [
+      2,
+      6
+    ],
+    "responsavel": "Sr. Bento (cozinha) e Dona Rosa (sala e caixa)",
+    "localizacao": "Talatona, Luanda (rua fictícia)",
+    "oferta": "Pratos do dia ao almoço, grelhados ao fim de semana, takeaway e reservas para grupos. Promoção «prato do dia + sumo» às quartas-feiras.",
+    "clientes": "Trabalhadores de escritórios próximos ao almoço, famílias ao fim de semana, grupos de colegas para celebrações.",
+    "canais": "Página do Facebook, publicações partilhadas em grupos do bairro, WhatsApp pessoal da Dona Rosa.",
+    "problema": "Publica fotos dos pratos à noite, depois do serviço, quando as pessoas já jantaram. A página não indica a morada exata nem o horário. A promoção de quarta-feira é anunciada no próprio dia, tarde demais. Alguns comentários negativos sobre a demora ficaram sem resposta.",
+    "dadosMes": {
+      "periodo": "Um mês fictício de 4 semanas (28 dias)",
+      "publicacoes": 8,
+      "alcance": 5200,
+      "interacoes": 610,
+      "mensagens": 22,
+      "encomendas": 9,
+      "encomendasSignificam": "Pedidos de takeaway e reservas de grupo feitos por mensagem",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 2,
+          "alcance": 1000,
+          "interacoes": 110,
+          "mensagens": 4,
+          "encomendas": 2
+        },
+        {
+          "semana": 2,
+          "publicacoes": 2,
+          "alcance": 1600,
+          "interacoes": 190,
+          "mensagens": 7,
+          "encomendas": 3
+        },
+        {
+          "semana": 3,
+          "publicacoes": 2,
+          "alcance": 1200,
+          "interacoes": 140,
+          "mensagens": 5,
+          "encomendas": 2
+        },
+        {
+          "semana": 4,
+          "publicacoes": 2,
+          "alcance": 1400,
+          "interacoes": 170,
+          "mensagens": 6,
+          "encomendas": 2
+        }
+      ],
+      "comentariosNegativosSemResposta": 3
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Dados fornecidos para a orientação E do projeto final: as 2 semanas seguintes, depois de uma gestão simulada. Servem para a análise; nada é publicado.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 3,
+          "alcance": 1500,
+          "interacoes": 170,
+          "mensagens": 8,
+          "encomendas": 4
+        },
+        {
+          "semana": 2,
+          "publicacoes": 3,
+          "alcance": 1650,
+          "interacoes": 185,
+          "mensagens": 9,
+          "encomendas": 4
+        }
+      ],
+      "total": {
+        "publicacoes": 6,
+        "alcance": 3150,
+        "interacoes": 355,
+        "mensagens": 17,
+        "encomendas": 8
+      }
+    },
+    "aviso": "Negócio, pessoas e valores fictícios, criados para fins pedagógicos. Qualquer semelhança com um negócio real é involuntária."
+  },
+  {
+    "slug": "frio-certo",
+    "nome": "Frio Certo",
+    "setor": "Manutenção de ar condicionado",
+    "competencia": "Prospeção de clientes empresariais",
+    "modulos": [
+      3,
+      6
+    ],
+    "responsavel": "Sr. Adão, técnico e dono, com um ajudante",
+    "localizacao": "Luanda (atende várias zonas)",
+    "oferta": "Instalação, limpeza e manutenção de aparelhos de ar condicionado. Contratos de manutenção trimestral para escritórios, lojas e clínicas.",
+    "clientes": "Hoje: sobretudo particulares que ligam quando o aparelho avaria. Desejado: pequenas empresas com vários aparelhos, que precisam de manutenção regular.",
+    "canais": "Página do Facebook pouco ativa, WhatsApp pessoal. Sem conta no LinkedIn.",
+    "problema": "As publicações são promoções genéricas cheias de emojis, pensadas para particulares. Nenhuma empresa sabe que a Frio Certo faz contratos de manutenção. Não há provas de trabalhos feitos nem informação sobre a zona de atendimento. Os pedidos de orçamento chegam sem informação (quantos aparelhos, que marca, onde).",
+    "dadosMes": {
+      "periodo": "Um mês fictício de 4 semanas (28 dias)",
+      "publicacoes": 4,
+      "alcance": 900,
+      "interacoes": 45,
+      "mensagens": 7,
+      "encomendas": 3,
+      "encomendasSignificam": "Pedidos de orçamento recebidos por mensagem (1 deles resultou num contrato trimestral com uma pequena loja)",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 1,
+          "alcance": 200,
+          "interacoes": 10,
+          "mensagens": 1,
+          "encomendas": 1
+        },
+        {
+          "semana": 2,
+          "publicacoes": 1,
+          "alcance": 250,
+          "interacoes": 12,
+          "mensagens": 2,
+          "encomendas": 0
+        },
+        {
+          "semana": 3,
+          "publicacoes": 1,
+          "alcance": 180,
+          "interacoes": 8,
+          "mensagens": 1,
+          "encomendas": 1
+        },
+        {
+          "semana": 4,
+          "publicacoes": 1,
+          "alcance": 270,
+          "interacoes": 15,
+          "mensagens": 3,
+          "encomendas": 1
+        }
+      ],
+      "contratosAssinados": 1
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Dados fornecidos para a orientação E do projeto final: as 2 semanas seguintes, depois de uma gestão simulada. Servem para a análise; nada é publicado.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 2,
+          "alcance": 320,
+          "interacoes": 20,
+          "mensagens": 3,
+          "encomendas": 1
+        },
+        {
+          "semana": 2,
+          "publicacoes": 2,
+          "alcance": 380,
+          "interacoes": 26,
+          "mensagens": 4,
+          "encomendas": 2
+        }
+      ],
+      "total": {
+        "publicacoes": 4,
+        "alcance": 700,
+        "interacoes": 46,
+        "mensagens": 7,
+        "encomendas": 3
+      }
+    },
+    "aviso": "Negócio, pessoas e valores fictícios, criados para fins pedagógicos. Qualquer semelhança com um negócio real é involuntária."
+  },
+  {
+    "slug": "pano-e-estilo",
+    "nome": "Pano e Estilo",
+    "setor": "Loja de roupa",
+    "competencia": "Catálogo e apresentação dos produtos",
+    "modulos": [
+      1,
+      5
+    ],
+    "responsavel": "Lurdes, dona da loja, vende também em feiras",
+    "localizacao": "Maianga, Luanda (loja pequena fictícia)",
+    "oferta": "Roupa feminina e masculina com tecidos africanos, peças por medida, acessórios. Entrega em Luanda; envio para as províncias por transportadora.",
+    "clientes": "Mulheres e homens de 20 a 40 anos para festas, casamentos e trabalho; clientes das províncias que compram à distância.",
+    "canais": "Instagram profissional, WhatsApp Business sem catálogo, estados do WhatsApp todos os dias.",
+    "problema": "As fotos são tiradas na loja com pouca luz e sem mostrar a peça vestida. Não há preços nem tamanhos: cada publicação recebe as mesmas perguntas, e a Lurdes passa horas a responder «preço? tamanho?». Não existe catálogo organizado.",
+    "dadosMes": {
+      "periodo": "Um mês fictício de 4 semanas (28 dias)",
+      "publicacoes": 20,
+      "alcance": 4500,
+      "interacoes": 700,
+      "mensagens": 60,
+      "encomendas": 12,
+      "encomendasSignificam": "Peças vendidas por mensagem depois de uma publicação ou de um estado",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 5,
+          "alcance": 1000,
+          "interacoes": 150,
+          "mensagens": 14,
+          "encomendas": 3
+        },
+        {
+          "semana": 2,
+          "publicacoes": 5,
+          "alcance": 1200,
+          "interacoes": 190,
+          "mensagens": 16,
+          "encomendas": 3
+        },
+        {
+          "semana": 3,
+          "publicacoes": 5,
+          "alcance": 1100,
+          "interacoes": 170,
+          "mensagens": 15,
+          "encomendas": 3
+        },
+        {
+          "semana": 4,
+          "publicacoes": 5,
+          "alcance": 1200,
+          "interacoes": 190,
+          "mensagens": 15,
+          "encomendas": 3
+        }
+      ],
+      "perguntasRepetidasPrecoTamanho": "cerca de 2 em cada 3 mensagens"
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Dados fornecidos para a orientação E do projeto final: as 2 semanas seguintes, depois de uma gestão simulada. Servem para a análise; nada é publicado.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 4,
+          "alcance": 1250,
+          "interacoes": 195,
+          "mensagens": 15,
+          "encomendas": 4
+        },
+        {
+          "semana": 2,
+          "publicacoes": 4,
+          "alcance": 1350,
+          "interacoes": 210,
+          "mensagens": 16,
+          "encomendas": 5
+        }
+      ],
+      "total": {
+        "publicacoes": 8,
+        "alcance": 2600,
+        "interacoes": 405,
+        "mensagens": 31,
+        "encomendas": 9
+      }
+    },
+    "aviso": "Negócio, pessoas e valores fictícios, criados para fins pedagógicos. Qualquer semelhança com um negócio real é involuntária."
+  },
+  {
+    "slug": "associacao-juventude-ativa",
+    "nome": "Associação Juventude Ativa",
+    "setor": "Associação comunitária",
+    "competencia": "Comunicação comunitária",
+    "modulos": [
+      4
+    ],
+    "responsavel": "Nádia, coordenadora voluntária, e uma equipa de 6 voluntários",
+    "localizacao": "Cacuaco, Luanda (bairro fictício)",
+    "oferta": "Explicações gratuitas aos sábados, limpezas do bairro, torneio de futebol anual, campanhas de recolha de material escolar.",
+    "clientes": "Jovens do bairro (participantes e voluntários), famílias, comerciantes locais que apoiam com pequenos donativos em espécie.",
+    "canais": "Página do Facebook, grupo de WhatsApp dos voluntários.",
+    "problema": "Só publica no dia de cada atividade, com muitas fotos, várias delas de crianças sem autorização dos pais. Durante semanas não há nada. Os comerciantes não sabem como ajudar e os jovens descobrem as atividades tarde demais.",
+    "dadosMes": {
+      "periodo": "Um mês fictício de 4 semanas (28 dias)",
+      "publicacoes": 6,
+      "alcance": 1500,
+      "interacoes": 160,
+      "mensagens": 10,
+      "encomendas": 8,
+      "encomendasSignificam": "Inscrições de participantes e voluntários recebidas por mensagem",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 0,
+          "alcance": 100,
+          "interacoes": 5,
+          "mensagens": 0,
+          "encomendas": 0
+        },
+        {
+          "semana": 2,
+          "publicacoes": 1,
+          "alcance": 200,
+          "interacoes": 20,
+          "mensagens": 1,
+          "encomendas": 1
+        },
+        {
+          "semana": 3,
+          "publicacoes": 1,
+          "alcance": 250,
+          "interacoes": 25,
+          "mensagens": 2,
+          "encomendas": 1
+        },
+        {
+          "semana": 4,
+          "publicacoes": 4,
+          "alcance": 950,
+          "interacoes": 110,
+          "mensagens": 7,
+          "encomendas": 6
+        }
+      ],
+      "alertaImagem": "Na semana 4 foram publicadas fotos de crianças sem autorização dos pais: devem ser retiradas antes de qualquer outro trabalho."
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Dados fornecidos para a orientação E do projeto final: as 2 semanas seguintes, depois de uma gestão simulada. Servem para a análise; nada é publicado.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 2,
+          "alcance": 450,
+          "interacoes": 45,
+          "mensagens": 3,
+          "encomendas": 2
+        },
+        {
+          "semana": 2,
+          "publicacoes": 2,
+          "alcance": 520,
+          "interacoes": 55,
+          "mensagens": 4,
+          "encomendas": 3
+        }
+      ],
+      "total": {
+        "publicacoes": 4,
+        "alcance": 970,
+        "interacoes": 100,
+        "mensagens": 7,
+        "encomendas": 5
+      }
+    },
+    "aviso": "Negócio, pessoas e valores fictícios, criados para fins pedagógicos. Qualquer semelhança com um negócio real é involuntária."
+  },
+  {
+    "slug": "kiala-fotografia",
+    "nome": "Kiala Fotografia",
+    "setor": "Profissional independente (fotógrafo)",
+    "competencia": "Marca pessoal",
+    "modulos": [
+      3
+    ],
+    "responsavel": "Kiala, fotógrafo independente, trabalha sozinho",
+    "localizacao": "Luanda, desloca-se aos eventos",
+    "oferta": "Fotografia de casamentos, aniversários, retratos profissionais e eventos de empresas. Entrega das fotos editadas em 10 dias, em formato digital.",
+    "clientes": "Noivos, famílias, profissionais que precisam de uma foto para o CV ou para o LinkedIn, pequenas empresas para eventos.",
+    "canais": "Instagram pessoal usado como portefólio, WhatsApp pessoal. Sem LinkedIn.",
+    "problema": "As fotos são bonitas, mas a bio não diz o que faz, onde, nem como marcar. O Kiala nunca aparece: ninguém sabe quem é o fotógrafo. Publica fotos de clientes sem lhes perguntar. Não fala com empresas, embora queira trabalhar em eventos corporativos.",
+    "dadosMes": {
+      "periodo": "Um mês fictício de 4 semanas (28 dias)",
+      "publicacoes": 10,
+      "alcance": 2600,
+      "interacoes": 380,
+      "mensagens": 9,
+      "encomendas": 2,
+      "encomendasSignificam": "Sessões marcadas por mensagem",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 3,
+          "alcance": 700,
+          "interacoes": 100,
+          "mensagens": 2,
+          "encomendas": 1
+        },
+        {
+          "semana": 2,
+          "publicacoes": 2,
+          "alcance": 500,
+          "interacoes": 70,
+          "mensagens": 2,
+          "encomendas": 0
+        },
+        {
+          "semana": 3,
+          "publicacoes": 3,
+          "alcance": 800,
+          "interacoes": 120,
+          "mensagens": 3,
+          "encomendas": 1
+        },
+        {
+          "semana": 4,
+          "publicacoes": 2,
+          "alcance": 600,
+          "interacoes": 90,
+          "mensagens": 2,
+          "encomendas": 0
+        }
+      ],
+      "fotosDeClientesSemAutorizacao": "várias, sem registo de autorização"
+    },
+    "semanasProjetoFinal": {
+      "descricao": "Dados fornecidos para a orientação E do projeto final: as 2 semanas seguintes, depois de uma gestão simulada. Servem para a análise; nada é publicado.",
+      "semanas": [
+        {
+          "semana": 1,
+          "publicacoes": 3,
+          "alcance": 750,
+          "interacoes": 115,
+          "mensagens": 3,
+          "encomendas": 1
+        },
+        {
+          "semana": 2,
+          "publicacoes": 3,
+          "alcance": 820,
+          "interacoes": 125,
+          "mensagens": 4,
+          "encomendas": 1
+        }
+      ],
+      "total": {
+        "publicacoes": 6,
+        "alcance": 1570,
+        "interacoes": 240,
+        "mensagens": 7,
+        "encomendas": 2
+      }
+    },
+    "aviso": "Negócio, pessoas e valores fictícios, criados para fins pedagógicos. Qualquer semelhança com um negócio real é involuntária."
+  }
+]

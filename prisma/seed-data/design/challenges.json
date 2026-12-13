@@ -1,0 +1,505 @@
+[
+  {
+    "module": 1,
+    "title": "O meu dossiê de direção artística",
+    "instructions": "Escolhe uma marca real que conheças (com o acordo do dono) ou um dos 7 negócios fictícios do percurso, e prepara a sua direção artística. As peças que analisas podem ser públicas, mas o moodboard é um documento de trabalho: anota a origem de cada referência e não o publiques como teu. Coloca as tuas criações numa pasta partilhada (por exemplo, num serviço de armazenamento na nuvem) em modo de leitura, e cola aqui as ligações: o portal recebe texto e ligações, não ficheiros pesados.",
+    "essential": {
+      "minutes": 30,
+      "fields": [
+        {
+          "key": "analise_3_pecas",
+          "label": "Análise de 3 peças",
+          "type": "textarea",
+          "minLength": 250,
+          "help": "Escolhe 3 peças (cartaz, publicação, embalagem, menu). Para cada uma: descrição sem julgar, as 5 regras (hierarquia, contraste, alinhamento, proximidade, espaço negativo) com o que funciona e o que não funciona, ligação ao objetivo e uma melhoria concreta. Descreve a peça ou cola a ligação pública."
+        },
+        {
+          "key": "briefing",
+          "label": "O briefing criativo",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Marca e o que vende, público, objetivo, peça pedida, formato e destino (ecrã ou impressão), mensagem principal, obrigatório, proibido, prazo. Se usas um caso fictício, parte da ficha do caso."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 60,
+      "fields": [
+        {
+          "key": "moodboard",
+          "label": "O moodboard de 9 referências",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "A ligação para o moodboard na pasta partilhada e a lista das 9 referências: o que cada uma mostra (luz, cor, ambiente, letra) e a sua origem (autor ou ligação, licença se a conheces). Junta as 3 a 5 cores e as 2 fontes previstas."
+        },
+        {
+          "key": "justificacao",
+          "label": "A justificação das escolhas",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Porque é que este universo serve o briefing: liga cada escolha (cores, luz, tipo de fotografia, letra) ao público e ao objetivo, e diz que referências deixaste de fora e porquê."
+        },
+        {
+          "key": "cria_direcoes",
+          "label": "Momento CRIA: três direções de universo visual",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "O teu pedido CRIA, as 3 direções propostas pela IA (em resumo) e a direção escolhida, justificada com o briefing e as 5 regras. O que corrigiste ou recusaste na resposta da IA."
+        }
+      ]
+    },
+    "checklist": [
+      "Escrevi o briefing antes de escolher as referências",
+      "Cada crítica usa as 5 regras e propõe uma melhoria concreta",
+      "Anotei a origem de cada referência do moodboard",
+      "Não copiei o nome, o logótipo nem o estilo reconhecível de outra marca",
+      "As minhas ligações abrem em modo de leitura"
+    ],
+    "reference": "Exemplo da Nzinga (direção artística da Doces da Mana Teresa, caso fictício)\n\nAnálise de 3 peças:\n1. Publicação atual da Mana Teresa (bolo de chocolate). Descrição: o olho vai primeiro para a toalha florida, depois para o bolo, e só no fim para o texto. Hierarquia: falha, o bolo não é o elemento mais forte. Contraste: texto amarelo sobre fundo claro, ilegível ao sol. Alinhamento: três textos com alinhamentos diferentes. Proximidade: o preço está longe do bolo. Espaço negativo: nenhum, a imagem está cheia. Objetivo: vender bolos de festa; a peça faz o bolo parecer banal. Melhoria: fundo liso, bolo ao centro e preço junto dele, em letra escura.\n2. Cartaz de uma pastelaria fictícia do centro. Hierarquia clara (bolo enorme, título curto), muito espaço vazio, duas cores. Funciona para o luxo; seria frio para a Mana Teresa.\n3. Embalagem de sumo (descrição de uma marca genérica, sem logótipo). Contraste forte e cores vivas, mas texto pequeno demais.\n\nO briefing criativo:\nMarca: Doces da Mana Teresa, pastelaria caseira em Viana. Público: famílias do bairro que preparam aniversários. Objetivo: que os bolos pareçam de festa sem perder o lado caseiro. Peça: direção artística para as fotografias e as publicações. Destino: ecrã do telemóvel, depois um cartaz A4. Mensagem: «sabor de casa, pronto para a festa». Obrigatório: os bolos reais da Mana Teresa. Proibido: imagens de bolos que não são dela, cozinha desarrumada. Prazo: 2 semanas.\n\nO moodboard (ficheiro ManaTeresa_moodboard.png na pasta partilhada):\n1. Fotografia minha: bolo sobre madeira clara, luz de janela.\n2. Fotografia minha: mãos a decorar um bolo (as mãos da Mana Teresa, com autorização).\n3. Imagem de banco com licença livre: balões laranja desfocados.\n4 a 9. Toalha creme, chávenas, padrões de tecido africano (fotografados por mim numa loja, com autorização), velas, letra manuscrita, mesa de festa.\nCores: castanho #7A3E2B, creme #F4E6D0, laranja #E07A2F. Fontes: uma sem serifa redonda e uma manuscrita para palavras curtas.\n\nJustificação: o universo «caseiro, quente, festivo» fala às famílias. A madeira e a luz de janela dizem «feito em casa»; o laranja e os balões dizem «festa». Retirei as referências de luxo (fundo preto, dourado): afastariam os clientes do bairro.\n\nMomento CRIA: dei o briefing à IA e pedi 3 direções com 5 palavras, 3 cores e um tipo de fotografia. Propôs «Luxo doce», «Festa pop» e «Casa quente». Escolhi «Casa quente», mas recusei a sugestão de fotografar «numa cozinha rústica de revista»: a cozinha real é pequena, e o briefing proíbe mostrá-la desarrumada.",
+    "kitItem": {
+      "type": "design-direcao-artistica",
+      "title": "Dossiê de direção artística"
+    }
+  },
+  {
+    "module": 2,
+    "title": "O meu mini guia de marca",
+    "instructions": "Cria a identidade simples de uma marca: um negócio real (com o acordo do dono), a tua marca pessoal ou um dos 7 negócios fictícios. Usa só fontes e ícones com licença livre que permita uso comercial, e nunca copies o nome, o logótipo ou o estilo reconhecível de outra marca. Coloca as tuas criações numa pasta partilhada (por exemplo, num serviço de armazenamento na nuvem) em modo de leitura, e cola aqui as ligações: o portal recebe texto e ligações, não ficheiros pesados.",
+    "essential": {
+      "minutes": 35,
+      "fields": [
+        {
+          "key": "posicionamento",
+          "label": "Posicionamento e personalidade",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "A frase de posicionamento (Para [público], [marca] é [o quê] que [diferença]) e as 3 palavras de personalidade, com uma frase sobre o que elas pedem visualmente."
+        },
+        {
+          "key": "paleta",
+          "label": "A paleta de cores",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "3 a 5 cores com o código hexadecimal e o papel de cada uma (principal, secundária, destaque, neutras). Indica a razão de contraste verificada para os pares texto/fundo que vais usar."
+        },
+        {
+          "key": "fontes",
+          "label": "As duas fontes",
+          "type": "textarea",
+          "minLength": 80,
+          "help": "O nome da fonte dos títulos e da fonte do texto, onde as encontraste, o tipo de licença e porque combinam com a personalidade."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 70,
+      "fields": [
+        {
+          "key": "logotipo",
+          "label": "O logótipo em 3 versões",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "A ligação para as 3 versões (principal, compacta, monocromática) e a descrição de cada uma. Mostra que o logótipo se lê em pequeno e funciona a uma só cor. Indica a origem e a licença de qualquer ícone usado."
+        },
+        {
+          "key": "exemplos_uso",
+          "label": "Exemplos de uso e regras",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "2 exemplos de aplicação (publicação, cartão, embalagem, fachada) com ligação, e 3 regras «a fazer» e 3 «a não fazer» do teu guia."
+        },
+        {
+          "key": "cria_paletas",
+          "label": "Momento CRIA: paletas geradas e verificadas",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "O pedido CRIA, as paletas propostas pela IA e o resultado da tua verificação de contraste: que pares aceitaste, recusaste ou corrigiste."
+        }
+      ]
+    },
+    "checklist": [
+      "O posicionamento cabe numa frase e a personalidade em 3 palavras",
+      "Cada cor tem o seu código e o seu papel",
+      "Verifiquei o contraste dos pares texto/fundo",
+      "As duas fontes têm licença que permite uso comercial",
+      "O logótipo é original e lê-se em pequeno"
+    ],
+    "reference": "Exemplo do Valter (mini guia de marca da Frio Certo, caso fictício)\n\nPosicionamento: «Para os escritórios, lojas e clínicas de Luanda, a Frio Certo é o técnico de ar condicionado que chega à hora e deixa tudo registado.»\nPersonalidade: fiável, técnica, próxima. Pede cores frias e sóbrias, letras direitas e limpas, fotografias reais do Sr. Adão a trabalhar, sem efeitos.\n\nA paleta:\n- Principal: azul petróleo #0F4C5C (logótipo, títulos).\n- Secundária: azul-claro #9FC9D3 (fundos de destaque).\n- Destaque: laranja #F28C28 (só o botão de contacto e a palavra «Urgente»).\n- Neutras: cinzento-escuro #2B2B2B (texto) e branco-gelo #F5F7F8 (fundos).\nContrastes verificados num verificador gratuito: #2B2B2B sobre #F5F7F8, cerca de 13 para 1 (texto pequeno, aprovado). Branco sobre #0F4C5C, cerca de 9 para 1 (aprovado). Branco sobre o laranja #F28C28, cerca de 2,4 para 1: recusado para texto, por isso o texto do botão laranja passa a cinzento-escuro.\n\nAs fontes: títulos numa sem serifa geométrica, texto numa sem serifa muito legível, as duas de uma biblioteca de licença livre (licença OFL, uso comercial permitido). Escolhi duas sem serifa porque a marca é técnica e moderna; a diferença de peso (negrito nos títulos, normal no texto) chega para criar hierarquia.\n\nO logótipo (pasta partilhada, ficheiros FrioCerto_logo_principal.png, FrioCerto_logo_compacto.png, FrioCerto_logo_mono.png):\n- Principal: «FRIO CERTO» em negrito azul petróleo, com um floco de neve simples desenhado por mim com 6 traços.\n- Compacta: o floco dentro de um círculo, para a foto de perfil.\n- Monocromática: tudo em preto, para carimbos e faturas.\nTestei a versão compacta do tamanho de uma unha no ecrã: lê-se. Nenhum ícone de banco: o floco é meu.\n\nExemplos de uso: um autocolante para a carrinha (descrito e montado sobre uma fotografia minha da carrinha, com autorização do Sr. Adão) e uma publicação «Manutenção trimestral».\nA fazer: logótipo sempre com espaço livre à volta; laranja só para o contacto; fotografias reais.\nA não fazer: esticar o logótipo; texto sobre fotografias com muitos pormenores; mais de duas fontes.\n\nMomento CRIA: descrevi o moodboard (oficinas limpas, azuis, metal) e pedi 3 paletas de 5 cores. A IA propôs um amarelo-limão sobre branco para os títulos: o contraste dava cerca de 1,1 para 1, recusei. Mantive a segunda paleta e troquei o destaque por laranja.",
+    "kitItem": {
+      "type": "design-guia-marca",
+      "title": "Mini guia de marca"
+    }
+  },
+  {
+    "module": 3,
+    "title": "A minha coleção gráfica",
+    "instructions": "Cria peças gráficas com a identidade do teu módulo 2 (ou com o guia de marca de um dos casos fictícios). Imagens, fontes e ícones só com licença; o produto recortado continua igual ao real. Para cada peça, indica o formato, as dimensões e o destino. Coloca as tuas criações numa pasta partilhada (por exemplo, num serviço de armazenamento na nuvem) em modo de leitura, e cola aqui as ligações: o portal recebe texto e ligações, não ficheiros pesados.",
+    "essential": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "cartaz",
+          "label": "O cartaz",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "A ligação para o cartaz e a sua descrição: formato e dimensões, ordem de leitura (título, imagem, informação, chamada à ação), grelha e margens usadas, cores e fontes do guia."
+        },
+        {
+          "key": "publicacao",
+          "label": "A publicação",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "A ligação para a publicação e o que mudaste em relação ao cartaz para o ecrã do telemóvel (menos texto, outra composição, tamanho das letras)."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 75,
+      "fields": [
+        {
+          "key": "menu_catalogo",
+          "label": "O menu ou catálogo de 1 página",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "A ligação e a descrição: categorias, alinhamento dos preços, número de produtos, como recortaste e integraste os produtos (ferramenta, sombra, verificação dos contornos), sem alterar o produto real."
+        },
+        {
+          "key": "ficheiros",
+          "label": "Os ficheiros exportados",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "A lista dos ficheiros entregues, cada um com o nome, o formato (JPG, PNG, PDF, SVG), as dimensões ou a resolução e o destino (ecrã ou impressão). Explica onde usaste a transparência e como preparaste a sangria e as margens de segurança."
+        },
+        {
+          "key": "cria_textos",
+          "label": "Momento CRIA: os textos curtos",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "O pedido CRIA, os títulos e chamadas à ação propostos pela IA, e os que escolheste depois de os testares na peça, no tamanho real do ecrã."
+        }
+      ]
+    },
+    "checklist": [
+      "As peças respeitam o guia de marca (cores, fontes, logótipo)",
+      "O essencial lê-se em 3 segundos no ecrã do telemóvel",
+      "Os textos ficam dentro das margens de segurança",
+      "Cada ficheiro tem o formato certo para o seu destino",
+      "Os produtos recortados continuam iguais aos reais"
+    ],
+    "reference": "Exemplo da Marisa (coleção gráfica do Sabores do Kwanza, caso fictício)\n\nO cartaz (SaboresKwanza_cartaz_quarta_A4_impressao.pdf, na pasta partilhada):\nFormato A4 vertical, 210 × 297 mm, com 3 mm de sangria e 10 mm de margem de segurança. Ordem de leitura: título «Quarta é dia de prato + sumo» no terço de cima, fotografia do prato do dia (tirada por mim no restaurante, com autorização da Dona Rosa) ao centro, preço «2 500 Kz» (valor fictício) em laranja ao lado do prato, horário e localização por baixo, logótipo e «Reserva pelo WhatsApp» no fundo. Grelha de 2 colunas; tudo alinhado à esquerda. Cores e fontes do guia do restaurante.\n\nA publicação (SaboresKwanza_quarta_1080x1350.png):\nRetirei o horário e a morada (vão na legenda), aumentei o título e o preço e pus o prato a ocupar metade da imagem. Testei no meu telemóvel ao sol: o preço lê-se.\n\nO menu de 1 página (SaboresKwanza_menu_A4.pdf):\n3 categorias (Pratos do dia, Grelhados de fim de semana, Bebidas), nomes à esquerda e preços alinhados à direita na mesma coluna, 14 linhas. 3 fotografias de pratos recortadas com uma ferramenta gratuita de remoção de fundo: corrigi à mão a borda do prato do calulu, que tinha ficado cortada, e acrescentei uma sombra suave. Não mudei a cor nem as porções.\n\nOs ficheiros exportados:\n- SaboresKwanza_cartaz_quarta_A4_impressao.pdf: PDF de impressão, com sangria e marcas de corte, para a gráfica.\n- SaboresKwanza_cartaz_quarta_ecra.jpg: 1240 × 1754 px, para enviar no WhatsApp.\n- SaboresKwanza_quarta_1080x1350.png: publicação vertical.\n- SaboresKwanza_menu_A4.pdf: para imprimir e plastificar.\n- SaboresKwanza_logo_transparente.png: 2000 px de largura, fundo transparente, para colocar sobre fotografias.\nA minha versão gratuita não exporta SVG: expliquei à Dona Rosa que, para uma lona grande, o PDF e o PNG grande são o melhor que posso entregar, e que um ficheiro vetorial pode ser feito mais tarde.\n\nMomento CRIA: pedi 5 títulos de 5 palavras no máximo e 3 chamadas à ação para o cartaz de quarta-feira. Escolhi «Quarta é dia de prato + sumo» (claro e curto). Recusei «O melhor almoço de Luanda»: é uma promessa que ninguém pode provar.",
+    "kitItem": {
+      "type": "design-colecao-grafica",
+      "title": "Coleção gráfica"
+    }
+  },
+  {
+    "module": 4,
+    "title": "A minha série fotográfica",
+    "instructions": "Fotografa produtos ou pratos de um negócio real (com o acordo do dono), do teu próprio negócio ou objetos que representem um caso fictício. Nenhuma pessoa reconhecível sem autorização escrita; nenhum menor sem a autorização escrita dos pais. A edição nunca muda o produto real. Não coloques no portal as autorizações assinadas nem dados pessoais: diz apenas que as tens. Coloca as tuas criações numa pasta partilhada (por exemplo, num serviço de armazenamento na nuvem) em modo de leitura, e cola aqui as ligações: o portal recebe texto e ligações, não ficheiros pesados.",
+    "essential": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "plano_sessao",
+          "label": "O plano da sessão",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "O lugar, a hora, a fonte de luz, o fundo, o rebatedor, os acessórios e a lista dos planos previstos (com o ângulo de cada um)."
+        },
+        {
+          "key": "serie_6",
+          "label": "As 6 fotografias com o mesmo estilo",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "A ligação para a série e, para cada fotografia: o que mostra, o ângulo e porquê. No fim, o que dá unidade à série (luz, fundo, cores, edição)."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 75,
+      "fields": [
+        {
+          "key": "retratos",
+          "label": "Os 2 retratos com autorização",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "A ligação para os 2 retratos, a luz e o fundo usados, como dirigiste a pessoa, e a confirmação de que tens a autorização escrita (sem nomes completos nem contactos)."
+        },
+        {
+          "key": "antes_depois",
+          "label": "O antes/depois da edição",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "A ligação para 2 pares antes/depois e a lista dos ajustes feitos (recorte, luz, cor, retoque seletivo), com a prova de que o produto e as pessoas continuam iguais à realidade."
+        },
+        {
+          "key": "cria_plano",
+          "label": "Momento CRIA: o plano da sessão com a IA",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "O pedido CRIA, o plano proposto pela IA e o que mudaste para o adaptar ao teu espaço, à tua luz e ao teu material."
+        }
+      ]
+    },
+    "checklist": [
+      "Usei uma só fonte de luz, sem flash",
+      "As 6 fotografias parecem da mesma sessão",
+      "Tenho a autorização escrita de cada pessoa reconhecível",
+      "A edição não muda a cor, o tamanho nem a quantidade do produto",
+      "Não pus autorizações assinadas nem dados pessoais no portal"
+    ],
+    "reference": "Exemplo do Edmilson (série fotográfica da Doces da Mana Teresa e retratos do Salão Bela Trança, casos fictícios)\n\nO plano da sessão:\nSala da Mana Teresa, sábado às 9h, janela virada a nascente com uma cortina branca fina. Fundo: cartolina creme curvada entre a mesa e a parede. Rebatedor: folha A3 branca do lado direito. Acessórios: tábua de madeira, guardanapo laranja, uma vela. Planos: bolo inteiro de frente; bolo inteiro a 45 graus; fatia de cima (zenital); pormenor da cobertura; mãos a pôr a vela (com autorização); conjunto de 3 bolos de cima.\n\nAs 6 fotografias (pasta ManaTeresa_serie):\n1. Bolo de chocolate de frente, à altura do bolo, para mostrar as 3 camadas.\n2. O mesmo bolo a 45 graus, como visto por quem se senta à mesa.\n3. Fatia sobre a tábua, de cima, com o guardanapo no canto.\n4. Pormenor da cobertura, muito perto, para mostrar a textura.\n5. Mãos da Mana Teresa a pôr a vela (as mãos, sem rosto; autorização escrita).\n6. Três bolos de cima, alinhados na diagonal.\nUnidade: mesma janela, mesmo fundo creme, mesmo guardanapo laranja, a mesma edição aplicada a todas (um pouco mais quente, contraste +10).\n\nOs 2 retratos (Salão Bela Trança):\nA Dona Esperança e uma trancista, de lado para a janela do salão, com a parede lisa atrás. Pedi-lhes para rodarem um pouco os ombros e mostrei as fotografias à medida. Tenho as duas autorizações escritas, assinadas com o modelo do Creative Kit, guardadas fora do portal.\n\nO antes/depois:\n- Fatia: endireitei, recortei, corrigi a temperatura (a fotografia estava azulada) e apaguei duas migalhas no prato. A cor do bolo continua igual à do bolo real; comparei com o bolo na mesa.\n- Retrato: só luz e recorte. Não alisei a pele nem mudei a forma do rosto.\n\nMomento CRIA: pedi um plano de 8 planos com ângulos e acessórios. A IA propôs um «fundo de mármore» e «flores frescas»: não tenho nenhum dos dois, troquei pela tábua e pelo guardanapo. Propôs também fotografar ao meio-dia «com muita luz»: mudei para as 9h, porque ao meio-dia o sol entra direto na janela.",
+    "kitItem": {
+      "type": "design-serie-fotografica",
+      "title": "Série fotográfica"
+    }
+  },
+  {
+    "module": 5,
+    "title": "O meu vídeo promocional",
+    "instructions": "Realiza um vídeo promocional para um negócio real (com o acordo do dono), para o teu negócio ou para um dos casos fictícios. Música, imagens e efeitos só com licença; autorização escrita de quem aparece; nenhum menor sem autorização dos pais. Coloca o vídeo na pasta partilhada (ou numa plataforma em modo não listado, se o cliente concordar) e cola aqui a ligação. Coloca as tuas criações numa pasta partilhada (por exemplo, num serviço de armazenamento na nuvem) em modo de leitura, e cola aqui as ligações: o portal recebe texto e ligações, não ficheiros pesados.",
+    "essential": {
+      "minutes": 45,
+      "fields": [
+        {
+          "key": "storyboard",
+          "label": "O storyboard",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "O conceito numa frase e os planos, um por linha: número, tipo de plano, duração, ação e texto no ecrã ou voz. Junta a ligação se o desenhaste."
+        },
+        {
+          "key": "video",
+          "label": "O vídeo de 30 a 60 segundos legendado",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "A ligação para o vídeo, a duração, o formato, a música usada e a sua licença, as autorizações obtidas (sem dados pessoais) e o que mudaste em relação ao storyboard na montagem."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 80,
+      "fields": [
+        {
+          "key": "logotipo_animado",
+          "label": "O logótipo animado",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "A ligação e a descrição da animação: pontos-chave usados (início e fim), duração, e onde aparece no vídeo."
+        },
+        {
+          "key": "versao_horizontal",
+          "label": "A versão horizontal",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "A ligação para a versão 16:9 e o que recompuseste (planos refeitos, recortes, posição das legendas e dos títulos), e as definições de exportação (formato, resolução, imagens por segundo, peso)."
+        },
+        {
+          "key": "cria_storyboard",
+          "label": "Momento CRIA: do conceito ao storyboard",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "O pedido CRIA, o storyboard proposto pela IA e o que mudaste para que tudo pudesse ser filmado por ti, no lugar real."
+        }
+      ]
+    },
+    "checklist": [
+      "Escrevi o storyboard antes de filmar",
+      "O vídeo usa pelo menos 4 tipos de planos diferentes",
+      "A imagem está estável e a voz ouve-se bem",
+      "As legendas foram corrigidas linha a linha",
+      "A música tem licença e quem aparece deu autorização escrita"
+    ],
+    "reference": "Exemplo da Suzana (vídeo promocional do Sabores do Kwanza, caso fictício)\n\nO storyboard (conceito: «O prato do dia, da panela à mesa, em 40 segundos»):\n1. Geral, 4 s: a sala do restaurante vazia às 11h. Texto: «Quarta-feira, 11h.»\n2. Detalhe, 4 s: a tampa da panela a abrir, vapor. Sem texto.\n3. Médio, 6 s: o Sr. Bento a mexer a panela. Voz: «Aqui o prato do dia é feito de manhã.»\n4. Zenital, 6 s: as mãos a servir o prato e a pôr o sumo ao lado. Texto: «Prato + sumo.»\n5. Por cima do ombro, 6 s: a Dona Rosa a pousar o prato diante de um cliente (de costas, com autorização). Sem texto.\n6. Grande plano, 6 s: o prato servido. Texto: «Todas as quartas.»\n7. Fim, 8 s: logótipo animado e «Reserva pelo WhatsApp».\n\nO vídeo (SaboresKwanza_quarta_vertical.mp4, pasta partilhada): 42 segundos, 9:16, legendado. Música de fundo da biblioteca do editor, com indicação de uso comercial permitido. Autorizações escritas do Sr. Bento, da Dona Rosa e do cliente que aparece de costas. Na montagem, encurtei o plano 1 para 3 segundos (estava lento) e troquei os planos 4 e 5 de ordem.\n\nO logótipo animado: logótipo numa camada, ponto-chave no início (60 % do tamanho, transparente) e outro 1 segundo depois (tamanho normal, opaco), seguido de 2 segundos parado. Aparece no último plano.\n\nA versão horizontal (SaboresKwanza_quarta_horizontal.mp4): voltei a filmar os planos 1 e 3 na horizontal; os outros foram recortados. Legendas subidas para não ficarem tapadas pelos controlos do leitor. Exportação MP4, 1080p, 30 imagens por segundo, cerca de 18 MB (valor indicativo).\n\nMomento CRIA: pedi um storyboard de 6 planos para 30 a 45 segundos. A IA propôs «um drone a sobrevoar o restaurante» e «clientes a brindar»: não tenho drone e não quis pôr clientes reconhecíveis. Troquei por um plano geral da sala e por um plano por cima do ombro.",
+    "kitItem": {
+      "type": "design-video-promocional",
+      "title": "Vídeo promocional"
+    }
+  },
+  {
+    "module": 6,
+    "title": "A minha coleção de criações IA",
+    "instructions": "Cria visuais com um assistente de IA gratuito para uma marca real (com o acordo do dono), a tua marca ou um caso fictício. Nunca apresentes uma imagem gerada como fotografia real de um produto, nunca geres o rosto ou a voz de uma pessoa real sem a sua autorização escrita, indica «criada com IA» quando a imagem pode enganar, e verifica as condições de uso comercial da ferramenta. O vídeo e a voz com IA não são pedidos. Coloca as tuas criações numa pasta partilhada (por exemplo, num serviço de armazenamento na nuvem) em modo de leitura, e cola aqui as ligações: o portal recebe texto e ligações, não ficheiros pesados.",
+    "essential": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "visuais_3",
+          "label": "Os 3 visuais com os prompts",
+          "type": "textarea",
+          "minLength": 250,
+          "help": "Para cada visual: a ligação, o pedido CRIA completo (Contexto, Resultado, Instruções, Avaliar e Ajustar), os defeitos encontrados e o pedido de correção. Indica para que serve cada visual (fundo, ilustração, cenário)."
+        },
+        {
+          "key": "declaracao",
+          "label": "A declaração de uso",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "A ferramenta usada, a data, o que dizem as condições sobre o uso comercial, onde vai aparecer a menção «criada com IA» e porque nenhum visual pode ser confundido com uma fotografia real do produto."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 70,
+      "fields": [
+        {
+          "key": "composicao",
+          "label": "A composição foto real + cenário gerado",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "As ligações para o antes (foto real do produto, cenário gerado) e o depois (composição). Explica o que foi preservado no produto, como integraste a luz e a sombra, e a menção que acompanha a imagem."
+        },
+        {
+          "key": "coerencia",
+          "label": "A coerência de estilo",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "A descrição fixa que repetiste nos pedidos (estilo, cores, traço, personagem ilustrada) e como verificaste que os visuais parecem da mesma família."
+        }
+      ]
+    },
+    "checklist": [
+      "Cada visual tem o seu pedido CRIA guardado",
+      "Nenhum visual mostra um produto diferente do real",
+      "Nenhum rosto ou voz de pessoa real foi gerado sem a sua autorização escrita",
+      "Indiquei «criada com IA» onde a imagem pode enganar",
+      "Verifiquei as condições de uso comercial da ferramenta"
+    ],
+    "reference": "Exemplo do Dorivaldo (criações IA da Pano e Estilo, caso fictício)\n\nOs 3 visuais (pasta PanoEstilo_IA):\n1. Cenário de fundo para o catálogo. Pedido: «Contexto: loja de roupa com tecidos africanos em Luanda, marca alegre e urbana, paleta terracota #C1502E, mostarda #E3A72F, verde-escuro #1F4D3A. Resultado: fundo horizontal 16:9 para catálogo, sem pessoas, sem roupa e sem texto. Instruções: parede de reboco terracota com a luz suave do fim da tarde vinda da direita, um banco de madeira, uma planta, espaço vazio à esquerda para colocar a fotografia real de uma peça. Avaliar: diz-me o que devo verificar.» Defeito: apareceram letras ilegíveis num cartaz da parede. Correção: «mantém tudo, retira o cartaz da parede».\n2. Ilustração de uma personagem para os estados: uma figura estilizada, traço plano, sem rosto detalhado, com uma camisa de padrão inventado. Defeito: a mão tinha seis dedos. Correção pedida e verificada.\n3. Padrão gráfico para a faixa do topo da página, inspirado nas cores da marca, sem copiar nenhum tecido existente nem o trabalho de um artista.\n\nA declaração de uso: assistente gratuito com geração de imagens, usado em dezembro de 2026. Li as condições: o uso comercial das imagens geradas é permitido na versão que usei, mas as condições podem mudar, por isso guardei a data. Os visuais 1 e 3 são fundos e padrões, não enganam ninguém. A personagem é claramente uma ilustração. A composição (abaixo) leva a menção «Cenário criado com IA, peça real fotografada».\n\nA composição: fotografei a camisa real da Lurdes num cabide, contra uma parede branca, à luz da janela. Recortei-a e coloquei-a sobre o cenário 1. Ajustei a sombra para vir da direita, como a luz do cenário. Não mudei a cor nem o padrão do tecido: comparei a composição com a camisa real, lado a lado. Antes: PanoEstilo_camisa_original.jpg e PanoEstilo_cenario_IA.png. Depois: PanoEstilo_camisa_composicao.png.\n\nA coerência: repeti em todos os pedidos a frase «estilo de ilustração plana, contornos suaves, paleta terracota, mostarda e verde-escuro, luz de fim de tarde». Pus os três visuais lado a lado: as cores e a luz coincidem; a personagem é a única ilustração com traço, por isso só a uso nos estados.",
+    "kitItem": {
+      "type": "design-criacoes-ia",
+      "title": "Coleção de criações IA"
+    }
+  },
+  {
+    "module": 7,
+    "title": "A minha campanha multiformato",
+    "instructions": "Constrói uma campanha para uma marca ou associação real (com o acordo do responsável), para a tua marca ou para um caso fictício. Usa a identidade da marca. Nenhuma criança reconhecível sem a autorização escrita dos pais: prefere ilustrações, objetos ou planos onde ninguém é reconhecível. Nada é publicado sem a aprovação do cliente. Coloca as tuas criações numa pasta partilhada (por exemplo, num serviço de armazenamento na nuvem) em modo de leitura, e cola aqui as ligações: o portal recebe texto e ligações, não ficheiros pesados.",
+    "essential": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "conceito",
+          "label": "Do briefing ao conceito",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "O resumo do briefing (público, objetivo, mensagem), o tema, o conceito numa frase e o slogan. Explica porque este conceito responde ao briefing e pode dar várias peças."
+        },
+        {
+          "key": "pecas_3",
+          "label": "As 3 primeiras peças",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "As ligações para 3 peças e, para cada uma, o formato, o papel na história (situação, problema, mudança, resultado, convite) e o que vem da identidade da marca."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 80,
+      "fields": [
+        {
+          "key": "pecas_5",
+          "label": "As 5 peças em pelo menos 2 formatos",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "As ligações para as 5 peças da história, em pelo menos 2 formatos. Para as declinações: o que ficou igual (conceito, cores, imagem-chave, logótipo) e o que recompuseste."
+        },
+        {
+          "key": "texto_alternativo",
+          "label": "Acessibilidade e textos alternativos",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "O texto alternativo de cada peça (1 ou 2 frases) e o que verificaste: contraste, tamanho mínimo do texto, informação que não depende só da cor, legendas nos vídeos."
+        },
+        {
+          "key": "apresentacao",
+          "label": "A página de apresentação",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "A ligação para a página e o seu texto: objetivo e público, conceito, história em 5 imagens, peças por formato, calendário e o que pedes ao cliente para aprovar."
+        }
+      ]
+    },
+    "checklist": [
+      "O conceito cabe numa frase e responde ao briefing",
+      "As peças contam uma história, não são só bonitas",
+      "As declinações foram recompostas, não esticadas",
+      "Cada peça tem texto alternativo e contraste verificado",
+      "Nenhuma criança é reconhecível sem autorização dos pais"
+    ],
+    "reference": "Exemplo da Telma (campanha da Associação Juventude Ativa, caso fictício)\n\nDo briefing ao conceito:\nBriefing: a Nádia quer recolher material escolar antes do início do ano letivo. Público: famílias e comerciantes de Cacuaco. Objetivo: que as pessoas tragam cadernos e lápis ao ponto de recolha nos sábados de janeiro. Mensagem: um pequeno gesto muda o ano de uma criança.\nTema: material escolar. Conceito: «Cada caderno é um ano inteiro de futuro.» Slogan: «Um caderno, um futuro.»\nPorquê: o conceito transforma um objeto barato num símbolo, e dá muitas imagens (cadernos, mochilas, páginas por escrever) sem mostrar crianças.\n\nAs 5 peças (pasta JuventudeAtiva_campanha):\n1. Situação: mochila vazia sobre uma carteira de escola (fotografia minha, numa sala da associação). Publicação 1080 × 1350.\n2. Problema: lista de material com nada riscado, em ilustração plana. Publicação.\n3. Mudança: mãos de voluntários adultos a encher uma caixa (autorizações escritas). Publicação e estado 9:16.\n4. Resultado: a mesma mochila, cheia. Publicação e cartaz A4 para afixar nas lojas.\n5. Convite: «Deixa o teu caderno no ponto de recolha, sábados de janeiro, das 9h às 12h.» Estado e cartaz A4.\nDeclinações: mantive o slogan, o azul e o amarelo da associação, a mochila como imagem-chave e o logótipo em baixo à direita. No cartaz A4 a mochila passou para o centro e o texto para baixo; no estado o slogan subiu para o terço de cima, longe dos botões.\n\nAcessibilidade e textos alternativos:\n1. «Mochila escolar azul, vazia, sobre uma carteira de sala de aula.»\n2. «Ilustração de uma lista de material escolar: cadernos, lápis, régua, nenhum item riscado.»\n3. «Mãos de adultos a colocar cadernos numa caixa de cartão.»\n4. «A mesma mochila azul, agora cheia de cadernos e lápis. Texto: Um caderno, um futuro.»\n5. «Cartaz amarelo com o texto: Deixa o teu caderno no ponto de recolha, sábados de janeiro, das 9h às 12h.»\nVerifiquei: texto azul-escuro sobre amarelo com cerca de 8 para 1; nenhum texto abaixo de 32 px nas publicações; a data e a hora estão escritas, não indicadas só por cor.\n\nA página de apresentação: uma página A4 com o objetivo, o conceito, as 5 peças em miniatura pela ordem da história, o calendário (uma peça por semana, de dezembro a janeiro) e 3 pedidos de aprovação à Nádia: o slogan, a morada exata do ponto de recolha e as autorizações dos voluntários.",
+    "kitItem": {
+      "type": "design-campanha",
+      "title": "Campanha multiformato"
+    }
+  },
+  {
+    "module": 8,
+    "title": "O meu dossiê comercial",
+    "instructions": "Prepara o teu dossiê comercial de criador iniciante. Os trabalhos feitos com os casos fictícios entram como exercícios de formação; os trabalhos para clientes reais só com a autorização deles. Nada de resultados inventados nem de promessas de rendimento. Calcula o preço com a calculadora de preços do portal e mostra a conta. Coloca as tuas criações numa pasta partilhada (por exemplo, num serviço de armazenamento na nuvem) em modo de leitura, e cola aqui as ligações: o portal recebe texto e ligações, não ficheiros pesados.",
+    "essential": {
+      "minutes": 40,
+      "fields": [
+        {
+          "key": "portefolio",
+          "label": "O portefólio de 6 trabalhos",
+          "type": "textarea",
+          "minLength": 250,
+          "help": "A ligação para o portefólio e, para cada um dos 6 trabalhos: cliente (ou «exercício de formação, caso fictício»), pedido, o que fizeste e porquê, e a ligação para a imagem final. Diz se tens autorização para mostrar cada trabalho real."
+        },
+        {
+          "key": "proposta",
+          "label": "Uma proposta com preço calculado",
+          "type": "textarea",
+          "minLength": 200,
+          "help": "Para um cliente (real ou fictício): o pedido, a lista do que entregas, o prazo, o preço calculado com a fórmula da margem (mostra a conta) e as condições de pagamento."
+        }
+      ]
+    },
+    "complete": {
+      "minutes": 70,
+      "fields": [
+        {
+          "key": "revisoes",
+          "label": "As regras de revisão",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "Quantas rondas de revisão estão incluídas, como o cliente envia as correções, o que é uma mudança de direção e como é orçamentada à parte."
+        },
+        {
+          "key": "resumo_acordo",
+          "label": "O resumo do acordo e os direitos de uso",
+          "type": "textarea",
+          "minLength": 150,
+          "help": "Serviço incluído, prazo, preço e pagamento, revisões, direitos de uso dos ficheiros (onde, durante quanto tempo), licenças de terceiros (fontes, música, imagens, IA) e autorização para mostrar o trabalho no portefólio."
+        },
+        {
+          "key": "lista_entrega",
+          "label": "A lista de entrega",
+          "type": "textarea",
+          "minLength": 120,
+          "help": "Os ficheiros entregues, com o nome, o formato e o uso de cada um, e a organização da pasta partilhada com o cliente."
+        },
+        {
+          "key": "cria_propostas",
+          "label": "Momento CRIA: apresentação e propostas personalizadas",
+          "type": "textarea",
+          "minLength": 100,
+          "help": "O pedido CRIA, a apresentação do portefólio e as 2 propostas personalizadas geradas, e o que corrigiste (informações inventadas, promessas, tom)."
+        }
+      ]
+    },
+    "checklist": [
+      "Os 6 trabalhos estão apresentados como casos",
+      "Os exercícios fictícios estão identificados como tal",
+      "O preço parte do tempo e dos custos reais, com a conta à vista",
+      "O número de revisões e os direitos de uso estão escritos",
+      "Nenhum resultado inventado, nenhuma promessa de rendimento"
+    ],
+    "reference": "Exemplo do Adelino (dossiê comercial, valores fictícios)\n\nO portefólio (Adelino_portefolio.pdf, 8 páginas, na pasta partilhada):\n1. Mini guia de marca da Frio Certo. Exercício de formação, caso fictício. Pedido: identidade sóbria para clientes empresariais. Fiz a paleta, as fontes e o logótipo em 3 versões.\n2. Menu do Sabores do Kwanza. Exercício de formação, caso fictício. Menu A4 com preços alinhados e 3 pratos recortados.\n3. Série de 6 fotografias de bolos. Exercício de formação, caso fictício (Doces da Mana Teresa), com bolos da minha tia, autorização dela.\n4. Convite digital para o aniversário do meu primo. Trabalho real, autorização da família para o mostrar, sem fotografias de crianças.\n5. Cartaz para o torneio de futebol da minha rua. Trabalho real voluntário, autorização do organizador.\n6. Vídeo de 40 segundos da oficina de costura da vizinha. Trabalho real, autorização escrita dela e de quem aparece.\nPara cada trabalho: o pedido, as minhas escolhas, a imagem final e, nos 2 primeiros, o antes/depois.\n\nA proposta (para a costureira, cliente real):\nPedido: identidade simples para a oficina. Entrego: logótipo em 3 versões, paleta e fontes, mini guia de marca de 2 páginas, 2 modelos de publicação. Prazo: 10 dias após a aprovação do briefing.\nPreço (calculadora do portal, valores fictícios): 12 h × 2 500 Kz = 30 000 Kz; custos (dados móveis, transporte) 6 000 Kz; total 36 000 Kz; margem 25 %; preço = 36 000 ÷ (1 − 0,25) = 36 000 ÷ 0,75 = 48 000 Kz.\nPagamento: 50 % na aprovação da proposta, 50 % na entrega.\n\nAs regras de revisão: 2 rondas incluídas. Em cada ronda, a cliente envia todas as correções numa só mensagem. Uma mudança de direção depois da aprovação do briefing (outro nome, outro estilo) é orçamentada à parte, com a mesma fórmula.\n\nO resumo do acordo: serviço, prazo, preço e pagamento como acima. Direitos de uso: a cliente pode usar o logótipo e as peças sem limite de tempo nas redes, na fachada, em impressos e embalagens; não pode revender o logótipo como modelo. As fontes têm licença livre (ligações na pasta). Não usei imagens geradas por IA neste trabalho. Peço autorização para o mostrar no portefólio.\n\nA lista de entrega: 01 Logotipo (PNG transparente, JPG, PDF em cada versão; sem SVG, explicado à cliente), 02 Guia (PDF), 03 Modelos de publicação (PNG 1080 × 1350 e a ligação para o modelo editável), 04 Licencas (lista das fontes). Pasta partilhada só em modo de leitura.\n\nMomento CRIA: dei à IA as notas sobre a costureira e sobre uma barbearia e a minha proposta-tipo. A IA escreveu que a barbearia «já tem 2 000 seguidores» e prometeu «mais clientes em 30 dias». Retirei as duas frases: o número foi inventado e a promessa não é minha para fazer.",
+    "kitItem": {
+      "type": "design-comercial",
+      "title": "Dossiê comercial"
+    }
+  }
+]

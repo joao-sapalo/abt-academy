@@ -1,0 +1,73 @@
+@import './tokens.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html { -webkit-text-size-adjust: 100%; }
+body { @apply bg-papel text-noite antialiased; font-size: 16px; line-height: 1.55; }
+h1, h2, h3 { @apply font-extrabold tracking-tight text-noite; }
+a { @apply underline-offset-2; }
+:focus-visible { outline: 3px solid #1F7A5C; outline-offset: 2px; border-radius: 4px; }
+
+/* Componentes (fora de @layer para não serem removidos: algumas classes são compostas dinamicamente) */
+  .wrap { @apply mx-auto w-full max-w-app px-4 sm:px-6; }
+  /* Bandeau: étiquette en capitales espacées (système de la charte) */
+  .bandeau { @apply inline-flex items-center px-2 py-0.5 text-[11px] font-bold uppercase leading-5 tracking-[0.14em]; }
+  .b-noite { @apply bg-noite text-areia; }
+  .b-malaquite { @apply bg-malaquite text-areia; }
+  .b-areia { @apply bg-areia text-noite; }
+  .b-laranja { @apply bg-laranja text-noite; }
+  .b-filete { @apply border border-filete bg-white text-ardosia; }
+
+  .btn { @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full px-6 text-[15px] font-bold transition active:scale-[.98] disabled:cursor-not-allowed disabled:opacity-50; }
+  /* Botão de ação: laranja com texto bleu nuit (regra da charte) */
+  .btn-primary { @apply btn bg-laranja text-noite hover:brightness-105; }
+  .btn-secondary { @apply btn border-2 border-noite bg-transparent text-noite hover:bg-noite hover:text-areia; }
+  .btn-quiet { @apply btn bg-areia text-noite hover:bg-filete; }
+  .btn-on-dark { @apply btn border-2 border-areia text-areia hover:bg-areia hover:text-noite; }
+  .btn-sm { @apply min-h-[40px] px-4 text-sm; }
+
+  .card { @apply rounded-2xl border border-filete bg-white; }
+  .field { @apply block w-full rounded-xl border border-filete bg-white px-4 py-3 text-base text-noite placeholder:text-bruma focus:border-malaquite focus:outline-none focus:ring-2 focus:ring-malaquite/30; }
+  .label { @apply mb-1.5 block text-sm font-bold text-noite; }
+  .help { @apply mt-1 text-sm text-ardosia; }
+  .error { @apply rounded-xl border border-laranja-texto/30 bg-[#FCEDE5] px-4 py-3 text-sm text-laranja-texto; }
+  .success { @apply rounded-xl border border-malaquite/30 bg-malaquite-50 px-4 py-3 text-sm text-malaquite-900; }
+  .eyebrow { @apply text-xs font-bold uppercase tracking-[0.16em] text-malaquite; }
+  .h1 { @apply text-[2rem] font-extrabold leading-[1.1] sm:text-5xl; }
+  .h2 { @apply text-2xl font-extrabold leading-tight sm:text-3xl; }
+  .h3 { @apply text-lg font-extrabold leading-snug; }
+  .muted { @apply text-ardosia; }
+  .prose-abt p { @apply mb-3; }
+  .prose-abt ul { @apply mb-3 list-disc pl-5; }
+  .prose-abt ol { @apply mb-3 list-decimal pl-5; }
+  .prose-abt h3 { @apply mb-2 mt-5 text-lg font-extrabold; }
+  .prose-abt strong { @apply font-bold; }
+  .prose-abt blockquote { @apply mb-3 border-l-4 border-malaquite bg-malaquite-50 px-4 py-3; }
+
+/* Modo poupança de dados: esconde imagens decorativas */
+.data-saver .decor { display: none !important; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+@media print {
+  header, footer, nav, .no-print { display: none !important; }
+  body { background: white; }
+}
+
+/* Mouvement (charte, chapitre 11) : fondu, tracé, points ; pas de rebond ni de rotation */
+@keyframes abt-trace { to { stroke-dashoffset: 0; } }
+@keyframes abt-dot { to { opacity: 1; } }
+@keyframes abt-fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes abt-pop { 0% { transform: scale(.4); opacity: 0; } 70% { transform: scale(1.05); opacity: 1; } 100% { transform: scale(1); } }
+@keyframes abt-fall { to { transform: translateY(110vh) rotate(var(--r, 180deg)); opacity: .9; } }
+@keyframes abt-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(232, 100, 44, .5); } 50% { box-shadow: 0 0 0 10px rgba(232, 100, 44, 0); } }
+@keyframes abt-shimmer { 0% { background-position: -200px 0; } 100% { background-position: 200px 0; } }
+.fade-in { animation: abt-fade .5s ease-out both; }
+.skeleton { background: linear-gradient(90deg, #F2E6D3 0, #FBF7F0 50%, #F2E6D3 100%); background-size: 400px 100%; animation: abt-shimmer 1.2s infinite linear; border-radius: 12px; }
+@media (prefers-reduced-motion: reduce) { .fade-in, .skeleton { animation: none !important; } svg path, svg circle { animation: none !important; stroke-dashoffset: 0 !important; opacity: 1 !important; } }
+.abt-trace { display: block; width: 100%; height: 100%; }
+.abt-trace .abt-trace-line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: abt-trace 2s .6s ease-out forwards; }
+.abt-trace .abt-trace-start { opacity: 0; animation: abt-dot .4s .1s forwards; }
+.abt-trace .abt-trace-dot { opacity: 0; animation: abt-dot .4s 2.3s forwards; }
+@media (prefers-reduced-motion: reduce) { .abt-trace .abt-trace-line { stroke-dashoffset: 0; animation: none; } .abt-trace circle { opacity: 1 !important; animation: none; } }

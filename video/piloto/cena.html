@@ -1,0 +1,92 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* Piloto M1 · Gancho — 1280×720, 30 s. Animação determinística: window.render(t) desenha o instante t (segundos). */
+*{box-sizing:border-box;margin:0}
+body{width:1280px;height:720px;overflow:hidden;background:#FBF7F0;font-family:Montserrat,Arial,sans-serif;color:#111B2E}
+#intro{position:absolute;inset:0;background:#1F7A5C;z-index:5}
+#intro .tr{position:absolute;inset:0}
+#intro .tr svg{width:100%;height:100%}
+#intro .t{position:absolute;left:80px;bottom:90px;color:#F2E6D3}
+#intro .t b{display:inline-block;background:#F2E6D3;color:#1F7A5C;font-size:16px;letter-spacing:.18em;padding:6px 12px}
+#intro .t h1{font-size:64px;font-weight:800;margin-top:16px;letter-spacing:-.02em}
+#stage{position:absolute;inset:0}
+.left{position:absolute;left:72px;top:70px;width:640px}
+.logo{height:46px}
+.cap{position:absolute;left:72px;right:600px;bottom:120px;font-size:38px;line-height:1.2;font-weight:800;letter-spacing:-.01em}
+.chips{position:absolute;left:72px;top:170px;display:flex;flex-direction:column;gap:14px}
+.chip{display:flex;align-items:center;gap:14px;background:#fff;border:2px solid #E1D9CA;border-radius:18px;padding:12px 18px;font-size:24px;font-weight:700;width:470px}
+.chip i{width:40px;height:40px;border-radius:10px;background:#1F7A5C;display:flex;align-items:center;justify-content:center}.chip svg{width:24px;height:24px;fill:none;stroke:#F2E6D3;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.lena{position:absolute;right:40px;bottom:0;height:640px;transform-origin:50% 100%}
+.lena img{position:absolute;right:0;bottom:0;height:100%;width:auto}
+.panel{position:absolute;right:0;top:0;bottom:0;width:560px;background:#1F7A5C;clip-path:polygon(18% 0,100% 0,100% 100%,0 100%)}
+.panel .tr2{position:absolute;inset:0;opacity:.9}
+.name{position:absolute;right:56px;top:40px;color:#F2E6D3;font-weight:700;font-size:15px;letter-spacing:.16em;text-align:right}
+.sub{position:absolute;left:72px;width:640px;bottom:36px;text-align:left}
+.sub span{display:inline;background:rgba(17,27,46,.9);color:#F2E6D3;font-size:24px;line-height:1.6;font-weight:700;padding:4px 10px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.end{position:absolute;inset:0;z-index:6;background:#1F7A5C;color:#F2E6D3;display:flex;flex-direction:column;justify-content:center;padding-left:80px}
+.end b{align-self:flex-start;background:#F2E6D3;color:#1F7A5C;font-size:16px;letter-spacing:.18em;padding:6px 12px}
+.end h2{font-size:72px;font-weight:800;letter-spacing:-.02em;margin-top:18px}
+.end p{font-size:22px;margin-top:14px;opacity:.85}
+.fict{position:absolute;left:72px;bottom:26px;font-size:13px;color:#3A4250;letter-spacing:.08em}
+</style></head><body>
+<div id="intro"><div class="tr" id="trace"></div><div class="t"><b>IA NO DIA A DIA · MÓDULO 1</b><h1>Descobre o poder da IA</h1></div></div>
+<div id="stage">
+  <div class="panel"><div class="tr2" id="tex"></div></div>
+  <div class="name" id="nm"></div>
+  <div class="left"><img class="logo" src="abt-academy_light.svg"></div>
+  <div class="chips" id="chips"></div>
+  <div class="cap" id="cap"></div>
+  <div class="lena" id="lena"></div>
+  <div class="sub"><span id="sub"></span></div>
+</div>
+<div class="end" id="end"><b>ABT ACADEMY · GRÁTIS</b><h2>Descobre o poder da IA</h2><p>Módulo 1 · IA no Dia a Dia</p></div>
+<script>
+const NAME = 'Gabriela'; // nome da formadora: mudar aqui
+const trace = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1920 1080\" width=\"1920\" height=\"1080\"><rect width=\"1920\" height=\"1080\" fill=\"#1F7A5C\"/><g stroke=\"#F2E6D3\" stroke-width=\"5.76\" opacity=\"0.2\" stroke-linecap=\"round\"><line x1=\"-1248\" y1=\"0\" x2=\"-168\" y2=\"1080\"/><line x1=\"-1056\" y1=\"0\" x2=\"24\" y2=\"1080\"/><line x1=\"-864\" y1=\"0\" x2=\"216\" y2=\"1080\"/><line x1=\"-672\" y1=\"0\" x2=\"408\" y2=\"1080\"/><line x1=\"-480\" y1=\"0\" x2=\"600\" y2=\"1080\"/><line x1=\"-288\" y1=\"0\" x2=\"792\" y2=\"1080\"/><line x1=\"-96\" y1=\"0\" x2=\"984\" y2=\"1080\"/><line x1=\"96\" y1=\"0\" x2=\"1176\" y2=\"1080\"/><line x1=\"288\" y1=\"0\" x2=\"1368\" y2=\"1080\"/><line x1=\"480\" y1=\"0\" x2=\"1560\" y2=\"1080\"/><line x1=\"672\" y1=\"0\" x2=\"1752\" y2=\"1080\"/><line x1=\"864\" y1=\"0\" x2=\"1944\" y2=\"1080\"/><line x1=\"1056\" y1=\"0\" x2=\"2136\" y2=\"1080\"/><line x1=\"1248\" y1=\"0\" x2=\"2328\" y2=\"1080\"/><line x1=\"1440\" y1=\"0\" x2=\"2520\" y2=\"1080\"/><line x1=\"1632\" y1=\"0\" x2=\"2712\" y2=\"1080\"/><line x1=\"1824\" y1=\"0\" x2=\"2904\" y2=\"1080\"/><line x1=\"2016\" y1=\"0\" x2=\"3096\" y2=\"1080\"/><line x1=\"2208\" y1=\"0\" x2=\"3288\" y2=\"1080\"/><line x1=\"2400\" y1=\"0\" x2=\"3480\" y2=\"1080\"/><line x1=\"2592\" y1=\"0\" x2=\"3672\" y2=\"1080\"/><line x1=\"2784\" y1=\"0\" x2=\"3864\" y2=\"1080\"/><line x1=\"2976\" y1=\"0\" x2=\"4056\" y2=\"1080\"/><line x1=\"3168\" y1=\"0\" x2=\"4248\" y2=\"1080\"/><line x1=\"96\" y1=\"0\" x2=\"-984\" y2=\"1080\"/><line x1=\"288\" y1=\"0\" x2=\"-792\" y2=\"1080\"/><line x1=\"480\" y1=\"0\" x2=\"-600\" y2=\"1080\"/><line x1=\"672\" y1=\"0\" x2=\"-408\" y2=\"1080\"/><line x1=\"864\" y1=\"0\" x2=\"-216\" y2=\"1080\"/><line x1=\"1056\" y1=\"0\" x2=\"-24\" y2=\"1080\"/><line x1=\"1248\" y1=\"0\" x2=\"168\" y2=\"1080\"/><line x1=\"1440\" y1=\"0\" x2=\"360\" y2=\"1080\"/><line x1=\"1632\" y1=\"0\" x2=\"552\" y2=\"1080\"/><line x1=\"1824\" y1=\"0\" x2=\"744\" y2=\"1080\"/><line x1=\"2016\" y1=\"0\" x2=\"936\" y2=\"1080\"/><line x1=\"2208\" y1=\"0\" x2=\"1128\" y2=\"1080\"/><line x1=\"2400\" y1=\"0\" x2=\"1320\" y2=\"1080\"/><line x1=\"2592\" y1=\"0\" x2=\"1512\" y2=\"1080\"/><line x1=\"2784\" y1=\"0\" x2=\"1704\" y2=\"1080\"/><line x1=\"2976\" y1=\"0\" x2=\"1896\" y2=\"1080\"/><line x1=\"3168\" y1=\"0\" x2=\"2088\" y2=\"1080\"/></g><g fill=\"#F2E6D3\" opacity=\"0.4\"><circle cx=\"96\" cy=\"96\" r=\"12.48\"/><circle cx=\"96\" cy=\"288\" r=\"12.48\"/><circle cx=\"96\" cy=\"480\" r=\"12.48\"/><circle cx=\"96\" cy=\"672\" r=\"12.48\"/><circle cx=\"96\" cy=\"864\" r=\"12.48\"/><circle cx=\"96\" cy=\"1056\" r=\"12.48\"/><circle cx=\"288\" cy=\"96\" r=\"12.48\"/><circle cx=\"288\" cy=\"288\" r=\"12.48\"/><circle cx=\"288\" cy=\"480\" r=\"12.48\"/><circle cx=\"288\" cy=\"672\" r=\"12.48\"/><circle cx=\"288\" cy=\"864\" r=\"12.48\"/><circle cx=\"288\" cy=\"1056\" r=\"12.48\"/><circle cx=\"480\" cy=\"96\" r=\"12.48\"/><circle cx=\"480\" cy=\"288\" r=\"12.48\"/><circle cx=\"480\" cy=\"480\" r=\"12.48\"/><circle cx=\"480\" cy=\"672\" r=\"12.48\"/><circle cx=\"480\" cy=\"864\" r=\"12.48\"/><circle cx=\"480\" cy=\"1056\" r=\"12.48\"/><circle cx=\"672\" cy=\"96\" r=\"12.48\"/><circle cx=\"672\" cy=\"288\" r=\"12.48\"/><circle cx=\"672\" cy=\"480\" r=\"12.48\"/><circle cx=\"672\" cy=\"672\" r=\"12.48\"/><circle cx=\"672\" cy=\"864\" r=\"12.48\"/><circle cx=\"672\" cy=\"1056\" r=\"12.48\"/><circle cx=\"864\" cy=\"96\" r=\"12.48\"/><circle cx=\"864\" cy=\"288\" r=\"12.48\"/><circle cx=\"864\" cy=\"480\" r=\"12.48\"/><circle cx=\"864\" cy=\"672\" r=\"12.48\"/><circle cx=\"864\" cy=\"864\" r=\"12.48\"/><circle cx=\"864\" cy=\"1056\" r=\"12.48\"/><circle cx=\"1056\" cy=\"96\" r=\"12.48\"/><circle cx=\"1056\" cy=\"288\" r=\"12.48\"/><circle cx=\"1056\" cy=\"480\" r=\"12.48\"/><circle cx=\"1056\" cy=\"672\" r=\"12.48\"/><circle cx=\"1056\" cy=\"864\" r=\"12.48\"/><circle cx=\"1056\" cy=\"1056\" r=\"12.48\"/><circle cx=\"1248\" cy=\"96\" r=\"12.48\"/><circle cx=\"1248\" cy=\"288\" r=\"12.48\"/><circle cx=\"1248\" cy=\"480\" r=\"12.48\"/><circle cx=\"1248\" cy=\"672\" r=\"12.48\"/><circle cx=\"1248\" cy=\"864\" r=\"12.48\"/><circle cx=\"1248\" cy=\"1056\" r=\"12.48\"/><circle cx=\"1440\" cy=\"96\" r=\"12.48\"/><circle cx=\"1440\" cy=\"288\" r=\"12.48\"/><circle cx=\"1440\" cy=\"480\" r=\"12.48\"/><circle cx=\"1440\" cy=\"672\" r=\"12.48\"/><circle cx=\"1440\" cy=\"864\" r=\"12.48\"/><circle cx=\"1440\" cy=\"1056\" r=\"12.48\"/><circle cx=\"1632\" cy=\"96\" r=\"12.48\"/><circle cx=\"1632\" cy=\"288\" r=\"12.48\"/><circle cx=\"1632\" cy=\"480\" r=\"12.48\"/><circle cx=\"1632\" cy=\"672\" r=\"12.48\"/><circle cx=\"1632\" cy=\"864\" r=\"12.48\"/><circle cx=\"1632\" cy=\"1056\" r=\"12.48\"/><circle cx=\"1824\" cy=\"96\" r=\"12.48\"/><circle cx=\"1824\" cy=\"288\" r=\"12.48\"/><circle cx=\"1824\" cy=\"480\" r=\"12.48\"/><circle cx=\"1824\" cy=\"672\" r=\"12.48\"/><circle cx=\"1824\" cy=\"864\" r=\"12.48\"/><circle cx=\"1824\" cy=\"1056\" r=\"12.48\"/><circle cx=\"2016\" cy=\"96\" r=\"12.48\"/><circle cx=\"2016\" cy=\"288\" r=\"12.48\"/><circle cx=\"2016\" cy=\"480\" r=\"12.48\"/><circle cx=\"2016\" cy=\"672\" r=\"12.48\"/><circle cx=\"2016\" cy=\"864\" r=\"12.48\"/><circle cx=\"2016\" cy=\"1056\" r=\"12.48\"/></g><path d=\"M997.3,442.7 Q960.0,480.0 997.3,517.3 L1210.7,730.7 Q1248.0,768.0 1285.3,730.7 L1498.7,517.3 Q1536.0,480.0 1498.7,442.7 L1477.3,421.3 Q1440.0,384.0 1402.7,421.3 L1093.3,730.7 Q1056.0,768.0 1018.7,730.7 L997.3,709.3 Q960.0,672.0 997.3,634.7 L1210.7,421.3 Q1248.0,384.0 1285.3,421.3 L1498.7,634.7 Q1536.0,672.0 1498.7,709.3 L1477.3,730.7 Q1440.0,768.0 1402.7,730.7 L1093.3,421.3 Q1056.0,384.0 1018.7,421.3 Z\" fill=\"none\" stroke=\"#F2E6D3\" stroke-width=\"28.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"1056\" cy=\"480\" r=\"26.9\" fill=\"#F2E6D3\"/><circle cx=\"1248\" cy=\"480\" r=\"26.9\" fill=\"#F2E6D3\"/><circle cx=\"1440\" cy=\"480\" r=\"26.9\" fill=\"#F2E6D3\"/><circle cx=\"1056\" cy=\"672\" r=\"26.9\" fill=\"#E8642C\"/><circle cx=\"1248\" cy=\"672\" r=\"26.9\" fill=\"#F2E6D3\"/><circle cx=\"1440\" cy=\"672\" r=\"26.9\" fill=\"#F2E6D3\"/></svg>";
+document.getElementById('trace').innerHTML = trace.replace('<svg ','<svg preserveAspectRatio="xMidYMid slice" ').replace(/ width="1920" height="1080"/,' width="100%" height="100%"');
+document.getElementById('tex').innerHTML = trace.replace('<svg ','<svg preserveAspectRatio="xMidYMid slice" ').replace(/ width="1920" height="1080"/,' width="100%" height="100%"').replace(/<path d="M997[\s\S]*$/,'</svg>');
+const P = document.querySelector('#trace path:last-of-type'); const L = P.getTotalLength(); P.style.strokeDasharray = L;
+const dots = [...document.querySelectorAll('#trace circle[r="26.9"]')];
+// Guião (gancho do módulo 1), ~2,4 palavras/s
+const LINES = [
+  [3.0, 9.6, 'Sabias que, com o teu telemóvel e uma ferramenta gratuita,', 'explica'],
+  [9.6, 15.6, 'podes criar um plano de negócio, preparar uma entrevista de emprego, aprender inglês ou organizar as contas de um negócio?', 'aponta'],
+  [15.6, 19.6, 'Não precisas de computador. Não precisas de saber programar.', 'telemovel'],
+  [19.6, 24.0, `Eu sou a ${NAME}, bem-vindo à ABT Academy.`, 'sorriso'],
+  [24.0, 27.0, 'Hoje vou mostrar-te como começar.', 'polegar'],
+];
+const CHIPS = [[10.2,'Plano de negócio','M4 19 10 12l4 4 6-8M15 8h5v5'],[11.4,'Entrevista de emprego','M4 8h16v11H4zM9 8V5h6v3'],[12.6,'Aprender inglês','M4 6h9M8 4v2M6 6c0 4 3 7 6 8M11 6c-1 4-4 7-7 8M13 20l4-9 4 9M14.5 17h5'],[13.8,'Contas do negócio','M5 4h14v16H5zM8 8h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2']];
+document.getElementById('nm').textContent = NAME.toUpperCase() + ' · FORMADORA VIRTUAL';
+const ease = (x) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
+window.render = (t) => {
+  // 0–3 s: treillis, ponto laranja, linha que se traça (charte, cap. 11)
+  const intro = document.getElementById('intro');
+  intro.style.opacity = t < 2.6 ? 1 : Math.max(0, 1 - (t - 2.6) / 0.4);
+  document.querySelector('#trace g').style.opacity = Math.min(1, t / 0.6);
+  P.style.strokeDashoffset = L * (1 - ease((t - 0.6) / 2.0));
+  dots.forEach((d) => { d.style.opacity = d.getAttribute('fill') === '#E8642C' ? Math.min(1, t / 0.4) : Math.min(1, Math.max(0, (t - 2.3) / 0.3)); });
+  // fala
+  const cur = LINES.find(([a, b]) => t >= a && t < b) || (t >= 27 ? LINES[LINES.length - 1] : null);
+  document.getElementById('sub').textContent = cur ? cur[2] : '';
+  document.getElementById('sub').parentElement.style.opacity = cur && t < 27 ? 1 : 0;
+  document.getElementById('cap').textContent = '';
+  const pose = cur ? cur[3] : 'busto';
+  const lena = document.getElementById('lena');
+  if (lena.dataset.p !== pose) { lena.innerHTML = `<img src="formadora-${pose}.webp">`; lena.dataset.p = pose; lena.style.height = ({busto:'560px',explica:'520px',sorriso:'520px',polegar:'520px',aponta:'660px',telemovel:'660px'})[pose]; }
+  // respiração + "fala" (pequeno movimento enquanto fala)
+  const talking = cur && t < 27;
+  const bob = talking ? Math.sin(t * 9) * 0.006 + Math.sin(t * 2.1) * 0.004 : Math.sin(t * 1.6) * 0.004;
+  const enter = ease((t - 3) / 0.6);
+  lena.style.transform = `translateX(${(1 - enter) * 120}px) scale(${1 + bob}) rotate(${talking ? Math.sin(t * 3.3) * 0.6 : 0}deg)`;
+  lena.style.opacity = enter;
+  // pastilhas
+  document.getElementById('chips').innerHTML = CHIPS.filter(([s]) => t >= s && t < 19.6).map(([s, txt, ic]) => {
+    const k = ease((t - s) / 0.4);
+    return `<div class="chip" style="opacity:${k};transform:translateX(${(1 - k) * -30}px)"><i><svg viewBox="0 0 24 24"><path d="${ic}"/></svg></i>${txt}</div>`;
+  }).join('');
+  // fim 27–30 s
+  const end = document.getElementById('end');
+  end.style.opacity = Math.max(0, Math.min(1, (t - 27) / 0.5));
+};
+</script></body></html>

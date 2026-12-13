@@ -1,0 +1,423 @@
+{
+  "slug": "a-minha-primeira-marca",
+  "title": "A Minha Primeira Marca",
+  "descricao": "A imagem completa de uma pequena marca, do briefing à entrega: direção artística, mini guia de marca, 6 peças gráficas, 6 fotografias, 1 vídeo, 2 visuais com IA e um dossiê de agência criativa que podes mostrar a um cliente real. Corrigido por um formador, sobre 100 pontos.",
+  "principio": "Avalia-se o olhar, o método e a coerência, nunca a qualidade do telemóvel nem o número de seguidores. Nenhum jovem é penalizado por não ter cliente nem orçamento: a orientação E pode ter nota máxima.",
+  "regras": [
+    "Nenhuma imagem, música, fonte ou ícone sem licença de uso; a origem de cada elemento de terceiros é indicada.",
+    "Nunca copiar o nome, o logótipo ou o estilo reconhecível de outra marca.",
+    "Autorização escrita de quem aparece; nunca menores sem a autorização escrita dos pais. As autorizações ficam guardadas fora do portal.",
+    "A edição e a IA nunca mostram um produto diferente do real.",
+    "Nunca gerar o rosto ou a voz de uma pessoa real sem a sua autorização escrita (e nunca de menores); indicar «criada com IA» quando a imagem pode enganar; verificar as condições de uso comercial da ferramenta.",
+    "Na entrega, dizer ao cliente o que pode fazer com os ficheiros.",
+    "Nada é publicado em nome de um cliente sem a sua aprovação.",
+    "Uma violação grave dos direitos de imagem, do consentimento ou da propriedade intelectual leva à devolução do projeto para correção antes de qualquer certificado, seja qual for a nota.",
+    "O projeto entrega-se em texto, com ligações para os ficheiros numa pasta partilhada em modo de leitura: pode ser feito só com o telemóvel."
+  ],
+  "etapas": [
+    {
+      "ordem": 1,
+      "titulo": "Escolher a marca e fazer o briefing",
+      "descricao": "Escolhe a tua orientação (A a E). Para um negócio ou uma associação real, obtém o acordo escrito do responsável antes de começar. Preenche o briefing criativo.",
+      "modulos": [
+        1,
+        8
+      ]
+    },
+    {
+      "ordem": 2,
+      "titulo": "Construir o moodboard e justificar a direção artística",
+      "descricao": "Moodboard de 9 referências com a origem de cada uma, e a justificação das escolhas com o briefing e as 5 regras.",
+      "modulos": [
+        1
+      ]
+    },
+    {
+      "ordem": 3,
+      "titulo": "Criar o mini guia de marca",
+      "descricao": "Posicionamento, personalidade, paleta com códigos e contrastes verificados, duas fontes de licença livre, logótipo em 3 versões e regras de uso.",
+      "modulos": [
+        2
+      ]
+    },
+    {
+      "ordem": 4,
+      "titulo": "Produzir 6 peças gráficas em pelo menos 2 formatos",
+      "descricao": "Cartaz, publicações, menu ou catálogo, convite: peças compostas com grelha e margens, exportadas nos formatos certos para ecrã e impressão.",
+      "modulos": [
+        3,
+        7
+      ]
+    },
+    {
+      "ordem": 5,
+      "titulo": "Fotografar uma série de 6 imagens",
+      "descricao": "Estúdio improvisado, luz natural, o mesmo estilo nas 6 fotografias, edição sóbria e autorizações escritas de quem aparece.",
+      "modulos": [
+        4
+      ]
+    },
+    {
+      "ordem": 6,
+      "titulo": "Realizar 1 vídeo de 30 a 60 segundos",
+      "descricao": "Storyboard, filmagem, montagem, cor, som, legendas corrigidas, logótipo animado se possível, música com licença.",
+      "modulos": [
+        5
+      ]
+    },
+    {
+      "ordem": 7,
+      "titulo": "Criar 2 visuais com IA, com os prompts e a declaração",
+      "descricao": "Pedidos CRIA — Criação Visual, defeitos encontrados e corrigidos, declaração de uso e menção «criada com IA» quando necessário.",
+      "modulos": [
+        6
+      ]
+    },
+    {
+      "ordem": 8,
+      "titulo": "Apresentar o dossiê",
+      "descricao": "Dossiê de agência criativa: as peças organizadas como uma campanha coerente, o antes/depois quando faz sentido, a lista dos ficheiros entregues e o orçamento calculado com a calculadora de preços do portal.",
+      "modulos": [
+        7,
+        8
+      ]
+    }
+  ],
+  "orientacoes": [
+    {
+      "letra": "A",
+      "titulo": "Negócio real",
+      "paraQuem": "Negócio da família ou do bairro",
+      "atencao": "Acordo escrito do dono; autorização escrita de quem aparece; nada é publicado sem a aprovação do dono."
+    },
+    {
+      "letra": "B",
+      "titulo": "Associação",
+      "paraQuem": "Igreja, escola, clube, ONG",
+      "atencao": "Nenhuma imagem de menores sem a autorização escrita dos pais; prefere ilustrações, objetos ou planos onde ninguém é reconhecível."
+    },
+    {
+      "letra": "C",
+      "titulo": "O meu negócio",
+      "paraQuem": "Quem já vende alguma coisa",
+      "atencao": null
+    },
+    {
+      "letra": "D",
+      "titulo": "A minha marca pessoal",
+      "paraQuem": "Quem quer mostrar o seu trabalho",
+      "atencao": "Só conteúdos próprios: nenhuma criação de outra pessoa apresentada como tua."
+    },
+    {
+      "letra": "E",
+      "titulo": "Caso fictício",
+      "paraQuem": "Quem não tem cliente",
+      "atencao": "Um dos 7 negócios do portal; nada é publicado. Os produtos fotografados representam o negócio e são apresentados como exercício.",
+      "casos": [
+        "doces-da-mana-teresa",
+        "salao-bela-tranca",
+        "sabores-do-kwanza",
+        "frio-certo",
+        "pano-e-estilo",
+        "associacao-juventude-ativa",
+        "kiala-fotografia"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "key": "orientacao",
+      "label": "0. A minha orientação e a minha marca",
+      "help": "A orientação escolhida (A a E), a marca em 3 linhas e, para um negócio ou uma associação real, como obtiveste o acordo escrito do responsável (sem dados pessoais).",
+      "min": 80
+    },
+    {
+      "key": "direcao",
+      "label": "1. Briefing e direção artística",
+      "help": "O briefing criativo, a ligação para o moodboard de 9 referências com a origem de cada uma, e a justificação da direção escolhida.",
+      "min": 250
+    },
+    {
+      "key": "identidade",
+      "label": "2. O mini guia de marca",
+      "help": "Posicionamento, personalidade, paleta com códigos e contrastes verificados, duas fontes com a licença, logótipo em 3 versões (ligações) e regras de uso.",
+      "min": 250
+    },
+    {
+      "key": "design",
+      "label": "3. As 6 peças gráficas",
+      "help": "Para cada peça: a ligação, o formato e as dimensões, o destino e as escolhas de composição. Pelo menos 2 formatos diferentes. Indica como preparaste as peças para impressão.",
+      "min": 250
+    },
+    {
+      "key": "fotografia",
+      "label": "4. A série de 6 fotografias",
+      "help": "O plano da sessão, as ligações para as 6 fotografias, o que dá unidade à série, o antes/depois da edição e a confirmação das autorizações (sem nomes completos nem contactos).",
+      "min": 200
+    },
+    {
+      "key": "video",
+      "label": "5. O vídeo de 30 a 60 segundos",
+      "help": "O storyboard, a ligação para o vídeo, a duração e o formato, a música e a sua licença, as autorizações e o que mudaste na montagem.",
+      "min": 200
+    },
+    {
+      "key": "ia",
+      "label": "6. Os 2 visuais com IA",
+      "help": "As ligações, os pedidos CRIA completos, os defeitos encontrados e corrigidos, e a declaração de uso (ferramenta, data, condições de uso comercial, menção «criada com IA»).",
+      "min": 200
+    },
+    {
+      "key": "campanha",
+      "label": "7. A coerência do conjunto",
+      "help": "O conceito que liga as peças, a fotografia, o vídeo e os visuais IA; o que se repete (cores, fontes, imagem-chave) e os textos alternativos das peças principais.",
+      "min": 150
+    },
+    {
+      "key": "negocio",
+      "label": "8. Portefólio, orçamento e entrega",
+      "help": "A página de apresentação do dossiê, o orçamento calculado com a calculadora de preços do portal (mostra a conta, valores fictícios se for o caso), as regras de revisão e os direitos de uso explicados ao cliente.",
+      "min": 200
+    },
+    {
+      "key": "ficheiros",
+      "label": "9. Lista das ligações para os ficheiros",
+      "help": "Uma linha por ficheiro entregue: nome, formato, para que serve e ligação para a pasta partilhada (em modo de leitura). Verifica que cada ligação abre sem pedir palavra-passe.",
+      "min": 100
+    },
+    {
+      "key": "etica",
+      "label": "10. Direitos, ética e acessibilidade",
+      "help": "A origem e a licença das fontes, músicas e imagens de terceiros; as autorizações obtidas; o que fizeste para que a edição e a IA não mudassem o produto real; o contraste, os textos alternativos e as legendas.",
+      "min": 150
+    },
+    {
+      "key": "apresentacao",
+      "label": "11. A apresentação (2 minutos)",
+      "help": "Texto, ou ligação para um áudio ou vídeo curto em que apresentas a marca como a um cliente. Escolhe segundo os teus dados móveis.",
+      "min": 100
+    }
+  ],
+  "rubric": [
+    {
+      "key": "direcao",
+      "max": 10,
+      "label": "Briefing e direção artística",
+      "check": "Briefing completo, moodboard de 9 referências com origem, direção justificada com o briefing e as 5 regras",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–4",
+          "descricao": "Sem briefing ou moodboard sem coerência nem origem das referências; escolhas não justificadas."
+        },
+        "suficiente": {
+          "pontos": "5–6",
+          "descricao": "Briefing e moodboard presentes, mas justificação vaga («gosto») ou referências sem origem."
+        },
+        "bom": {
+          "pontos": "7–8",
+          "descricao": "Briefing completo, moodboard coerente com a origem de cada referência, escolhas ligadas ao público e ao objetivo."
+        },
+        "excelente": {
+          "pontos": "9–10",
+          "descricao": "Direção artística clara e original, justificada com o briefing e as 5 regras, com referências afastadas por boas razões."
+        }
+      }
+    },
+    {
+      "key": "identidade",
+      "max": 15,
+      "label": "Identidade visual",
+      "check": "Posicionamento, personalidade, paleta com contrastes verificados, duas fontes livres, logótipo original em 3 versões, guia utilizável",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–6",
+          "descricao": "Identidade incoerente ou copiada; cores sem códigos; fontes sem licença."
+        },
+        "suficiente": {
+          "pontos": "7–9",
+          "descricao": "Paleta e fontes definidas, mas contrastes não verificados ou logótipo pouco legível em pequeno."
+        },
+        "bom": {
+          "pontos": "10–12",
+          "descricao": "Identidade coerente com a personalidade, contrastes verificados, logótipo original em 3 versões, guia claro."
+        },
+        "excelente": {
+          "pontos": "13–15",
+          "descricao": "Identidade simples, memorável e profissional; guia que outra pessoa consegue seguir sem ajuda, com regras e exemplos de uso."
+        }
+      }
+    },
+    {
+      "key": "design",
+      "max": 15,
+      "label": "Design gráfico e composição",
+      "check": "6 peças em pelo menos 2 formatos, grelha e margens, hierarquia clara, legíveis no telemóvel, ficheiros certos para cada destino",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–6",
+          "descricao": "Menos de 6 peças ou peças desorganizadas, ilegíveis ou fora da identidade; formatos errados."
+        },
+        "suficiente": {
+          "pontos": "7–9",
+          "descricao": "6 peças corretas, mas hierarquia ou margens irregulares; exportação incompleta."
+        },
+        "bom": {
+          "pontos": "10–12",
+          "descricao": "Peças bem compostas, legíveis, fiéis ao guia, em pelo menos 2 formatos, exportadas no formato certo."
+        },
+        "excelente": {
+          "pontos": "13–15",
+          "descricao": "Peças profissionais, prontas a publicar ou a imprimir, com sangria e margens corretas e declinações bem recompostas."
+        }
+      }
+    },
+    {
+      "key": "fotografia",
+      "max": 15,
+      "label": "Fotografia e edição",
+      "check": "6 fotografias com o mesmo estilo, luz e foco controlados, ângulos adequados, edição sóbria e fiel ao real",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–6",
+          "descricao": "Menos de 6 fotografias ou fotografias escuras, desfocadas, sem unidade; edição que muda o produto."
+        },
+        "suficiente": {
+          "pontos": "7–9",
+          "descricao": "6 fotografias aceitáveis, mas estilo irregular ou balanço de brancos por corrigir."
+        },
+        "bom": {
+          "pontos": "10–12",
+          "descricao": "Série coerente, luz natural bem usada, ângulos adequados, edição sóbria com antes/depois."
+        },
+        "excelente": {
+          "pontos": "13–15",
+          "descricao": "Série de qualidade profissional, valoriza o produto sem o mudar, direção de pessoas respeitosa e autorizada."
+        }
+      }
+    },
+    {
+      "key": "video",
+      "max": 15,
+      "label": "Vídeo e montagem",
+      "check": "Storyboard, 30 a 60 s, planos variados, imagem estável, som limpo, legendas corrigidas, música com licença",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–6",
+          "descricao": "Sem vídeo ou vídeo sem storyboard, instável, inaudível ou com música sem licença."
+        },
+        "suficiente": {
+          "pontos": "7–9",
+          "descricao": "Vídeo com storyboard, mas ritmo lento, planos pouco variados ou legendas com erros."
+        },
+        "bom": {
+          "pontos": "10–12",
+          "descricao": "Vídeo bem montado, planos variados, som limpo, legendas corrigidas, direitos respeitados."
+        },
+        "excelente": {
+          "pontos": "13–15",
+          "descricao": "Vídeo que prende desde o início, com ritmo, cor uniforme, motion simples bem usado e exportação adequada ao destino."
+        }
+      }
+    },
+    {
+      "key": "ia",
+      "max": 10,
+      "label": "Criação com IA",
+      "check": "2 visuais com pedidos CRIA, defeitos corrigidos, declaração de uso, nenhum produto falso nem rosto ou voz real gerado sem autorização escrita",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–4",
+          "descricao": "Visuais sem prompts ou que mostram um produto diferente do real; nenhuma declaração."
+        },
+        "suficiente": {
+          "pontos": "5–6",
+          "descricao": "2 visuais com prompts, mas avaliação dos defeitos superficial ou declaração incompleta."
+        },
+        "bom": {
+          "pontos": "7–8",
+          "descricao": "Pedidos CRIA completos, defeitos corrigidos, declaração de uso clara, menção «criada com IA» onde necessário."
+        },
+        "excelente": {
+          "pontos": "9–10",
+          "descricao": "Uso da IA crítico e criativo, integrado na identidade, com composições honestas e condições de uso comercial verificadas."
+        }
+      }
+    },
+    {
+      "key": "campanha",
+      "max": 10,
+      "label": "Coerência da campanha",
+      "check": "Um conceito liga todas as peças, a fotografia, o vídeo e os visuais IA; a identidade é respeitada em todos os formatos",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–4",
+          "descricao": "Peças sem ligação entre si; cada uma tem o seu estilo."
+        },
+        "suficiente": {
+          "pontos": "5–6",
+          "descricao": "Identidade globalmente respeitada, mas sem conceito que ligue o conjunto."
+        },
+        "bom": {
+          "pontos": "7–8",
+          "descricao": "Conceito claro, peças coerentes entre si e com o guia de marca em todos os formatos."
+        },
+        "excelente": {
+          "pontos": "9–10",
+          "descricao": "Conjunto que conta uma história forte e reconhecível, digno de ser apresentado a um cliente real."
+        }
+      }
+    },
+    {
+      "key": "negocio",
+      "max": 5,
+      "label": "Portefólio, orçamento e entrega",
+      "check": "Dossiê apresentável, orçamento calculado com a fórmula da margem, revisões e direitos de uso escritos, lista de ficheiros completa",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–1",
+          "descricao": "Sem orçamento ou preço sem cálculo; lista de ficheiros ausente."
+        },
+        "suficiente": {
+          "pontos": "2–3",
+          "descricao": "Orçamento calculado e lista presente, mas direitos de uso ou revisões em falta."
+        },
+        "bom": {
+          "pontos": "4",
+          "descricao": "Dossiê claro, orçamento com a conta à vista, revisões e direitos de uso escritos, ficheiros organizados."
+        },
+        "excelente": {
+          "pontos": "5",
+          "descricao": "Dossiê profissional, pronto a enviar, com entrega organizada e direitos explicados com simplicidade."
+        }
+      }
+    },
+    {
+      "key": "etica",
+      "max": 5,
+      "label": "Direitos, ética e acessibilidade",
+      "check": "Licenças indicadas, autorizações escritas, produto real respeitado, contraste, textos alternativos e legendas",
+      "descritores": {
+        "insuficiente": {
+          "pontos": "0–1",
+          "descricao": "Elementos sem licença, pessoas sem autorização ou produto alterado; sem cuidados de acessibilidade."
+        },
+        "suficiente": {
+          "pontos": "2–3",
+          "descricao": "Regras respeitadas, mas licenças ou acessibilidade pouco documentadas."
+        },
+        "bom": {
+          "pontos": "4",
+          "descricao": "Licenças e autorizações documentadas, contraste verificado, textos alternativos e legendas presentes."
+        },
+        "excelente": {
+          "pontos": "5",
+          "descricao": "Direitos, ética e acessibilidade exemplares e explicados ao cliente."
+        }
+      }
+    }
+  ],
+  "certificacao": {
+    "competencia": "Projeto final com 70/100 ou mais, sem violação grave dos direitos de imagem, do consentimento ou da propriedade intelectual (e as restantes condições do certificado de Competência)",
+    "excelencia": "Projeto final com 90/100 ou mais e seleção por um júri"
+  }
+}
