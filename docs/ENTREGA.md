@@ -35,7 +35,7 @@ Para: João (desenvolvimento) · De: equipa ABT Academy · Estado: V1 pronta a p
 ## 3. O que falta (fora do código ou a decidir)
 
 - [ ] Alojamento, domínio, HTTPS, `APP_URL`, `APP_SECRET`, cópias de segurança diárias.
-- [ ] Número do WhatsApp da ABT Academy (`SUPPORT_WHATSAPP`) e pessoa que atende os pedidos de ajuda.
+- [ ] Pessoa que atende os pedidos de ajuda no WhatsApp da ABT Academy (+244 950 927 501, `SUPPORT_WHATSAPP`).
 - [ ] Vídeos (guiões prontos em `producao-video/`).
 - [ ] Validação jurídica (privacidade, termos, localização dos dados, menores) e preenchimento dos campos «[a definir]» em `src/app/privacidade` e `src/app/termos`.
 - [ ] Releitura dos textos portugueses por um locutor angolano; decisão sobre a ortografia (acordo de 1990 ou norma anterior).

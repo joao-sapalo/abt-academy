@@ -153,7 +153,7 @@ Para confirmar que não há diferenças: `npx prisma migrate diff --from-url "$D
 
 - [ ] Vídeos: gravar, montar, exportar em 240p/360p, carregar no painel.
 - [ ] Domínio, alojamento, HTTPS, `APP_URL`, `APP_SECRET`, cópias de segurança.
-- [ ] Número do WhatsApp da ABT Academy em `SUPPORT_WHATSAPP` e pessoa da equipa que atende os pedidos de ajuda.
+- [ ] Pessoa da equipa que atende os pedidos de ajuda no WhatsApp da ABT Academy (+244 950 927 501, `SUPPORT_WHATSAPP`).
 - [ ] Contas de demonstração apagadas; contas reais de administração e formadores criadas.
 - [ ] Textos portugueses relidos por um locutor angolano (rótulos, conteúdos, perguntas).
 - [ ] Validação jurídica: política de privacidade e termos (campos «[a definir]»), localização dos dados, eventual declaração à autoridade de proteção de dados, dispositivo para menores antes de `MINORS_ENABLED=true`.
