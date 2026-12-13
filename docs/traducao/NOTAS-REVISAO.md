@@ -36,7 +36,7 @@ Se se acrescentar ou retirar uma pergunta, um exercício ou um elemento de lista
 ### Números
 
 - Em francês, os números seguem a notação portuguesa: `2 500 Kz`, `0,75`, `25 %`.
-- Em inglês, a notação não ficou uniforme. A maior parte dos ficheiros usa a convenção inglesa (`2,500 Kz`, `0.75`, `25%`). Alguns mantêm o espaço dos milhares (`5 000`), sobretudo em `redes/questions.json` e `design/questions.json`. É preciso escolher uma das duas e uniformizar.
+- Em inglês, os números seguem a convenção inglesa: `2,500 Kz`, `0.75`, `25%`. Os números de telefone angolanos mantêm os espaços (`923 456 789`).
 
 ### Nomes e contexto angolano
 
