@@ -112,7 +112,7 @@ Para uma eventual parceria de dados gratuitos com um operador, servir os vídeos
 1. Base PostgreSQL gerida ou no mesmo servidor; um servidor Node (2 vCPU / 4 GB chega para começar), ou a imagem Docker fornecida.
 2. Variáveis: ver `.env.example` (`APP_URL` = endereço público, usado nos QR codes; `APP_SECRET` longo e aleatório).
 3. `npx prisma migrate deploy` (a imagem Docker fá-lo em cada arranque) e `npm run db:seed` (uma vez), HTTPS obrigatório.
-4. Definir quem, na equipa, atende os pedidos de ajuda de quem perdeu a palavra-passe e o código de recuperação (Administração → Utilizadores → «Repor palavra-passe»), e o canal desse pedido (ex.: WhatsApp da ABT Academy), a indicar na FAQ.
+4. WhatsApp da ABT Academy: definir `SUPPORT_WHATSAPP` (botão na página de recuperação e na FAQ) e quem, na equipa, atende os pedidos de quem perdeu a palavra-passe e o código de recuperação (Administração → Utilizadores → «Repor palavra-passe», depois de confirmar a identidade).
 5. Cópias de segurança diárias da base e da pasta de uploads.
 
 ## Conta e recuperação (sem SMS)
@@ -121,7 +121,7 @@ Para uma eventual parceria de dados gratuitos com um operador, servir os vídeos
 - **Código de recuperação:** gerado na inscrição (formato `XXXX-XXXX-XXXX`), mostrado **uma única vez** em `/codigo-recuperacao`; o jovem confirma que o guardou. Só o HMAC fica na base (`User.recoveryHash`).
 - **Esqueci a palavra-passe** (`/recuperar`): contacto + código de recuperação + nova palavra-passe. Em caso de sucesso, as sessões antigas são fechadas, o jovem entra e recebe logo um **código novo** (o usado deixa de valer).
 - **Perfil:** «Gerar novo código» (pede a palavra-passe atual). As contas criadas antes desta mudança, incluindo as de demonstração, não têm código: geram-no aqui.
-- **Sem código nem palavra-passe:** a administração usa «Repor palavra-passe» em Administração → Utilizadores, depois de confirmar a identidade da pessoa; é gerada uma palavra-passe temporária (registo de auditoria).
+- **Sem código nem palavra-passe:** o jovem fala com a ABT Academy pelo WhatsApp (`SUPPORT_WHATSAPP`, botão em `/recuperar` e na FAQ); a administração usa «Repor palavra-passe» em Administração → Utilizadores, depois de confirmar a identidade da pessoa; é gerada uma palavra-passe temporária (registo de auditoria).
 - **Autorização parental:** o portal não envia mensagens; mostra ao jovem o link de autorização para partilhar com o representante (WhatsApp, SMS do próprio telemóvel ou copiar).
 - Se um dia houver prestador de SMS ou de e-mail, `src/lib/notify.ts` já tem o envio; a verificação do contacto pode voltar a ser acrescentada.
 
@@ -153,7 +153,7 @@ Para confirmar que não há diferenças: `npx prisma migrate diff --from-url "$D
 
 - [ ] Vídeos: gravar, montar, exportar em 240p/360p, carregar no painel.
 - [ ] Domínio, alojamento, HTTPS, `APP_URL`, `APP_SECRET`, cópias de segurança.
-- [ ] Canal de ajuda para quem perde a palavra-passe e o código de recuperação (ver «Pôr em linha», ponto 4).
+- [ ] Número do WhatsApp da ABT Academy em `SUPPORT_WHATSAPP` e pessoa da equipa que atende os pedidos de ajuda.
 - [ ] Contas de demonstração apagadas; contas reais de administração e formadores criadas.
 - [ ] Textos portugueses relidos por um locutor angolano (rótulos, conteúdos, perguntas).
 - [ ] Validação jurídica: política de privacidade e termos (campos «[a definir]»), localização dos dados, eventual declaração à autoridade de proteção de dados, dispositivo para menores antes de `MINORS_ENABLED=true`.

@@ -28,14 +28,14 @@ Para: João (desenvolvimento) · De: equipa ABT Academy · Estado: V1 pronta a p
 2. `npm install`, `.env` a partir de `.env.example`, `npx prisma migrate deploy`, `npm run db:seed`, `npm run dev`.
 3. Entrar com as contas de demonstração (README) e percorrer: jovem → formador → administração.
 4. Escolher o alojamento e o domínio; pôr em linha com HTTPS (`Dockerfile` e `docker-compose.yml` incluídos).
-5. Definir o canal de ajuda para quem perde a palavra-passe e o código de recuperação (Administração → Utilizadores → «Repor palavra-passe»).
+5. Pôr o número do WhatsApp da ABT Academy em `SUPPORT_WHATSAPP` (canal de ajuda para palavra-passe perdida; reposição em Administração → Utilizadores → «Repor palavra-passe»).
 6. Carregar os vídeos à medida que chegam (Administração → Conteúdos).
 7. Apagar as contas de demonstração; criar as contas reais de administração e de formadores.
 
 ## 3. O que falta (fora do código ou a decidir)
 
 - [ ] Alojamento, domínio, HTTPS, `APP_URL`, `APP_SECRET`, cópias de segurança diárias.
-- [ ] Canal de ajuda para palavra-passe perdida definido e indicado na FAQ.
+- [ ] Número do WhatsApp da ABT Academy (`SUPPORT_WHATSAPP`) e pessoa que atende os pedidos de ajuda.
 - [ ] Vídeos (guiões prontos em `producao-video/`).
 - [ ] Validação jurídica (privacidade, termos, localização dos dados, menores) e preenchimento dos campos «[a definir]» em `src/app/privacidade` e `src/app/termos`.
 - [ ] Releitura dos textos portugueses por um locutor angolano; decisão sobre a ortografia (acordo de 1990 ou norma anterior).
@@ -80,4 +80,5 @@ Nada é publicado sem a validação de Leslie DIBY, Diretora-Geral da ABT Founda
 - Autorização parental: o jovem recebe o link para partilhar (WhatsApp, SMS, copiar).
 - Retirados: `/registo/verificar`, `/recuperar/codigo`, tabela `OtpCode`, estado `PENDING_VERIFICATION` (migração `1_codigo_recuperacao`: as contas nesse estado passam a ativas, ou à espera do consentimento se menores).
 - Variáveis `SMS_*` e `EMAIL_*` opcionais (só para avisos futuros).
+- Canal de ajuda: WhatsApp da ABT Academy, número em `SUPPORT_WHATSAPP` (botão com mensagem já escrita em `/recuperar` e na FAQ).
 - Testado de ponta a ponta: inscrição → código → boas-vindas; recuperação com código errado (recusado) e certo (aceite, novo código); perfil; reposição pela administração.

@@ -301,13 +301,15 @@
     "recoveryTip3": "You can create a new code in your profile; the old one stops working.",
     "recoverySaved": "I've saved my recovery code",
     "recoverySavedRequired": "Confirm you've saved the code before continuing.",
-    "noRecoveryCode": "Lost your recovery code? Ask the ABT Academy team for help: once we've confirmed who you are, we'll give you a temporary password.",
+    "noRecoveryCode": "Lost your recovery code too? Message us on the ABT Academy WhatsApp: once we've confirmed who you are, we'll give you a temporary password.",
     "badRecovery": "The details don't match. Check your contact and recovery code.",
     "consentShareText": "Hi! {name} wants to join ABT Academy, the free training programme from ABT Foundation. To read the terms and give consent, open this link: {link}",
     "consentWhatsapp": "Send on WhatsApp",
     "consentSms": "Send by SMS",
     "consentWaiting": "Your account will be activated as soon as your guardian gives consent. The link is valid for 14 days.",
-    "consentNew": "Send to someone else"
+    "consentNew": "Send to someone else",
+    "supportWhatsapp": "Get help on WhatsApp",
+    "supportMessage": "Hi! I've lost the password and recovery code for my ABT Academy account. Can you help me?"
   },
   "profile": {
     "title": "My profile",

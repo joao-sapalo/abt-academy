@@ -301,13 +301,15 @@
     "recoveryTip3": "Tu peux générer un nouveau code dans ton profil ; l'ancien ne sera plus valable.",
     "recoverySaved": "J'ai gardé mon code de récupération",
     "recoverySavedRequired": "Confirme que tu as gardé le code avant de continuer.",
-    "noRecoveryCode": "Tu as perdu ton code de récupération ? Demande de l'aide à l'équipe ABT Academy : après vérification de ton identité, nous te donnerons un mot de passe temporaire.",
+    "noRecoveryCode": "Tu as aussi perdu ton code de récupération ? Écris-nous sur le WhatsApp d'ABT Academy : après vérification de ton identité, nous te donnerons un mot de passe temporaire.",
     "badRecovery": "Les informations ne correspondent pas. Vérifie le contact et le code de récupération.",
     "consentShareText": "Bonjour ! {name} souhaite s'inscrire à ABT Academy, la formation gratuite d'ABT Foundation. Pour lire les conditions et donner ton autorisation, ouvre ce lien : {link}",
     "consentWhatsapp": "Envoyer par WhatsApp",
     "consentSms": "Envoyer par SMS",
     "consentWaiting": "Ton compte sera activé dès que ton représentant aura donné son autorisation. Le lien est valable 14 jours.",
-    "consentNew": "Envoyer à une autre personne"
+    "consentNew": "Envoyer à une autre personne",
+    "supportWhatsapp": "Demander de l'aide sur WhatsApp",
+    "supportMessage": "Bonjour ! J'ai perdu le mot de passe et le code de récupération de mon compte ABT Academy. Pouvez-vous m'aider ?"
   },
   "profile": {
     "title": "Mon profil",
