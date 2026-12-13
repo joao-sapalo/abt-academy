@@ -1,0 +1,68 @@
+# Verificações em cada push e pull request: lint, tipos, testes unitários,
+# testes de integração com PostgreSQL e build de produção.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: abt
+          POSTGRES_PASSWORD: abt
+          POSTGRES_DB: abt_academy_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U abt"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      # Valores só para o CI (base descartável do serviço acima)
+      DATABASE_URL: postgresql://abt:abt@localhost:5432/abt_academy_test
+      TEST_DATABASE_URL: postgresql://abt:abt@localhost:5432/abt_academy_test
+      APP_SECRET: ci-secret
+      APP_URL: http://localhost:3000
+      NEXT_TELEMETRY_DISABLED: '1'
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Gerar o cliente Prisma
+        run: npx prisma generate
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Tipos
+        run: npm run typecheck
+
+      - name: Testes unitários
+        run: npm test
+
+      - name: Testes de integração (PostgreSQL)
+        run: npm run test:db
+
+      - name: Build de produção
+        run: npm run build
