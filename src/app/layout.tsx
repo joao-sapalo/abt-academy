@@ -4,15 +4,27 @@ import './globals.css';
 import { Header, Footer, BottomNav } from '@/components/chrome';
 import { getLocale, getT } from '@/lib/i18n';
 import { currentUser } from '@/lib/auth';
+import { appUrl } from '@/lib/validate';
 import { SwRegister, OfflineBanner } from '@/components/client/pwa';
 
 const montserrat = Montserrat({ subsets: ['latin'], weight: ['400', '500', '700', '800'], variable: '--font-montserrat', display: 'swap' });
 
 export async function generateMetadata(): Promise<Metadata> {
-  const t = await getT();
+  const [t, locale] = await Promise.all([getT(), getLocale()]);
   return {
+    metadataBase: new URL(appUrl()),
     title: { default: t('meta.default'), template: '%s · ABT Academy' },
     description: t('meta.description'),
+    applicationName: 'ABT Academy',
+    openGraph: {
+      type: 'website',
+      siteName: 'ABT Academy',
+      title: t('meta.default'),
+      description: t('meta.description'),
+      locale: { pt: 'pt_AO', fr: 'fr_FR', en: 'en_GB' }[locale] ?? 'pt_AO',
+      images: [{ url: '/icons/icon-512.png', width: 512, height: 512, alt: 'ABT Academy' }],
+    },
+    twitter: { card: 'summary', title: t('meta.default'), description: t('meta.description'), images: ['/icons/icon-512.png'] },
     manifest: '/manifest.webmanifest',
     icons: { icon: '/brand/abt-academy_icone-app.svg', apple: '/icons/icon-192.png' },
   };

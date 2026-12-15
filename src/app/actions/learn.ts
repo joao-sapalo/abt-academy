@@ -2,6 +2,7 @@
 import { revalidatePath } from 'next/cache';
 import { db } from '@/lib/db';
 import { requireUser } from '@/lib/auth';
+import { rateLimit } from '@/lib/ratelimit';
 import { getT, getLocale } from '@/lib/i18n';
 import { tr } from '@/lib/content';
 import { draw, gradeOriginal, pct } from '@/lib/quiz';
@@ -173,6 +174,7 @@ export async function submitChallenge(challengeId: string, level: 'ESSENTIAL' | 
 export async function appeal(targetType: string, targetId: string, message: string) {
   const u = await requireUser();
   if (message.trim().length < 10) return { ok: false };
+  if (!(await rateLimit(`appeal:${u.id}`, 10, 86400))) return { ok: false };
   await db.appeal.create({ data: { userId: u.id, targetType, targetId, message: message.slice(0, 2000) } });
   return { ok: true };
 }

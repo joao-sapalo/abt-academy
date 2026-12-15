@@ -92,3 +92,12 @@ export function InstallPrompt({ label }: { label: string }) {
   if (!evt) return null;
   return <button className="btn-secondary" onClick={() => evt.prompt()}>{label}</button>;
 }
+
+/** Botão «Sair»: antes de terminar a sessão, apaga as páginas guardadas pelo modo offline (aparelhos partilhados). */
+export function LogoutForm({ action, label, className, buttonClassName }: { action: () => Promise<void>; label: string; className?: string; buttonClassName: string }) {
+  return (
+    <form action={action} className={className} onSubmit={() => navigator.serviceWorker?.controller?.postMessage({ type: 'logout' })}>
+      <button className={buttonClassName}>{label}</button>
+    </form>
+  );
+}

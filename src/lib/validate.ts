@@ -1,5 +1,3 @@
-import { z } from 'zod';
-
 // Telefone angolano (+244 9XX XXX XXX) ou internacional
 export function normPhone(v: string) {
   let s = v.replace(/[\s.\-()]/g, '');
@@ -8,7 +6,7 @@ export function normPhone(v: string) {
   return s;
 }
 export const isPhone = (v: string) => /^\+\d{9,15}$/.test(normPhone(v));
-export const isEmail = (v: string) => z.string().email().safeParse(v).success;
+export const isEmail = (v: string) => v.length <= 254 && /^[A-Za-z0-9._%+'-]+@[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?)*\.[A-Za-z]{2,}$/.test(v);
 
 export function ageOn(birth: Date, at = new Date()) {
   let a = at.getFullYear() - birth.getFullYear();

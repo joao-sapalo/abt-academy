@@ -1,16 +1,16 @@
 'use server';
 import { redirect } from 'next/navigation';
-import { headers, cookies } from 'next/headers';
+import { cookies } from 'next/headers';
 import { db } from '@/lib/db';
 import { createSession, destroySession, checkPassword, currentUser, audit } from '@/lib/auth';
 import { getT } from '@/lib/i18n';
 import { sha256, token } from '@/lib/crypto';
 import { rateLimit } from '@/lib/ratelimit';
+import { clientIp, ipLimit } from '@/lib/client-ip';
 import { LEGAL } from '@/lib/validate';
 import { contactOf, contactValue, findByContact, homeFor, issueRecoveryCode, registerAccount, resetPasswordWithRecovery } from '@/lib/accounts';
 import type { FormState } from '@/components/client/form';
 
-const ip = async () => (await headers()).get('x-forwarded-for')?.split(',')[0]?.trim() || 'local';
 
 // ---------- Código de recuperação (substitui o código por SMS/e-mail) ----------
 // O código é gerado no servidor, guardado só em HMAC e mostrado uma única vez em /codigo-recuperacao.
@@ -58,7 +58,7 @@ export async function regenerateRecoveryCode(_: FormState, fd: FormData): Promis
 
 export async function register(_: FormState, fd: FormData): Promise<FormState> {
   const t = await getT();
-  if (!(await rateLimit(`reg:${await ip()}`, 10, 3600))) return { error: t('auth.tooMany') };
+  if (!(await ipLimit('reg', 10, 3600))) return { error: t('auth.tooMany') };
   const r = await registerAccount({
     name: String(fd.get('name') || ''),
     identifier: String(fd.get('identifier') || ''),
@@ -87,10 +87,12 @@ export async function register(_: FormState, fd: FormData): Promise<FormState> {
 
 export async function login(_: FormState, fd: FormData): Promise<FormState> {
   const t = await getT();
-  if (!(await rateLimit(`login:${await ip()}`, 20, 900))) return { error: t('auth.tooMany') };
+  if (!(await ipLimit('login', 20, 900))) return { error: t('auth.tooMany') };
   const contact = contactOf(String(fd.get('identifier') || ''));
   const password = String(fd.get('password') || '');
-  if (!contact) return { error: t('auth.invalid') };
+  if (!contact || password.length > 200) return { error: t('auth.invalid') };
+  // Limite por conta, além do limite por IP: trava ataques distribuídos contra uma só conta
+  if (!(await rateLimit(`loginu:${contactValue(contact)}`, 10, 900))) return { error: t('auth.tooMany') };
   const u = await findByContact(contact);
   if (!u || !(await checkPassword(password, u.passwordHash))) return { error: t('auth.invalid') };
   await createSession(u.id);
@@ -105,7 +107,7 @@ export async function logout() {
 /** Recuperação da palavra-passe com o código de recuperação. Em caso de sucesso, entra e mostra um código novo. */
 export async function resetWithRecovery(_: FormState, fd: FormData): Promise<FormState> {
   const t = await getT();
-  if (!(await rateLimit(`reset:${await ip()}`, 10, 900))) return { error: t('auth.tooMany') };
+  if (!(await ipLimit('reset', 10, 900))) return { error: t('auth.tooMany') };
   const r = await resetPasswordWithRecovery({
     identifier: String(fd.get('identifier') || ''),
     code: String(fd.get('code') || ''),
@@ -143,13 +145,14 @@ export async function requestConsent(_: FormState, fd: FormData): Promise<FormSt
 
 export async function grantConsent(_: FormState, fd: FormData): Promise<FormState> {
   const t = await getT();
+  if (!(await ipLimit('grant', 20, 900))) return { error: t('auth.tooMany') };
   const tk = String(fd.get('token') || '');
   const row = await db.parentalConsent.findUnique({ where: { tokenHash: sha256(tk) } });
   if (!row || row.expiresAt < new Date() || row.withdrawnAt) return { error: t('auth.badCode') };
   if (fd.get('confirm') !== 'on') return { error: t('common.required') };
   await db.parentalConsent.update({
     where: { id: row.id },
-    data: { grantedAt: new Date(), grantedIpHash: sha256(await ip()), mediaConsent: fd.get('media') === 'on', expiresAt: new Date(Date.now() + 3650 * 864e5) },
+    data: { grantedAt: new Date(), grantedIpHash: sha256((await clientIp()) ?? 'unknown'), mediaConsent: fd.get('media') === 'on', expiresAt: new Date(Date.now() + 3650 * 864e5) },
   });
   await db.user.update({ where: { id: row.userId }, data: { status: 'ACTIVE' } });
   await audit(null, 'consent.granted', row.userId, { consent: row.id, version: row.textVersion });
@@ -158,6 +161,7 @@ export async function grantConsent(_: FormState, fd: FormData): Promise<FormStat
 
 export async function withdrawConsent(_: FormState, fd: FormData): Promise<FormState> {
   const t = await getT();
+  if (!(await ipLimit('grant', 20, 900))) return { error: t('auth.tooMany') };
   const row = await db.parentalConsent.findUnique({ where: { tokenHash: sha256(String(fd.get('token') || '')) } });
   if (!row || !row.grantedAt) return { error: t('auth.badCode') };
   await db.parentalConsent.update({ where: { id: row.id }, data: { withdrawnAt: new Date() } });

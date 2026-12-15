@@ -21,7 +21,7 @@ export async function savePrompt(fd: FormData) {
   };
   if (!data.text) return;
   if (id) await db.promptItem.updateMany({ where: { id, userId: u.id }, data });
-  else await db.promptItem.create({ data: { ...data, userId: u.id } });
+  else if ((await db.promptItem.count({ where: { userId: u.id } })) < 500) await db.promptItem.create({ data: { ...data, userId: u.id } });
   revalidatePath('/kit/prompts');
 }
 
@@ -34,7 +34,7 @@ export async function deletePrompt(fd: FormData) {
 export async function adoptStarter(fd: FormData) {
   const u = await requireUser();
   const s = await db.starterPrompt.findUnique({ where: { id: String(fd.get('id')) } });
-  if (!s) return;
+  if (!s || (await db.promptItem.count({ where: { userId: u.id } })) >= 500) return;
   const locale = await getLocale();
   await db.promptItem.create({ data: { userId: u.id, title: tr<string>(s.title, locale), category: s.category, text: tr<string>(s.text, locale) } });
   revalidatePath('/kit/prompts');

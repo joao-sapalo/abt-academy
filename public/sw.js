@@ -3,7 +3,9 @@
    - estáticos: cache primeiro
    - vídeos guardados pelo jovem: cache "abt-videos" (explícito, nunca automático, para poupar dados) */
 const STATIC = 'abt-static-v1';
-const PAGES = 'abt-pages-v1';
+const PAGES = 'abt-pages-v2'; // v2: apaga as cópias antigas, que podiam incluir páginas privadas
+// Páginas que nunca ficam guardadas no aparelho (dados pessoais, códigos, áreas da equipa)
+const PRIVATE = /^\/(admin|formador|perfil|codigo-recuperacao|registo|entrar|recuperar|autorizacao|api|certificados|v\/)/;
 const VIDEOS = 'abt-videos';
 const OFFLINE = '/offline';
 
@@ -49,7 +51,11 @@ self.addEventListener('fetch', (e) => {
   if (req.mode === 'navigate') {
     e.respondWith(
       fetch(req)
-        .then((r) => { if (r.ok && !url.pathname.startsWith('/admin')) { const cp = r.clone(); caches.open(PAGES).then((c) => c.put(req, cp)); } return r; })
+        .then((r) => {
+          const noStore = /no-store/.test(r.headers.get('cache-control') || '');
+          if (r.ok && !noStore && !PRIVATE.test(url.pathname)) { const cp = r.clone(); caches.open(PAGES).then((c) => c.put(req, cp)); }
+          return r;
+        })
         .catch(async () => (await caches.match(req)) || caches.match(OFFLINE)),
     );
   }
@@ -57,6 +63,8 @@ self.addEventListener('fetch', (e) => {
 
 self.addEventListener('message', async (e) => {
   const { type, url } = e.data || {};
+  // Ao sair da conta: apagar as páginas guardadas (aparelhos partilhados)
+  if (type === 'logout') { await caches.delete(PAGES); return; }
   const c = await caches.open(VIDEOS);
   if (type === 'save-video') {
     try {

@@ -15,7 +15,10 @@ const admin = () => requireRole('ADMIN');
 const s = (fd: FormData, k: string) => String(fd.get(k) ?? '').trim();
 const num = (fd: FormData, k: string) => (s(fd, k) === '' ? null : Number(s(fd, k)));
 /** Atualiza só a língua editada num campo { pt, fr, en }. */
-const setLang = (cur: unknown, lang: string, v: string) => ({ ...((cur as object) ?? {}), [lang]: v });
+const setLang = (cur: unknown, lang: string, v: string) => {
+  if (!['pt', 'fr', 'en'].includes(lang)) throw new Error('Língua desconhecida');
+  return { ...((cur as object) ?? {}), [lang]: v };
+};
 
 export async function updateTrack(fd: FormData) {
   const u = await admin();

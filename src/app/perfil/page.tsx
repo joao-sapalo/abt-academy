@@ -3,6 +3,7 @@ import { requireUser } from '@/lib/auth';
 import { getT, pageMetadata } from '@/lib/i18n';
 import { saveProfile, changePassword, deleteAccount } from '@/app/actions/profile';
 import { logout, regenerateRecoveryCode } from '@/app/actions/auth';
+import { LogoutForm } from '@/components/client/pwa';
 import { ActionForm, Submit } from '@/components/client/form';
 import { PageTitle } from '@/components/ui';
 
@@ -44,7 +45,7 @@ export default async function Page() {
           <Submit className="btn-secondary">{t('profile.delete')}</Submit>
         </ActionForm>
       </div>
-      <form action={logout}><button className="btn-quiet w-full">{t('nav.logout')}</button></form>
+      <LogoutForm action={logout} buttonClassName="btn-quiet w-full" label={t('nav.logout')} />
     </div>
   );
 }

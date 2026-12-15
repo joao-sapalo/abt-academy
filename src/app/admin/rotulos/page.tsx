@@ -1,9 +1,11 @@
+import { requireRole } from '@/lib/auth';
 import { db } from '@/lib/db';
 import { allKeys, fileValue } from '@/lib/i18n';
 import { saveLabel } from '@/app/actions/admin';
 
 // Rótulos editáveis sem tocar no código: os valores aqui substituem os ficheiros messages/*.json
 export default async function Page({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
+  await requireRole('ADMIN'); // também aqui: o layout pode não correr em pedidos de navegação
   const q = ((await searchParams).q ?? '').toLowerCase();
   const overrides = await db.labelOverride.findMany();
   const ov = (k: string, l: string) => overrides.find((o) => o.key === k && o.locale === l)?.value ?? '';

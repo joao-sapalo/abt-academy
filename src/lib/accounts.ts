@@ -48,7 +48,7 @@ export async function registerAccount(input: RegisterInput, now = new Date()): P
   const birth = new Date(input.birth);
   if (name.length < 2) return { error: 'name' };
   if (!contact) return { error: 'identifier' };
-  if (input.password.length < 8) return { error: 'password' };
+  if (input.password.length < 8 || input.password.length > 200) return { error: 'password' };
   if (isNaN(birth.getTime()) || birth > now) return { error: 'birth' };
   if (!input.accepted) return { error: 'accept' };
   const age = ageOn(birth, now);
@@ -78,7 +78,7 @@ export type ResetError = 'password' | 'badRecovery';
  * Todas as falhas de identificação devolvem o mesmo erro, para não revelar quem está inscrito. 5 tentativas por conta e por hora.
  */
 export async function resetPasswordWithRecovery(input: { identifier: string; code: string; password: string }): Promise<{ error: ResetError } | { user: User; recoveryCode: string }> {
-  if (input.password.length < 8) return { error: 'password' };
+  if (input.password.length < 8 || input.password.length > 200) return { error: 'password' };
   const contact = contactOf(input.identifier);
   const u = contact ? await findByContact(contact) : null;
   if (!u || !(await rateLimit(`resetu:${u.id}`, 5, 3600)) || !u.recoveryHash || u.recoveryHash !== recoveryHash(input.code)) {

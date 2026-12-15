@@ -1,3 +1,4 @@
+import { requireRole } from '@/lib/auth';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { db } from '@/lib/db';
@@ -7,6 +8,7 @@ import { Uploader } from '@/components/client/uploader';
 import { Bandeau } from '@/components/ui';
 
 export default async function Page({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ lang?: string }> }) {
+  await requireRole('ADMIN'); // também aqui: o layout pode não correr em pedidos de navegação
   const { id } = await params;
   const lang = (await searchParams).lang ?? 'pt';
   const isPlacement = id === 'posicionamento';

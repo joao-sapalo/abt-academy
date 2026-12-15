@@ -155,6 +155,8 @@ Por fim, em Setup Node.js App, clique **Restart**.
 - Entrar como administrador e mudar a palavra-passe.
 - Criar uma conta de teste pelo telemóvel e confirmar que aparece o código de recuperação. Depois apagá-la em Administração → Utilizadores.
 - Na página de recuperação, o botão do WhatsApp abre a conversa com +244 950 927 501.
+- No fundo das páginas da administração, «IP visto pelo servidor» tem de mostrar o seu IP público (ver [SEGURANCA.md](SEGURANCA.md)).
+- `https://academy.exemplo.org/robots.txt` e `/sitemap.xml` abrem e mostram o endereço público.
 - Administração → Utilizadores: não pode haver contas `@abt.academy.local` nem a conta «Djamila». Se existirem, porque o seed correu sem `SEED_DEMO=false`, apague-as.
 
 ## 9. Cópias de segurança
@@ -211,3 +213,5 @@ Durante a compilação, que demora 2 a 4 minutos, algumas páginas podem dar err
 - [ ] Sem contas de demonstração; conta de administração com palavra-passe mudada
 - [ ] Cron das cópias a correr (ver `~/backups/abt-academy.log` no dia seguinte) e cópia remota no WHM
 - [ ] Reposição testada uma vez
+- [ ] Proteções do servidor ativas: Cloudflare ou equivalente, ModSecurity, CSF ou Imunify360, cPHulk, SSH só com chave (ver [SEGURANCA.md](SEGURANCA.md))
+- [ ] Site registado no Google Search Console, com o sitemap enviado

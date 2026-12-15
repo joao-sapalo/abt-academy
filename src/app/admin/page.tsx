@@ -1,3 +1,4 @@
+import { requireRole } from '@/lib/auth';
 import { db } from '@/lib/db';
 import { getT, getLocale, pageMetadata } from '@/lib/i18n';
 import { tr } from '@/lib/content';
@@ -14,6 +15,7 @@ function Bars({ rows }: { rows: [string, number][] }) {
 
 // Indicadores de impacto (arquitetura v2): inscritos, ativos, certificados, progressão, projetos, orientação
 export default async function Page() {
+  await requireRole('ADMIN'); // também aqui: o layout pode não correr em pedidos de navegação
   const [t, locale] = await Promise.all([getT(), getLocale()]);
   const since = new Date(Date.now() - 30 * 864e5);
   const [users, active, certs, projects, orientations, provinces, placement, quizzes, submissions, tracks] = await Promise.all([

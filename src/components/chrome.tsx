@@ -4,6 +4,7 @@ import { getT, getLocale, LOCALES } from '@/lib/i18n';
 import { currentUser } from '@/lib/auth';
 import { setLocale } from '@/app/actions/prefs';
 import { logout } from '@/app/actions/auth';
+import { LogoutForm } from '@/components/client/pwa';
 
 export async function LocaleSwitch({ dark = false }: { dark?: boolean }) {
   const l = await getLocale();
@@ -51,7 +52,7 @@ export async function Header() {
               <Link href="/perfil" className="hidden h-10 w-10 items-center justify-center rounded-full bg-areia font-bold md:flex" aria-label={t('nav.profile')}>
                 {u.displayName.slice(0, 1).toUpperCase()}
               </Link>
-              <form action={logout} className="hidden md:block"><button className="text-sm font-bold text-ardosia">{t('nav.logout')}</button></form>
+              <LogoutForm action={logout} className="hidden md:block" buttonClassName="text-sm font-bold text-ardosia" label={t('nav.logout')} />
             </>
           ) : (
             <>

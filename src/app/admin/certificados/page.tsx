@@ -1,9 +1,11 @@
+import { requireRole } from '@/lib/auth';
 import { db } from '@/lib/db';
 import { tr } from '@/lib/content';
 import { revokeCert, awardExcellence } from '@/app/actions/admin';
 import { LevelBandeau } from '@/components/ui';
 
 export default async function Page() {
+  await requireRole('ADMIN'); // também aqui: o layout pode não correr em pedidos de navegação
   const [certs, nominated] = await Promise.all([
     db.certificate.findMany({ orderBy: { issuedAt: 'desc' }, take: 200, include: { track: true } }),
     db.finalProject.findMany({ where: { nominated: true }, include: { user: { select: { displayName: true } }, track: true } }),

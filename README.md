@@ -164,6 +164,7 @@ Para confirmar que não há diferenças: `npx prisma migrate diff --from-url "$D
 
 - [ ] Vídeos: gravar, montar, exportar em 240p/360p, carregar no painel.
 - [ ] VPS cPanel: domínio, HTTPS, `APP_URL`, `APP_SECRET`, cópias de segurança (seguir `docs/PUBLICAR-CPANEL.md`).
+- [ ] Proteções do servidor (Cloudflare, ModSecurity, CSF, cPHulk) e verificação do «IP visto pelo servidor» (ver `docs/SEGURANCA.md`).
 - [ ] Pessoa da equipa que atende os pedidos de ajuda no WhatsApp da ABT Academy (+244 950 927 501, `SUPPORT_WHATSAPP`).
 - [ ] Contas de demonstração apagadas; contas reais de administração e formadores criadas.
 - [ ] Textos portugueses relidos por um locutor angolano (rótulos, conteúdos, perguntas).
@@ -178,6 +179,7 @@ Para confirmar que não há diferenças: `npx prisma migrate diff --from-url "$D
 - `docs/ESPECIFICACOES.md`: papéis, histórias de utilizador, regras, modelo de dados, arquitetura.
 - `docs/ENTREGA.md`: o que está feito, o que falta, ordem de arranque.
 - `docs/PUBLICAR-CPANEL.md`: publicação no VPS com cPanel, atualizações, cópias de segurança.
+- `docs/SEGURANCA.md`: proteções do portal (força bruta, IP, cabeçalhos, uploads), o que ativar no servidor contra DDoS, robots.txt, sitemap e SEO.
 - `docs/traducao/`: glossário e notas de revisão das traduções francesa e inglesa (`npm run i18n:check` verifica a estrutura).
 - `docs/charte/charte-abt.pdf`: charte gráfica oficial.
 - `producao-video/`: pacote de produção dos vídeos.

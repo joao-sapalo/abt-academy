@@ -1,9 +1,11 @@
+import { requireRole } from '@/lib/auth';
 import { db } from '@/lib/db';
 import { setUser, resetUserPassword } from '@/app/actions/admin';
 import { ActionForm, Submit } from '@/components/client/form';
 import { ageOn } from '@/lib/validate';
 
 export default async function Page({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
+  await requireRole('ADMIN'); // também aqui: o layout pode não correr em pedidos de navegação
   const q = (await searchParams).q?.trim() ?? '';
   const users = await db.user.findMany({
     where: { deletedAt: null, ...(q ? { OR: [{ displayName: { contains: q, mode: 'insensitive' } }, { email: { contains: q.toLowerCase() } }, { phone: { contains: q.replace(/\s/g, '') } }] } : {}) },

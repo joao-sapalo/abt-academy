@@ -7,6 +7,10 @@ cd "$(dirname "$0")/.."
 
 command -v node >/dev/null || { echo "Node não encontrado: ative primeiro o ambiente (source ~/nodevenv/<app>/<versão>/bin/activate)"; exit 1; }
 [ -f .env ] || { echo "Falta o ficheiro .env (ver docs/PUBLICAR-CPANEL.md)"; exit 1; }
+secret=$(sed -n 's/^APP_SECRET[[:space:]]*=[[:space:]]*"\{0,1\}\([^"]*\)"\{0,1\}[[:space:]]*$/\1/p' .env | tail -1)
+if [ ${#secret} -lt 32 ] || [ "$secret" = "mudar-isto" ]; then
+  echo "APP_SECRET em falta ou fraco no .env: gere um com «openssl rand -hex 32» (ver docs/SEGURANCA.md)"; exit 1
+fi
 
 echo "== Código"
 git pull --ff-only

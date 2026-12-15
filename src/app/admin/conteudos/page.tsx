@@ -1,3 +1,4 @@
+import { requireRole } from '@/lib/auth';
 import Link from 'next/link';
 import { db } from '@/lib/db';
 import { getLocale } from '@/lib/i18n';
@@ -6,6 +7,7 @@ import { updateTrack } from '@/app/actions/admin';
 import { Bandeau } from '@/components/ui';
 
 export default async function Page({ searchParams }: { searchParams: Promise<{ lang?: string }> }) {
+  await requireRole('ADMIN'); // também aqui: o layout pode não correr em pedidos de navegação
   const locale = await getLocale();
   const lang = (await searchParams).lang ?? 'pt';
   const tracks = await db.track.findMany({ orderBy: { order: 'asc' }, include: { modules: { orderBy: { order: 'asc' }, include: { sequences: true, _count: { select: { questions: true, exercises: true } } } } } });

@@ -1,6 +1,13 @@
 import { createHash, createHmac, randomBytes, randomInt } from 'crypto';
 
-const secret = () => process.env.APP_SECRET || 'dev-secret';
+/** Em produção, APP_SECRET é obrigatório e longo: sem ele, os códigos de recuperação ficariam fáceis de forjar. */
+const secret = () => {
+  const v = process.env.APP_SECRET;
+  if (process.env.NODE_ENV === 'production' && (!v || v.length < 32 || v === 'mudar-isto')) {
+    throw new Error('APP_SECRET em falta ou fraco: gere um com "openssl rand -hex 32" e ponha-o no .env');
+  }
+  return v || 'dev-secret';
+};
 
 export const sha256 = (v: string) => createHash('sha256').update(v).digest('hex');
 export const hmac = (v: string) => createHmac('sha256', secret()).update(v).digest('hex');
