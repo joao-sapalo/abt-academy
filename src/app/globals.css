@@ -71,3 +71,13 @@ a { @apply underline-offset-2; }
 .abt-trace .abt-trace-start { opacity: 0; animation: abt-dot .4s .1s forwards; }
 .abt-trace .abt-trace-dot { opacity: 0; animation: abt-dot .4s 2.3s forwards; }
 @media (prefers-reduced-motion: reduce) { .abt-trace .abt-trace-line { stroke-dashoffset: 0; animation: none; } .abt-trace circle { opacity: 1 !important; animation: none; } }
+
+/* Leitor de vídeo: barra de posição (o input fica por cima da barra desenhada, só o botão é visível) */
+.abt-seek-input { -webkit-appearance: none; appearance: none; background: transparent; margin: 0; }
+.abt-seek-input:focus { outline: none; }
+.abt-seek-input::-webkit-slider-runnable-track { height: 100%; background: transparent; }
+.abt-seek-input::-moz-range-track { height: 100%; background: transparent; }
+.abt-seek-input::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 16px; height: 16px; margin-top: 2px; border-radius: 9999px; background: #F2E6D3; border: 3px solid #1F7A5C; box-shadow: 0 2px 6px rgba(0,0,0,.4); transform: scale(.85); transition: transform .15s; }
+.abt-seek-input::-moz-range-thumb { width: 12px; height: 12px; border-radius: 9999px; background: #F2E6D3; border: 3px solid #1F7A5C; box-shadow: 0 2px 6px rgba(0,0,0,.4); }
+.group:hover .abt-seek-input::-webkit-slider-thumb, .abt-seek-input:focus-visible::-webkit-slider-thumb, .abt-seek-input:active::-webkit-slider-thumb { transform: scale(1.15); }
+.abt-seek-input:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px rgba(31,122,92,.5); }

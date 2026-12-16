@@ -639,5 +639,25 @@
     "completar": "compléter",
     "corrigir": "corriger",
     "comparar": "comparer"
+  },
+  "player": {
+    "play": "Voir la vidéo",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "back10": "Reculer de 10 secondes",
+    "fwd10": "Avancer de 10 secondes",
+    "mute": "Couper le son",
+    "unmute": "Activer le son",
+    "speed": "Vitesse",
+    "fullscreen": "Plein écran",
+    "exitFullscreen": "Quitter le plein écran",
+    "seek": "Position dans la vidéo",
+    "resumedAt": "Tu reprends à {time}",
+    "restart": "Recommencer",
+    "replay": "Revoir",
+    "done": "Vidéo terminée",
+    "loading": "Chargement…",
+    "error": "Impossible de charger la vidéo. Vérifie ta connexion et réessaie.",
+    "retry": "Réessayer"
   }
 }

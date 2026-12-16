@@ -6,7 +6,7 @@ import { getT, getLocale, labelOf } from '@/lib/i18n';
 import { getModule } from '@/lib/queries';
 import { tr } from '@/lib/content';
 import { trackProgress } from '@/lib/rules';
-import { quizLabels } from '@/lib/labels';
+import { quizLabels, playerLabels } from '@/lib/labels';
 import { shuffle } from '@/lib/quiz';
 import { Icon, Bandeau, RichText } from '@/components/ui';
 import { Player, WatchedButton } from '@/components/client/video';
@@ -16,6 +16,7 @@ import { QuizRunner } from '@/components/client/quiz';
 import { ChallengeForm } from '@/components/client/challenge';
 import { StoryIntro, type Slide } from '@/components/client/story';
 import { trainerFor } from '@/components/personagem';
+import { posterFor } from '@/lib/media';
 import { kitName } from '@/lib/tracks';
 import { weeklyValidations } from '@/lib/engagement';
 import { saveQuizAnswer, finishQuiz, startQuizForm } from '@/app/actions/learn';
@@ -114,7 +115,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
     return (
       <div className="grid gap-6 lg:grid-cols-[1fr_280px]">
         <div>
-          {stream ? <Player id={cur.id} src={stream} poster={cur.posterUrl} /> : <div className="flex aspect-video items-center justify-center rounded-2xl bg-noite p-6 text-center text-areia">{t('module.videoSoon')}</div>}
+          {stream ? <Player id={cur.id} src={stream} poster={cur.posterUrl ?? posterFor(stream)} title={tr(cur.title, locale)} labels={playerLabels(t)} /> : <div className="flex aspect-video items-center justify-center rounded-2xl bg-noite p-6 text-center text-areia">{t('module.videoSoon')}</div>}
           <h2 className="h3 mt-4">{cur.order}. {tr(cur.title, locale)}</h2>
           <div className="mt-3 flex flex-wrap gap-2">
             <WatchedButton id={cur.id} done={!!views.find((v) => v.sequenceId === cur.id)?.completed} labels={{ mark: t('module.markWatched'), watched: t('module.watched') }} />

@@ -1,5 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
+import { VideoPlayer } from './video';
+import type { PlayerLabels } from '@/lib/labels';
 
 export function SwRegister() {
   useEffect(() => {
@@ -57,7 +59,7 @@ export function SaveOffline({ url, title, mb, labels }: { url: string; title: st
   );
 }
 
-export function OfflineList({ labels }: { labels: { none: string; remove: string } }) {
+export function OfflineList({ labels, player }: { labels: { none: string; remove: string }; player: PlayerLabels }) {
   const [items, setItems] = useState<Saved[]>([]);
   useEffect(() => setItems(readSaved()), []);
   if (!items.length) return <p className="muted">{labels.none}</p>;
@@ -68,7 +70,7 @@ export function OfflineList({ labels }: { labels: { none: string; remove: string
           <div>
             <p className="font-bold">{s.title}</p>
             {s.mb ? <p className="text-sm muted">{s.mb} MB</p> : null}
-            <video src={s.url} controls preload="none" className="mt-2 w-full max-w-md rounded-lg bg-noite" />
+            <VideoPlayer src={s.url} title={s.title} labels={player} className="mt-2 max-w-md" />
           </div>
           <button className="btn-quiet btn-sm" onClick={() => { navigator.serviceWorker?.controller?.postMessage({ type: 'remove-video', url: s.url }); writeSaved(readSaved().filter((x) => x.url !== s.url)); setItems(readSaved()); }}>
             {labels.remove}

@@ -639,5 +639,25 @@
     "completar": "complete",
     "corrigir": "correct",
     "comparar": "compare"
+  },
+  "player": {
+    "play": "Watch video",
+    "pause": "Pause",
+    "resume": "Resume",
+    "back10": "Back 10 seconds",
+    "fwd10": "Forward 10 seconds",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "speed": "Speed",
+    "fullscreen": "Full screen",
+    "exitFullscreen": "Exit full screen",
+    "seek": "Video position",
+    "resumedAt": "Picking up at {time}",
+    "restart": "Start over",
+    "replay": "Watch again",
+    "done": "Video finished",
+    "loading": "Loading…",
+    "error": "The video couldn't load. Check your connection and try again.",
+    "retry": "Try again"
   }
 }

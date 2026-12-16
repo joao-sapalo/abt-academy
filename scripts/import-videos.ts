@@ -6,6 +6,7 @@
 //   00 - Apresentação do curso.mp4      → vídeo de apresentação na página do percurso
 //   01 - <título do módulo 1>.mp4 … 08  → vídeo do módulo (uma só sequência, com o vídeo inteiro)
 //   09 - Projeto final - ….mp4          → vídeo da página do projeto final
+// Capa opcional: uma imagem JPG com o mesmo nome do vídeo (ex.: «01 - Descobre o poder da IA.jpg»).
 //
 // Pode correr-se várias vezes: substitui os vídeos anteriores. No servidor, envie a pasta por SFTP e corra o mesmo comando.
 import { copyFileSync, createReadStream, existsSync, mkdirSync, readdirSync } from 'node:fs';
@@ -71,22 +72,25 @@ async function main() {
     const name = `${PREFIX[slug] ?? slug}-${kind}-${q}-${await hash(src)}.mp4`;
     copyFileSync(src, path.join(dir, name));
     const url = `/media/${name}`;
+    // Capa: fica ao lado do vídeo, com o mesmo nome em .jpg (é assim que as páginas a encontram)
+    const jpg = src.replace(/\.mp4$/i, '.jpg');
+    const posterUrl = existsSync(jpg) ? (copyFileSync(jpg, path.join(dir, name.replace(/\.mp4$/, '.jpg'))), url.replace(/\.mp4$/, '.jpg')) : null;
     const mb = Math.round((info.bytes / 1048576) * 10) / 10;
     const dur = `${Math.floor(info.durationSec / 60)}:${String(Math.round(info.durationSec % 60)).padStart(2, '0')}`;
 
     if (n === 0) {
       await db.track.update({ where: { id: track.id }, data: { trailerUrl: url } });
-      console.log(`  ✔ ${file} → página do percurso (${dur}, ${q}, ${mb} MB)`);
+      console.log(`  ✔ ${file} → página do percurso (${dur}, ${q}, ${mb} MB${posterUrl ? ', com capa' : ''})`);
     } else if (n === last) {
       await db.track.update({ where: { id: track.id }, data: { projectVideoUrl: url } });
-      console.log(`  ✔ ${file} → página do projeto final (${dur}, ${q}, ${mb} MB)`);
+      console.log(`  ✔ ${file} → página do projeto final (${dur}, ${q}, ${mb} MB${posterUrl ? ', com capa' : ''})`);
     } else {
       const mod = track.modules[n - 1];
       // Um vídeo por módulo: fica como sequência única, com o título do módulo nas três línguas
-      const data = { title: mod.title as Prisma.InputJsonValue, durationSec: Math.round(info.durationSec), mp4Url360: url, sizeMb360: mb, mp4Url240: null, sizeMb240: null, streamUrl: null };
+      const data = { title: mod.title as Prisma.InputJsonValue, durationSec: Math.round(info.durationSec), mp4Url360: url, sizeMb360: mb, mp4Url240: null, sizeMb240: null, streamUrl: null, posterUrl };
       await db.sequence.upsert({ where: { moduleId_order: { moduleId: mod.id, order: 1 } }, create: { moduleId: mod.id, order: 1, ...data }, update: data });
       const removed = await db.sequence.deleteMany({ where: { moduleId: mod.id, order: { gt: 1 } } });
-      console.log(`  ✔ ${file} → módulo ${n} (${dur}, ${q}, ${mb} MB)${removed.count ? `; ${removed.count} sequências vazias retiradas` : ''}`);
+      console.log(`  ✔ ${file} → módulo ${n} (${dur}, ${q}, ${mb} MB${posterUrl ? ', com capa' : ''})${removed.count ? `; ${removed.count} sequências vazias retiradas` : ''}`);
     }
   }
   await db.auditLog.create({ data: { action: 'videos.import', target: slug, meta: { files: plan.map((p) => p.file) } } }).catch(() => undefined);

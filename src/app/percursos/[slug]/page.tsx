@@ -1,3 +1,6 @@
+import { posterFor } from '@/lib/media';
+import { VideoPlayer } from '@/components/client/video';
+import { playerLabels } from '@/lib/labels';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getT, getLocale } from '@/lib/i18n';
@@ -55,7 +58,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <p className="card p-6">{t('track.soonText')}</p>
           ) : (
             <>
-              {track.trailerUrl && <video className="mb-8 aspect-video w-full max-w-2xl rounded-2xl bg-noite" src={track.trailerUrl} controls preload="none" playsInline />}
+              {track.trailerUrl && <VideoPlayer className="mb-8 max-w-2xl" src={track.trailerUrl} poster={posterFor(track.trailerUrl)} title={tr(track.title, locale)} labels={playerLabels(t)} />}
               <RichText text={tr(track.description, locale)} className="mb-8 max-w-2xl text-[17px]" />
               {needsCore && <p className="success mb-6">{t('track.coreRule')}{RULES.placementEnabled && <> <Link href="/teste-posicionamento" className="font-bold underline">{t('placement.title')}</Link></>}</p>}
               {p && u && (

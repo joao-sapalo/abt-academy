@@ -1,3 +1,6 @@
+import { posterFor } from '@/lib/media';
+import { VideoPlayer } from '@/components/client/video';
+import { playerLabels } from '@/lib/labels';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { db } from '@/lib/db';
@@ -33,7 +36,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <h1 className="h2">{t('project.title')}</h1>
       <p className="muted mt-1">{t('project.lead')}</p>
       {spec.intro && <details className="card mt-5 p-5" open={!project}><summary className="cursor-pointer font-extrabold">{t('project.howItWorks')}</summary><RichText text={spec.intro} className="mt-3 text-[15px]" /></details>}
-      {track.projectVideoUrl && <video className="mt-6 aspect-video w-full rounded-2xl bg-noite" src={track.projectVideoUrl} controls preload="none" playsInline />}
+      {track.projectVideoUrl && <VideoPlayer className="mt-6" src={track.projectVideoUrl} poster={posterFor(track.projectVideoUrl)} title={tr(track.title, locale)} labels={playerLabels(t)} />}
       {!p.allOpen ? <p className="error mt-4">{t('project.notYetOpen')}</p> : !p.conclusao && <p className="error mt-4">{t('project.requires')} ({t('dashboard.modulesDone', { done: p.doneCount, total: p.total })})</p>}
       {project?.status === 'SUBMITTED' && <p className="success mt-4">{t('project.submitted')}</p>}
       {project?.status === 'RETURNED' && <div className="error mt-4"><p className="font-bold">{t('project.returned')}</p>{project.feedback && <p className="mt-1">{project.feedback}</p>}</div>}

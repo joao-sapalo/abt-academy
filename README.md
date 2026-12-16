@@ -105,6 +105,7 @@ npm run videos:import -- --pasta "videos redes" --percurso gestor-de-redes-socia
   - `00 - Apresentação do curso.mp4` vai para a página do percurso;
   - de `01 - <título do módulo>.mp4` a `08`, cada um vai para o seu módulo;
   - `09 - Projeto final - ….mp4` vai para a página do projeto final.
+- Capa (opcional): uma imagem `.jpg` com o mesmo nome do vídeo, ao lado dele (ex.: `01 - Descobre o poder da IA.jpg`, 960×540, cerca de 40 KB). Aparece antes de o vídeo começar. As capas do percurso IA já estão na pasta `videos formacao`.
 - O script confirma que o título de cada ficheiro coincide com o do módulo e recusa alterar seja o que for se houver troca.
 - Copia os ficheiros para `UPLOAD_DIR`, lê a duração e a resolução e põe cada vídeo como sequência única do módulo. As sequências vazias são retiradas e o `db:seed` não as volta a criar.
 - Pode correr-se de novo para substituir os vídeos.
