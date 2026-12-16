@@ -147,6 +147,14 @@ npm run admin:create -- --nome "Nome Apelido" --email pessoa@abt.org
 
 O comando mostra uma palavra-passe temporária uma única vez. Entre no portal com ela e mude-a em **Perfil**. Para criar um formador, use o mesmo comando com `--formador`; para entrar com telefone, use `--telefone "+244 9XX XXX XXX"` em vez de `--email`.
 
+Carregue os vídeos. Envie por SFTP, ou pelo Gestor de Ficheiros do cPanel, a pasta com os vídeos de cada percurso (por exemplo `~/videos-formacao`). Depois corra:
+
+```bash
+npm run videos:import -- --pasta ~/videos-formacao
+```
+
+O comando copia os vídeos para `UPLOAD_DIR` e liga cada um ao seu módulo. Os detalhes estão no README, em «Carregar os vídeos». A pasta enviada pode ser apagada no fim.
+
 Por fim, em Setup Node.js App, clique **Restart**.
 
 ## 8. Verificar

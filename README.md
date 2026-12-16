@@ -94,7 +94,23 @@ Os limiares estão no objeto `RULES`, num único sítio.
 
 ## Carregar os vídeos
 
-Para cada módulo: **Administração → Conteúdos → módulo → Sequências de vídeo**. Cada módulo tem 4 sequências já criadas (O caso · A ideia-chave · Demonstração e Momento CRIA · O erro da IA e a tua missão).
+**Forma mais rápida (um vídeo inteiro por módulo):** ponha os vídeos de um percurso numa pasta, com o número à frente do nome, e corra:
+
+```bash
+npm run videos:import -- --pasta "videos formacao"                                   # IA no Dia a Dia
+npm run videos:import -- --pasta "videos redes" --percurso gestor-de-redes-sociais
+```
+
+- Nomes dos ficheiros:
+  - `00 - Apresentação do curso.mp4` vai para a página do percurso;
+  - de `01 - <título do módulo>.mp4` a `08`, cada um vai para o seu módulo;
+  - `09 - Projeto final - ….mp4` vai para a página do projeto final.
+- O script confirma que o título de cada ficheiro coincide com o do módulo e recusa alterar seja o que for se houver troca.
+- Copia os ficheiros para `UPLOAD_DIR`, lê a duração e a resolução e põe cada vídeo como sequência única do módulo. As sequências vazias são retiradas e o `db:seed` não as volta a criar.
+- Pode correr-se de novo para substituir os vídeos.
+- O percurso IA no Dia a Dia já está carregado desta forma, desde dezembro de 2026, com 10 vídeos em 720p.
+
+**Forma detalhada (4 sequências por módulo).** Para cada módulo: **Administração → Conteúdos → módulo → Sequências de vídeo**. Cada módulo tem 4 sequências já criadas (O caso · A ideia-chave · Demonstração e Momento CRIA · O erro da IA e a tua missão).
 
 1. Exportar cada sequência em duas versões leves:
    ```bash

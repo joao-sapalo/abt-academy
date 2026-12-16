@@ -40,8 +40,10 @@ async function main() {
     const data = { slug: m.slug, title: L(m, 'title'), hook: L(m, 'hook'), competency: L(m, 'competency'), objectives: L(m, 'objectives'), process: L(m, 'process'), deliverable: L(m, 'deliverable'), summary: L(m, 'summary') };
     const mod = await db.module.upsert({ where: { trackId_order: { trackId: core.id, order } }, create: { trackId: core.id, order, ...data }, update: data });
 
-    // Só o título é atualizado: os vídeos colados no painel ficam
-    for (const k of ia.sequenceTitles.keys())
+    // Só o título é atualizado: os vídeos colados no painel ficam.
+    // Módulo com o vídeo inteiro numa só sequência (npm run videos:import): não recriar as outras nem mudar o título.
+    const whole = await db.sequence.count({ where: { moduleId: mod.id } }) === 1 && !!(await db.sequence.findFirst({ where: { moduleId: mod.id, order: 1, OR: [{ mp4Url360: { not: null } }, { mp4Url240: { not: null } }, { streamUrl: { not: null } }] } }));
+    if (!whole) for (const k of ia.sequenceTitles.keys())
       await db.sequence.upsert({ where: { moduleId_order: { moduleId: mod.id, order: k + 1 } }, create: { moduleId: mod.id, order: k + 1, title: L(ia.sequenceTitles, k), durationSec: [90, 120, 240, 150][k] }, update: { title: L(ia.sequenceTitles, k) } });
 
     await db.question.deleteMany({ where: { moduleId: mod.id } });

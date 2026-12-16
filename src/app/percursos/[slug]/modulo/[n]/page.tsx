@@ -27,6 +27,9 @@ type Tab = (typeof TABS)[number];
 // Primeira ou duas primeiras frases do gancho, para caber no cartão de abertura.
 const shortHook = (h: string) => { const f = h.match(/[^.!?]+[.!?]+/g) ?? [h]; return f[0].length < 60 && f[1] ? f[0] + f[1] : f[0]; };
 
+/** Qualidade indicada no nome do ficheiro (ex.: ia-m1-720p-….mp4); senão, a do campo. */
+const quality = (url: string, fallback: string) => /-(\d{3,4}p)-/.exec(url)?.[1] ?? fallback;
+
 export default async function Page({ params, searchParams }: { params: Promise<{ slug: string; n: string }>; searchParams: Promise<{ tab?: string; s?: string; a?: string }> }) {
   const [{ slug, n }, sp] = await Promise.all([params, searchParams]);
   const trainer = trainerFor(slug);
@@ -115,9 +118,9 @@ export default async function Page({ params, searchParams }: { params: Promise<{
           <h2 className="h3 mt-4">{cur.order}. {tr(cur.title, locale)}</h2>
           <div className="mt-3 flex flex-wrap gap-2">
             <WatchedButton id={cur.id} done={!!views.find((v) => v.sequenceId === cur.id)?.completed} labels={{ mark: t('module.markWatched'), watched: t('module.watched') }} />
-            {cur.mp4Url240 && <a className="btn-quiet btn-sm" href={cur.mp4Url240} download><Icon name="download" className="h-4 w-4" />{t('module.download', { q: '240p', mb: cur.sizeMb240 ?? '?' })}</a>}
-            {cur.mp4Url360 && <a className="btn-quiet btn-sm" href={cur.mp4Url360} download><Icon name="download" className="h-4 w-4" />{t('module.download', { q: '360p', mb: cur.sizeMb360 ?? '?' })}</a>}
-            {cur.mp4Url240 && <SaveOffline url={cur.mp4Url240} title={`${tr(mod.title, locale)} — ${tr(cur.title, locale)}`} mb={cur.sizeMb240 ?? undefined} labels={{ save: t('module.saveOffline'), saved: t('module.savedOffline'), remove: t('downloads.remove') }} />}
+            {cur.mp4Url240 && <a className="btn-quiet btn-sm" href={cur.mp4Url240} download><Icon name="download" className="h-4 w-4" />{t('module.download', { q: quality(cur.mp4Url240, '240p'), mb: cur.sizeMb240 ?? '?' })}</a>}
+            {cur.mp4Url360 && <a className="btn-quiet btn-sm" href={cur.mp4Url360} download><Icon name="download" className="h-4 w-4" />{t('module.download', { q: quality(cur.mp4Url360, '360p'), mb: cur.sizeMb360 ?? '?' })}</a>}
+            {(cur.mp4Url240 ?? cur.mp4Url360) && <SaveOffline url={(cur.mp4Url240 ?? cur.mp4Url360)!} title={`${tr(mod.title, locale)} — ${tr(cur.title, locale)}`} mb={(cur.mp4Url240 ? cur.sizeMb240 : cur.sizeMb360) ?? undefined} labels={{ save: t('module.saveOffline'), saved: t('module.savedOffline'), remove: t('downloads.remove') }} />}
           </div>
           {cur.transcript && (
             <details className="card mt-4 p-5"><summary className="cursor-pointer font-bold">{t('module.transcript')}</summary><RichText text={tr(cur.transcript, locale)} className="mt-3 text-[15px]" /></details>

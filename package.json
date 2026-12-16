@@ -12,6 +12,7 @@
     "db:migrate:dev": "prisma migrate dev",
     "db:seed": "tsx --env-file-if-exists=.env prisma/seed.ts",
     "admin:create": "tsx --env-file-if-exists=.env scripts/create-admin.ts",
+    "videos:import": "tsx --env-file-if-exists=.env scripts/import-videos.ts",
     "i18n:check": "tsx prisma/i18n-check.ts",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
