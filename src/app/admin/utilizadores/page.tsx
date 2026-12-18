@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { requireRole } from '@/lib/auth';
 import { db } from '@/lib/db';
 import { setUser, resetUserPassword } from '@/app/actions/admin';
@@ -25,7 +26,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ q
               const age = ageOn(u.birthDate);
               return (
                 <tr key={u.id} className="border-b border-filete">
-                  <td className="py-2 font-bold">{u.displayName}</td>
+                  <td className="py-2 font-bold"><Link className="underline decoration-filete underline-offset-4 hover:decoration-malaquite" href={`/admin/utilizadores/${u.id}`}>{u.displayName}</Link></td>
                   <td>{u.phone ?? u.email}</td>
                   <td>{age}{age < 18 && <span className="ml-1 bandeau b-areia">menor</span>}</td>
                   <td>
