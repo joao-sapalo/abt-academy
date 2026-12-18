@@ -3,6 +3,7 @@ import bcrypt from 'bcryptjs';
 import { readFileSync } from 'fs';
 import path from 'path';
 import { IA_MODULES, SEQUENCE_TITLES } from './modules-ia';
+import { hasWholeVideo } from './sequences';
 import { seedRedes, seedDesign } from './seed-tracks';
 import { TRACKS } from './tracks';
 import { L, withOverlays, trackTexts } from './i18n';
@@ -42,8 +43,7 @@ async function main() {
 
     // Só o título é atualizado: os vídeos colados no painel ficam.
     // Módulo com o vídeo inteiro numa só sequência (npm run videos:import): não recriar as outras nem mudar o título.
-    const whole = await db.sequence.count({ where: { moduleId: mod.id } }) === 1 && !!(await db.sequence.findFirst({ where: { moduleId: mod.id, order: 1, OR: [{ mp4Url360: { not: null } }, { mp4Url240: { not: null } }, { streamUrl: { not: null } }] } }));
-    if (!whole) for (const k of ia.sequenceTitles.keys())
+    if (!(await hasWholeVideo(db, mod.id))) for (const k of ia.sequenceTitles.keys())
       await db.sequence.upsert({ where: { moduleId_order: { moduleId: mod.id, order: k + 1 } }, create: { moduleId: mod.id, order: k + 1, title: L(ia.sequenceTitles, k), durationSec: [90, 120, 240, 150][k] }, update: { title: L(ia.sequenceTitles, k) } });
 
     await db.question.deleteMany({ where: { moduleId: mod.id } });

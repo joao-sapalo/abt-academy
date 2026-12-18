@@ -51,6 +51,8 @@ async function main() {
     if (!m) { problems.push(`${file}: o nome tem de começar pelo número (00 a ${String(last).padStart(2, '0')})`); continue; }
     const n = Number(m[1]);
     if (n > last) { problems.push(`${file}: número ${n} sem lugar (o percurso tem ${track.modules.length} módulos)`); continue; }
+    const bad = mp4Info(path.join(pasta!, file)).problems;
+    if (bad.length) { problems.push(`${file}: ${bad.join('; ')}. Exporte o vídeo de novo.`); continue; }
     if (n >= 1 && n < last) {
       const title = (track.modules[n - 1].title as L).pt ?? '';
       if (norm(m[2]) !== norm(title)) problems.push(`${file}: o título não coincide com o do módulo ${n} («${title}»)`);

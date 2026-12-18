@@ -6,6 +6,7 @@ import { REDES_MODULES } from './modules-redes';
 import { DESIGN_MODULES } from './modules-design';
 import { REDES_TRACK, DESIGN_TRACK } from './seed-tracks-text';
 import { L, per, withOverlays, trackTexts } from './i18n';
+import { hasWholeVideo } from './sequences';
 
 // Ficheiros em português com as traduções ligadas (seed-data/i18n/<língua>/<dir>/): L(nó, campo) → { pt, fr, en }
 const loadFrom = (dir: string) => (f: string) => withOverlays(`${dir}/${f}`, JSON.parse(readFileSync(path.join(__dirname, 'seed-data', dir, f), 'utf8')));
@@ -76,7 +77,8 @@ export async function seedTrack(db: PrismaClient, slug: string, info: TrackInfo,
     const order = i + 1;
     const data = { slug: m.slug, title: L(m, 'title'), hook: L(m, 'hook'), competency: L(m, 'competency'), objectives: L(m, 'objectives'), process: L(m, 'process'), deliverable: L(m, 'deliverable'), summary: L(m, 'summary') };
     const mod = await db.module.upsert({ where: { trackId_order: { trackId: track.id, order } }, create: { trackId: track.id, order, ...data }, update: data });
-    for (const [k, s] of m.sequences.entries())
+    // Vídeo inteiro numa só sequência (npm run videos:import): não recriar as outras nem mexer na primeira
+    if (!(await hasWholeVideo(db, mod.id))) for (const [k, s] of m.sequences.entries())
       await db.sequence.upsert({ where: { moduleId_order: { moduleId: mod.id, order: k + 1 } }, create: { moduleId: mod.id, order: k + 1, title: L(s, 'title'), durationSec: s.durationSec }, update: { title: L(s, 'title'), durationSec: s.durationSec } });
 
     await db.question.deleteMany({ where: { moduleId: mod.id } });

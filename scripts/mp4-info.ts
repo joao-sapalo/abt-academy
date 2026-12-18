@@ -1,7 +1,7 @@
 import { openSync, readSync, closeSync, statSync } from 'node:fs';
 
 /** Duração, resolução, codecs e «faststart» de um MP4, lidos das caixas do ficheiro (sem ffmpeg). */
-export type Mp4Info = { durationSec: number; width: number; height: number; codecs: string[]; faststart: boolean; bytes: number };
+export type Mp4Info = { durationSec: number; width: number; height: number; codecs: string[]; faststart: boolean; bytes: number; /** Defeitos que impedem a leitura (caixa moov repetida, índices fora dos dados) */ problems: string[] };
 
 type Box = { type: string; start: number; end: number };
 
@@ -44,6 +44,7 @@ export function mp4Info(file: string): Mp4Info {
 
     let durationSec = 0, width = 0, height = 0;
     const codecs: string[] = [];
+    const offsets: number[] = [];
     for (const b of children(buf, 8, moov.size)) {
       if (b.type === 'mvhd') {
         const v = buf[b.start];
@@ -61,13 +62,23 @@ export function mp4Info(file: string): Mp4Info {
           if (m.type !== 'minf') continue;
           for (const n of children(buf, m.start, m.end)) {
             if (n.type !== 'stbl') continue;
-            for (const s of children(buf, n.start, n.end)) if (s.type === 'stsd') codecs.push(buf.toString('latin1', s.start + 12, s.start + 16));
+            for (const s of children(buf, n.start, n.end)) {
+              if (s.type === 'stsd') codecs.push(buf.toString('latin1', s.start + 12, s.start + 16));
+              if (s.type === 'stco' && buf.readUInt32BE(s.start + 4) > 0) offsets.push(buf.readUInt32BE(s.start + 8));
+              if (s.type === 'co64' && buf.readUInt32BE(s.start + 4) > 0) offsets.push(Number(buf.readBigUInt64BE(s.start + 8)));
+            }
           }
         }
       }
     }
     const order = top.map((b) => b.type);
-    return { durationSec, width, height, codecs, faststart: order.indexOf('moov') < order.indexOf('mdat'), bytes };
+    const problems: string[] = [];
+    if (order.filter((t) => t === 'moov').length > 1) problems.push('caixa moov repetida (ficheiro danificado, por exemplo «faststart» aplicado duas vezes)');
+    const mdat = top.find((b) => b.type === 'mdat');
+    // O primeiro bloco de cada pista tem de começar dentro dos dados (mdat)
+    if (mdat && offsets.some((o) => o < mdat.pos + 8 || o >= mdat.pos + mdat.size)) problems.push('índices apontam para fora dos dados do vídeo');
+    if (!width || !codecs.length) problems.push('pista de vídeo ilegível');
+    return { durationSec, width, height, codecs, faststart: order.indexOf('moov') < order.indexOf('mdat'), bytes, problems };
   } finally {
     closeSync(fd);
   }
