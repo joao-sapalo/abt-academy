@@ -683,5 +683,14 @@
     "pendingModule": "Olá {name}! O módulo {n}, «{module}», está quase. Continua aqui:",
     "start": "Olá {name}! O módulo {n} de {track} está à tua espera. Começa aqui:",
     "stop": "Para deixar de receber: Perfil → Lembretes."
+  },
+  "seo": {
+    "ogEyebrow": "Formação gratuita · ABT Foundation",
+    "ogFooter": "100% gratuito · Certificado verificável",
+    "ogTrack": "Percurso gratuito · {n} módulos",
+    "tracksDesc": "Percursos gratuitos da ABT Academy: IA no Dia a Dia, Gestor de Redes Sociais e mais. Vídeos curtos, exercícios e certificado verificável, no telemóvel.",
+    "aboutDesc": "A ABT Academy é a formação gratuita da ABT Foundation para jovens em Angola: inteligência artificial e competências digitais, no telemóvel.",
+    "faqDesc": "Respostas às perguntas mais frequentes sobre a ABT Academy: inscrição, dados móveis, certificados, conta e privacidade.",
+    "verifyDesc": "Verifica se um certificado da ABT Academy é autêntico: escreve o código ou lê o QR code impresso no certificado."
   }
 }

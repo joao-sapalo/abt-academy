@@ -683,5 +683,14 @@
     "pendingModule": "Bonjour {name} ! Le module {n}, « {module} », est presque fini. Continue ici :",
     "start": "Bonjour {name} ! Le module {n} de {track} t’attend. Commence ici :",
     "stop": "Pour ne plus recevoir ces messages : Profil → Rappels."
+  },
+  "seo": {
+    "ogEyebrow": "Formation gratuite · ABT Foundation",
+    "ogFooter": "100 % gratuit · Certificat vérifiable",
+    "ogTrack": "Parcours gratuit · {n} modules",
+    "tracksDesc": "Parcours gratuits de l’ABT Academy : l’IA au quotidien, gestion des réseaux sociaux et plus. Vidéos courtes, exercices et certificat vérifiable, sur le téléphone.",
+    "aboutDesc": "L’ABT Academy est la formation gratuite de l’ABT Foundation pour les jeunes en Angola : intelligence artificielle et compétences numériques, sur le téléphone.",
+    "faqDesc": "Réponses aux questions fréquentes sur l’ABT Academy : inscription, données mobiles, certificats, compte et confidentialité.",
+    "verifyDesc": "Vérifie qu’un certificat de l’ABT Academy est authentique : saisis le code ou scanne le QR code imprimé sur le certificat."
   }
 }

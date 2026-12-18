@@ -7,6 +7,11 @@ import { TrackCard } from '@/components/track-card';
 import { Bandeau, Icon, ButtonLink } from '@/components/ui';
 import { TraceWindow } from '@/components/treillis';
 import { Personagem } from '@/components/personagem';
+import { JsonLd, organizationLd } from '@/components/json-ld';
+import { appUrl } from '@/lib/validate';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = { alternates: { canonical: '/' } };
 
 export default async function Home() {
   const u = await currentUser();
@@ -17,6 +22,7 @@ export default async function Home() {
   const later = tracks.filter((x) => !main.includes(x));
   return (
     <>
+      <JsonLd data={{ '@context': 'https://schema.org', '@graph': [organizationLd(), { '@type': 'WebSite', '@id': `${appUrl()}/#site`, name: 'ABT Academy', url: appUrl(), inLanguage: ['pt', 'fr', 'en'], publisher: { '@id': `${appUrl()}/#organizacao` } }] }} />
       <section className="relative overflow-hidden bg-malaquite text-areia">
         <div className="grid md:min-h-[560px] md:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
           {/* Texte sur aplat malachite : jamais de treillis sous le texte */}

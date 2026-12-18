@@ -54,9 +54,24 @@ export function labelOf(t: T, prefix: string, value: string) {
   return r === k ? value : r;
 }
 
-/** Título da página (separador do navegador) na língua escolhida: export const generateMetadata = pageMetadata('meta.x'). */
-export function pageMetadata(key: string, extra: Metadata = {}) {
-  return async (): Promise<Metadata> => ({ ...extra, title: (await getT())(key) });
+/**
+ * Título da página (separador do navegador) na língua escolhida: export const generateMetadata = pageMetadata('meta.x').
+ * Páginas públicas: com «path» (endereço canónico) e «description» (chave do texto para o Google e a partilha).
+ */
+export function pageMetadata(key: string, extra: Metadata = {}, seo?: { path: string; description?: string }) {
+  return async (): Promise<Metadata> => {
+    const t = await getT();
+    if (!seo) return { ...extra, title: t(key) };
+    const description = seo.description ? t(seo.description) : undefined;
+    return {
+      ...extra,
+      title: t(key),
+      ...(description ? { description } : {}),
+      alternates: { canonical: seo.path },
+      openGraph: { title: `${t(key)} · ABT Academy`, ...(description ? { description } : {}), url: seo.path, siteName: 'ABT Academy', type: 'website', images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'ABT Academy' }] },
+      twitter: { card: 'summary_large_image', images: ['/opengraph-image'] },
+    };
+  };
 }
 
 export function allKeys(d: Dict = pt, prefix = ''): string[] {

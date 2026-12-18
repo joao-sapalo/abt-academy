@@ -1,6 +1,6 @@
 import { getT, pageMetadata } from '@/lib/i18n';
 import { FoundationLogo, Bandeau, ButtonLink } from '@/components/ui';
-export const generateMetadata = pageMetadata('meta.about');
+export const generateMetadata = pageMetadata('meta.about', {}, { path: '/sobre', description: 'seo.aboutDesc' });
 export default async function Page() {
   const t = await getT();
   return (

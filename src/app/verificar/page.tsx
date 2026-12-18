@@ -7,7 +7,7 @@ async function go(fd: FormData) {
   const c = String(fd.get('code') || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
   redirect(`/v/${c.length === 10 ? `${c.slice(0, 5)}-${c.slice(5)}` : c}`);
 }
-export const generateMetadata = pageMetadata('meta.verify');
+export const generateMetadata = pageMetadata('meta.verify', {}, { path: '/verificar', description: 'seo.verifyDesc' });
 export default async function Page() {
   const t = await getT();
   return (

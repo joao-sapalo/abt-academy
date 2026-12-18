@@ -10,10 +10,16 @@ import { trackProgress, coreSatisfied, RULES } from '@/lib/rules';
 import { tr, hours } from '@/lib/content';
 import { Subida } from '@/components/subida';
 import { Bandeau, TrackIcon, Icon, Progress, DiamondBadge, ButtonLink, RichText } from '@/components/ui';
+import { JsonLd, organizationLd, courseLd } from '@/components/json-ld';
+import { plain } from '@/lib/og';
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const [tk, locale, t] = await Promise.all([getTrack((await params).slug), getLocale(), getT()]);
-  return { title: tk ? tr(tk.title, locale) : t('meta.track') };
+  if (!tk || tk.status === 'HIDDEN') return { title: t('meta.track') };
+  const title = tr(tk.title, locale);
+  const description = plain(`${tr(tk.tagline, locale)} ${tr(tk.description, locale)}`);
+  const path = `/percursos/${tk.slug}`;
+  return { title, description, alternates: { canonical: path }, openGraph: { title: `${title} · ABT Academy`, description, url: path, siteName: 'ABT Academy', type: 'website' }, twitter: { card: 'summary_large_image', title, description } };
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
@@ -28,6 +34,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
   return (
     <>
+      {track.status === 'AVAILABLE' && <JsonLd data={{ '@context': 'https://schema.org', '@graph': [organizationLd(), courseLd({ slug: track.slug, name: tr(track.title, 'pt'), description: plain(`${tr(track.tagline, 'pt')} ${tr(track.description, 'pt')}`), modules: track.modules.length, hours: track.hoursEssential })] }} />}
       <section className="bg-malaquite text-areia">
         <div className="wrap py-10 sm:py-14">
           <Link href="/percursos" className="mb-6 inline-flex items-center gap-1 text-sm font-bold text-areia/80"><Icon name="back" className="h-4 w-4" />{t('nav.tracks')}</Link>

@@ -683,5 +683,14 @@
     "pendingModule": "Hi {name}! Module {n}, “{module}”, is almost done. Continue here:",
     "start": "Hi {name}! Module {n} of {track} is waiting for you. Start here:",
     "stop": "To stop these messages: Profile → Reminders."
+  },
+  "seo": {
+    "ogEyebrow": "Free training · ABT Foundation",
+    "ogFooter": "100% free · Verifiable certificate",
+    "ogTrack": "Free track · {n} modules",
+    "tracksDesc": "Free ABT Academy tracks: Everyday AI, Social Media Manager and more. Short videos, exercises and a verifiable certificate, on your phone.",
+    "aboutDesc": "ABT Academy is ABT Foundation’s free training for young people in Angola: artificial intelligence and digital skills, on your phone.",
+    "faqDesc": "Answers to frequently asked questions about ABT Academy: sign-up, mobile data, certificates, account and privacy.",
+    "verifyDesc": "Check that an ABT Academy certificate is genuine: enter the code or scan the QR code printed on the certificate."
   }
 }

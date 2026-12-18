@@ -22,9 +22,8 @@ export async function generateMetadata(): Promise<Metadata> {
       title: t('meta.default'),
       description: t('meta.description'),
       locale: { pt: 'pt_AO', fr: 'fr_FR', en: 'en_GB' }[locale] ?? 'pt_AO',
-      images: [{ url: '/icons/icon-512.png', width: 512, height: 512, alt: 'ABT Academy' }],
     },
-    twitter: { card: 'summary', title: t('meta.default'), description: t('meta.description'), images: ['/icons/icon-512.png'] },
+    twitter: { card: 'summary_large_image', title: t('meta.default'), description: t('meta.description') },
     manifest: '/manifest.webmanifest',
     icons: { icon: '/brand/abt-academy_icone-app.svg', apple: '/icons/icon-192.png' },
   };
