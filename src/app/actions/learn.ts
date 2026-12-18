@@ -8,6 +8,7 @@ import { tr } from '@/lib/content';
 import { draw, gradeOriginal, pct } from '@/lib/quiz';
 import { RULES, evaluateCertificates } from '@/lib/rules';
 import { sha256 } from '@/lib/crypto';
+import { mergeWatch, isWatched, MAX_DURATION } from '@/lib/watch';
 import type { Prisma } from '@prisma/client';
 
 type QJson = { type: 'SINGLE' | 'MULTI' | 'ORDER'; prompt: unknown; options: unknown; correct: number | number[] | null; explanation: unknown };
@@ -20,6 +21,37 @@ export async function markSequence(sequenceId: string, completed: boolean) {
     update: { completed },
   });
   revalidatePath('/percursos', 'layout');
+}
+
+/**
+ * Progresso do vídeo, enviado pelo leitor a cada 15 s, na pausa e no fim.
+ * O servidor junta os segundos vistos (sem contar saltos) e marca o vídeo como visto com 90%.
+ */
+export async function saveVideoProgress(sequenceId: string, positionSec: number, durationSec: number, watchedMap: string): Promise<{ completed: boolean; watchedSec: number } | null> {
+  const u = await requireUser();
+  if (typeof sequenceId !== 'string' || typeof watchedMap !== 'string' || watchedMap.length > 4000) return null;
+  if (!(await rateLimit(`vprog:${u.id}`, 40, 60))) return null;
+  const seq = await db.sequence.findUnique({ where: { id: sequenceId }, select: { durationSec: true, module: { select: { trackId: true } } } });
+  if (!seq) return null;
+  // A duração conhecida no servidor (importação) manda; a do aparelho só serve se não houver outra
+  const reported = Number.isFinite(durationSec) ? Math.round(durationSec) : 0;
+  const dur = seq.durationSec > 0 ? seq.durationSec : Math.min(Math.max(reported, 0), MAX_DURATION);
+  if (!dur) return null;
+  const pos = Number.isFinite(positionSec) ? Math.min(Math.max(Math.floor(positionSec), 0), dur) : 0;
+  const prev = await db.sequenceView.findUnique({ where: { userId_sequenceId: { userId: u.id, sequenceId } } });
+  const elapsed = prev ? (Date.now() - prev.updatedAt.getTime()) / 1000 : 0;
+  const m = mergeWatch(prev?.watchedMap, watchedMap, dur, elapsed);
+  const completed = (prev?.completed ?? false) || isWatched(m.watched, dur);
+  await db.sequenceView.upsert({
+    where: { userId_sequenceId: { userId: u.id, sequenceId } },
+    create: { userId: u.id, sequenceId, positionSec: pos, durationSec: dur, watchedMap: m.map, watchedSec: m.watched, completed },
+    update: { positionSec: pos, durationSec: dur, watchedMap: m.map, watchedSec: m.watched, completed },
+  });
+  if (completed && !prev?.completed) {
+    await evaluateCertificates(u.id, seq.module.trackId);
+    revalidatePath('/percursos', 'layout');
+  }
+  return { completed, watchedSec: m.watched };
 }
 
 export async function submitExercise(exerciseId: string, answers: unknown[]) {

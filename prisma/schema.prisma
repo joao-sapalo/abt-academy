@@ -180,6 +180,12 @@ model SequenceView {
   sequenceId String
   sequence   Sequence @relation(fields: [sequenceId], references: [id], onDelete: Cascade)
   completed  Boolean  @default(false)
+  // Progresso real do vídeo (guardado no servidor, para retomar noutro aparelho ou na aplicação)
+  positionSec Int     @default(0) // onde o jovem parou
+  watchedSec  Int     @default(0) // segundos diferentes realmente vistos (saltar para o fim não conta)
+  watchedMap  String? // mapa dos segundos vistos: 1 bit por segundo, em base64
+  durationSec Int     @default(0)
+  createdAt  DateTime @default(now())
   updatedAt  DateTime @updatedAt
 
   @@unique([userId, sequenceId])

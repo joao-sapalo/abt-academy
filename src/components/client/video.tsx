@@ -1,6 +1,7 @@
 'use client';
 import { useCallback, useEffect, useRef, useState, useTransition } from 'react';
-import { markSequence } from '@/app/actions/learn';
+import { useRouter } from 'next/navigation';
+import { markSequence, saveVideoProgress } from '@/app/actions/learn';
 import type { PlayerLabels } from '@/lib/labels';
 
 export function WatchedButton({ id, done, labels }: { id: string; done: boolean; labels: { mark: string; watched: string } }) {
@@ -13,10 +14,23 @@ export function WatchedButton({ id, done, labels }: { id: string; done: boolean;
   );
 }
 
-/** Vídeo de uma sequência de módulo: marca como visto no fim. */
-export function Player({ id, src, poster, title, labels }: { id: string; src: string; poster?: string | null; title?: string; labels: PlayerLabels }) {
-  return <VideoPlayer key={src} src={src} poster={poster} title={title} labels={labels} onEnded={() => markSequence(id, true)} />;
+/**
+ * Vídeo de uma sequência de módulo. O progresso vai para o servidor (retoma noutro aparelho)
+ * e o vídeo fica visto quando 90% dos segundos foram realmente vistos.
+ */
+export function Player({ id, src, poster, title, labels, resumeAt = 0, done = false }: { id: string; src: string; poster?: string | null; title?: string; labels: PlayerLabels; resumeAt?: number; done?: boolean }) {
+  const router = useRouter();
+  const wasDone = useRef(done);
+  const save = useCallback(async (pos: number, dur: number, map: string) => {
+    const r = await saveVideoProgress(id, pos, dur, map).catch(() => null);
+    if (r?.completed && !wasDone.current) { wasDone.current = true; router.refresh(); }
+  }, [id, router]);
+  return <VideoPlayer key={src} src={src} poster={poster} title={title} labels={labels} tracking={{ resumeAt, save }} />;
 }
+
+type Tracking = { resumeAt: number; save: (positionSec: number, durationSec: number, watchedMap: string) => Promise<void> };
+
+const toB64 = (m: Uint8Array) => { let x = ''; for (const b of m) x += String.fromCharCode(b); return btoa(x); };
 
 const SPEEDS = [1, 1.25, 1.5, 2, 0.75];
 const fmt = (s: number) => {
@@ -46,7 +60,7 @@ const G = {
  * Sem pré-carregamento (poupa dados) até o jovem carregar em «Ver vídeo». Retoma onde parou (guardado no aparelho).
  * Teclado: espaço/K pausa, ←/→ 10 s, M som, F ecrã inteiro. Toque duplo à esquerda/direita: ±10 s.
  */
-export function VideoPlayer({ src, poster, title, labels, onEnded, className = '' }: { src: string; poster?: string | null; title?: string; labels: PlayerLabels; onEnded?: () => void; className?: string }) {
+export function VideoPlayer({ src, poster, title, labels, onEnded, tracking, className = '' }: { src: string; poster?: string | null; title?: string; labels: PlayerLabels; onEnded?: () => void; tracking?: Tracking; className?: string }) {
   const wrap = useRef<HTMLDivElement>(null);
   const vid = useRef<HTMLVideoElement>(null);
   const hideTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
@@ -65,6 +79,23 @@ export function VideoPlayer({ src, poster, title, labels, onEnded, className = '
   const [toast, setToast] = useState<string | null>(null);
   const [flash, setFlash] = useState<'back' | 'fwd' | null>(null);
   const key = `abt-video-pos:${src}`;
+  // Segundos realmente vistos nesta sessão (1 bit por segundo); um salto na barra não marca nada
+  const seen = useRef<Uint8Array | null>(null);
+  const lastSec = useRef<number | null>(null);
+  const sendProgress = useCallback(() => {
+    const v = vid.current;
+    if (!tracking || !v || !seen.current || !Number.isFinite(v.duration)) return;
+    void tracking.save(Math.floor(v.currentTime), Math.round(v.duration), toB64(seen.current));
+  }, [tracking]);
+  const markSeen = (t: number) => {
+    const m = seen.current;
+    const cur = Math.floor(t);
+    const last = lastSec.current;
+    if (m && last !== null && cur >= last && cur - last <= 2) {
+      for (let s = last; s <= cur; s++) if (s >> 3 < m.length) m[s >> 3] |= 1 << (s & 7);
+    }
+    lastSec.current = cur;
+  };
 
   const poke = useCallback(() => {
     setShow(true);
@@ -110,18 +141,32 @@ export function VideoPlayer({ src, poster, title, labels, onEnded, className = '
     return () => { document.removeEventListener('fullscreenchange', f); clearTimeout(hideTimer.current); };
   }, []);
 
-  // Posição guardada a cada 5 s, para retomar mais tarde no mesmo aparelho
+  // Posição guardada a cada 5 s no aparelho; com sessão, também no servidor a cada 15 s
   useEffect(() => {
     if (!playing) return;
-    const id = setInterval(() => { const v = vid.current; if (v && v.currentTime > 5) localStorage.setItem(key, String(Math.floor(v.currentTime))); }, 5000);
+    let n = 0;
+    const id = setInterval(() => {
+      const v = vid.current;
+      if (v && v.currentTime > 5) localStorage.setItem(key, String(Math.floor(v.currentTime)));
+      if (++n % 3 === 0) sendProgress();
+    }, 5000);
     return () => clearInterval(id);
-  }, [playing, key]);
+  }, [playing, key, sendProgress]);
+
+  // Ao sair da página ou mudar de aplicação, guarda onde parou
+  useEffect(() => {
+    if (!tracking) return;
+    const f = () => { if (document.visibilityState === 'hidden' && vid.current && !vid.current.paused) sendProgress(); };
+    document.addEventListener('visibilitychange', f);
+    return () => document.removeEventListener('visibilitychange', f);
+  }, [tracking, sendProgress]);
 
   const onMeta = () => {
     const v = vid.current;
     if (!v) return;
     setDur(v.duration);
-    const saved = Number(localStorage.getItem(key) || 0);
+    if (Number.isFinite(v.duration)) seen.current = new Uint8Array(Math.ceil(v.duration / 8));
+    const saved = tracking && tracking.resumeAt > 0 ? tracking.resumeAt : Number(localStorage.getItem(key) || 0);
     if (saved > 10 && saved < v.duration - 15) {
       v.currentTime = saved;
       setToast(labels.resumedAt.replace('{time}', fmt(saved)));
@@ -175,14 +220,15 @@ export function VideoPlayer({ src, poster, title, labels, onEnded, className = '
         playsInline
         className="h-full w-full bg-black object-contain"
         onPlay={() => { setPlaying(true); setEnded(false); poke(); }}
-        onPause={() => { setPlaying(false); setShow(true); }}
+        onPause={() => { setPlaying(false); setShow(true); sendProgress(); }}
         onWaiting={() => setWaiting(true)}
         onPlaying={() => setWaiting(false)}
         onCanPlay={() => setWaiting(false)}
         onLoadedMetadata={onMeta}
-        onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
+        onTimeUpdate={(e) => { setTime(e.currentTarget.currentTime); if (!e.currentTarget.paused) markSeen(e.currentTarget.currentTime); }}
+        onSeeking={() => { lastSec.current = null; }}
         onProgress={(e) => { const b = e.currentTarget.buffered; if (b.length) setBuffered(b.end(b.length - 1)); }}
-        onEnded={() => { setEnded(true); setPlaying(false); setShow(true); localStorage.removeItem(key); onEnded?.(); }}
+        onEnded={() => { setEnded(true); setPlaying(false); setShow(true); localStorage.removeItem(key); sendProgress(); onEnded?.(); }}
         onError={() => { setFailed(true); setWaiting(false); }}
       />
 

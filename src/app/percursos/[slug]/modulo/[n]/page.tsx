@@ -115,7 +115,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
     return (
       <div className="grid gap-6 lg:grid-cols-[1fr_280px]">
         <div>
-          {stream ? <Player id={cur.id} src={stream} poster={cur.posterUrl ?? posterFor(stream)} title={tr(cur.title, locale)} labels={playerLabels(t)} /> : <div className="flex aspect-video items-center justify-center rounded-2xl bg-noite p-6 text-center text-areia">{t('module.videoSoon')}</div>}
+          {stream ? <Player id={cur.id} resumeAt={views.find((v) => v.sequenceId === cur.id)?.positionSec ?? 0} done={!!views.find((v) => v.sequenceId === cur.id)?.completed} src={stream} poster={cur.posterUrl ?? posterFor(stream)} title={tr(cur.title, locale)} labels={playerLabels(t)} /> : <div className="flex aspect-video items-center justify-center rounded-2xl bg-noite p-6 text-center text-areia">{t('module.videoSoon')}</div>}
           <h2 className="h3 mt-4">{cur.order}. {tr(cur.title, locale)}</h2>
           <div className="mt-3 flex flex-wrap gap-2">
             <WatchedButton id={cur.id} done={!!views.find((v) => v.sequenceId === cur.id)?.completed} labels={{ mark: t('module.markWatched'), watched: t('module.watched') }} />
