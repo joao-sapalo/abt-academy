@@ -9,7 +9,10 @@ export async function GET() {
   const data = await db.user.findUnique({
     where: { id: u.id },
     select: {
-      displayName: true, phone: true, email: true, birthDate: true, province: true, locale: true, createdAt: true, termsVersion: true, privacyVersion: true,
+      displayName: true, phone: true, email: true, birthDate: true, province: true, locale: true, createdAt: true, termsVersion: true, privacyVersion: true, remindersOptIn: true,
+      sequenceViews: { select: { sequenceId: true, completed: true, positionSec: true, watchedSec: true, durationSec: true, updatedAt: true } },
+      pushSubs: { select: { createdAt: true, lastUsedAt: true } },
+      reminders: { select: { stage: true, channels: true, sentAt: true } },
       consents: { select: { parentName: true, relationship: true, grantedAt: true, withdrawnAt: true, mediaConsent: true, textVersion: true } },
       quizAttempts: { select: { moduleId: true, score: true, finishedAt: true } },
       challenges: { select: { challengeId: true, level: true, data: true, createdAt: true } },

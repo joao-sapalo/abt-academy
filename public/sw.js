@@ -78,3 +78,27 @@ self.addEventListener('message', async (e) => {
   }
   if (type === 'remove-video') { await c.delete(url); e.source && e.source.postMessage({ type: 'video-removed', url }); }
 });
+
+// Lembretes (Web Push): mostrar a notificação e, ao tocar, abrir o sítio exato do portal
+self.addEventListener('push', (e) => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch { d = { body: e.data && e.data.text() }; }
+  const url = typeof d.url === 'string' && d.url.startsWith('/') && !d.url.startsWith('//') ? d.url : '/painel';
+  e.waitUntil(self.registration.showNotification(d.title || 'ABT Academy', {
+    body: d.body || '',
+    icon: '/icons/icon-192.png',
+    badge: '/icons/icon-192.png',
+    tag: 'abt-lembrete',
+    data: { url },
+  }));
+});
+
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || '/painel', self.location.origin).href;
+  e.waitUntil((async () => {
+    const wins = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    for (const w of wins) if (w.url.startsWith(self.location.origin)) { await w.navigate(url); return w.focus(); }
+    return self.clients.openWindow(url);
+  })());
+});

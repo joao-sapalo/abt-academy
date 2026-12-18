@@ -35,6 +35,7 @@ model User {
   locale         String        @default("pt")
   province       String? // opcional, para estatísticas
   dataSaver      Boolean       @default(true)
+  remindersOptIn Boolean       @default(false) // aceita lembretes por SMS/e-mail quando para de estudar
   goal           String? // ESTUDAR | EMPREGO | NEGOCIO | EXPLORAR (escolhido na boas-vindas)
   onboardedAt    DateTime?
   termsVersion   String
@@ -60,6 +61,8 @@ model User {
   appeals         Appeal[]
   enrollments     Enrollment[]
   auditLogs       AuditLog[]
+  pushSubs        PushSubscription[]
+  reminders       Reminder[]
 }
 
 model Session {
@@ -464,4 +467,31 @@ model TrackResource {
   body        Json // markdown { pt }
 
   @@unique([trackId, slug])
+}
+
+/// Notificações no telemóvel (Web Push): uma por navegador/aparelho
+model PushSubscription {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  endpoint   String   @unique
+  p256dh     String
+  auth       String
+  createdAt  DateTime @default(now())
+  lastUsedAt DateTime?
+
+  @@index([userId])
+}
+
+/// Lembretes enviados a quem parou de estudar (3, 7 e 14 dias), um por etapa e por pausa
+model Reminder {
+  id            String   @id @default(cuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  stage         Int // dias sem estudar
+  inactiveSince DateTime // última atividade de estudo
+  channels      String // ex.: "push,sms"
+  sentAt        DateTime @default(now())
+
+  @@unique([userId, inactiveSince, stage])
 }

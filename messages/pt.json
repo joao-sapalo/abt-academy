@@ -327,7 +327,16 @@
     "changePassword": "Alterar a palavra-passe",
     "recoveryHas": "Tens um código de recuperação ativo. Se o perdeste ou alguém o viu, gera um novo (o anterior deixa de valer).",
     "recoveryNone": "Ainda não tens código de recuperação. Gera um para poderes recuperar a palavra-passe se a esqueceres.",
-    "recoveryNew": "Gerar novo código"
+    "recoveryNew": "Gerar novo código",
+    "reminders": "Lembretes",
+    "remindersLead": "Se parares de estudar 3, 7 ou 14 dias, lembramos-te onde ficaste. No máximo 3 mensagens por pausa.",
+    "pushOn": "Ativar notificações neste telemóvel",
+    "pushOff": "Desativar neste aparelho",
+    "pushEnabled": "Notificações ativas",
+    "pushBlocked": "As notificações estão bloqueadas no navegador. Para as ativar, muda a permissão nas definições do site.",
+    "pushUnsupported": "Este navegador não recebe notificações. No iPhone, instala primeiro a ABT Academy no ecrã principal.",
+    "remindersSms": "Também quero receber os lembretes por SMS",
+    "remindersEmail": "Também quero receber os lembretes por e-mail"
   },
   "downloads": {
     "title": "Ver sem internet",
@@ -666,5 +675,13 @@
     "quiz": "Quiz por acabar",
     "module": "Módulo por acabar",
     "go": "Continuar"
+  },
+  "reminder": {
+    "title": "ABT Academy",
+    "pendingVideo": "Olá {name}! Deixaste o vídeo «{module}» a {pct}%. Continua onde paraste:",
+    "pendingQuiz": "Olá {name}! O quiz do módulo {n} ficou a meio. Acaba-o aqui:",
+    "pendingModule": "Olá {name}! O módulo {n}, «{module}», está quase. Continua aqui:",
+    "start": "Olá {name}! O módulo {n} de {track} está à tua espera. Começa aqui:",
+    "stop": "Para deixar de receber: Perfil → Lembretes."
   }
 }

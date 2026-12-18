@@ -11,13 +11,15 @@ O responsável pelo tratamento é a ABT Foundation (denominação jurídica a co
 - O teu telemóvel ou e-mail, para entrares e recuperares a conta.
 - A tua data de nascimento, só para aplicar as regras de proteção de menores.
 - A província (opcional), para estatísticas agregadas.
-- O teu progresso: vídeos vistos, exercícios, quizzes, desafios, projeto final, certificados.
+- O teu progresso: vídeos vistos (incluindo onde paraste e quanto viste), exercícios, quizzes, desafios, projeto final, certificados.
+- Se ativares as notificações: o endereço técnico de notificação do teu navegador (não identifica o aparelho nem a tua localização).
 - Para os 13–17 anos: o nome, a relação e o contacto do representante legal, e a prova da autorização (data e versão do texto).
 
 Não recolhemos documentos de identidade nem fotografias de perfil, e não usamos reconhecimento facial.
 
 ### Para que usamos os dados
 - Dar-te acesso à formação e guardar o teu progresso.
+- Lembrar-te onde ficaste se parares de estudar (3, 7 e 14 dias, no máximo 3 mensagens por pausa): por notificação, se a ativaste, e por SMS ou e-mail só se o aceitaste no perfil. Podes desligar a qualquer momento em Perfil → Lembretes. Nunca enviamos lembretes a menores.
 - Emitir certificados verificáveis.
 - Melhorar a formação, com estatísticas agregadas e anónimas.
 - Medir o impacto do programa (por exemplo, inquéritos aos 3 e 6 meses), só com o teu acordo.

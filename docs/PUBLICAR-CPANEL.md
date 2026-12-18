@@ -167,6 +167,21 @@ Por fim, em Setup Node.js App, clique **Restart**.
 - `https://academy.exemplo.org/robots.txt` e `/sitemap.xml` abrem e mostram o endereço público.
 - Administração → Utilizadores: não pode haver contas `@abt.academy.local` nem a conta «Djamila». Se existirem, porque o seed correu sem `SEED_DEMO=false`, apague-as.
 
+## 8b. Lembretes a quem parou de estudar
+
+Uma vez por dia, o portal lembra a quem parou de estudar há 3, 7 ou 14 dias onde ficou (no máximo 3 mensagens por pausa, nunca a menores):
+
+- **Notificação no telemóvel** para quem a ativou em Perfil → Lembretes. Precisa das chaves VAPID no `.env` (`npx web-push generate-vapid-keys`, uma só vez).
+- **SMS ou e-mail** só para quem o aceitou no perfil, pelo prestador configurado em `SMS_PROVIDER`/`EMAIL_PROVIDER`. Com `console`, as mensagens só aparecem no registo.
+
+cPanel → Tarefas Cron:
+
+```
+0 10 * * * cd $HOME/abt-academy && source $HOME/nodevenv/abt-academy/22/bin/activate && npm run -s reminders:send >> $HOME/backups/abt-lembretes.log 2>&1
+```
+
+Para ver o que seria enviado, sem enviar: `npm run reminders:send -- --simular` (e `--hoje AAAA-MM-DD` para fingir outra data).
+
 ## 9. Cópias de segurança
 
 cPanel → **Cron Jobs** → adicionar, todos os dias às 03:15:

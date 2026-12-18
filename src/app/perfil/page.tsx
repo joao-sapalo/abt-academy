@@ -1,7 +1,10 @@
 import { db } from '@/lib/db';
 import { requireUser } from '@/lib/auth';
 import { getT, pageMetadata } from '@/lib/i18n';
-import { saveProfile, changePassword, deleteAccount } from '@/app/actions/profile';
+import { saveProfile, changePassword, deleteAccount, setReminders } from '@/app/actions/profile';
+import { PushToggle } from '@/components/client/push';
+import { pushPublicKey } from '@/lib/push';
+import { ageOn } from '@/lib/validate';
 import { logout, regenerateRecoveryCode } from '@/app/actions/auth';
 import { LogoutForm } from '@/components/client/pwa';
 import { ActionForm, Submit } from '@/components/client/form';
@@ -23,6 +26,16 @@ export default async function Page() {
         <label className="flex items-start gap-3"><input type="checkbox" name="dataSaver" defaultChecked={u.dataSaver} className="mt-1 h-5 w-5 accent-malaquite" /><span>{t('profile.dataSaver')}</span></label>
         <Submit className="btn-primary">{t('profile.save')}</Submit>
       </ActionForm>
+      {ageOn(u.birthDate) >= 18 && (
+        <section className="card space-y-4 p-6" aria-labelledby="lembretes">
+          <div><p id="lembretes" className="h3">{t('profile.reminders')}</p><p className="mt-1 text-sm muted">{t('profile.remindersLead')}</p></div>
+          {pushPublicKey() && <PushToggle publicKey={pushPublicKey()!} labels={{ on: t('profile.pushOn'), off: t('profile.pushOff'), enabled: t('profile.pushEnabled'), blocked: t('profile.pushBlocked'), unsupported: t('profile.pushUnsupported') }} />}
+          <ActionForm action={setReminders} className="space-y-3 border-t border-filete pt-4">
+            <label className="flex items-start gap-3"><input type="checkbox" name="remindersOptIn" defaultChecked={u.remindersOptIn} className="mt-1 h-5 w-5 accent-malaquite" /><span>{u.phone ? t('profile.remindersSms') : t('profile.remindersEmail')}</span></label>
+            <Submit className="btn-secondary btn-sm">{t('common.save')}</Submit>
+          </ActionForm>
+        </section>
+      )}
       <ActionForm action={changePassword} className="card space-y-4 p-6">
         <p className="h3">{t('profile.changePassword')}</p>
         <input className="field" name="current" type="password" placeholder={t('auth.password')} autoComplete="current-password" />

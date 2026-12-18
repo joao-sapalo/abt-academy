@@ -327,7 +327,16 @@
     "changePassword": "Change password",
     "recoveryHas": "You have an active recovery code. If you lost it or someone saw it, create a new one (the old one stops working).",
     "recoveryNone": "You don't have a recovery code yet. Create one so you can reset your password if you forget it.",
-    "recoveryNew": "Create a new code"
+    "recoveryNew": "Create a new code",
+    "reminders": "Reminders",
+    "remindersLead": "If you stop studying for 3, 7 or 14 days, we remind you where you left off. At most 3 messages per break.",
+    "pushOn": "Turn on notifications on this phone",
+    "pushOff": "Turn off on this device",
+    "pushEnabled": "Notifications on",
+    "pushBlocked": "Notifications are blocked in the browser. To turn them on, change the permission in the site settings.",
+    "pushUnsupported": "This browser cannot receive notifications. On iPhone, first add ABT Academy to your home screen.",
+    "remindersSms": "I also want reminders by SMS",
+    "remindersEmail": "I also want reminders by email"
   },
   "downloads": {
     "title": "Watch offline",
@@ -666,5 +675,13 @@
     "quiz": "Quiz to finish",
     "module": "Module to finish",
     "go": "Continue"
+  },
+  "reminder": {
+    "title": "ABT Academy",
+    "pendingVideo": "Hi {name}! You watched {pct}% of the video “{module}”. Pick up where you left off:",
+    "pendingQuiz": "Hi {name}! The module {n} quiz is unfinished. Finish it here:",
+    "pendingModule": "Hi {name}! Module {n}, “{module}”, is almost done. Continue here:",
+    "start": "Hi {name}! Module {n} of {track} is waiting for you. Start here:",
+    "stop": "To stop these messages: Profile → Reminders."
   }
 }

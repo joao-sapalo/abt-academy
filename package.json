@@ -17,7 +17,8 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test \"src/**/*.test.ts\"",
-    "test:db": "node scripts/test-db.mjs"
+    "test:db": "node scripts/test-db.mjs",
+    "reminders:send": "tsx --conditions=react-server --env-file-if-exists=.env scripts/send-reminders.ts"
   },
   "dependencies": {
     "@pdf-lib/fontkit": "^1.1.1",
@@ -28,7 +29,8 @@
     "qrcode": "1.5.4",
     "react": "19.1.10",
     "react-dom": "19.1.10",
-    "server-only": "^0.0.1"
+    "server-only": "^0.0.1",
+    "web-push": "3.6.7"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
@@ -36,6 +38,7 @@
     "@types/qrcode": "1.5.5",
     "@types/react": "19.1.8",
     "@types/react-dom": "19.1.6",
+    "@types/web-push": "3.6.4",
     "autoprefixer": "10.4.21",
     "eslint": "^9.39.5",
     "eslint-config-next": "15.5.29",
