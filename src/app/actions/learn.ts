@@ -182,9 +182,10 @@ export async function appeal(targetType: string, targetId: string, message: stri
 import { redirect } from 'next/navigation';
 export async function startQuizForm(fd: FormData) {
   const moduleId = String(fd.get('moduleId'));
-  const back = String(fd.get('back'));
   const id = await startQuiz(moduleId);
-  redirect(`${back}?tab=quiz&a=${id}`);
+  // O regresso é calculado no servidor: um endereço vindo do formulário permitiria redirecionar para outro site
+  const mod = await db.module.findUniqueOrThrow({ where: { id: moduleId }, select: { order: true, track: { select: { slug: true } } } });
+  redirect(`/percursos/${mod.track.slug}/modulo/${mod.order}?tab=quiz&a=${id}`);
 }
 export async function startPlacementForm() {
   const id = await startPlacement();

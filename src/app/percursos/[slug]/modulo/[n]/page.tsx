@@ -208,7 +208,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
         {prog.quizBest != null && <p className="mt-4 text-xl font-extrabold">{t('quiz.best', { score: prog.quizBest })}</p>}
         {attempts.length > 0 && <p className="mt-1 text-sm muted">{attempts.map((a) => `${a.score} %`).join(' · ')}</p>}
         <form action={startQuizForm} className="mt-6">
-          <input type="hidden" name="moduleId" value={mod.id} /><input type="hidden" name="back" value={base} />
+          <input type="hidden" name="moduleId" value={mod.id} />
           <button className="btn-primary" disabled={total === 0}>{attempts.length ? t('quiz.retry') : t('quiz.start')}</button>
         </form>
       </div>
