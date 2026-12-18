@@ -659,5 +659,12 @@
     "loading": "Loading…",
     "error": "The video couldn't load. Check your connection and try again.",
     "retry": "Try again"
+  },
+  "pending": {
+    "title": "Pick up where you left off",
+    "video": "Video {pct}% watched",
+    "quiz": "Quiz to finish",
+    "module": "Module to finish",
+    "go": "Continue"
   }
 }

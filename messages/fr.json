@@ -659,5 +659,12 @@
     "loading": "Chargement…",
     "error": "Impossible de charger la vidéo. Vérifie ta connexion et réessaie.",
     "retry": "Réessayer"
+  },
+  "pending": {
+    "title": "Tu t’es arrêté en cours de route",
+    "video": "Vidéo vue à {pct} %",
+    "quiz": "Quiz à terminer",
+    "module": "Module à terminer",
+    "go": "Continuer"
   }
 }

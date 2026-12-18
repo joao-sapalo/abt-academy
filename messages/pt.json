@@ -659,5 +659,12 @@
     "loading": "A carregar…",
     "error": "Não foi possível carregar o vídeo. Verifica a ligação e tenta de novo.",
     "retry": "Tentar de novo"
+  },
+  "pending": {
+    "title": "Deixaste a meio",
+    "video": "Vídeo visto a {pct}%",
+    "quiz": "Quiz por acabar",
+    "module": "Módulo por acabar",
+    "go": "Continuar"
   }
 }

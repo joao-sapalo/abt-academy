@@ -11,6 +11,7 @@ import { redirect } from 'next/navigation';
 import { Subida } from '@/components/subida';
 import { Personagem } from '@/components/personagem';
 import { streak, GOAL_MODULE } from '@/lib/engagement';
+import { pendingItems } from '@/lib/report';
 
 export const generateMetadata = pageMetadata('meta.dashboard');
 export default async function Page({ searchParams }: { searchParams: Promise<{ bemvindo?: string }> }) {
@@ -18,8 +19,9 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ b
   if (u.role === 'LEARNER' && !u.onboardedAt) redirect('/boas-vindas');
   const [t, locale, sp] = await Promise.all([getT(), getLocale(), searchParams]);
   const tracks = await db.track.findMany({ where: { status: 'AVAILABLE' }, orderBy: { order: 'asc' }, include: { modules: { where: { published: true }, orderBy: { order: 'asc' }, select: { id: true, order: true, title: true, deliverable: true } } } });
-  const progress = await Promise.all(tracks.map(async (tk) => ({ tk, p: await trackProgress(u.id, tk.id) })));
-  const active = progress.find(({ p }) => p.doneCount > 0 && p.doneCount < p.total) ?? progress[0];
+  const [progress, pending] = await Promise.all([Promise.all(tracks.map(async (tk) => ({ tk, p: await trackProgress(u.id, tk.id) }))), pendingItems(u.id, 3)]);
+  // Percurso em curso: o da última coisa deixada a meio; senão, o primeiro começado e não acabado
+  const active = progress.find(({ tk, p }) => tk.id === pending[0]?.trackId && p.doneCount < p.total) ?? progress.find(({ p }) => p.doneCount > 0 && p.doneCount < p.total) ?? progress[0];
   const nextMod = active ? active.tk.modules.find((m) => !active.p.modules.find((x) => x.moduleId === m.id)?.done) : null;
   const goalOrder = GOAL_MODULE[u.goal ?? 'EXPLORAR'] ?? 1;
   const goalMod = active?.tk.modules.find((m) => m.order === goalOrder);
@@ -50,6 +52,23 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ b
             <p className="mt-2 text-sm text-areia/80">{t('dashboard.modulesDone', { done: active.p.doneCount, total: active.p.total })}</p>
             <ButtonLink href={`/percursos/${active.tk.slug}/modulo/${nextMod.order}`} className="mt-6">{t('track.continue')} <Icon name="arrow" /></ButtonLink>
           </div>
+        </section>
+      )}
+      {pending.length > 0 && (
+        <section className="mt-6 card p-5 sm:p-6" aria-labelledby="pendentes">
+          <h2 id="pendentes" className="h3">{t('pending.title')}</h2>
+          <ul className="mt-3 divide-y divide-filete">
+            {pending.map((p) => (
+              <li key={p.href} className="flex flex-wrap items-center justify-between gap-3 py-3">
+                <div className="min-w-0">
+                  <p className="text-xs font-bold uppercase tracking-[0.12em] text-ardosia">{tr(p.trackTitle, locale)} · {t('module.module', { n: p.moduleOrder })}</p>
+                  <p className="font-bold">{p.kind === 'video' ? t('pending.video', { pct: p.pct ?? 0 }) : p.kind === 'quiz' ? t('pending.quiz') : t('pending.module')}: {tr(p.moduleTitle, locale)}</p>
+                  {p.kind === 'video' && <div className="mt-2 h-1.5 w-40 overflow-hidden rounded-full bg-filete"><div className="h-full rounded-full bg-malaquite" style={{ width: `${p.pct ?? 0}%` }} /></div>}
+                </div>
+                <ButtonLink href={p.href} className="btn-sm">{t('pending.go')} <Icon name="arrow" /></ButtonLink>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
       {active && !nextMod && (
