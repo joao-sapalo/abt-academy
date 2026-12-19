@@ -6,110 +6,54 @@ import { rateLimit } from '@/lib/ratelimit';
 import { getT, getLocale } from '@/lib/i18n';
 import { tr } from '@/lib/content';
 import { draw, gradeOriginal, pct } from '@/lib/quiz';
-import { RULES, evaluateCertificates } from '@/lib/rules';
-import { sha256 } from '@/lib/crypto';
-import { mergeWatch, isWatched, MAX_DURATION } from '@/lib/watch';
+import { RULES } from '@/lib/rules';
+import { setSequenceWatched, recordVideoProgress, gradeExercise, openQuiz, storeQuizAnswer, closeQuiz, submitChallengeWork } from '@/lib/learning';
 import type { Prisma } from '@prisma/client';
-
-type QJson = { type: 'SINGLE' | 'MULTI' | 'ORDER'; prompt: unknown; options: unknown; correct: number | number[] | null; explanation: unknown };
 
 export async function markSequence(sequenceId: string, completed: boolean) {
   const u = await requireUser();
-  await db.sequenceView.upsert({
-    where: { userId_sequenceId: { userId: u.id, sequenceId } },
-    create: { userId: u.id, sequenceId, completed },
-    update: { completed },
-  });
+  await setSequenceWatched(u.id, sequenceId, completed);
   revalidatePath('/percursos', 'layout');
 }
 
-/**
- * Progresso do vídeo, enviado pelo leitor a cada 15 s, na pausa e no fim.
- * O servidor junta os segundos vistos (sem contar saltos) e marca o vídeo como visto com 90%.
- */
+/** Progresso do vídeo, enviado pelo leitor (regras em src/lib/learning.ts). */
 export async function saveVideoProgress(sequenceId: string, positionSec: number, durationSec: number, watchedMap: string): Promise<{ completed: boolean; watchedSec: number } | null> {
   const u = await requireUser();
-  if (typeof sequenceId !== 'string' || typeof watchedMap !== 'string' || watchedMap.length > 4000) return null;
-  if (!(await rateLimit(`vprog:${u.id}`, 40, 60))) return null;
-  const seq = await db.sequence.findUnique({ where: { id: sequenceId }, select: { durationSec: true, module: { select: { trackId: true } } } });
-  if (!seq) return null;
-  // A duração conhecida no servidor (importação) manda; a do aparelho só serve se não houver outra
-  const reported = Number.isFinite(durationSec) ? Math.round(durationSec) : 0;
-  const dur = seq.durationSec > 0 ? seq.durationSec : Math.min(Math.max(reported, 0), MAX_DURATION);
-  if (!dur) return null;
-  const pos = Number.isFinite(positionSec) ? Math.min(Math.max(Math.floor(positionSec), 0), dur) : 0;
-  const prev = await db.sequenceView.findUnique({ where: { userId_sequenceId: { userId: u.id, sequenceId } } });
-  const elapsed = prev ? (Date.now() - prev.updatedAt.getTime()) / 1000 : 0;
-  const m = mergeWatch(prev?.watchedMap, watchedMap, dur, elapsed);
-  const completed = (prev?.completed ?? false) || isWatched(m.watched, dur);
-  await db.sequenceView.upsert({
-    where: { userId_sequenceId: { userId: u.id, sequenceId } },
-    create: { userId: u.id, sequenceId, positionSec: pos, durationSec: dur, watchedMap: m.map, watchedSec: m.watched, completed },
-    update: { positionSec: pos, durationSec: dur, watchedMap: m.map, watchedSec: m.watched, completed },
-  });
-  if (completed && !prev?.completed) {
-    await evaluateCertificates(u.id, seq.module.trackId);
-    revalidatePath('/percursos', 'layout');
-  }
-  return { completed, watchedSec: m.watched };
+  const r = await recordVideoProgress(u.id, sequenceId, positionSec, durationSec, watchedMap);
+  if (!r) return null;
+  if (r.firstCompletion) revalidatePath('/percursos', 'layout');
+  return { completed: r.completed, watchedSec: r.watchedSec };
 }
 
 export async function submitExercise(exerciseId: string, answers: unknown[]) {
   const u = await requireUser();
-  const locale = await getLocale();
-  const ex = await db.exercise.findUniqueOrThrow({ where: { id: exerciseId }, include: { module: true } });
-  const qs = ex.questions as unknown as QJson[];
-  const results = qs.map((q, i) => {
-    const n = tr<string[]>(q.options, 'pt').length;
-    return { ok: gradeOriginal(q.type, n, q.correct, answers[i]), explanation: tr<string>(q.explanation, locale), correct: q.correct };
-  });
-  const score = pct(results.filter((r) => r.ok).length, results.length);
-  await db.exerciseResult.create({ data: { userId: u.id, exerciseId, score, answers: answers as Prisma.InputJsonValue } });
-  await evaluateCertificates(u.id, ex.module.trackId);
+  const r = await gradeExercise(u.id, exerciseId, answers, await getLocale());
+  if (!r) throw new Error('Exercício inválido');
   revalidatePath('/percursos', 'layout');
-  return { score, results };
+  return r;
 }
 
 // ---------- Quiz ----------
 
 export async function startQuiz(moduleId: string) {
   const u = await requireUser();
-  const open = await db.quizAttempt.findFirst({ where: { userId: u.id, moduleId, finishedAt: null }, orderBy: { startedAt: 'desc' } });
-  if (open) return open.id;
-  const qs = await db.question.findMany({ where: { moduleId, active: true }, select: { id: true, options: true } });
-  const drawn = draw(qs.map((q) => ({ id: q.id, n: tr<string[]>(q.options, 'pt').length })), RULES.quizDraw);
-  const a = await db.quizAttempt.create({ data: { userId: u.id, moduleId, questionIds: drawn as unknown as Prisma.InputJsonValue, answers: {} } });
+  const a = await openQuiz(u.id, moduleId);
+  if (!a) throw new Error('Quiz indisponível');
   return a.id;
 }
 
 /** Guarda cada resposta logo que é dada (a ligação pode cair a meio). */
 export async function saveQuizAnswer(attemptId: string, qid: string, answer: unknown) {
   const u = await requireUser();
-  const a = await db.quizAttempt.findFirst({ where: { id: attemptId, userId: u.id, finishedAt: null } });
-  if (!a) return;
-  const answers = { ...((a.answers as Record<string, unknown>) ?? {}), [qid]: answer };
-  await db.quizAttempt.update({ where: { id: a.id }, data: { answers: answers as Prisma.InputJsonValue } });
+  await storeQuizAnswer(u.id, attemptId, qid, answer);
 }
 
 export async function finishQuiz(attemptId: string, finalAnswers?: Record<string, unknown>) {
   const u = await requireUser();
-  const locale = await getLocale();
-  const a = await db.quizAttempt.findFirstOrThrow({ where: { id: attemptId, userId: u.id } });
-  const answers = { ...((a.answers as Record<string, unknown>) ?? {}), ...(finalAnswers ?? {}) };
-  const drawn = a.questionIds as unknown as { qid: string }[];
-  const qs = await db.question.findMany({ where: { id: { in: drawn.map((d) => d.qid) } } });
-  const byId = new Map(qs.map((q) => [q.id, q]));
-  const results = drawn.map(({ qid }) => {
-    const q = byId.get(qid)!;
-    const n = tr<string[]>(q.options, 'pt').length;
-    return { qid, ok: gradeOriginal(q.type, n, q.correct as never, answers[qid]), explanation: tr<string>(q.explanation, locale), correct: q.correct };
-  });
-  const score = pct(results.filter((r) => r.ok).length, results.length);
-  if (!a.finishedAt) await db.quizAttempt.update({ where: { id: a.id }, data: { answers: answers as Prisma.InputJsonValue, score, finishedAt: new Date() } });
-  const mod = await db.module.findUniqueOrThrow({ where: { id: a.moduleId } });
-  await evaluateCertificates(u.id, mod.trackId);
+  const r = await closeQuiz(u.id, attemptId, await getLocale(), finalAnswers);
+  if (!r) throw new Error('Tentativa desconhecida');
   // sem revalidatePath: a página dinâmica é recalculada na navegação seguinte e os resultados ficam visíveis
-  return { score, results, pass: score >= RULES.quizPass };
+  return r;
 }
 
 // ---------- Teste de posicionamento ----------
@@ -150,54 +94,15 @@ export async function finishPlacement(attemptId: string, finalAnswers?: Record<s
 
 // ---------- Desafios ----------
 
-type Field = { key: string; label: unknown; type: string; minLength?: number };
-
 export async function submitChallenge(challengeId: string, level: 'ESSENTIAL' | 'COMPLETE', data: Record<string, string>, checklist: boolean[]) {
   const u = await requireUser();
   const t = await getT();
-  const locale = await getLocale();
-  const ch = await db.challenge.findUniqueOrThrow({ where: { id: challengeId }, include: { module: true } });
-  const ess = (ch.essential as { fields: Field[] }).fields;
-  const comp = (ch.complete as { fields: Field[] }).fields;
-  const fields = level === 'COMPLETE' ? [...ess, ...comp] : ess;
-  const clean: Record<string, string> = {};
-  const missing: string[] = [];
-  for (const f of fields) {
-    const v = String(data[f.key] ?? '').trim().slice(0, 8000);
-    clean[f.key] = v;
-    if (v.length < (f.minLength ?? 1)) missing.push(tr<string>(f.label, locale));
+  const r = await submitChallengeWork(u.id, challengeId, level, data, checklist, await getLocale());
+  if (!r.ok) {
+    if (r.code === 'incomplete') return { ok: false, error: t('challenge.incomplete', { fields: r.fields.join(', ') }) };
+    if (r.code === 'duplicate') return { ok: false, error: t('challenge.duplicate') };
+    throw new Error('Desafio desconhecido');
   }
-  // Nível 1 — verificação técnica (completude)
-  if (missing.length) return { ok: false, error: t('challenge.incomplete', { fields: missing.join(', ') }) };
-  const contentHash = sha256(Object.values(clean).join('\n').toLowerCase().replace(/\s+/g, ' '));
-  const dup = await db.challengeSubmission.findFirst({ where: { contentHash, challengeId, userId: { not: u.id } } });
-  if (dup) return { ok: false, error: t('challenge.duplicate') };
-
-  const sub = await db.challengeSubmission.create({
-    data: {
-      userId: u.id,
-      challengeId,
-      level,
-      data: clean,
-      checklist: checklist as Prisma.InputJsonValue,
-      complete: true,
-      contentHash,
-      // Nível 4 — amostra aleatória para controlo humano
-      sampled: Math.random() < RULES.sampleRate,
-    },
-  });
-
-  // Peça do Starter Kit (editável depois pelo jovem)
-  const body = fields.map((f) => `### ${tr<string>(f.label, locale)}\n\n${clean[f.key]}`).join('\n\n');
-  const existing = await db.kitItem.findUnique({ where: { userId_type: { userId: u.id, type: ch.kitType } } });
-  if (!existing || level === 'COMPLETE' || existing.sourceId == null) {
-    await db.kitItem.upsert({
-      where: { userId_type: { userId: u.id, type: ch.kitType } },
-      create: { userId: u.id, type: ch.kitType, title: tr<string>(ch.kitTitle, locale), content: body, moduleOrder: ch.module.order, sourceId: sub.id },
-      update: { content: body, sourceId: sub.id },
-    });
-  }
-  await evaluateCertificates(u.id, ch.module.trackId);
   revalidatePath('/percursos', 'layout');
   revalidatePath('/kit');
   return { ok: true };

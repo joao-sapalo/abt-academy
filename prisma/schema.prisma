@@ -66,11 +66,16 @@ model User {
 }
 
 model Session {
-  id        String   @id // hash do token
-  userId    String
-  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
-  expiresAt DateTime
-  createdAt DateTime @default(now())
+  id               String    @id // hash do token (cookie do site ou token de acesso da aplicação)
+  userId           String
+  user             User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kind             String    @default("web") // web | app (aplicação móvel, API /api/v1)
+  expiresAt        DateTime
+  // Só na aplicação: token de renovação (hash), trocado a cada renovação
+  refreshHash      String?   @unique
+  refreshExpiresAt DateTime?
+  device           String? // nome do aparelho, indicado pela aplicação
+  createdAt        DateTime  @default(now())
 
   @@index([userId])
 }

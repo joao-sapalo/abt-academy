@@ -38,7 +38,8 @@ export async function currentUser(): Promise<User | null> {
   const t = (await cookies()).get(COOKIE)?.value;
   if (!t) return null;
   const s = await db.session.findUnique({ where: { id: sha256(t) }, include: { user: true } });
-  if (!s || s.expiresAt < new Date() || s.user.deletedAt) return null;
+  // Só sessões do site: um token da aplicação não serve como cookie
+  if (!s || s.kind !== 'web' || s.expiresAt < new Date() || s.user.deletedAt) return null;
   if (!s.user.lastSeenAt || Date.now() - s.user.lastSeenAt.getTime() > 3600e3) {
     await db.user.update({ where: { id: s.user.id }, data: { lastSeenAt: new Date() } });
   }
