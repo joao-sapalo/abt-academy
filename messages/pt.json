@@ -72,7 +72,7 @@
     "guidesAi": "Os formadores são personagens virtuais, criadas com inteligência artificial.",
     "ctaAndroid": "Descarregar a aplicação Android",
     "androidNote": "Grátis · versão {version} · fora da Play Store: o telemóvel pede autorização para instalar.",
-    "guidesVideo": "Vídeo de apresentação dos formadores da ABT Academy"
+    "guidesVideo": "Vídeo de boas-vindas de {name}"
   },
   "track": {
     "core": "Tronco comum",

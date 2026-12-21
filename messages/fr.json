@@ -72,7 +72,7 @@
     "guidesAi": "Les formateurs sont des personnages virtuels, créés avec l’intelligence artificielle.",
     "ctaAndroid": "Télécharger l'application Android",
     "androidNote": "Gratuit · version {version} · hors Play Store : le téléphone demande l'autorisation d'installer.",
-    "guidesVideo": "Vidéo de présentation des formateurs de l’ABT Academy"
+    "guidesVideo": "Vidéo de bienvenue de {name}"
   },
   "track": {
     "core": "Tronc commun",

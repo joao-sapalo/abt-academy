@@ -72,7 +72,7 @@
     "guidesAi": "The trainers are virtual characters, created with artificial intelligence.",
     "ctaAndroid": "Download the Android app",
     "androidNote": "Free · version {version} · outside the Play Store: your phone will ask permission to install it.",
-    "guidesVideo": "Introduction video of the ABT Academy trainers"
+    "guidesVideo": "Welcome video from {name}"
   },
   "track": {
     "core": "Core track",

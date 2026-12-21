@@ -8,6 +8,12 @@ html { -webkit-text-size-adjust: 100%; }
 body { @apply bg-papel text-noite antialiased; font-size: 16px; line-height: 1.55; }
 h1, h2, h3 { @apply font-extrabold tracking-tight text-noite; }
 a { @apply underline-offset-2; }
+/* Textos corridos justificados em todo o site; a hifenização (pelo lang do <html>) evita espaços grandes no telemóvel.
+   As listas com classes (etiquetas, cartões, menus) ficam de fora: frases curtas justificadas ficam com espaços enormes.
+   Fica em @layer base para que as classes text-center / text-left continuem a mandar onde o texto deve ficar centrado. */
+@layer base {
+  p, li:not([class]), blockquote, dd { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+}
 :focus-visible { outline: 3px solid #1F7A5C; outline-offset: 2px; border-radius: 4px; }
 
 /* Componentes (fora de @layer para não serem removidos: algumas classes são compostas dinamicamente) */

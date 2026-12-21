@@ -8,12 +8,17 @@ import { Bandeau, Icon, ButtonLink } from '@/components/ui';
 import { TraceWindow } from '@/components/treillis';
 import { JsonLd, organizationLd } from '@/components/json-ld';
 import { appUrl } from '@/lib/validate';
+import { tr } from '@/lib/content';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = { alternates: { canonical: '/' } };
 
-/** Apresentação dos formadores (ficheiro em UPLOAD_DIR, servido por /media). */
-const TRAINERS_VIDEO = '/media/formadores-1080p-de97fe7c.mp4';
+/** Vídeos de boas-vindas de cada formador (ficheiros em UPLOAD_DIR, servidos por /media; a capa é o .jpg com o mesmo nome). */
+const TRAINERS = [
+  { name: 'Victória Sabino', track: 'ia-no-dia-a-dia', video: '/media/boasvindas-victoria-1080p-c69efa34.mp4' },
+  { name: 'Florbela Kinanga', track: 'gestor-de-redes-sociais', video: '/media/boasvindas-florbela-1080p-d8e01cf6.mp4' },
+  { name: 'Elísio Patrício', track: 'design-e-conteudo', video: '/media/boasvindas-elisio-1080p-0162320e.mp4' },
+];
 
 export default async function Home() {
   const u = await currentUser();
@@ -81,15 +86,26 @@ export default async function Home() {
       </section>
 
       <section className="overflow-hidden bg-papel">
-        <div className="wrap grid items-center gap-8 py-14 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
-          <div>
-            <p className="eyebrow mb-2">{t('home.guidesEyebrow')}</p>
-            <h2 className="h2">{t('home.guidesTitle')}</h2>
-            <p className="mt-2 max-w-xl text-ardosia">{t('home.guidesLead')}</p>
-            <p className="mt-3 text-xs text-ardosia">{t('home.guidesAi')}</p>
+        <div className="wrap py-14">
+          <p className="eyebrow mb-2">{t('home.guidesEyebrow')}</p>
+          <h2 className="h2">{t('home.guidesTitle')}</h2>
+          <p className="mt-2 max-w-2xl text-ardosia">{t('home.guidesLead')}</p>
+          <div className="mt-8 grid gap-6 md:grid-cols-3">
+            {TRAINERS.map((p) => {
+              const track = tracks.find((x) => x.slug === p.track);
+              return (
+                <figure key={p.name}>
+                  {/* preload="none": o vídeo só é descarregado quando o visitante carrega em reproduzir (poupa dados) */}
+                  <video src={p.video} poster={p.video.replace(/\.mp4$/, '.jpg')} controls playsInline preload="none" aria-label={t('home.guidesVideo', { name: p.name })} className="aspect-video w-full rounded-2xl bg-noite shadow-lg" />
+                  <figcaption className="mt-3">
+                    <span className="block font-bold text-noite">{p.name}</span>
+                    {track && <span className="text-sm text-ardosia">{tr(track.title, locale)}</span>}
+                  </figcaption>
+                </figure>
+              );
+            })}
           </div>
-          {/* preload="metadata": só descarrega o vídeo quando o visitante carrega em reproduzir (poupa dados) */}
-          <video src={TRAINERS_VIDEO} poster={TRAINERS_VIDEO.replace(/\.mp4$/, '.jpg')} controls playsInline preload="metadata" aria-label={t('home.guidesVideo')} className="aspect-video w-full rounded-2xl bg-noite shadow-lg" />
+          <p className="mt-6 text-xs text-ardosia">{t('home.guidesAi')}</p>
         </div>
       </section>
 
