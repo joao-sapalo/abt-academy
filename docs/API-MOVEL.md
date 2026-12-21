@@ -97,3 +97,13 @@ e marca o vídeo como visto aos 90%. No máximo 40 envios por minuto.
 
 Os lembretes atuais usam Web Push (navegador). Para notificações na aplicação será preciso registar o
 token do Firebase Cloud Messaging ou do APNs; fica para quando a tecnologia da aplicação estiver escolhida.
+
+## Publicar uma versão nova do APK
+
+1. Na aplicação (`abt-academy-mobile`), subir `version` e `android.versionCode` no `app.json` e compilar:
+   `npx eas-cli build -p android --profile apk` (a chave de assinatura fica na Expo: o APK novo instala-se por cima).
+2. Enviar o ficheiro para a pasta pública do domínio, que o servidor web entrega sem passar pela aplicação Node:
+   `ssh CPUSER@servidor 'cat > ~/academy.africabuildstech.ao/app/ABT-Academy-X.Y.Z.apk' < ABT-Academy-X.Y.Z.apk`
+3. No `.env` do servidor, atualizar `ANDROID_VERSION_CODE`, `ANDROID_VERSION_NAME`, `ANDROID_APK_URL`, `ANDROID_NOTES`
+   e, se a versão anterior deixar de funcionar, `ANDROID_MIN_VERSION_CODE` (abaixo dela a atualização é obrigatória).
+   Reiniciar com `touch ~/abt-academy/tmp/restart.txt`.
