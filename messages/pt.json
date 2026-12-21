@@ -68,7 +68,9 @@
     "guidesEyebrow": "Conhece a Gabriela",
     "guidesTitle": "Vai contigo do primeiro ao último módulo.",
     "guidesLead": "A Gabriela é a tua formadora. Explica, mostra no telemóvel e celebra cada etapa contigo. Sem pressa, sem julgamentos.",
-    "guidesAi": "A Gabriela é uma formadora virtual, personagem criada com inteligência artificial."
+    "guidesAi": "A Gabriela é uma formadora virtual, personagem criada com inteligência artificial.",
+    "ctaAndroid": "Descarregar a aplicação Android",
+    "androidNote": "Grátis · versão {version} · fora da Play Store: o telemóvel pede autorização para instalar."
   },
   "track": {
     "core": "Tronco comum",

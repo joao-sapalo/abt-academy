@@ -68,7 +68,9 @@
     "guidesEyebrow": "Voici Gabriela",
     "guidesTitle": "Elle t’accompagne du premier au dernier module.",
     "guidesLead": "Gabriela est ta formatrice. Elle explique, montre sur le téléphone et fête chaque étape avec toi. Sans pression, sans jugement.",
-    "guidesAi": "Gabriela est une formatrice virtuelle, un personnage créé avec l’intelligence artificielle."
+    "guidesAi": "Gabriela est une formatrice virtuelle, un personnage créé avec l’intelligence artificielle.",
+    "ctaAndroid": "Télécharger l'application Android",
+    "androidNote": "Gratuit · version {version} · hors Play Store : le téléphone demande l'autorisation d'installer."
   },
   "track": {
     "core": "Tronc commun",

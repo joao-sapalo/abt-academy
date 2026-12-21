@@ -68,7 +68,9 @@
     "guidesEyebrow": "Meet Gabriela",
     "guidesTitle": "She guides you from the first module to the last.",
     "guidesLead": "Gabriela is your trainer. She explains, shows you on the phone and celebrates every step with you. No pressure, no judgement.",
-    "guidesAi": "Gabriela is a virtual trainer, a character created with artificial intelligence."
+    "guidesAi": "Gabriela is a virtual trainer, a character created with artificial intelligence.",
+    "ctaAndroid": "Download the Android app",
+    "androidNote": "Free · version {version} · outside the Play Store: your phone will ask permission to install it."
   },
   "track": {
     "core": "Core track",

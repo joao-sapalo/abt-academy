@@ -20,6 +20,8 @@ export default async function Home() {
   const tracks = await db.track.findMany({ where: { status: { not: 'HIDDEN' } }, orderBy: { order: 'asc' }, include: { _count: { select: { modules: true } } } });
   const main = tracks.filter((x) => x.status === 'AVAILABLE' || x.order <= 3);
   const later = tracks.filter((x) => !main.includes(x));
+  // Aplicação Android (fora da Play Store): o endereço e a versão vêm do .env, como em /api/v1/app/android
+  const apkUrl = /^https:\/\//.test(process.env.ANDROID_APK_URL ?? '') ? process.env.ANDROID_APK_URL! : null;
   return (
     <>
       <JsonLd data={{ '@context': 'https://schema.org', '@graph': [organizationLd(), { '@type': 'WebSite', '@id': `${appUrl()}/#site`, name: 'ABT Academy', url: appUrl(), inLanguage: ['pt', 'fr', 'en'], publisher: { '@id': `${appUrl()}/#organizacao` } }] }} />
@@ -34,6 +36,14 @@ export default async function Home() {
               <ButtonLink href="/registo">{t('home.ctaStart')} <Icon name="arrow" /></ButtonLink>
               <ButtonLink href="/percursos" variant="on-dark">{t('home.ctaExplore')}</ButtonLink>
             </div>
+            {apkUrl && (
+              <div className="mt-5 fade-in">
+                <a href={apkUrl} download className="btn-quiet gap-2 whitespace-nowrap">
+                  <Icon name="download" className="h-5 w-5 shrink-0" /> {t('home.ctaAndroid')}
+                </a>
+                <p className="mt-2 max-w-md text-sm text-areia/80">{t('home.androidNote', { version: process.env.ANDROID_VERSION_NAME || '' })}</p>
+              </div>
+            )}
           </div>
           {/* Fenêtre de treillis (clairière à bord diagonal) avec la ligne allumée, animée à l'ouverture */}
           <div className="relative h-56 sm:h-72 md:h-auto" style={{ clipPath: 'polygon(12% 0, 100% 0, 100% 100%, 0 100%)' }}>
