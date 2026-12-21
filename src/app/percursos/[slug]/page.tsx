@@ -41,7 +41,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <div className="flex items-start gap-4">
             <span className="hidden h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-areia text-malaquite sm:flex"><TrackIcon name={track.icon} className="h-8 w-8" /></span>
             <div>
-              <div className="mb-3 flex gap-2">{track.isCore && <Bandeau tone="areia">{t('track.core')}</Bandeau>}<Bandeau tone={soon ? 'filete' : 'noite'}>{soon ? t('status.soon') : t('status.free')}</Bandeau></div>
+              <div className="mb-3 flex gap-2">{track.isCore && <Bandeau tone="areia">{t('track.core')}</Bandeau>}<Bandeau tone={soon ? 'filete' : 'noite'}>{soon ? t('status.soon') : t('status.availableFree')}</Bandeau></div>
               <h1 className="h1 !text-areia">{tr(track.title, locale)}</h1>
               <p className="mt-3 max-w-2xl text-lg text-areia/90">{tr(track.tagline, locale)}</p>
             </div>

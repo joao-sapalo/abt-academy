@@ -32,7 +32,8 @@
     "done": "Terminé",
     "free": "Gratuit",
     "soon": "Bientôt",
-    "locked": "Verrouillé"
+    "locked": "Verrouillé",
+    "availableFree": "Disponible et gratuit"
   },
   "levels": {
     "CONCLUSAO": "Fin de formation",
@@ -65,12 +66,13 @@
     "afterTitle": "Et après le parcours ?",
     "afterLead": "ABT Academy est la porte d'entrée de l'écosystème Africa Builds Tech.",
     "fictional": "Situations et personnages fictifs.",
-    "guidesEyebrow": "Voici Gabriela",
-    "guidesTitle": "Elle t’accompagne du premier au dernier module.",
-    "guidesLead": "Gabriela est ta formatrice. Elle explique, montre sur le téléphone et fête chaque étape avec toi. Sans pression, sans jugement.",
-    "guidesAi": "Gabriela est une formatrice virtuelle, un personnage créé avec l’intelligence artificielle.",
+    "guidesEyebrow": "Voici tes formateurs",
+    "guidesTitle": "Ils t’accompagnent du premier au dernier module.",
+    "guidesLead": "Vitória (IA au quotidien), Florbela (Gestionnaire de réseaux sociaux) et Elísio (Design et contenu) expliquent, montrent sur le téléphone et fêtent chaque étape avec toi. Sans pression, sans jugement.",
+    "guidesAi": "Les formateurs sont des personnages virtuels, créés avec l’intelligence artificielle.",
     "ctaAndroid": "Télécharger l'application Android",
-    "androidNote": "Gratuit · version {version} · hors Play Store : le téléphone demande l'autorisation d'installer."
+    "androidNote": "Gratuit · version {version} · hors Play Store : le téléphone demande l'autorisation d'installer.",
+    "guidesVideo": "Vidéo de présentation des formateurs de l’ABT Academy"
   },
   "track": {
     "core": "Tronc commun",

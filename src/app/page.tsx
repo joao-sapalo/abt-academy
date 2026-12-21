@@ -6,12 +6,14 @@ import { currentUser } from '@/lib/auth';
 import { TrackCard } from '@/components/track-card';
 import { Bandeau, Icon, ButtonLink } from '@/components/ui';
 import { TraceWindow } from '@/components/treillis';
-import { Personagem } from '@/components/personagem';
 import { JsonLd, organizationLd } from '@/components/json-ld';
 import { appUrl } from '@/lib/validate';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = { alternates: { canonical: '/' } };
+
+/** Apresentação dos formadores (ficheiro em UPLOAD_DIR, servido por /media). */
+const TRAINERS_VIDEO = '/media/formadores-1080p-de97fe7c.mp4';
 
 export default async function Home() {
   const u = await currentUser();
@@ -79,16 +81,15 @@ export default async function Home() {
       </section>
 
       <section className="overflow-hidden bg-papel">
-        <div className="wrap grid items-end gap-6 pt-14 md:grid-cols-[minmax(0,1fr)_auto]">
-          <div className="pb-10">
+        <div className="wrap grid items-center gap-8 py-14 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
+          <div>
             <p className="eyebrow mb-2">{t('home.guidesEyebrow')}</p>
             <h2 className="h2">{t('home.guidesTitle')}</h2>
             <p className="mt-2 max-w-xl text-ardosia">{t('home.guidesLead')}</p>
             <p className="mt-3 text-xs text-ardosia">{t('home.guidesAi')}</p>
           </div>
-          <div className="flex items-end justify-center gap-2">
-            <Personagem quem="formadora" pose="corpo" className="h-72 w-auto sm:h-96" />
-          </div>
+          {/* preload="metadata": só descarrega o vídeo quando o visitante carrega em reproduzir (poupa dados) */}
+          <video src={TRAINERS_VIDEO} poster={TRAINERS_VIDEO.replace(/\.mp4$/, '.jpg')} controls playsInline preload="metadata" aria-label={t('home.guidesVideo')} className="aspect-video w-full rounded-2xl bg-noite shadow-lg" />
         </div>
       </section>
 

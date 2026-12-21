@@ -7,7 +7,7 @@ import type { Track } from '@prisma/client';
 /** Cartão de percurso: um único estado por cartão (regra da charte). */
 export function TrackCard({ track, locale, t, moduleCount, percent }: { track: Track; locale: string; t: T; moduleCount: number; percent?: number | null }) {
   const soon = track.status === 'COMING_SOON';
-  const state = soon ? ['filete', t('status.soon')] : percent === 100 ? ['noite', t('status.done')] : percent != null && percent > 0 ? ['malaquite', t('status.inProgress')] : track.isCore ? ['laranja', t('status.new')] : ['malaquite', t('status.free')];
+  const state = soon ? ['filete', t('status.soon')] : percent === 100 ? ['noite', t('status.done')] : percent != null && percent > 0 ? ['malaquite', t('status.inProgress')] : ['malaquite', t('status.availableFree')];
   return (
     <Link href={`/percursos/${track.slug}`} className={`card group flex flex-col p-5 transition hover:border-malaquite ${soon ? 'opacity-80' : ''}`}>
       <div className="mb-4 flex items-start justify-between">

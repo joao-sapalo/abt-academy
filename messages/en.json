@@ -32,7 +32,8 @@
     "done": "Completed",
     "free": "Free",
     "soon": "Coming soon",
-    "locked": "Locked"
+    "locked": "Locked",
+    "availableFree": "Available and free"
   },
   "levels": {
     "CONCLUSAO": "Completion",
@@ -65,12 +66,13 @@
     "afterTitle": "What comes after the track?",
     "afterLead": "ABT Academy is the gateway to the Africa Builds Tech ecosystem.",
     "fictional": "Fictional situations and characters.",
-    "guidesEyebrow": "Meet Gabriela",
-    "guidesTitle": "She guides you from the first module to the last.",
-    "guidesLead": "Gabriela is your trainer. She explains, shows you on the phone and celebrates every step with you. No pressure, no judgement.",
-    "guidesAi": "Gabriela is a virtual trainer, a character created with artificial intelligence.",
+    "guidesEyebrow": "Meet your trainers",
+    "guidesTitle": "They guide you from the first module to the last.",
+    "guidesLead": "Vitória (AI in Everyday Life), Florbela (Social Media Manager) and Elísio (Design and Content) explain, show you on the phone and celebrate every step with you. No pressure, no judgement.",
+    "guidesAi": "The trainers are virtual characters, created with artificial intelligence.",
     "ctaAndroid": "Download the Android app",
-    "androidNote": "Free · version {version} · outside the Play Store: your phone will ask permission to install it."
+    "androidNote": "Free · version {version} · outside the Play Store: your phone will ask permission to install it.",
+    "guidesVideo": "Introduction video of the ABT Academy trainers"
   },
   "track": {
     "core": "Core track",
