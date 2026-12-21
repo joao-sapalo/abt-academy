@@ -190,6 +190,23 @@ const spec = {
         responses: { 200: res('Tokens novos', { $ref: '#/components/schemas/Tokens' }), 401: err, 422: err, 429: err },
       },
     },
+    '/me/recovery-code': {
+      post: {
+        summary: 'Novo código de recuperação',
+        description: 'Pede a palavra-passe atual. O código anterior deixa de valer; mostrar o novo uma única vez. Máximo 5 por hora.',
+        security: bearer,
+        requestBody: json({ type: 'object', required: ['current'], properties: { current: { type: 'string' } } }),
+        responses: { 200: res('Código', { type: 'object', properties: { recoveryCode: { type: 'string' } } }), 401: err, 429: err },
+      },
+    },
+    '/app/android': {
+      get: {
+        summary: 'Há uma versão nova da aplicação Android?',
+        description: 'Sem sessão. update = none | optional | required (abaixo da versão mínima).',
+        parameters: [{ name: 'versionCode', in: 'query', required: true, schema: { type: 'integer' } }],
+        responses: { 200: res('Versão', { type: 'object', properties: { update: { type: 'string', enum: ['none', 'optional', 'required'] }, release: { type: ['object', 'null'], properties: { versionCode: { type: 'integer' }, versionName: { type: 'string' }, apkUrl: { type: 'string' }, notes: { type: ['string', 'null'] } } } } }) },
+      },
+    },
     '/me/export': { get: { summary: 'Exportar todos os dados pessoais', security: bearer, responses: { 200: res('Dados'), ...authErrors } } },
     '/kit': { get: { summary: 'Starter Kit: lugares por desafio, peças e número de prompts', security: bearer, parameters: [lang], responses: { 200: res('Kit'), ...authErrors } } },
     '/kit/items/{id}': {

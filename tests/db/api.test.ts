@@ -1,7 +1,7 @@
 import { test, beforeEach, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { db, resetDb, birthFor } from './helpers';
-import { sha256 } from '../../src/lib/crypto';
+import { sha256, recoveryHash } from '../../src/lib/crypto';
 import * as login from '../../src/app/api/v1/auth/login/route';
 import * as register from '../../src/app/api/v1/auth/register/route';
 import * as refresh from '../../src/app/api/v1/auth/refresh/route';
@@ -14,6 +14,8 @@ import * as quizAnswer from '../../src/app/api/v1/quiz-attempts/[id]/answers/rou
 import * as quizFinish from '../../src/app/api/v1/quiz-attempts/[id]/finish/route';
 import * as exercise from '../../src/app/api/v1/exercises/[id]/submissions/route';
 import * as progress from '../../src/app/api/v1/sequences/[id]/progress/route';
+import * as recoveryCode from '../../src/app/api/v1/me/recovery-code/route';
+import * as android from '../../src/app/api/v1/app/android/route';
 
 // Testes da API da aplicação móvel, chamando as rotas diretamente (sem servidor).
 
@@ -244,4 +246,28 @@ test('perfil: nome, lembretes só para maiores, mudar palavra-passe e apagar con
   assert.equal((await call(me.DELETE, 'DELETE', { token: np.body.accessToken, body: { password: 'nova-palavra-1', confirm: 'APAGAR' } })).status, 200);
   assert.equal(await db.user.count({ where: { id: s.user.id } }), 0);
   assert.equal((await call(me.GET, 'GET', { token: np.body.accessToken })).status, 401);
+});
+
+test('novo código de recuperação só com a palavra-passe; o anterior deixa de valer', async () => {
+  const s = await signUp();
+  assert.equal((await call(recoveryCode.POST, 'POST', { token: s.accessToken, body: { current: 'errada-000' } })).status, 401);
+  const r = await call(recoveryCode.POST, 'POST', { token: s.accessToken, body: { current: PW } });
+  assert.equal(r.status, 200);
+  assert.match(r.body.recoveryCode, /^\S{4}-\S{4}-\S{4}$/);
+  const u = await db.user.findUniqueOrThrow({ where: { id: s.user.id } });
+  assert.equal(u.recoveryHash, recoveryHash(r.body.recoveryCode));
+  assert.notEqual(u.recoveryHash, recoveryHash(s.recoveryCode));
+});
+
+test('atualização Android: nada sem configuração, opcional e obrigatória conforme a versão instalada', async () => {
+  const get = (v: number) => android.GET(new Request(`http://localhost/api/v1/app/android?versionCode=${v}`)).then((r) => r.json());
+  assert.deepEqual(await get(1), { update: 'none', release: null });
+  Object.assign(process.env, { ANDROID_VERSION_CODE: '5', ANDROID_MIN_VERSION_CODE: '3', ANDROID_APK_URL: 'https://academy.example/app.apk' });
+  try {
+    assert.equal((await get(2)).update, 'required');
+    assert.equal((await get(4)).update, 'optional');
+    assert.equal((await get(5)).update, 'none');
+  } finally {
+    for (const k of ['ANDROID_VERSION_CODE', 'ANDROID_MIN_VERSION_CODE', 'ANDROID_APK_URL']) delete process.env[k];
+  }
 });

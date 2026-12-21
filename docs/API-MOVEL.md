@@ -36,6 +36,7 @@ que o guarde (é a única forma de recuperar a conta sem SMS). `next = parental_
 |---|---|
 | `GET /me`, `PATCH /me` | Perfil: nome, língua, poupança de dados, objetivo (conclui as boas-vindas) e lembretes (só maiores de 18) |
 | `POST /me/password` | Mudar a palavra-passe (termina as outras sessões e devolve tokens novos) |
+| `POST /me/recovery-code` | Novo código de recuperação (palavra-passe atual; mostrar uma única vez) |
 | `GET /me/export`, `DELETE /me` | Exportar os dados; apagar a conta (palavra-passe e `confirm: "APAGAR"`) |
 | `GET /tracks` | Percursos com a percentagem feita |
 | `GET /tracks/{slug}` | Módulos de um percurso, com o estado de cada um |
@@ -56,9 +57,11 @@ que o guarde (é a única forma de recuperar a conta sem SMS). `next = parental_
 | `POST /orientation` | Próximos passos escolhidos no fim do percurso |
 | `GET /tracks/{slug}/resources`, `…/resources/{r}` | Modelos e casos práticos |
 | `GET/POST /appeals` | Contestar uma nota e ver a resposta |
+| `GET /app/android?versionCode=` | Versão nova do APK (sem sessão); configurada no `.env`: `ANDROID_VERSION_CODE`, `ANDROID_MIN_VERSION_CODE`, `ANDROID_VERSION_NAME`, `ANDROID_APK_URL`, `ANDROID_NOTES` |
 
 A calculadora de preços e o construtor de prompts CRIA funcionam só no aparelho (não precisam do servidor);
-o prompt construído guarda-se com `POST /prompts`. O teste de posicionamento está desligado nas regras e não tem rota.
+o prompt construído guarda-se com `POST /prompts`. O ecrã inicial da aplicação junta `GET /me`, `/tracks`, `/pending`, `/kit` e `/certificates`.
+O teste de posicionamento está desligado nas regras e não tem rota.
 As áreas de formador e de administração ficam só no site.
 
 Os textos vêm na língua pedida: `?lang=pt|fr|en`, senão o cabeçalho `Accept-Language`, senão a língua do jovem.

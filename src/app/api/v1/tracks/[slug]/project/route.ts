@@ -25,7 +25,7 @@ export const GET = route<{ slug: string }>(async ({ user, locale }, { slug }) =>
     fields: spec.fields,
     rubric: spec.rubric,
     project: project
-      ? { id: project.id, status: project.status, orientation: project.orientation, data: project.data, scores: project.status === 'GRADED' ? project.scores : null, total: project.status === 'GRADED' ? project.total : null, feedback: project.status === 'GRADED' ? project.feedback : null, submittedAt: project.submittedAt, gradedAt: project.gradedAt }
+      ? { id: project.id, status: project.status, orientation: project.orientation, data: project.data, scores: project.status === 'GRADED' ? project.scores : null, total: project.status === 'GRADED' ? project.total : null, feedback: project.status === 'GRADED' || project.status === 'RETURNED' ? project.feedback : null, submittedAt: project.submittedAt, gradedAt: project.gradedAt }
       : null,
     nextSteps: NEXT_STEPS.map((k) => ({ key: k, label: t(`orientation.${k}`) })),
     lastOrientation: orientation ? { choices: orientation.choices, note: orientation.note, createdAt: orientation.createdAt } : null,
