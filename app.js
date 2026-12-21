@@ -8,6 +8,17 @@ const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
 
+// ---------- Poucos processos (contas CloudLinux com limite LVE baixo) ----------
+// O motor do Prisma abre uma linha de execução por núcleo do servidor (16 no cPanel atual) e o Node mais 4.
+// Com estes valores a aplicação fica em cerca de 9. Têm de ser definidos antes de carregar o Prisma.
+process.env.TOKIO_WORKER_THREADS ||= '2';
+process.env.UV_THREADPOOL_SIZE ||= '2';
+// Em algumas contas o Prisma não consegue detetar a versão do OpenSSL e procura o motor errado.
+const engine = path.join(__dirname, 'node_modules', '.prisma', 'client', 'libquery_engine-rhel-openssl-3.0.x.so.node');
+if (!process.env.PRISMA_QUERY_ENGINE_LIBRARY && process.platform === 'linux' && fs.existsSync(engine)) {
+  process.env.PRISMA_QUERY_ENGINE_LIBRARY = engine;
+}
+
 // Pacote autónomo (scripts/publicar-remoto.sh): não há next.config.mjs nem as ferramentas para o ler;
 // usa a configuração já compilada, como o server.js que o Next.js gera.
 let conf;

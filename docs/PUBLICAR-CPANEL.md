@@ -177,8 +177,20 @@ Nesse caso, compila-se no computador e envia-se o resultado pronto:
    `tar -cf - -C <pasta local> . | ssh CPUSER@servidor 'tar -xf - -C ~/abt-uploads'`.
 2. **Código:** `bash scripts/publicar-remoto.sh`. Compila a pasta autónoma do Next.js, envia-a por SSH,
    troca de versão de uma vez e guarda a anterior em `~/abt-academy.anterior`. O `.env` do servidor mantém-se.
-3. A aplicação Node usa cerca de 10 processos. Confirme antes que a conta tem folga:
-   `ps -u CPUSER -L --no-headers | wc -l` tem de ficar bem abaixo do limite.
+3. A aplicação usa cerca de 9 processos: o `app.js` limita o motor do Prisma (`TOKIO_WORKER_THREADS=2`,
+   sem isto abre um por núcleo do servidor) e o Node (`UV_THREADPOOL_SIZE=2`). Em «Setup Node.js App»,
+   acrescente a variável `NODE_OPTIONS=--v8-pool-size=1 --max-old-space-size=512`.
+   Confirme antes que a conta tem folga: `ps -u CPUSER -L --no-headers | wc -l` tem de ficar bem abaixo do limite.
+4. **Force HTTPS em todos os domínios com aplicação Node.** Sem reencaminhamento, o LiteSpeed arranca uma cópia
+   da aplicação para `http://` e outra para `https://`, o que duplica os processos. Se a opção do cPanel não
+   fizer efeito, acrescente ao `.htaccess` do domínio, fora do bloco CLOUDLINUX PASSENGER:
+   ```apache
+   <IfModule mod_rewrite.c>
+   RewriteEngine On
+   RewriteCond %{HTTPS} !=on
+   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+   </IfModule>
+   ```
 
 Os lembretes (secção 8b) precisam do código-fonte e do `tsx` no servidor; com este método,
 corra-os a partir do computador pelo mesmo túnel (`npm run reminders:send` com a `DATABASE_URL` do túnel).
