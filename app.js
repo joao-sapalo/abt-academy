@@ -5,12 +5,23 @@ process.chdir(__dirname);
 process.env.NODE_ENV = 'production';
 
 const http = require('node:http');
+const fs = require('node:fs');
+const path = require('node:path');
+
+// Pacote autónomo (scripts/publicar-remoto.sh): não há next.config.mjs nem as ferramentas para o ler;
+// usa a configuração já compilada, como o server.js que o Next.js gera.
+let conf;
+const serverFiles = path.join(__dirname, '.next', 'required-server-files.json');
+if (!fs.existsSync(path.join(__dirname, 'next.config.mjs')) && fs.existsSync(serverFiles)) {
+  conf = JSON.parse(fs.readFileSync(serverFiles, 'utf8')).config;
+  process.env.__NEXT_PRIVATE_STANDALONE_CONFIG = JSON.stringify(conf);
+}
 const next = require('next');
 
 const port = process.env.PORT || 3000;
 // Indicar a porta ao Next.js: depois de um formulário (entrar, sair…) ele pede a página seguinte a si próprio,
 // e sem isto usaria a porta 3000 (outra aplicação, ou nenhuma). Com o Passenger, PORT pode não ser um número.
-const app = next({ dev: false, dir: __dirname, hostname: 'localhost', ...(/^\d+$/.test(String(port)) ? { port: Number(port) } : {}) });
+const app = next({ dev: false, dir: __dirname, hostname: 'localhost', ...(conf ? { conf } : {}), ...(/^\d+$/.test(String(port)) ? { port: Number(port) } : {}) });
 const handle = app.getRequestHandler();
 
 // ---------- IP real do visitante ----------

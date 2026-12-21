@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 const prod = process.env.NODE_ENV === 'production';
 // HTTPS obrigatório só quando o portal está publicado em https (APP_URL); em testes locais (http://localhost) quebraria a página
 const https = prod && (process.env.APP_URL || '').startsWith('https://');
@@ -40,6 +41,12 @@ const PRIVATE = ['/admin/:path*', '/formador/:path*', '/perfil', '/codigo-recupe
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   poweredByHeader: false,
+  // Compilação para publicar sem compilar no servidor (scripts/publicar-remoto.sh): pasta autónoma com as dependências usadas
+  // A raiz é esta pasta (há outro package-lock.json mais acima, que o Next.js tomaria pela raiz)
+  ...(process.env.NEXT_OUTPUT === 'standalone' ? {
+        output: 'standalone',
+        outputFileTracingRoot: fileURLToPath(new URL('.', import.meta.url)),
+      } : {}),
   experimental: { serverActions: { bodySizeLimit: '2mb' } },
   async headers() {
     return [

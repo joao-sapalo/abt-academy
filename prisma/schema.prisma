@@ -2,7 +2,9 @@
 // Conteúdos multilingues: campos Json no formato { "pt": "...", "fr": "...", "en": "..." }
 
 generator client {
-  provider = "prisma-client-js"
+  provider      = "prisma-client-js"
+  // native: esta máquina; rhel-openssl-3.0.x: servidor cPanel (CloudLinux, OpenSSL 3), para publicar sem compilar lá
+  binaryTargets = ["native", "rhel-openssl-3.0.x"]
 }
 
 datasource db {
