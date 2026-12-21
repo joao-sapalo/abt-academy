@@ -1,5 +1,5 @@
 // Percurso Design e Conteúdo — conteúdos da arquitetura pedagógica v2 (nível iniciante)
-// Formadora virtual: Gabriela. Textos em português, a reler por um locutor angolano antes da publicação.
+// Formador virtual: Elísio Patrício. Textos em português, a reler por um locutor angolano antes da publicação.
 // Todos os negócios, pessoas e valores são fictícios. Os passos descritos devem ser
 // confirmados num telemóvel Android de gama baixa antes da publicação.
 export const DESIGN_MODULES = [
@@ -18,10 +18,10 @@ export const DESIGN_MODULES = [
     process: 'Observar → Aplicar as 5 regras → Ligar ao objetivo → Procurar referências → Moodboard → Briefing criativo',
     deliverable: 'Dossiê de direção artística',
     sequences: [
-      { title: '1.1 Porque umas criações parecem profissionais e outras não', description: 'A Gabriela mostra duas fotografias do mesmo bolo da Doces da Mana Teresa: uma parece caseira, a outra parece de uma pastelaria cara. Explica o que é a direção artística e como a imagem muda o preço que o cliente acha justo.', durationSec: 150 },
-      { title: '1.2 As regras que se veem em todo o lado', description: 'Hierarquia, contraste, alinhamento, proximidade e espaço negativo, mostrados num telemóvel genérico com comparações antes/depois de cartazes e publicações fictícias. A Gabriela analisa uma peça em 4 passos.', durationSec: 180 },
-      { title: '1.3 Referências e moodboard', description: 'Quatro universos visuais: luxo, juventude, tecnologia e identidade cultural africana contemporânea. Caso complementar: o moodboard do Salão Bela Trança. Momento CRIA: a Gabriela pede à IA três direções de universo visual e escolhe uma, justificando com as regras.', durationSec: 240 },
-      { title: '1.4 O briefing criativo', description: 'As perguntas a fazer ao cliente antes de criar: marca, público, objetivo, peça, formato, destino, obrigatório e proibido. A Gabriela preenche o briefing da Mana Teresa. Missão: o teu dossiê de direção artística.', durationSec: 150 },
+      { title: '1.1 Porque umas criações parecem profissionais e outras não', description: 'O Elísio mostra duas fotografias do mesmo bolo da Doces da Mana Teresa: uma parece caseira, a outra parece de uma pastelaria cara. Explica o que é a direção artística e como a imagem muda o preço que o cliente acha justo.', durationSec: 150 },
+      { title: '1.2 As regras que se veem em todo o lado', description: 'Hierarquia, contraste, alinhamento, proximidade e espaço negativo, mostrados num telemóvel genérico com comparações antes/depois de cartazes e publicações fictícias. O Elísio analisa uma peça em 4 passos.', durationSec: 180 },
+      { title: '1.3 Referências e moodboard', description: 'Quatro universos visuais: luxo, juventude, tecnologia e identidade cultural africana contemporânea. Caso complementar: o moodboard do Salão Bela Trança. Momento CRIA: o Elísio pede à IA três direções de universo visual e escolhe uma, justificando com as regras.', durationSec: 240 },
+      { title: '1.4 O briefing criativo', description: 'As perguntas a fazer ao cliente antes de criar: marca, público, objetivo, peça, formato, destino, obrigatório e proibido. O Elísio preenche o briefing da Mana Teresa. Missão: o teu dossiê de direção artística.', durationSec: 150 },
     ],
     summary: `### Porque umas criações parecem profissionais
 Dois bolos iguais, duas fotografias diferentes. A diferença está nas escolhas: a luz, o fundo, o enquadramento, as cores, o espaço à volta. Um criador não «faz bonito»: decide, e sabe explicar porquê.
@@ -101,10 +101,10 @@ Situações e valores fictícios e ilustrativos.`,
     process: 'Posicionamento → Personalidade → Paleta → Contraste → Fontes → Logótipo → Mini guia de marca',
     deliverable: 'Mini guia de marca',
     sequences: [
-      { title: '2.1 Posicionamento e personalidade', description: 'A Gabriela mostra as publicações da Mana Teresa, cada uma com cores e letras diferentes. Explica o que é uma marca, o posicionamento numa frase e a personalidade em 3 palavras.', durationSec: 150 },
+      { title: '2.1 Posicionamento e personalidade', description: 'O Elísio mostra as publicações da Mana Teresa, cada uma com cores e letras diferentes. Explica o que é uma marca, o posicionamento numa frase e a personalidade em 3 palavras.', durationSec: 150 },
       { title: '2.2 Teoria da cor e contraste', description: 'Cor principal, secundária e de destaque, a regra 60-30-10 e o contraste entre o texto e o fundo. Caso complementar: a identidade sóbria da Frio Certo para clientes empresariais. Momento CRIA: gerar paletas a partir do moodboard e verificar o contraste à mão.', durationSec: 240 },
       { title: '2.3 Tipografia e logótipo simples', description: 'As famílias de letra, como associar duas fontes de licença livre e como desenhar um logótipo simples no Canva sem copiar ninguém. Comparação antes/depois de três logótipos fictícios.', durationSec: 180 },
-      { title: '2.4 O mini guia de marca e a coerência', description: 'Reunir posicionamento, paleta, fontes, logótipo e exemplos de uso numa página. A Gabriela aplica o guia a três publicações da Mana Teresa. Missão: o teu mini guia de marca.', durationSec: 150 },
+      { title: '2.4 O mini guia de marca e a coerência', description: 'Reunir posicionamento, paleta, fontes, logótipo e exemplos de uso numa página. O Elísio aplica o guia a três publicações da Mana Teresa. Missão: o teu mini guia de marca.', durationSec: 150 },
     ],
     summary: `### O que é uma marca
 Uma marca não é só um logótipo. É a ideia que as pessoas guardam de um negócio: o que vende, para quem, com que estilo. A **identidade visual** é a parte que se vê: logótipo, cores, letras, estilo das fotografias. Quando cada publicação usa cores e letras diferentes, como as da Mana Teresa, a marca nunca fica na memória.
@@ -183,10 +183,10 @@ Situações e valores fictícios e ilustrativos.`,
     process: 'Briefing → Formato e destino → Grelha e margens → Hierarquia → Imagem → Texto → Verificação → Exportação',
     deliverable: 'Coleção gráfica',
     sequences: [
-      { title: '3.1 Grelha e composição', description: 'A Gabriela mostra a lona desfocada e começa pelo princípio: margens, colunas, regra dos terços e espaço negativo, com comparações antes/depois num telemóvel genérico.', durationSec: 150 },
+      { title: '3.1 Grelha e composição', description: 'O Elísio mostra a lona desfocada e começa pelo princípio: margens, colunas, regra dos terços e espaço negativo, com comparações antes/depois num telemóvel genérico.', durationSec: 150 },
       { title: '3.2 Cartaz, menu e publicação', description: 'A ordem de leitura de um cartaz, a organização de um menu com preços alinhados e a adaptação a uma publicação. Caso complementar: o menu do Sabores do Kwanza. Momento CRIA: escrever e testar os textos curtos de cada peça.', durationSec: 240 },
       { title: '3.3 Recortar e integrar um produto', description: 'Fotografar para recortar melhor, remover o fundo, acrescentar uma sombra suave e montar um catálogo simples para a Pano e Estilo, sem mudar o produto real.', durationSec: 150 },
-      { title: '3.4 Formatos de ficheiro, ecrã e impressão', description: 'JPG, PNG, PDF, SVG, transparência, resolução e sangria explicados com exemplos. A Gabriela prepara a lona outra vez, desta vez bem. Missão: a tua coleção gráfica.', durationSec: 150 },
+      { title: '3.4 Formatos de ficheiro, ecrã e impressão', description: 'JPG, PNG, PDF, SVG, transparência, resolução e sangria explicados com exemplos. O Elísio prepara a lona outra vez, desta vez bem. Missão: a tua coleção gráfica.', durationSec: 150 },
     ],
     summary: `### Grelha e composição
 Uma peça profissional parece simples porque está organizada. Três ferramentas:
@@ -270,7 +270,7 @@ Situações e valores fictícios e ilustrativos.`,
     process: 'Plano da sessão → Estúdio e luz → Exposição, foco e brancos → Ângulos → Disparo → Seleção → Edição → Entrega',
     deliverable: 'Série fotográfica',
     sequences: [
-      { title: '4.1 O estúdio improvisado e a luz natural', description: 'A Gabriela monta um estúdio ao lado de uma janela com uma cartolina e um cartão branco, e mostra a diferença entre luz direta, luz suave e flash nos bolos da Mana Teresa.', durationSec: 150 },
+      { title: '4.1 O estúdio improvisado e a luz natural', description: 'O Elísio monta um estúdio ao lado de uma janela com uma cartolina e um cartão branco, e mostra a diferença entre luz direta, luz suave e flash nos bolos da Mana Teresa.', durationSec: 150 },
       { title: '4.2 Exposição, foco, balanço de brancos e ângulos', description: 'Tocar para focar, ajustar a exposição, evitar luzes misturadas e escolher o ângulo: de frente, a 45 graus ou de cima. Momento CRIA: preparar com a IA o plano da sessão, com a lista de planos, os acessórios e a luz.', durationSec: 210 },
       { title: '4.3 Produto, prato e retrato', description: 'Fotografar um prato do Sabores do Kwanza e um retrato no Salão Bela Trança, com autorização escrita. Como dirigir uma pessoa sem a deixar desconfortável.', durationSec: 180 },
       { title: '4.4 Edição e retoque', description: 'Endireitar, recortar, corrigir a luz e as cores, apagar uma migalha, mas nunca mudar o produto nem o corpo de alguém. Comparação antes/depois. Missão: a tua série fotográfica.', durationSec: 150 },
@@ -353,7 +353,7 @@ Situações e valores fictícios e ilustrativos.`,
     process: 'Conceito → Guião e storyboard → Filmagem → Montagem → Cor, som e legendas → Motion simples → Exportação',
     deliverable: 'Vídeo promocional',
     sequences: [
-      { title: '5.1 Conceito, guião e storyboard', description: 'A Gabriela apresenta as 6 etapas da produção e transforma uma ideia para o Sabores do Kwanza num conceito, num guião e num storyboard. Momento CRIA: uma ideia transformada em storyboard de 6 planos com duração e texto.', durationSec: 210 },
+      { title: '5.1 Conceito, guião e storyboard', description: 'O Elísio apresenta as 6 etapas da produção e transforma uma ideia para o Sabores do Kwanza num conceito, num guião e num storyboard. Momento CRIA: uma ideia transformada em storyboard de 6 planos com duração e texto.', durationSec: 210 },
       { title: '5.2 Os planos e a filmagem', description: 'Os 6 tipos de planos mostrados na cozinha do Sabores do Kwanza, como filmar estável sem tripé, com luz de janela e som limpo, e porquê filmar sempre a mais.', durationSec: 180 },
       { title: '5.3 Montagem, cor e som', description: 'Cortar com ritmo, ordenar os planos, igualar as cores e equilibrar a voz e a música autorizada, num editor de vídeo gratuito num telemóvel genérico.', durationSec: 150 },
       { title: '5.4 Legendas, motion simples e exportação', description: 'Corrigir as legendas automáticas, animar um título e um logótipo com dois pontos-chave, exportar e comprimir. Missão: o teu vídeo promocional.', durationSec: 150 },
@@ -437,8 +437,8 @@ Situações e valores fictícios e ilustrativos.`,
     process: 'Briefing → Pedido CRIA → Geração → Avaliação → Ajuste → Composição com o real → Declaração de uso',
     deliverable: 'Coleção de criações IA',
     sequences: [
-      { title: '6.1 O que a IA criativa faz bem e mal', description: 'A Gabriela gera um bolo «perfeito» e compara-o com o bolo real da Mana Teresa. O que a IA faz bem (ambientes, ilustrações, variações) e mal (mãos, texto, produtos reais, logótipos).', durationSec: 150 },
-      { title: '6.2 Texto para imagem com o CRIA — Criação Visual', description: 'Contexto, Resultado, Instruções, Avaliar e Ajustar aplicados a um pedido de imagem. Momento CRIA: a Gabriela escreve, avalia e corrige três versões de um mesmo pedido num assistente gratuito.', durationSec: 240 },
+      { title: '6.1 O que a IA criativa faz bem e mal', description: 'O Elísio gera um bolo «perfeito» e compara-o com o bolo real da Mana Teresa. O que a IA faz bem (ambientes, ilustrações, variações) e mal (mãos, texto, produtos reais, logótipos).', durationSec: 150 },
+      { title: '6.2 Texto para imagem com o CRIA — Criação Visual', description: 'Contexto, Resultado, Instruções, Avaliar e Ajustar aplicados a um pedido de imagem. Momento CRIA: o Elísio escreve, avalia e corrige três versões de um mesmo pedido num assistente gratuito.', durationSec: 240 },
       { title: '6.3 Editar, compor e manter a coerência', description: 'Mudar o fundo, apagar um elemento, alargar um cenário e juntar a foto real de uma peça da Pano e Estilo a um cenário gerado, sem alterar o produto. Como manter o mesmo estilo de imagem para imagem.', durationSec: 180 },
       { title: '6.4 Descoberta: vídeo e áudio com IA, e as regras', description: 'O que existe hoje em vídeo e voz gerados por IA, mostrado sem ser exigido. As regras: o rosto ou a voz de uma pessoa real só com a sua autorização escrita, «criada com IA» quando pode enganar, condições de uso comercial. Missão: a tua coleção de criações IA.', durationSec: 150 },
     ],
@@ -521,10 +521,10 @@ Situações e valores fictícios e ilustrativos.`,
     process: 'Briefing → Conceitos → Escolha → História em 5 imagens → Peça-mãe → Declinações → Acessibilidade → Apresentação',
     deliverable: 'Campanha multiformato',
     sequences: [
-      { title: '7.1 Do briefing ao conceito', description: 'A Gabriela recebe o briefing da Associação Juventude Ativa para uma campanha de recolha de material escolar. Explica a diferença entre um tema, um conceito e um slogan. Momento CRIA: gerar 5 conceitos, escolher um com o briefing e decliná-lo.', durationSec: 210 },
+      { title: '7.1 Do briefing ao conceito', description: 'O Elísio recebe o briefing da Associação Juventude Ativa para uma campanha de recolha de material escolar. Explica a diferença entre um tema, um conceito e um slogan. Momento CRIA: gerar 5 conceitos, escolher um com o briefing e decliná-lo.', durationSec: 210 },
       { title: '7.2 A história em 5 imagens', description: 'Situação, problema, mudança, resultado, convite: a estrutura aplicada à campanha da associação e a uma campanha de festa da Mana Teresa.', durationSec: 150 },
       { title: '7.3 Declinações e coerência', description: 'A peça-mãe e as suas declinações em publicação, estado, cartaz A4 e faixa horizontal: o que fica igual e o que muda. Comparação antes/depois num telemóvel genérico.', durationSec: 150 },
-      { title: '7.4 Acessibilidade e apresentação', description: 'Contraste, tamanho do texto, cor que não diz tudo sozinha, texto alternativo e legendas. A Gabriela apresenta a campanha numa página. Missão: a tua campanha multiformato.', durationSec: 150 },
+      { title: '7.4 Acessibilidade e apresentação', description: 'Contraste, tamanho do texto, cor que não diz tudo sozinha, texto alternativo e legendas. O Elísio apresenta a campanha numa página. Missão: a tua campanha multiformato.', durationSec: 150 },
     ],
     summary: `### Do briefing ao conceito
 Uma campanha é um conjunto de peças que contam a mesma ideia durante um tempo definido, para um objetivo. Três palavras que se confundem:
@@ -606,7 +606,7 @@ Situações e valores fictícios e ilustrativos.`,
     process: 'Prestações → Portefólio → Primeiro contacto → Briefing → Preço → Proposta → Revisões → Entrega e direitos',
     deliverable: 'Dossiê comercial',
     sequences: [
-      { title: '8.1 O que vender e a quem', description: 'A Gabriela apresenta as prestações ao alcance de um iniciante (identidade simples, cartazes, menus, fotografia de produto, retratos, vídeo promocional, convites digitais, apresentações) e os clientes possíveis perto de ti.', durationSec: 150 },
+      { title: '8.1 O que vender e a quem', description: 'O Elísio apresenta as prestações ao alcance de um iniciante (identidade simples, cartazes, menus, fotografia de produto, retratos, vídeo promocional, convites digitais, apresentações) e os clientes possíveis perto de ti.', durationSec: 150 },
       { title: '8.2 O portefólio', description: 'Escolher os melhores trabalhos, apresentá-los como casos e pedir autorização para os mostrar. Caso complementar: o portefólio de Kiala Fotografia. Momento CRIA: escrever a apresentação do portefólio e uma proposta personalizada para 2 clientes.', durationSec: 240 },
       { title: '8.3 Preço, proposta e revisões', description: 'Calcular o preço com a calculadora do portal, escrever a proposta e fixar o número de revisões incluídas, com valores fictícios.', durationSec: 180 },
       { title: '8.4 Entrega e direitos de uso', description: 'A pasta de entrega, os nomes dos ficheiros, os formatos para cada uso e o que o cliente pode e não pode fazer com eles. Missão: o teu dossiê comercial.', durationSec: 150 },

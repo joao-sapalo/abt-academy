@@ -10,8 +10,13 @@ export function Personagem({ quem = 'formadora', pose, className = 'h-40 w-auto'
   return <img src={personagemSrc(quem, pose)} alt={alt} aria-hidden={alt ? undefined : true} className={`select-none ${className}`} loading="lazy" decoding="async" draggable={false} />;
 }
 
-/** Formador virtual de cada percurso: a Gabriela por defeito, o Elísio no Gestor de Redes Sociais. */
+/**
+ * Formador virtual de cada percurso: Victória Sabino (IA no Dia a Dia, e por defeito), Florbela Kinanga
+ * (Gestor de Redes Sociais) e Elísio Patrício (Design e Conteúdo). As ilustrações são duas: formadora e formador.
+ */
 const TRAINER_BY_TRACK: Record<string, { quem: Quem; name: string }> = {
-  'gestor-de-redes-sociais': { quem: 'formador', name: 'Elísio' },
+  'ia-no-dia-a-dia': { quem: 'formadora', name: 'Victória' },
+  'gestor-de-redes-sociais': { quem: 'formadora', name: 'Florbela' },
+  'design-e-conteudo': { quem: 'formador', name: 'Elísio' },
 };
-export const trainerFor = (slug?: string | null) => (slug && TRAINER_BY_TRACK[slug]) || { quem: 'formadora' as Quem, name: 'Gabriela' };
+export const trainerFor = (slug?: string | null) => (slug && TRAINER_BY_TRACK[slug]) || TRAINER_BY_TRACK['ia-no-dia-a-dia'];

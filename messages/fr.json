@@ -4,7 +4,7 @@
     "initiative": "Une initiative d'ABT Foundation",
     "signature": "From Angola to Africa",
     "slogan": "Apprends. Crée. Transforme.",
-    "trainerName": "Gabriela"
+    "trainerName": "Victória Sabino"
   },
   "nav": {
     "home": "Accueil",
@@ -68,7 +68,7 @@
     "fictional": "Situations et personnages fictifs.",
     "guidesEyebrow": "Voici tes formateurs",
     "guidesTitle": "Ils t’accompagnent du premier au dernier module.",
-    "guidesLead": "Vitória (IA au quotidien), Florbela (Gestionnaire de réseaux sociaux) et Elísio (Design et contenu) expliquent, montrent sur le téléphone et fêtent chaque étape avec toi. Sans pression, sans jugement.",
+    "guidesLead": "Victória Sabino (IA au quotidien), Florbela Kinanga (Gestionnaire de réseaux sociaux) et Elísio Patrício (Design et contenu) expliquent, montrent sur le téléphone et fêtent chaque étape avec toi. Sans pression, sans jugement.",
     "guidesAi": "Les formateurs sont des personnages virtuels, créés avec l’intelligence artificielle.",
     "ctaAndroid": "Télécharger l'application Android",
     "androidNote": "Gratuit · version {version} · hors Play Store : le téléphone demande l'autorisation d'installer.",
@@ -435,7 +435,7 @@
   "onboarding": {
     "step": "Étape {i} sur 3",
     "welcomeTitle": "Bienvenue à ABT Academy",
-    "welcomeLead": "Je suis Gabriela, ta formatrice. Ici, tu apprends à utiliser l’IA et les outils numériques pour avancer dans la vie. Gratuit, sur ton téléphone, à ton rythme.",
+    "welcomeLead": "Je suis Victória Sabino, ta formatrice d’IA au quotidien, le premier parcours. Ici, tu apprends à utiliser l’IA et les outils numériques pour avancer dans la vie. Gratuit, sur ton téléphone, à ton rythme.",
     "goalTitle": "Quel est ton objectif en ce moment ?",
     "goalLead": "Nous adaptons ton tableau de bord et les exemples à ce que tu cherches. Tu pourras changer plus tard.",
     "ESTUDAR": "Mieux étudier",

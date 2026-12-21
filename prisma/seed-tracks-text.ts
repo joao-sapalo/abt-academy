@@ -20,7 +20,7 @@ export const REDES_TRACK = {
 export const DESIGN_TRACK = {
   tagline: 'Aprende a criar marcas, fotografias, vídeos e conteúdos profissionais com o teu telemóvel e a inteligência artificial. Transforma a tua criatividade em oportunidades de trabalho e de rendimento.',
   description:
-    'Formamos criadores iniciantes capazes de imaginar, produzir, apresentar e vender a imagem de uma pequena marca: direção artística, identidade, design gráfico, fotografia, vídeo e criação com IA, só com um telemóvel e aplicações gratuitas.\n\nEm 8 módulos com a Gabriela e um projeto final, «A Minha Primeira Marca», constróis o teu Creative Kit e um dossiê de agência criativa que podes mostrar a um cliente. Pré-requisito: o tronco comum IA no Dia a Dia.',
+    'Formamos criadores iniciantes capazes de imaginar, produzir, apresentar e vender a imagem de uma pequena marca: direção artística, identidade, design gráfico, fotografia, vídeo e criação com IA, só com um telemóvel e aplicações gratuitas.\n\nEm 8 módulos com o Elísio e um projeto final, «A Minha Primeira Marca», constróis o teu Creative Kit e um dossiê de agência criativa que podes mostrar a um cliente. Pré-requisito: o tronco comum IA no Dia a Dia.',
   hoursEssential: '10 a 15 h',
   hoursComplete: '25 a 35 h',
   competencies: [

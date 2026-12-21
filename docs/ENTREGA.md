@@ -19,7 +19,7 @@ Para: João (desenvolvimento) · De: equipa ABT Academy · Estado: V1 pronta a p
 | Administração (estatísticas, CSV, conteúdos e vídeos, utilizadores, certificados, rótulos) | Feito | Ponta a ponta |
 | Português, francês, inglês; rótulos editáveis no painel | Feito | Ponta a ponta |
 | PWA: instalação, páginas e vídeos offline, modo poupança de dados | Feito | Manual (o service worker só é ativado em produção, com HTTPS) |
-| Formadora virtual Gabriela, treillis oficial animado, celebrações | Feito | Ponta a ponta |
+| Formadores virtuais (Victória Sabino, Florbela Kinanga, Elísio Patrício), treillis oficial animado, celebrações | Feito | Ponta a ponta |
 | Conteúdo do percurso IA no Dia a Dia (8 módulos, 112 perguntas, 24 exercícios, 8 desafios, 20 prompts) | Carregado pela `npm run db:seed` | — |
 
 ## 2. Ordem de arranque
@@ -61,7 +61,7 @@ Nada é publicado sem a validação de Leslie DIBY, Diretora-Geral da ABT Founda
 
 ## Atualização de 11/12/2026 — percurso Design e Conteúdo
 
-- Percurso completo no portal (estado «Disponível»), formadora virtual Gabriela: 8 módulos, 32 sequências (vídeos a carregar), 8 fichas-resumo, 40 exercícios, 120 perguntas, 8 desafios, 35 prompts CRIA — Criação Visual, 15 modelos do Creative Kit, os 7 casos fictícios do Gestor de Redes Sociais, projeto final «A Minha Primeira Marca» com grelha própria (9 critérios, 100 pontos).
+- Percurso completo no portal (estado «Disponível»), formador virtual Elísio Patrício: 8 módulos, 32 sequências (vídeos a carregar), 8 fichas-resumo, 40 exercícios, 120 perguntas, 8 desafios, 35 prompts CRIA — Criação Visual, 15 modelos do Creative Kit, os 7 casos fictícios do Gestor de Redes Sociais, projeto final «A Minha Primeira Marca» com grelha própria (9 critérios, 100 pontos).
 - Conteúdos: `prisma/modules-design.ts`, `prisma/seed-data/design/*.json`. Arquitetura: `docs/percursos/design-e-conteudo-arquitetura-v2.md`.
 - A carga dos dois percursos de especialização está em `prisma/seed-tracks.ts` (`seedTrack`). As grelhas dos projetos finais geram-se com `python3 scripts/gen-project-spec.py <pasta> <CONSTANTE> <ficheiro>`.
 - Abertura prevista: 27/03/2027, um módulo por semana (desmarcar «Publicado» nos módulos ainda não abertos).

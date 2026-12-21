@@ -4,7 +4,7 @@
     "initiative": "Uma iniciativa da ABT Foundation",
     "signature": "From Angola to Africa",
     "slogan": "Aprende. Cria. Transforma.",
-    "trainerName": "Gabriela"
+    "trainerName": "Victória Sabino"
   },
   "nav": {
     "home": "Início",
@@ -68,7 +68,7 @@
     "fictional": "Situações e personagens fictícias.",
     "guidesEyebrow": "Conhece os teus formadores",
     "guidesTitle": "Vão contigo do primeiro ao último módulo.",
-    "guidesLead": "A Vitória (IA no Dia a Dia), a Florbela (Gestor de Redes Sociais) e o Elísio (Design e Conteúdo) explicam, mostram no telemóvel e celebram cada etapa contigo. Sem pressa, sem julgamentos.",
+    "guidesLead": "A Victória Sabino (IA no Dia a Dia), a Florbela Kinanga (Gestor de Redes Sociais) e o Elísio Patrício (Design e Conteúdo) explicam, mostram no telemóvel e celebram cada etapa contigo. Sem pressa, sem julgamentos.",
     "guidesAi": "Os formadores são personagens virtuais, criadas com inteligência artificial.",
     "ctaAndroid": "Descarregar a aplicação Android",
     "androidNote": "Grátis · versão {version} · fora da Play Store: o telemóvel pede autorização para instalar.",
@@ -435,7 +435,7 @@
   "onboarding": {
     "step": "Passo {i} de 3",
     "welcomeTitle": "Bem-vindo à ABT Academy",
-    "welcomeLead": "Eu sou a Gabriela, a tua formadora. Aqui aprendes a usar a IA e as ferramentas digitais para avançar na vida. Grátis, no teu telemóvel, ao teu ritmo.",
+    "welcomeLead": "Eu sou a Victória Sabino, a tua formadora de IA no Dia a Dia, o primeiro percurso. Aqui aprendes a usar a IA e as ferramentas digitais para avançar na vida. Grátis, no teu telemóvel, ao teu ritmo.",
     "goalTitle": "Qual é o teu objetivo agora?",
     "goalLead": "Adaptamos o teu painel e os exemplos ao que procuras. Podes mudar depois.",
     "ESTUDAR": "Estudar melhor",
