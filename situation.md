@@ -20,7 +20,8 @@ Atualizado a 21 de dezembro de 2026.
 - Tecnologia: Next.js 15, React 19, Prisma 6, PostgreSQL.
 - **Conteúdos em produção:**
   - percursos «IA no Dia a Dia», «Gestor de Redes Sociais» e «Design e Conteúdo» abertos; os restantes aparecem como «Brevemente»;
-  - 19 vídeos importados;
+  - vídeos dos três percursos importados: IA (9 + apresentação), Gestor de Redes Sociais (8, falta o 06) e Design e Conteúdo (8 + apresentação + projeto final);
+  - página inicial com o vídeo de apresentação dos formadores virtuais (Vitória, Florbela e Elísio) e o botão para descarregar a aplicação Android;
   - não há contas de demonstração (`SEED_DEMO=false`).
 - **API v1:**
   - autenticação com sessão de acesso (1 hora) e de renovação (60 dias, trocada a cada uso);
