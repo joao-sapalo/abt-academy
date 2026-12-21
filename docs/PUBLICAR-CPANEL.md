@@ -157,6 +157,32 @@ O comando copia os vídeos para `UPLOAD_DIR` e liga cada um ao seu módulo. Os d
 
 Por fim, em Setup Node.js App, clique **Restart**.
 
+## 7b. Publicar sem compilar no servidor (contas com poucos processos)
+
+Em contas CloudLinux com limite baixo de processos (LVE, por exemplo 100), `npm install` e `npm run build`
+no servidor esgotam o limite e as outras aplicações da conta deixam de conseguir criar processos.
+Nesse caso, compila-se no computador e envia-se o resultado pronto:
+
+1. **Base de dados por túnel SSH** (sem processos Node no servidor). Num terminal:
+   ```bash
+   ssh -N -L 15432:localhost:5432 CPUSER@servidor
+   ```
+   Noutro, com `DATABASE_URL` igual à do servidor mas com `localhost:15432`:
+   ```bash
+   npx prisma migrate deploy
+   SEED_DEMO=false npx tsx prisma/seed.ts                              # só na primeira vez
+   UPLOAD_DIR=<pasta local vazia> npx tsx scripts/import-videos.ts --pasta "videos formacao"
+   ```
+   Depois envie a pasta dos vídeos para `UPLOAD_DIR` do servidor:
+   `tar -cf - -C <pasta local> . | ssh CPUSER@servidor 'tar -xf - -C ~/abt-uploads'`.
+2. **Código:** `bash scripts/publicar-remoto.sh`. Compila a pasta autónoma do Next.js, envia-a por SSH,
+   troca de versão de uma vez e guarda a anterior em `~/abt-academy.anterior`. O `.env` do servidor mantém-se.
+3. A aplicação Node usa cerca de 10 processos. Confirme antes que a conta tem folga:
+   `ps -u CPUSER -L --no-headers | wc -l` tem de ficar bem abaixo do limite.
+
+Os lembretes (secção 8b) precisam do código-fonte e do `tsx` no servidor; com este método,
+corra-os a partir do computador pelo mesmo túnel (`npm run reminders:send` com a `DATABASE_URL` do túnel).
+
 ## 8. Verificar
 
 - Abrir `https://academy.exemplo.org`: a página inicial mostra os percursos.
