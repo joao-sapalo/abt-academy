@@ -153,3 +153,95 @@ test('módulo sem respostas certas, exercício, quiz e vídeo', async () => {
   const p2 = await call(progress.PUT, 'PUT', { token: tk, params: { id: mod.sequences[0].id }, body: { positionSec: 24, durationSec: 400, watchedMap: first30.toString('base64') } });
   assert.equal(p2.body.watchedSec, 24);
 });
+
+// ---------- Starter Kit, prompts, projeto, perfil, contestações ----------
+import * as kit from '../../src/app/api/v1/kit/route';
+import * as kitItem from '../../src/app/api/v1/kit/items/[id]/route';
+import * as prompts from '../../src/app/api/v1/prompts/route';
+import * as promptOne from '../../src/app/api/v1/prompts/[id]/route';
+import * as project from '../../src/app/api/v1/tracks/[slug]/project/route';
+import * as appeals from '../../src/app/api/v1/appeals/route';
+import * as password from '../../src/app/api/v1/me/password/route';
+
+test('prompts: criar, alterar, apagar, e só os do próprio jovem', async () => {
+  const s = await signUp();
+  const o = await signUp('923000222');
+  assert.equal((await call(prompts.POST, 'POST', { token: s.accessToken, body: { text: '' } })).status, 422);
+  const p = await call(prompts.POST, 'POST', { token: s.accessToken, body: { title: 'CV', category: 'Emprego', text: 'Escreve o meu CV' } });
+  assert.equal(p.status, 201);
+  assert.equal((await call(promptOne.PUT, 'PUT', { token: o.accessToken, params: { id: p.body.id }, body: { text: 'roubado' } })).status, 404);
+  assert.equal((await call(promptOne.DELETE, 'DELETE', { token: o.accessToken, params: { id: p.body.id } })).status, 404);
+  const u = await call(promptOne.PUT, 'PUT', { token: s.accessToken, params: { id: p.body.id }, body: { text: 'Novo texto', favorite: true } });
+  assert.equal(u.body.favorite, true);
+  const l = await call(prompts.GET, 'GET', { token: s.accessToken });
+  assert.equal(l.body.prompts.length, 1);
+  assert.equal((await call(prompts.GET, 'GET', { token: o.accessToken })).body.prompts.length, 0);
+  assert.equal((await call(promptOne.DELETE, 'DELETE', { token: s.accessToken, params: { id: p.body.id } })).status, 200);
+});
+
+test('Kit: lugar por desafio e edição só da própria peça', async () => {
+  const mod = await makeContent();
+  await db.challenge.create({ data: { moduleId: mod.id, title: L('D'), instructions: L(''), essential: { minutes: 10, fields: [] }, complete: { minutes: 20, fields: [] }, checklist: { pt: [] }, reference: L(''), kitType: 'cv', kitTitle: L('O meu CV') } });
+  const s = await signUp();
+  const o = await signUp('923000222');
+  const item = await db.kitItem.create({ data: { userId: s.user.id, type: 'cv', title: 'CV', content: 'a' } });
+  const k = await call(kit.GET, 'GET', { token: s.accessToken });
+  assert.equal(k.body.tracks[0].slots[0].title, 'O meu CV');
+  assert.equal(k.body.tracks[0].slots[0].item.id, item.id);
+  assert.equal((await call(kitItem.PUT, 'PUT', { token: o.accessToken, params: { id: item.id }, body: { content: 'x' } })).status, 404);
+  assert.equal((await call(kitItem.PUT, 'PUT', { token: s.accessToken, params: { id: item.id }, body: { content: 'novo' } })).status, 200);
+  assert.equal((await db.kitItem.findUnique({ where: { id: item.id } }))!.content, 'novo');
+});
+
+test('projeto final: rascunho sim, entrega só com o percurso concluído; nota escondida até avaliar', async () => {
+  await makeContent();
+  const s = await signUp();
+  const g = await call(project.GET, 'GET', { token: s.accessToken, params: { slug: 'ia-teste' } });
+  assert.equal(g.status, 200);
+  assert.equal(g.body.canSubmit, false);
+  const orientation = g.body.orientations[0].key;
+  const fields = Object.fromEntries(g.body.fields.map((f: { key: string; min: number }) => [f.key, 'x'.repeat(f.min)]));
+  assert.equal((await call(project.PUT, 'PUT', { token: s.accessToken, params: { slug: 'ia-teste' }, body: { intent: 'draft', orientation, fields } })).status, 200);
+  const sub = await call(project.PUT, 'PUT', { token: s.accessToken, params: { slug: 'ia-teste' }, body: { intent: 'submit', orientation, fields } });
+  assert.equal(sub.status, 422);
+  assert.equal(sub.body.error.code, 'requires_conclusion');
+  assert.equal((await call(project.PUT, 'PUT', { token: s.accessToken, params: { slug: 'ia-teste' }, body: { intent: 'draft', orientation: 'NADA', fields } })).body.error.code, 'orientation');
+  const again = await call(project.GET, 'GET', { token: s.accessToken, params: { slug: 'ia-teste' } });
+  assert.equal(again.body.project.status, 'DRAFT');
+  assert.equal(again.body.project.total, null);
+});
+
+test('contestação só sobre uma nota do próprio jovem', async () => {
+  const mod = await makeContent();
+  const s = await signUp();
+  const o = await signUp('923000222');
+  const a = await call(quizStart.POST, 'POST', { token: s.accessToken, params: { id: mod.id } });
+  const msg = 'A pergunta 1 tinha duas respostas certas.';
+  assert.equal((await call(appeals.POST, 'POST', { token: o.accessToken, body: { targetType: 'QUIZ', targetId: a.body.id, message: msg } })).status, 422);
+  assert.equal((await call(appeals.POST, 'POST', { token: s.accessToken, body: { targetType: 'QUIZ', targetId: a.body.id, message: 'curto' } })).status, 422);
+  assert.equal((await call(appeals.POST, 'POST', { token: s.accessToken, body: { targetType: 'QUIZ', targetId: a.body.id, message: msg } })).status, 201);
+  assert.equal((await call(appeals.GET, 'GET', { token: s.accessToken })).body.appeals.length, 1);
+});
+
+test('perfil: nome, lembretes só para maiores, mudar palavra-passe e apagar conta', async () => {
+  const s = await signUp();
+  const p = await call(me.PATCH, 'PATCH', { token: s.accessToken, body: { displayName: 'Djamila S.', remindersOptIn: true } });
+  assert.equal(p.status, 200);
+  assert.equal(p.body.displayName, 'Djamila S.');
+  assert.equal(p.body.remindersOptIn, true);
+  await db.user.update({ where: { id: s.user.id }, data: { birthDate: new Date(birthFor(16)) } });
+  assert.equal((await call(me.PATCH, 'PATCH', { token: s.accessToken, body: { remindersOptIn: true } })).status, 403);
+
+  // Segunda sessão noutro aparelho: termina com a mudança de palavra-passe
+  const other = await call(login.POST, 'POST', { body: { identifier: '923000111', password: PW } });
+  assert.equal((await call(password.POST, 'POST', { token: s.accessToken, body: { current: 'errada-000', password: 'nova-palavra-1' } })).status, 401);
+  const np = await call(password.POST, 'POST', { token: s.accessToken, body: { current: PW, password: 'nova-palavra-1' } });
+  assert.equal(np.status, 200);
+  assert.equal((await call(me.GET, 'GET', { token: other.body.accessToken })).status, 401);
+  assert.equal((await call(me.GET, 'GET', { token: np.body.accessToken })).status, 200);
+
+  assert.equal((await call(me.DELETE, 'DELETE', { token: np.body.accessToken, body: { password: 'nova-palavra-1', confirm: 'apagar' } })).status, 422);
+  assert.equal((await call(me.DELETE, 'DELETE', { token: np.body.accessToken, body: { password: 'nova-palavra-1', confirm: 'APAGAR' } })).status, 200);
+  assert.equal(await db.user.count({ where: { id: s.user.id } }), 0);
+  assert.equal((await call(me.GET, 'GET', { token: np.body.accessToken })).status, 401);
+});

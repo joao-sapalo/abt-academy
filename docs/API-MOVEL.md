@@ -34,7 +34,9 @@ que o guarde (é a única forma de recuperar a conta sem SMS). `next = parental_
 
 | Pedido | Para quê |
 |---|---|
-| `GET /me`, `PATCH /me` | Perfil; língua, poupança de dados e objetivo (o objetivo conclui as boas-vindas) |
+| `GET /me`, `PATCH /me` | Perfil: nome, língua, poupança de dados, objetivo (conclui as boas-vindas) e lembretes (só maiores de 18) |
+| `POST /me/password` | Mudar a palavra-passe (termina as outras sessões e devolve tokens novos) |
+| `GET /me/export`, `DELETE /me` | Exportar os dados; apagar a conta (palavra-passe e `confirm: "APAGAR"`) |
 | `GET /tracks` | Percursos com a percentagem feita |
 | `GET /tracks/{slug}` | Módulos de um percurso, com o estado de cada um |
 | `GET /tracks/{slug}/modules/{n}` | Tudo o que o módulo tem: introdução, vídeos (e a posição para retomar), ficha-resumo, exercícios, quiz e desafio |
@@ -47,6 +49,17 @@ que o guarde (é a única forma de recuperar a conta sem SMS). `next = parental_
 | `POST /challenges/{id}/submissions` | Entregar o desafio (vai para o Starter Kit) |
 | `GET /pending` | O que ficou a meio, para o ecrã inicial |
 | `GET /certificates`, `GET /certificates/{code}/pdf` | Certificados e PDF |
+| `GET /kit`, `PUT /kit/items/{id}` | Starter Kit: um lugar por desafio, as peças e a edição |
+| `GET/POST /prompts`, `PUT/DELETE /prompts/{id}` | Os prompts do jovem |
+| `GET /starter-prompts`, `POST /starter-prompts/{id}/adopt` | Biblioteca de prompts para começar |
+| `GET/PUT /tracks/{slug}/project` | Projeto final: pedido, grelha, rascunho, entrega e nota |
+| `POST /orientation` | Próximos passos escolhidos no fim do percurso |
+| `GET /tracks/{slug}/resources`, `…/resources/{r}` | Modelos e casos práticos |
+| `GET/POST /appeals` | Contestar uma nota e ver a resposta |
+
+A calculadora de preços e o construtor de prompts CRIA funcionam só no aparelho (não precisam do servidor);
+o prompt construído guarda-se com `POST /prompts`. O teste de posicionamento está desligado nas regras e não tem rota.
+As áreas de formador e de administração ficam só no site.
 
 Os textos vêm na língua pedida: `?lang=pt|fr|en`, senão o cabeçalho `Accept-Language`, senão a língua do jovem.
 

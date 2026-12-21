@@ -10,6 +10,7 @@ import { kitName } from './tracks';
 import { streak } from './engagement';
 import { pendingItems } from './report';
 import { absolute } from './api';
+import { ageOn } from './validate';
 import type { Locale } from './i18n';
 
 // Formato das respostas da API /api/v1: textos já na língua pedida, endereços absolutos, sem respostas certas.
@@ -28,6 +29,7 @@ export async function userView(u: User) {
     goal: u.goal,
     onboarded: !!u.onboardedAt,
     remindersOptIn: u.remindersOptIn,
+    remindersAllowed: ageOn(u.birthDate) >= 18, // lembretes por SMS/e-mail só a partir dos 18 anos
     createdAt: u.createdAt,
   };
 }
